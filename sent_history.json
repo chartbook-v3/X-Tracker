@@ -570,7 +570,8 @@
     "2126723447929618586",
     "2126726509285294148",
     "2126725397379268657",
-    "2126379252665004391"
+    "2126379252665004391",
+    "2126731322123227495"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1232,10 +1233,11 @@
     "7b5b8a3ecf16303d",
     "a589908083011bb1",
     "8d7f7fb4c9a4d801",
-    "f52fb148b2fb5581"
+    "f52fb148b2fb5581",
+    "3082eb71b96ffe1c",
+    "6392994e3eee148c"
   ],
   "recent_titles": [
-    "Elasticity, a measure of how strongly usage responds to price, has been falling. Above 1, total spend rises as prices fall (Jevons paradox). Recent quarters have seen elasticity hover just above 1 when earlier periods saw the same measure above 5.",
     "This isn't true Money is the greatest constraint Rn, HBM availability is the biggest constraint for Chinese players, but that won't be the case by Q2 2027 CXMT has dedicated 30k WPM capacity @30% yield, which is around 15PB/month at their G4 node CXMT h",
     "I feel the same way about those emails as I do when I catch someone deliberately \"mirroring\" me in an in-person conversation - like I'm being actively deceived to manipulate me",
     "Is Jevons Paradox holding? We looked into OpenRouter data on token usage, token prices, and overall spending across 2026 for an answer. We found that yes, Jevons paradox has held so far.",
@@ -1384,6 +1386,7 @@
     "Sharing code gives more people a chance to spot problems and fix them. @RedHat’s Chris Wright explains why transparency matters for AI security. Catch the NVIDIA AI Podcast:",
     "Litigation firms are now on Perplexity. They can build their own custom apps pulling information from various connectors like Box, Filevine and Office 365. Legal is one of the fastest growing verticals on Perplexity.",
     "“Lack of” SALP A hubris is a terrible thing to waste. I should know.",
-    "Simulations let you close the loop faster without waiting for real world feedback. Perplexity Computer is getting really good at practical simulations that matter for business owners."
+    "Simulations let you close the loop faster without waiting for real world feedback. Perplexity Computer is getting really good at practical simulations that matter for business owners.",
+    "Perplexity in multi-agent effort mode, with Fable 5.2 as orchestrator and Gemini Neon subagents, built 8848, a survival game on Everest that you can play in your browser at Total cost: about $1,160 in multi-agent mode. Enjoy!"
   ]
 }
