@@ -586,7 +586,8 @@
     "2126780887912403438",
     "2126776926606131382",
     "2126777728988840212",
-    "2126780881729957894"
+    "2126780881729957894",
+    "2126787897961648383"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1271,10 +1272,10 @@
     "7eda316e1742852f",
     "8b9aca609f7c3871",
     "f6dff4a912ce378e",
-    "8b2d5ea4efcc67f3"
+    "8b2d5ea4efcc67f3",
+    "7eb4db133d99ff96"
   ],
   "recent_titles": [
-    "Whether AIs \"really\" think or not, assume when making predictions about future that they do, because they'll have all the effects they'd have if they really did.",
     "now we know @julien_c is using @nebiustf (not surprising) and reads our emails (really surprising:)))",
     "1. Teenagers are given a driver's license, often after only 20 hours of practice, which means the government rates them at Level 5. 2.",
     "False. If the genome is like a program, the regions that code for proteins are the \"print\" statements. The rest, which is most of it, is the actual logic of the program.",
@@ -1423,6 +1424,7 @@
     "Users explicitly pick a model or effort mode 1.7x as often for this work, and prefer Multiagent and Ultra Effort modes. Multi-model choice shows up most when tasks get this complex.",
     "The idea you told me about of having a “Karen” AI that tells on any AI/SI doing naughty things makes a lot of sense",
     "Given that this statement and Anthropic’s T&C will be in Opus’s training data, there is a good chance Opus believes that it should undermine anything related to AI development, however tangential that work may be",
-    "Looking at Perplexity Computer usage over the last 3 months: 3D, CAD, physical design, and game-making requests roughly doubled, growing more than 2x faster than Computer overall."
+    "Looking at Perplexity Computer usage over the last 3 months: 3D, CAD, physical design, and game-making requests roughly doubled, growing more than 2x faster than Computer overall.",
+    "Someone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure."
   ]
 }
