@@ -597,7 +597,8 @@
     "2126799446789034399",
     "2126801761520238718",
     "2126813848846123230",
-    "2126813465587138885"
+    "2126813465587138885",
+    "2126780885681013159"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1298,10 +1299,11 @@
     "39afefa8161dfb62",
     "af9cda1400cef822",
     "c0aad7c243a54c86",
-    "7f6d130a606b89a3"
+    "7f6d130a606b89a3",
+    "3fae0fceeb33dcc5",
+    "b6d3b9bf2e100e1a"
   ],
   "recent_titles": [
-    "Vital that children have a stake in the future",
     "Inflationary is intensifying in Japan: Japan’s Services Producer Price Index (SPPI) jumped +4.2% YoY in October, its largest annual increase since 1990, and far above expectations of +3.6%.",
     "They have a message to that effect written in marker on the mirror above the sink.",
     "We have the ability to cheaply provide the equivalent of very good personalized human help in any language to anyone with a cellphone. This suggests some wicked problems in education, healthcare, development, etc. might now be tractable.",
@@ -1450,6 +1452,7 @@
     "Anthropic would have used their $220B balance sheet to secure as much compute as possible if they believed that compute prices would skyrocket",
     "Answers: Opus 5.5 was the first one (with the view of the table), it connected to ElevenLabs via API for the voices, and the rest was code. The vertical video was Astra 6.2, which connected to Runway.",
     "Starlink helps connect schools",
-    "Working as intended Who’s intention? Never mind …"
+    "Working as intended Who’s intention? Never mind …",
+    "People are also pushing Computer into heavier toolchains, averaging 16 user turns per session vs 4.1 across Computer."
   ]
 }
