@@ -573,7 +573,8 @@
     "2126379252665004391",
     "2126731322123227495",
     "2126737401070698739",
-    "2126731775644672191"
+    "2126731775644672191",
+    "2126735062469370191"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1239,10 +1240,11 @@
     "3082eb71b96ffe1c",
     "6392994e3eee148c",
     "fe45942781e6a918",
-    "99228ab17005bd2e"
+    "99228ab17005bd2e",
+    "2496863229aff28e",
+    "10c6b91a75f509f6"
   ],
   "recent_titles": [
-    "Is Jevons Paradox holding? We looked into OpenRouter data on token usage, token prices, and overall spending across 2026 for an answer. We found that yes, Jevons paradox has held so far.",
     "GPT-6.2 for interactive lessons for history class:",
     "Demand for corporate default protection is rapidly rising. Cumulative trading volume in US corporate credit default swap (CDS) indexes is up to a record $9.6 trillion so far in 2026.",
     "You can use all leading AI models on Perplexity Orchestrator API",
@@ -1391,6 +1393,7 @@
     "Simulations let you close the loop faster without waiting for real world feedback. Perplexity Computer is getting really good at practical simulations that matter for business owners.",
     "Perplexity in multi-agent effort mode, with Fable 5.2 as orchestrator and Gemini Neon subagents, built 8848, a survival game on Everest that you can play in your browser at Total cost: about $1,160 in multi-agent mode. Enjoy!",
     "I am sure that Leopold regrets that paragraph.",
-    "Sad part is that I’ve wasted quite a few"
+    "Sad part is that I’ve wasted quite a few",
+    "Code-driven AI illustrations are more useful than images from dedicated image models: I thought Anthropic had a product gap: no equivalent to Nano Banana or ChatGPT Images They closed it: their text-output models got really good a"
   ]
 }
