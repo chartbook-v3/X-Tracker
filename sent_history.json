@@ -605,7 +605,8 @@
     "2126777058831577387",
     "2126863167833907710",
     "2126871221103133124",
-    "2126883401353544080"
+    "2126883401353544080",
+    "2126853663989887400"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1320,10 +1321,10 @@
     "428b413a2de1de5b",
     "6e8a74a4ec3bc26e",
     "260a90ced6bf4886",
-    "0e742f6d81a1521d"
+    "0e742f6d81a1521d",
+    "179e23defbf37fde"
   ],
   "recent_titles": [
-    "😂 Tom Mueller is awesome. One of the best engineers I’ve ever worked with.",
     "We've had it for 70 decades. It's called Lisp.",
     "Open research and open source accelerate progress. The proprietary AI shops are black holes that suck everyone else's techniques without ever giving back They suck. (looking at you Anthropic and OpenAI 👀).",
     "It’s meant for business and enterprise use cases, yes",
@@ -1472,6 +1473,7 @@
     "If you hover your cursor over it, you should see an X to delete it. Are you not seeing that?",
     "I spend my weekends paying off the sleep debt I rack up during the week. When will we get a pill that lets us sleep less and still feel rested?",
     "Korean media report that Samsung plans to unveil its own humanoid robot at CES 2027 and begin field trials at its electronics manufacturing and logistics sites in the second half of 2027.",
-    "The personal agents from OpenAI, Google, and Anthropic, as good as they are, are not the main projects of the Labs, especially as OpenAI & Anthropic focus on enterprise."
+    "The personal agents from OpenAI, Google, and Anthropic, as good as they are, are not the main projects of the Labs, especially as OpenAI & Anthropic focus on enterprise.",
+    "Round tripping vector graphics through an image model to add details for the final version is a neat trick - I've heard similar tips for rendering a 3D environment (a virtual studio) in Blender and then using those to guide a video generation model"
   ]
 }
