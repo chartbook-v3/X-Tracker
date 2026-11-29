@@ -610,7 +610,8 @@
     "2126887489541652689",
     "2126893489006797243",
     "2126853776158106052",
-    "2126893723170795966"
+    "2126893723170795966",
+    "2126898366047297669"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1332,10 +1333,11 @@
     "443564eef9700054",
     "2acf184ea16ef4d7",
     "14de035651030024",
-    "84e1be81f43238f2"
+    "84e1be81f43238f2",
+    "a0af25a32c245572",
+    "4d8cc6c2198f3c28"
   ],
   "recent_titles": [
-    "Yup, a breakthrough in encryption has likely happened",
     "In its base case, TrendForce expects conventional DRAM contract prices to rise at a progressively slower pace throughout 2027. Prices could level off in 2H27 before starting to decline in 2028. The base case reflects several demand-side factors.",
     "BREAKING: The US Air Force's flagship cloud computing platform has been hacked in a development that could “jeopardize” sensitive tactical, personnel, and logistics data, per Reuters.",
     "\"The world doesn't celebrate Thanksgiving, but it celebrates Black Friday.\" — Jessica",
@@ -1484,6 +1486,7 @@
     "Korean media report that Samsung Foundry is emerging as a potential second source for next-generation server CPUs from Amazon and Google.",
     "The Russians reached orbit first, but only Americans have walked on the Moon",
     "Actively looking into this, not expected and taking it very seriously.",
-    "Alternative view: We have a technology that can explain the Valsalva Maneuver to anyone in terms they can understand and want to use, thus relieving the pain they would have otherwise suffered (or dangerous things they might have tried instead) ("
+    "Alternative view: We have a technology that can explain the Valsalva Maneuver to anyone in terms they can understand and want to use, thus relieving the pain they would have otherwise suffered (or dangerous things they might have tried instead) (",
+    "I used Astra 6.2 to look at whether anti-distillation efforts are slowing open models from Chinese labs It may be making a difference, but China’s best open-weight models kept improving this fall."
   ]
 }
