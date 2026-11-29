@@ -669,7 +669,9 @@
     "2127122927053410454",
     "2127122775810949552",
     "2127136515436491151",
-    "2127137766521647351"
+    "2127137766521647351",
+    "2127138886363279411",
+    "2127137074759217313"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1481,11 +1483,12 @@
     "ce7b6926e8338d00",
     "bf573226d1e51e78",
     "3631bbba44b4a16a",
-    "51cf1af0a7a3fbe9"
+    "51cf1af0a7a3fbe9",
+    "e31e58289ec1c9c3",
+    "5ae693f3542a2086",
+    "0230b80217b02864"
   ],
   "recent_titles": [
-    "Gemini 4 Neon one-shots a novel RPG rulebook that is nicely laid-out and illustrated, and with a unique game mechanic... ...but it is about drowned bell towers and echoes and an ancient cataclysm and strange music.",
-    "Interesting, looks like Anthropic has a new attention mechanism",
     "You aren’t being offered per token pricing?",
     "The ability to point at a spot on the screen in reality view and have the car go there is coming out in a point release in a week or two",
     "Outside of whatever is happening in cryptography, I suspect we are going to see more cases where AI progress in seemingly abstract fields has implications for vital technologies that most people did not realize are related.",
@@ -1633,6 +1636,8 @@
     "The Kobeissi Letter for the week of November 30th has been published and may be viewed through the link below: The Chart of the Week for the week of November 30th has been published.",
     "Not accurate. You can fit all humans on Earth in the city of New York. There is plenty of room.",
     "The average US stock is having a strong year: The S&P 500 Equal-Weight Index is up +13.7% year-to-date, on track for its 2nd-best annual return since 2021. This is 5.8 percentage points above the average return for the first 11 months of 2000-2025.",
-    "Even Back to the Future didn’t do this trick"
+    "Even Back to the Future didn’t do this trick",
+    "We are fixing a bug in the 𝕏 software that caused video dwell time on iOS to be double-counted. This should reduce the amount of video slop you see. Sorry for the inconvenience.",
+    "Nice of Bill Nix to write me this letter"
   ]
 }
