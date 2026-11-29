@@ -662,7 +662,8 @@
     "2127112261907128468",
     "2127101001484443720",
     "2127117166172377465",
-    "2127114570179162172"
+    "2127114570179162172",
+    "2127112175215136807"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1463,10 +1464,11 @@
     "298b309508c8c03a",
     "094b11cf3a2d7fd3",
     "a32af93f96048afc",
-    "e5b29749e26f64b7"
+    "e5b29749e26f64b7",
+    "7cf8261f5f4db14a",
+    "b57385e6b314c353"
   ],
   "recent_titles": [
-    "Extremely troubling",
     "As people pointed out in the comments, Gemini does this!",
     "SALP has some pretty eye-popping projections for Anthropic... Here’s what they wrote in their Q3 letter.",
     "So Leopold thinks Anthropic alone could end 2027 with more than $640 billion in ARR. He also thinks OpenAI and Anthropic are likely to top $1 trillion in combined ARR by then.",
@@ -1615,6 +1617,7 @@
     "Perplexity is really good at orchestration for real world engineering tasks. It built an interactive explorer using half a terabyte of NVIDIA’s physical 3D assets meant for building simulations.",
     "The snowy-night example on the page took 97 seconds and $0.77 to generate. The viewer also has Inspect, which zooms into the full-resolution image, and Seam check, which shows where the left and right edges wrap. Try it here!",
     "Fair points",
-    "Since the AI comments will all mention verification, Lean has already checked every proof in the gold part of the graph. What’s left to check is whether the AI proved the problem people actually asked, and whether someone had already solved it."
+    "Since the AI comments will all mention verification, Lean has already checked every proof in the gold part of the graph. What’s left to check is whether the AI proved the problem people actually asked, and whether someone had already solved it.",
+    "Number of open math problems solved since the launch of the new Left to Solve site Almost all are likely extremely minor, but illustrates a problem coming for all of academia: we have no mechanism for absorbing new knowledge (even minor work, which it wo"
   ]
 }
