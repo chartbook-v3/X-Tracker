@@ -661,7 +661,8 @@
     "2127103635465064899",
     "2127112261907128468",
     "2127101001484443720",
-    "2127117166172377465"
+    "2127117166172377465",
+    "2127114570179162172"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1460,10 +1461,11 @@
     "151e172ab2559fcc",
     "ddb16534e4d6e920",
     "298b309508c8c03a",
-    "094b11cf3a2d7fd3"
+    "094b11cf3a2d7fd3",
+    "a32af93f96048afc",
+    "e5b29749e26f64b7"
   ],
   "recent_titles": [
-    "?? You can find X posts on the Google search or Grok Bot. Our internal search function still sucks, but AI will fix it.",
     "Extremely troubling",
     "As people pointed out in the comments, Gemini does this!",
     "SALP has some pretty eye-popping projections for Anthropic... Here’s what they wrote in their Q3 letter.",
@@ -1612,6 +1614,7 @@
     "This doesn’t make any sense, but I think there was some weird requirement for an additional history and English course, which I would have had to do in grad school at Stanford. I wasn’t missing any physics credits.",
     "Perplexity is really good at orchestration for real world engineering tasks. It built an interactive explorer using half a terabyte of NVIDIA’s physical 3D assets meant for building simulations.",
     "The snowy-night example on the page took 97 seconds and $0.77 to generate. The viewer also has Inspect, which zooms into the full-resolution image, and Seam check, which shows where the left and right edges wrap. Try it here!",
-    "Fair points"
+    "Fair points",
+    "Since the AI comments will all mention verification, Lean has already checked every proof in the gold part of the graph. What’s left to check is whether the AI proved the problem people actually asked, and whether someone had already solved it."
   ]
 }
