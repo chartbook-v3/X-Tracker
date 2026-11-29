@@ -606,7 +606,8 @@
     "2126863167833907710",
     "2126871221103133124",
     "2126883401353544080",
-    "2126853663989887400"
+    "2126853663989887400",
+    "2126887489541652689"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1322,10 +1323,11 @@
     "6e8a74a4ec3bc26e",
     "260a90ced6bf4886",
     "0e742f6d81a1521d",
-    "179e23defbf37fde"
+    "179e23defbf37fde",
+    "f7e12712058ee9ad",
+    "36a580a13e96afaa"
   ],
   "recent_titles": [
-    "We've had it for 70 decades. It's called Lisp.",
     "Open research and open source accelerate progress. The proprietary AI shops are black holes that suck everyone else's techniques without ever giving back They suck. (looking at you Anthropic and OpenAI 👀).",
     "It’s meant for business and enterprise use cases, yes",
     "Korean media report that MediaTek’s name has come up as a potential partner for the SerDes and custom HBM base die in Google’s TPU v10. The TPU v10 will reportedly pack 512 GB of HBM5.",
@@ -1474,6 +1476,7 @@
     "I spend my weekends paying off the sleep debt I rack up during the week. When will we get a pill that lets us sleep less and still feel rested?",
     "Korean media report that Samsung plans to unveil its own humanoid robot at CES 2027 and begin field trials at its electronics manufacturing and logistics sites in the second half of 2027.",
     "The personal agents from OpenAI, Google, and Anthropic, as good as they are, are not the main projects of the Labs, especially as OpenAI & Anthropic focus on enterprise.",
-    "Round tripping vector graphics through an image model to add details for the final version is a neat trick - I've heard similar tips for rendering a 3D environment (a virtual studio) in Blender and then using those to guide a video generation model"
+    "Round tripping vector graphics through an image model to add details for the final version is a neat trick - I've heard similar tips for rendering a 3D environment (a virtual studio) in Blender and then using those to guide a video generation model",
+    "Korean media report that Samsung Foundry is emerging as a potential second source for next-generation server CPUs from Amazon and Google."
   ]
 }
