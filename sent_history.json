@@ -694,7 +694,8 @@
     "2127188426923331619",
     "2127100998711972297",
     "2127200261739618540",
-    "2126884319733977283"
+    "2126884319733977283",
+    "2127205101341442452"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1541,10 +1542,11 @@
     "98818bc7ff42efce",
     "27816ad798e55f71",
     "271649a6fb290382",
-    "7ecde2308a43eb41"
+    "7ecde2308a43eb41",
+    "d53c654b13399fe0",
+    "54c6af5711cd541a"
   ],
   "recent_titles": [
-    "Not sure who will buy more, but Google has expressed interest in renting more compute from us",
     "People have no idea what happens when a super capable hardware company enters an arena of slowpokes. Hyposcalers would be a more accurate description.",
     "This isn’t crazy. Since persistent agents in the form of digital coworkers (Perplexity Teammates) started working, internal spend share grew 4x for us. Overall, we’re tracking at one third of Anthropic right now, but ramping fast.",
     "GTA 6 is so boring. I should sell my PlayStation before it fully depreciates. Not up for debate.",
@@ -1693,6 +1695,7 @@
     "USAID did the dirty work",
     "Tencent's HY-World Panorama model turns lets you create high-res panoramas: a full 360° by 180° view in a single image. Model pages on OpenRouter now open panoramas in an interactive 360° viewer, so you can look around the scene.",
     "This conversation was a ton of fun! We talked coding agents, Deep Blue, vibe game development, AI-assisted security research, recursive self-improvement, and snuck in an update on kākāpō breeding season",
-    "Meta is very good at optimizing products for users, and has no problem investing in an expensive project if they think it could be the next thing after social networks."
+    "Meta is very good at optimizing products for users, and has no problem investing in an expensive project if they think it could be the next thing after social networks.",
+    "The AI Labs have been very, very good at predicting the future of AI development but there’s no reason to suspect they will be especially skilled at predicting its implications, especially as you move away from alignment/existential risk to AI’s other impacts on so"
   ]
 }
