@@ -777,7 +777,8 @@
     "2127481942493037009",
     "2127435930772636124",
     "2127508227999010880",
-    "2127500549990002950"
+    "2127500549990002950",
+    "2127495298167800083"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1756,10 +1757,11 @@
     "c92cb378e1f8dd49",
     "e25793ea632f2b4d",
     "3c8f008d5bb26306",
-    "6871bd72f90ceb98"
+    "6871bd72f90ceb98",
+    "ad78e3edb9b0573e",
+    "b1b0f0731d097afb"
   ],
   "recent_titles": [
-    "“Jensen Huang’s return is a reminder that conviction matters most when it is least popular. We were firm on our view from day one of the controversy. The Godfather of the AI Revolution is back.” - @TKL_Adam",
     "\"Higher prices for IT products pushed up U.S. core inflation, and those products got more expensive because memory prices rose.\"",
     "The sell side is starting to put out its 2027 outlooks. I’ve been reading through them, and they’re pretty interesting so far. (I’m really impressed with GPT Image!",
     "Key Events This Week: 1. November ISM Manufacturing PMI data - Tuesday 2. October JOLTS Job Openings data - Tuesday 3.",
@@ -1908,6 +1910,7 @@
     "ai studio is now home to all Gemini API docs here's what's new: - full API reference + OpenAPI spec alongside the guides - llms.txt and .md for every page - built for your agents, with automatic markdown delivery to keep those token costs down",
     "EPYC momentum continues. The latest Mercury Research data shows AMD reached a new record for server CPU unit share in Q3. The story by the numbers 👇",
     "BREAKING: The Nasdaq Composite closes the day up +1.5%, now up +9% from its November 20th low. US stocks added over +$400 billion worth of market cap today.",
-    "We now have a Perplexity Teammate that can turn any website into an iOS or Android app, closing the loop with an emulator and preview. Try it out!"
+    "We now have a Perplexity Teammate that can turn any website into an iOS or Android app, closing the loop with an emulator and preview. Try it out!",
+    "More performance for demanding cloud workloads. 6th Gen AMD EPYC CPUs power Amazon EC2 C9a instances, delivering up to 37% faster CPU-based AI inference and 20% higher compute performance compared with C8a, according to @AWSCloud."
   ]
 }
