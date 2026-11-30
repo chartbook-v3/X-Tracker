@@ -752,7 +752,8 @@
     "2127434199640793456",
     "2127435993674641499",
     "2127445477880979782",
-    "2127445057125155237"
+    "2127445057125155237",
+    "2127446558535028880"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1690,10 +1691,10 @@
     "cc5b68ba2617c8ed",
     "5428c48172ba7b02",
     "0b1f9dcb832dc1ab",
-    "f2c1eebff67a433a"
+    "f2c1eebff67a433a",
+    "3b31146ca0a7d536"
   ],
   "recent_titles": [
-    "I spend my weekends paying off the sleep debt I rack up during the week. When will we get a pill that lets us sleep less and still feel rested?",
     "Korean media report that Samsung plans to unveil its own humanoid robot at CES 2027 and begin field trials at its electronics manufacturing and logistics sites in the second half of 2027.",
     "The personal agents from OpenAI, Google, and Anthropic, as good as they are, are not the main projects of the Labs, especially as OpenAI & Anthropic focus on enterprise.",
     "Round tripping vector graphics through an image model to add details for the final version is a neat trick - I've heard similar tips for rendering a 3D environment (a virtual studio) in Blender and then using those to guide a video generation model",
@@ -1842,6 +1843,7 @@
     "Jensen's purge begins.",
     "Another game built on Perplexity in multi-agent mode, Fable 5.2 as orchestrator and Gemini Neon subagents: Aphelion Station, a Quake 3 inspired arena shooter you can play in your browser at You fight armed guards through a space",
     "USAID sent $2.5B of your money to the Taliban",
-    "The 6-week pretraining run pause is a bit overblown They will still focus on AI R&D to improve their algos and kernels They will use that time to improve the data mix for Model 5 pretraining and finally fix broken RL environments"
+    "The 6-week pretraining run pause is a bit overblown They will still focus on AI R&D to improve their algos and kernels They will use that time to improve the data mix for Model 5 pretraining and finally fix broken RL environments",
+    "True, we were offered eminent domain and declined to use it or apply pressure tactics to homeowners to sell"
   ]
 }
