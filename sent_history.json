@@ -779,7 +779,8 @@
     "2127508227999010880",
     "2127500549990002950",
     "2127495298167800083",
-    "2127522661966229863"
+    "2127522661966229863",
+    "2127528579454107995"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1762,10 +1763,11 @@
     "ad78e3edb9b0573e",
     "b1b0f0731d097afb",
     "32ce9f52386663a3",
-    "404413ce92d5cd1b"
+    "404413ce92d5cd1b",
+    "d1b8e513eefad8e7",
+    "6440be9e39115e41"
   ],
   "recent_titles": [
-    "The sell side is starting to put out its 2027 outlooks. I’ve been reading through them, and they’re pretty interesting so far. (I’m really impressed with GPT Image!",
     "Key Events This Week: 1. November ISM Manufacturing PMI data - Tuesday 2. October JOLTS Job Openings data - Tuesday 3.",
     "Nvidia, $NVDA, remains in the spotlight and the November jobs report will be important. We just published our weekly outlook for premium members. Since 2020, our calls are up over +516%.",
     "BREAKING: Democrats are moving to eliminate the Grantor Retained Annuity Trust (GRAT) tax loophole, widely used by US tech billionaires to avoid billions of dollars in estate and gift taxes, per FT.",
@@ -1914,6 +1916,7 @@
     "BREAKING: The Nasdaq Composite closes the day up +1.5%, now up +9% from its November 20th low. US stocks added over +$400 billion worth of market cap today.",
     "We now have a Perplexity Teammate that can turn any website into an iOS or Android app, closing the loop with an emulator and preview. Try it out!",
     "More performance for demanding cloud workloads. 6th Gen AMD EPYC CPUs power Amazon EC2 C9a instances, delivering up to 37% faster CPU-based AI inference and 20% higher compute performance compared with C8a, according to @AWSCloud.",
-    "Inflationary pressures are surging in the US manufacturing sector: The Richmond Fed Manufacturing Index's prices paid component jumped +0.5 percentage points in November, to an annualized 7.6%, its highest since February 2023."
+    "Inflationary pressures are surging in the US manufacturing sector: The Richmond Fed Manufacturing Index's prices paid component jumped +0.5 percentage points in November, to an annualized 7.6%, its highest since February 2023.",
+    "I wrote about the biggest gap in using AI in firms: it is primarily a single-player experience in a world of organizations that are built around groups of people working together."
   ]
 }
