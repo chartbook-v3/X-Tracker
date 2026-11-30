@@ -741,7 +741,8 @@
     "2127428108407939165",
     "2127426767254426043",
     "2127426025919565908",
-    "2127418814602358878"
+    "2127418814602358878",
+    "2127401689627898230"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1663,10 +1664,10 @@
     "a40b4113d9ef0674",
     "be49b0e66892c1b2",
     "2964d29660dcea4b",
-    "e8e96898dc72410a"
+    "e8e96898dc72410a",
+    "9b79b45bd777a758"
   ],
   "recent_titles": [
-    "Opus, Astra & Neon: \"I want you to make a funny ad for everyone coming back from Thanksgiving dinner on why they should buy my book, Coexistence, for all the relatives they argued about AI with\" All one shots, guess which?",
     "There is a purpose to hall monitors",
     "Anthropic would have used their $220B balance sheet to secure as much compute as possible if they believed that compute prices would skyrocket",
     "Answers: Opus 5.5 was the first one (with the view of the table), it connected to ElevenLabs via API for the voices, and the rest was code. The vertical video was Astra 6.2, which connected to Runway.",
@@ -1815,6 +1816,7 @@
     "US Technology Stocks From November 2026 Lows: 1. SanDisk, $SNDK: +41% 2. Nebius, $NBIS: +31% 3.",
     "FINALLY The majority of misaligned behavior in models stems from broken RL environments",
     "Looks like Anthropic plans to seriously disrupt the SaaS industry next year",
-    "In a market we estimate to be $240B + in 2030, up from historical averages of $30ish B a year, lots of opportunity for @NUVACOREAI and fresh designs for agentic CPU."
+    "In a market we estimate to be $240B + in 2030, up from historical averages of $30ish B a year, lots of opportunity for @NUVACOREAI and fresh designs for agentic CPU.",
+    "We will have an updated TOS out very soon that is more sensible!"
   ]
 }
