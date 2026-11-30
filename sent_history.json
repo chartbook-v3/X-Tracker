@@ -755,7 +755,8 @@
     "2127445057125155237",
     "2127446558535028880",
     "2127449897418809430",
-    "2127453205235642465"
+    "2127453205235642465",
+    "2127430672633717186"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1698,10 +1699,10 @@
     "9bad005a76f621d8",
     "c0a856a34f2875cb",
     "18ab40af9bdb0efd",
-    "8bf071e0277d45a8"
+    "8bf071e0277d45a8",
+    "e59fd8c639994321"
   ],
   "recent_titles": [
-    "Round tripping vector graphics through an image model to add details for the final version is a neat trick - I've heard similar tips for rendering a 3D environment (a virtual studio) in Blender and then using those to guide a video generation model",
     "Korean media report that Samsung Foundry is emerging as a potential second source for next-generation server CPUs from Amazon and Google.",
     "The Russians reached orbit first, but only Americans have walked on the Moon",
     "Actively looking into this, not expected and taking it very seriously.",
@@ -1850,6 +1851,7 @@
     "The 6-week pretraining run pause is a bit overblown They will still focus on AI R&D to improve their algos and kernels They will use that time to improve the data mix for Model 5 pretraining and finally fix broken RL environments",
     "True, we were offered eminent domain and declined to use it or apply pressure tactics to homeowners to sell",
     "BREAKING: Anthropic stock, $ANT, surges over +10% and rises above $101/share. The stock is now +22% above its IPO price.",
-    "We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work in many fields if directed by a human with a good taste & deep knowledge for what is interesting."
+    "We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work in many fields if directed by a human with a good taste & deep knowledge for what is interesting.",
+    "I've never been clear about this, but does Stratechery rhyme with peccary or lechery?"
   ]
 }
