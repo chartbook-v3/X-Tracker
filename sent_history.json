@@ -764,7 +764,8 @@
     "2127474022829216009",
     "2127474840118702200",
     "2127470174681067901",
-    "2127475421830852976"
+    "2127475421830852976",
+    "2127480633559543849"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1722,10 +1723,11 @@
     "acd57c713bde94e6",
     "7686172bdf9233a5",
     "07a30d71cdf1921b",
-    "131b529b8c8b0f73"
+    "131b529b8c8b0f73",
+    "e5d452913c84f802",
+    "7f79308c5b99bb94"
   ],
   "recent_titles": [
-    "Money-laundering",
     "Incredibly mean-spirited of Chappelle",
     "Thanks, we have a great team. And we’re just getting started! Our API business is on a good trajectory, at a 9 figure run rate, and we intend to focus even more on it going forward!",
     "Perplexity is better at research (web and citation) than Claude. Also a much easier product to use on the web, and have continuity across mobile devices.",
@@ -1874,6 +1876,7 @@
     "There is growing consensus that we need shared standards on safety, security, and alignment as AI models get smarter.",
     "People must remain in control of the future. We believe AI should expand human potential, not diminish human agency. That belief is both the reason to keep building smarter AI and the reason to place limits on superintelligence.",
     "Chain reaction",
-    "We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow."
+    "We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow.",
+    "BREAKING: Anthropic is set to announce that it has discovered a way to \"break\" advanced encryption designed to withstand attacks from quantum computers, per The Guardian."
   ]
 }
