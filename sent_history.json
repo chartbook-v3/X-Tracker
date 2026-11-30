@@ -733,7 +733,10 @@
     "2127395811915145423",
     "2127396223631913255",
     "2127407093317575099",
-    "2127390106583511513"
+    "2127390106583511513",
+    "2127405738754732271",
+    "2127410230162255966",
+    "2127413922735247699"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1642,12 +1645,15 @@
     "3f1c49bec1cfc1b0",
     "13f04b8e50abca64",
     "5077327c9d7cc671",
-    "4d2aebe53c1f0fa2"
+    "4d2aebe53c1f0fa2",
+    "74b3a58688a878a4",
+    "9e98fb6e8e52a912",
+    "b461a72ccaf393d9",
+    "688f35c383c2709d",
+    "cf96a53d79176ac5",
+    "373858bfbb5e7ddc"
   ],
   "recent_titles": [
-    "The idea you told me about of having a “Karen” AI that tells on any AI/SI doing naughty things makes a lot of sense",
-    "Given that this statement and Anthropic’s T&C will be in Opus’s training data, there is a good chance Opus believes that it should undermine anything related to AI development, however tangential that work may be",
-    "Looking at Perplexity Computer usage over the last 3 months: 3D, CAD, physical design, and game-making requests roughly doubled, growing more than 2x faster than Computer overall.",
     "Someone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure.",
     "Follow the money: USAID bought thousands of journalists with your taxpayer dollars!",
     "In my interactions with Leopold, he seems like a nice guy fwiw.",
@@ -1794,6 +1800,9 @@
     "In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up.",
     "The gap in growth dynamics between India and China is highlighted not only by strong Indian growth (please see the prior post on this), but also by another slightly contractionary print in China's manufacturing PMI today.",
     "The \"stealth\" bear market is playing out as expected: ~65% of the MSCI USA Index stocks have outperformed the index over the last 6 months, the largest proportion in at least 22 years.",
-    "Another way to put it is that they're amazing bargains."
+    "Another way to put it is that they're amazing bargains.",
+    "Who is the worst bond trader in history? The US Federal Reserve. They bought trillions of Treasury/Mortgage bonds in 2020 when yields were at all-time lows.",
+    "The Fed's purchases of mortgage-backed securities helped fuel the biggest housing bubble in US history, leaving behind an affordability crisis that will take years, if not decades, to unwind.",
+    "AWS re:Invent bound. Lots of meetings on AI infra, custom silicon, enterprise adoption of AI, etc. This is the first re:Invent where enterprise is finally moving to secured and governed production but we are still very early."
   ]
 }
