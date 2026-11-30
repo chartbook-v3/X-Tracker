@@ -743,7 +743,8 @@
     "2127426025919565908",
     "2127418814602358878",
     "2127401689627898230",
-    "2127435945951600909"
+    "2127435945951600909",
+    "2127428798794875225"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1668,10 +1669,11 @@
     "e8e96898dc72410a",
     "9b79b45bd777a758",
     "4646ee71f9a0620e",
-    "5ce457a268379e08"
+    "5ce457a268379e08",
+    "883c956954fa0ffa",
+    "569b3198ae2a1775"
   ],
   "recent_titles": [
-    "Anthropic would have used their $220B balance sheet to secure as much compute as possible if they believed that compute prices would skyrocket",
     "Answers: Opus 5.5 was the first one (with the view of the table), it connected to ElevenLabs via API for the voices, and the rest was code. The vertical video was Astra 6.2, which connected to Runway.",
     "Starlink helps connect schools",
     "Working as intended Who’s intention? Never mind …",
@@ -1820,6 +1822,7 @@
     "Looks like Anthropic plans to seriously disrupt the SaaS industry next year",
     "In a market we estimate to be $240B + in 2030, up from historical averages of $30ish B a year, lots of opportunity for @NUVACOREAI and fresh designs for agentic CPU.",
     "We will have an updated TOS out very soon that is more sensible!",
-    "BREAKING: Nvidia, $NVDA, is considering replacing its current board members after the Jensen Huang situation, per Semafor. The move would reportedly be a \"response to criticism\" about the board's handling of the Jensen Huang situation."
+    "BREAKING: Nvidia, $NVDA, is considering replacing its current board members after the Jensen Huang situation, per Semafor. The move would reportedly be a \"response to criticism\" about the board's handling of the Jensen Huang situation.",
+    "They have a shot at the interface layer but way too many orgs will still use SaaS solutions but those solutions could lose the interface and it’s unclear if that hurts their economics yet. AI natives will demand MCP to every service they pay for."
   ]
 }
