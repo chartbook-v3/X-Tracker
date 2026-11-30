@@ -691,7 +691,8 @@
     "2127184989695451228",
     "2127185225281335538",
     "2127173725556805850",
-    "2127188426923331619"
+    "2127188426923331619",
+    "2127100998711972297"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1533,10 +1534,11 @@
     "a30f665d17d28313",
     "8634a96f3bbe711b",
     "36cba95be5fdcdec",
-    "f4323e2de557ba53"
+    "f4323e2de557ba53",
+    "9818c51351ed2ca1",
+    "98818bc7ff42efce"
   ],
   "recent_titles": [
-    "1. Not make open source AI illegal because of some imaginary risk. 2.",
     "It is very useful",
     "The rental price for large, coherent blocks of compute configured for high-bandwidth training is increasing, sometimes very significantly, but the price for small amounts of compute (below ~5k GPUs) is decreasing.",
     "Not sure who will buy more, but Google has expressed interest in renting more compute from us",
@@ -1685,6 +1687,7 @@
     "BREAKING: US stock market futures rise as technology stocks continue to see strong demand from dip buyers: 1. S&P 500: +0.4% 2. Nasdaq 100: +0.6% 3.",
     "Is this why Bitcoin’s been weak lately? It’d be kinda funny if Claude beat quantum computers to cracking Bitcoin lol.",
     "Study for the Official Portrait of Kaiser Franz I of Austria, executed during his Majesty’s Luncheon, March 27th 1832, Vienna.",
-    "USAID did the dirty work"
+    "USAID did the dirty work",
+    "Tencent's HY-World Panorama model turns lets you create high-res panoramas: a full 360° by 180° view in a single image. Model pages on OpenRouter now open panoramas in an interactive 360° viewer, so you can look around the scene."
   ]
 }
