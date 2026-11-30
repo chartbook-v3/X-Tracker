@@ -748,7 +748,10 @@
     "2127435168239808898",
     "2127431063932948988",
     "2127441848339988867",
-    "2127434377940648139"
+    "2127434377940648139",
+    "2127434199640793456",
+    "2127435993674641499",
+    "2127445477880979782"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1680,12 +1683,13 @@
     "ee560dfc040784e3",
     "3f8274819b44880c",
     "fdb88f33551dd60b",
-    "86c9ec43fdf32b3c"
+    "86c9ec43fdf32b3c",
+    "42860be18025aaef",
+    "2a50015371061786",
+    "cc5b68ba2617c8ed",
+    "5428c48172ba7b02"
   ],
   "recent_titles": [
-    "BREAKING: The Consumer Confidence Index jumped +11.4 points in November, to 103.3, the highest since January 2025. This marks the largest monthly improvement since May 2025 and 2nd-largest since March 2021.",
-    "Perplexity’s share of OpenRouter decision model traffic growing at 170% MoM.",
-    "Sunny and 73 at south county (Gilroy) wineries. Gotta love California.",
     "If you hover your cursor over it, you should see an X to delete it. Are you not seeing that?",
     "I spend my weekends paying off the sleep debt I rack up during the week. When will we get a pill that lets us sleep less and still feel rested?",
     "Korean media report that Samsung plans to unveil its own humanoid robot at CES 2027 and begin field trials at its electronics manufacturing and logistics sites in the second half of 2027.",
@@ -1832,6 +1836,9 @@
     "Jensen will get rid of the backstabbers",
     "Learn about RSA with Perplexity Computer. Here’s a good tutorial video the agent generated. We will be sharing the skill inside the harness that allows Computer to produce educational videos like these during the week.",
     "Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026. Google was also the top model maker by total spend across the platform.",
-    "Good episode from @SabrinaHalper & @willdepue"
+    "Good episode from @SabrinaHalper & @willdepue",
+    "Jensen's purge begins.",
+    "Another game built on Perplexity in multi-agent mode, Fable 5.2 as orchestrator and Gemini Neon subagents: Aphelion Station, a Quake 3 inspired arena shooter you can play in your browser at You fight armed guards through a space",
+    "USAID sent $2.5B of your money to the Taliban"
   ]
 }
