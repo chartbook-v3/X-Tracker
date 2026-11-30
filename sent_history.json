@@ -780,7 +780,8 @@
     "2127500549990002950",
     "2127495298167800083",
     "2127522661966229863",
-    "2127528579454107995"
+    "2127528579454107995",
+    "2127529461818040792"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1765,10 +1766,11 @@
     "32ce9f52386663a3",
     "404413ce92d5cd1b",
     "d1b8e513eefad8e7",
-    "6440be9e39115e41"
+    "6440be9e39115e41",
+    "9741603659cc922b",
+    "5c0839fc6ad2e346"
   ],
   "recent_titles": [
-    "Key Events This Week: 1. November ISM Manufacturing PMI data - Tuesday 2. October JOLTS Job Openings data - Tuesday 3.",
     "Nvidia, $NVDA, remains in the spotlight and the November jobs report will be important. We just published our weekly outlook for premium members. Since 2020, our calls are up over +516%.",
     "BREAKING: Democrats are moving to eliminate the Grantor Retained Annuity Trust (GRAT) tax loophole, widely used by US tech billionaires to avoid billions of dollars in estate and gift taxes, per FT.",
     "Stocks now account for over 40% of US household financial assets, the highest percentage in history. Americans have more riding on the continued strength of the stock market than ever before.",
@@ -1917,6 +1919,7 @@
     "We now have a Perplexity Teammate that can turn any website into an iOS or Android app, closing the loop with an emulator and preview. Try it out!",
     "More performance for demanding cloud workloads. 6th Gen AMD EPYC CPUs power Amazon EC2 C9a instances, delivering up to 37% faster CPU-based AI inference and 20% higher compute performance compared with C8a, according to @AWSCloud.",
     "Inflationary pressures are surging in the US manufacturing sector: The Richmond Fed Manufacturing Index's prices paid component jumped +0.5 percentage points in November, to an annualized 7.6%, its highest since February 2023.",
-    "I wrote about the biggest gap in using AI in firms: it is primarily a single-player experience in a world of organizations that are built around groups of people working together."
+    "I wrote about the biggest gap in using AI in firms: it is primarily a single-player experience in a world of organizations that are built around groups of people working together.",
+    "Something I told 14 yo: When people copy something, they don't know which of its features are essential, so they always also copy a bunch of things that don't matter."
   ]
 }
