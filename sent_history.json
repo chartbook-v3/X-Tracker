@@ -773,7 +773,8 @@
     "2127492728032288899",
     "2127486983433814464",
     "2127484347448172987",
-    "2127498902857236819"
+    "2127498902857236819",
+    "2127481942493037009"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1745,10 +1746,11 @@
     "a3aba502c0f8aa7f",
     "91894a1f84af9fbd",
     "f970d0865fd6a399",
-    "5a1bc6a0b083571a"
+    "5a1bc6a0b083571a",
+    "3b1c4e6788fdc55c",
+    "fdf71737858a9e67"
   ],
   "recent_titles": [
-    "You should turn off your reply bot, it's currently asking questions like this of people almost once per minute",
     "Tesla Model Y is the best-selling car on Earth",
     "USAID was a ball of worms",
     "Apple is pushing suppliers to cut prices on non-memory components to protect its margins as memory prices surge. Samsung Electro-Mechanics reportedly turned down Apple’s request for lower prices on multilayer ceramic capacitors (MLCCs).",
@@ -1897,6 +1899,7 @@
     "BREAKING: The average interest rate on US Treasury debt is up to 3.6%, its highest since 2009. Since 2022, this figure has risen +2.0 percentage points.",
     "NVIDIA, @CrusoeAI, Highrise AI, @nebiusai, and SDS AI are expanding AI infrastructure in Israel. New AI factories, coming online in phases through 2030, will give local startups, researchers, and businesses more capacity to build and run AI.",
     "Big events this week with NVIDIA GTC DC, follow our @StephenNellis for that coverage. And AWS re:Invent follow @caro_milanesi and my coverage from the event. Will have coverage notes/analysis live in CS Atlas for clients/subscribers by end of week.",
-    "CapCut plugin in ChatGPT for creating great videos:"
+    "CapCut plugin in ChatGPT for creating great videos:",
+    "ai studio is now home to all Gemini API docs here's what's new: - full API reference + OpenAPI spec alongside the guides - llms.txt and .md for every page - built for your agents, with automatic markdown delivery to keep those token costs down"
   ]
 }
