@@ -757,7 +757,8 @@
     "2127449897418809430",
     "2127453205235642465",
     "2127430672633717186",
-    "2127451004308471970"
+    "2127451004308471970",
+    "2127460125287866480"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1703,10 +1704,11 @@
     "8bf071e0277d45a8",
     "e59fd8c639994321",
     "15a36243242a09d6",
-    "e4b8ad377cd4874f"
+    "e4b8ad377cd4874f",
+    "0b84a36ebb8dec17",
+    "8a5a4386ec4d783c"
   ],
   "recent_titles": [
-    "The Russians reached orbit first, but only Americans have walked on the Moon",
     "Actively looking into this, not expected and taking it very seriously.",
     "Alternative view: We have a technology that can explain the Valsalva Maneuver to anyone in terms they can understand and want to use, thus relieving the pain they would have otherwise suffered (or dangerous things they might have tried instead) (",
     "I used Astra 6.2 to look at whether anti-distillation efforts are slowing open models from Chinese labs It may be making a difference, but China’s best open-weight models kept improving this fall.",
@@ -1855,6 +1857,7 @@
     "BREAKING: Anthropic stock, $ANT, surges over +10% and rises above $101/share. The stock is now +22% above its IPO price.",
     "We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work in many fields if directed by a human with a good taste & deep knowledge for what is interesting.",
     "I've never been clear about this, but does Stratechery rhyme with peccary or lechery?",
-    "This is really good We will finally have data on how good or bad Ascends are for pretraining models"
+    "This is really good We will finally have data on how good or bad Ascends are for pretraining models",
+    "Beni has places to be and monuments to see. 🏛️🤖 Find @mondorobotics’ little explorer at #NVIDIAGTC."
   ]
 }
