@@ -762,7 +762,9 @@
     "2127465612691566949",
     "2127454284304535704",
     "2127474022829216009",
-    "2127474840118702200"
+    "2127474840118702200",
+    "2127470174681067901",
+    "2127475421830852976"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1717,11 +1719,12 @@
     "1f50d6e24e267177",
     "6e8b696f257f7945",
     "356d4e201730068b",
-    "acd57c713bde94e6"
+    "acd57c713bde94e6",
+    "7686172bdf9233a5",
+    "07a30d71cdf1921b",
+    "131b529b8c8b0f73"
   ],
   "recent_titles": [
-    "Looking at our token usage from the last full week, about 70% of external token consumption on Perplexity is now Computer and Teammates, and only about 30% is Ask.",
-    "That’s what she said",
     "Money-laundering",
     "Incredibly mean-spirited of Chappelle",
     "Thanks, we have a great team. And we’re just getting started! Our API business is on a good trajectory, at a 9 figure run rate, and we intend to focus even more on it going forward!",
@@ -1869,6 +1872,8 @@
     "The AI boom is reshaping US economic activity: US private nonresidential fixed investment as a percentage of GDP rose +0.5 percentage points in Q3 2026, to 15.0%, its 3rd-highest on record.",
     "To be fair, the report also keeps $nvda OW and high on value.",
     "There is growing consensus that we need shared standards on safety, security, and alignment as AI models get smarter.",
-    "People must remain in control of the future. We believe AI should expand human potential, not diminish human agency. That belief is both the reason to keep building smarter AI and the reason to place limits on superintelligence."
+    "People must remain in control of the future. We believe AI should expand human potential, not diminish human agency. That belief is both the reason to keep building smarter AI and the reason to place limits on superintelligence.",
+    "Chain reaction",
+    "We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow."
   ]
 }
