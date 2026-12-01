@@ -939,7 +939,9 @@
     "2127807218372555127",
     "2127818103748968594",
     "2127809179851382795",
-    "2127810570288255151"
+    "2127810570288255151",
+    "2127747130647535732",
+    "2127821586510094611"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2178,11 +2180,13 @@
     "4023daedb5468157",
     "20dc9c61c4b0b25a",
     "b805d8029de50b94",
-    "3417c2dfefd885b6"
+    "3417c2dfefd885b6",
+    "5de8858b8dbcfcfb",
+    "dda77f4e65a03bdb",
+    "e3a4dec5b6e562ff",
+    "033d08370f5c395e"
   ],
   "recent_titles": [
-    "High-yield credit risk continues to rise: The effective yield on US CCC-rated and lower-rated high-yield corporate bonds is up to 18.7%, its highest since April 2020. Excluding March-April 2020, this is the highest level since March 2016.",
-    "Per Korean media, Samsung's 2025-2027 DRAM CapEx is up 3x vs. 2020-2022, while output is up just 1.5x, highlighting falling DRAM capital efficiency. Declining CapEx efficiency = tighter supply?",
     "The right answers are Douglas Adams and Stanislaw Lem.",
     "how we rebuilt the gemini api docs in ai studio for coding agents, what live traffic taught us about how agents read documentation, and what to consider for your own site",
     "Cyber security custom ASICs seem inevitable.",
@@ -2330,6 +2334,8 @@
     "$AMZN Nitro V7. Let's normalize talking up DPU specs please. These will inevitably handle key parts of secure AI in scaled production and arch evolution will be competitive here.",
     "Astra for hard cyber tasks:",
     "$AMZN $NVDA \"Since our first GPU since launch in 2008, and continue to this day, the most popular AI hardware choice is still NVIDIA GPUs, which is why we continue to ensure that AWS is by far the best place to run.",
-    "Read more:"
+    "Read more:",
+    "There's also the theory that it's way too expensive and users will quit once it stops being \"subsidized\", then all the big AI labs will go bust and stop providing or training models (The existence of competent open weight models hurts that one",
+    "BREAKING: Anthropic stock, $ANT, extends gains to rise above $112/share, now up +51% from its November 25th low. The stock is now less than 3% away from hitting a new record high."
   ]
 }
