@@ -976,7 +976,8 @@
     "2127830595841712381",
     "2127834918751535306",
     "2127840239540392054",
-    "2127829526738780623"
+    "2127829526738780623",
+    "2127824650336178604"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2276,10 +2277,11 @@
     "62af28dcf098b645",
     "c74b9f65bc99ecb3",
     "863a430f7ee4c117",
-    "da55d0912fa95796"
+    "da55d0912fa95796",
+    "23d00d62446273b4",
+    "748515c28b347c5f"
   ],
   "recent_titles": [
-    "You: \"AI's greatest ability is bridging across different scientific literatures, what wonders will we discover!\" HP Lovecraft in Call of Cthulhu: \"The sciences, each straining in its own direction, have hitherto harmed us little; but some day the piecing together of diss",
     "Thanks to the AGY team for getting this quick/important step clarified for AGY devs. Met with the team today to prioritize more improvements across account security, processes and support - lot more improvements to come!",
     "Well I wish it was Metallica but Amazon throws a good event with the Eagles.",
     "Since you are following me, I shall relieve you of your suffering by blocking you, as I do with followers who post gratuitous insults.",
@@ -2428,6 +2430,7 @@
     "The arch is basically DeepSeek V3 style MoE with a hybrid GQA/sliding window attention They also released a DSpark speculative decoding draft model",
     "I got this one wrong. The Nvidia–Cerebras partnership seems to have more to do with the AMD Helios situation than with Groq.",
     "Prices for AI compute contracts starting in February or March have fallen 10% to 20%, based on daily quotes Luma receives from providers. Downpayments have dropped 20% to 30%, though prices remain higher than they were six months ago.",
-    "Big deal here with AWS Greenlight. Addressing the challenge we heard from CSO that I detail in this report. \"Greenlight helps you define and reconcile the rules you want to set."
+    "Big deal here with AWS Greenlight. Addressing the challenge we heard from CSO that I detail in this report. \"Greenlight helps you define and reconcile the rules you want to set.",
+    "Great open-weight model drop from Amazon (waiting for AA scores) 1.1T 55B Active \"Served at Standard Bedrock on Trainium3: >400 output tok/s at $1/M input, $3/M output ($0.03/M cache read) Its Turbo mode can reach 2,200 tokens per second on the new"
   ]
 }
