@@ -970,7 +970,9 @@
     "2127839585019498980",
     "2127834025696092411",
     "2127826245090251201",
-    "2127825554930090267"
+    "2127825554930090267",
+    "2127828102856470601",
+    "2127844037407187436"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2259,11 +2261,13 @@
     "06df8f16d7ff0d0d",
     "eac1ca3b5784a12b",
     "3475ceb039453b93",
-    "2c074c6b253a85ee"
+    "2c074c6b253a85ee",
+    "de267e06e27c1a8b",
+    "5763a72fb7489420",
+    "810ed4883223a8f5",
+    "683b9e4d239a716a"
   ],
   "recent_titles": [
-    "We are fixing things up so you can use remote directly through workspace accounts. Updates soon",
-    "MEMORY",
     "Perplexity Teammates can build design hardware, place orders for parts, debug firmware issues and set up telemetry logging. Real-world engineering is getting a lot easier with the cloud-based persistent agent orchestration Perplexity offers.",
     "So, AI has finally started to create novel mathematical theory",
     "Perplexity is always so far ahead",
@@ -2411,6 +2415,8 @@
     "It's day 1 for enterprise adoption of agentic AI. This is a 5+ yr cycle or longer. Strap in.",
     "A Cerebras-style chip from Amazon... interesting.",
     "\"4 GB SRAM per chip\" DAMN, nearly 700 mm2 of raw SRAM bitcell area per chip",
-    "Prediction: $AMZN AWS going to have an inflection year revenue wise in 2027."
+    "Prediction: $AMZN AWS going to have an inflection year revenue wise in 2027.",
+    "Trainium4 on track for 10x the compute, 5x the memory bandwidth, and 2x the memory capacity of Trainium3. People are a little sleeping on our silicon business. Think they’ll be surprised.",
+    "No one company can do this alone. It takes a nation and a world to make this possible."
   ]
 }
