@@ -968,7 +968,8 @@
     "2127832549401743545",
     "2127833671453532383",
     "2127839585019498980",
-    "2127834025696092411"
+    "2127834025696092411",
+    "2127826245090251201"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2254,10 +2255,11 @@
     "c3b93168caa3c21b",
     "23b4ebfd1a174cb2",
     "4228031340e6c69e",
-    "06df8f16d7ff0d0d"
+    "06df8f16d7ff0d0d",
+    "eac1ca3b5784a12b",
+    "3475ceb039453b93"
   ],
   "recent_titles": [
-    "Hey all, we heard your feedback that our previous Antigravity Terms of Service caused some confusion, so we’ve updated them to be more clear about what’s acceptable use, including allowing developers to call the AGY harness from other harnesses.",
     "Quant-Quake Post-Mortem: Morgan Stanley Rewires Its Momentum Bets After October's Massacre, Names 30 Stocks For 2027",
     "We are fixing things up so you can use remote directly through workspace accounts. Updates soon",
     "MEMORY",
@@ -2406,6 +2408,7 @@
     "That should be \"They've got nothing to lose.\"",
     "Did someone say Computer?",
     "It's day 1 for enterprise adoption of agentic AI. This is a 5+ yr cycle or longer. Strap in.",
-    "A Cerebras-style chip from Amazon... interesting."
+    "A Cerebras-style chip from Amazon... interesting.",
+    "\"4 GB SRAM per chip\" DAMN, nearly 700 mm2 of raw SRAM bitcell area per chip"
   ]
 }
