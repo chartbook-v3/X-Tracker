@@ -1003,7 +1003,8 @@
     "2127855326452240563",
     "2127869886210679233",
     "2127870396347130204",
-    "2127881301252522399"
+    "2127881301252522399",
+    "2127727229002035308"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2344,10 +2345,10 @@
     "1ad4cc8511abfc6a",
     "3f03173bb05aac88",
     "77a03be7c5a375fa",
-    "8922e2317c153783"
+    "8922e2317c153783",
+    "3c9c4c718269f119"
   ],
   "recent_titles": [
-    "Introducing The Information's 2026 Gift Guide. Reporters, editors and executives picked their favorite gifts this year, from a $25 toddler snack cup to a portable home sauna.",
     "“In all the rooms I am in, no one has ever said, ‘I want less compute.’” At The Information’s WTF Summit, @nscale President of AI Infrastructure Nidhi Chappell explained how the company transformed an empty steel shed in Texas into a fully functioning AI facto",
     "OpenAI chief financial officer Sarah Friar says estimates putting the cybersecurity market above $300 billion far underestimate its potential, and Brockman says there's \"no question\" cyber will become a bigger business than coding.",
     "Exclusive: Anthropic reportedly paid $400 million for drug startup Coefficient Bio as it pushes to make Claude \"better than humans at biology.\" Now it needs proprietary data from biotechs, and many are refusing to sell.",
@@ -2496,6 +2497,7 @@
     "Spotlight Sessions Livestream schedule: • 2:00–2:40 p.m. EST: NVIDIA’s Full-Stack Platform: Accelerating U.S. Innovation, Industry, and Economic Growth — Ian Buck • 2:50–3:30 p.m.",
     "What does it take to bring AI computing to space? Between Spotlight Sessions at #NVIDIAGTC, Dion Harris shares a closer look at an NVIDIA system designed to power computing platforms in orbit.",
     "Feed any old paper into an LLM and you are going to find that it is full of very human faults and issues (and some will be dodgy, but many will be the best someone could do at the time). The empiricists will come to envy the theorists.",
-    "Coding agents are one of the most common ways businesses are putting AI agents to work. NVIDIA’s Chris White breaks down what makes up an agent and where security comes in at #NVIDIAGTC:"
+    "Coding agents are one of the most common ways businesses are putting AI agents to work. NVIDIA’s Chris White breaks down what makes up an agent and where security comes in at #NVIDIAGTC:",
+    "You set the limits on what agents can access and do."
   ]
 }
