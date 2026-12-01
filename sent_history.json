@@ -820,7 +820,8 @@
     "2127598572006744189",
     "2127598676520435854",
     "2127461414310945275",
-    "2127593658778313032"
+    "2127593658778313032",
+    "2127578853849903555"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1863,10 +1864,10 @@
     "3c8e5f1bc446bf70",
     "e549117993ad1062",
     "b7d7f8939c9c2a38",
-    "cd69b4957f06cd81"
+    "cd69b4957f06cd81",
+    "d3f97321770aa5bc"
   ],
   "recent_titles": [
-    "Nice of Bill Nix to write me this letter",
     "Automakers spent billions betting on an all-electric future only to discover that many consumers preferred hybrids. Toyota saw this coming, producing over 900,000 hybrids in North America last year.",
     "Made with Grok Imagine",
     "Starbase progress is even faster, as we have an epic team already there",
@@ -2015,6 +2016,7 @@
     "Hey all, we heard your feedback that our previous Antigravity Terms of Service caused some confusion, so we’ve updated them to be more clear about what’s acceptable use, including allowing developers to call the AGY harness from other harnesses.",
     "Quant-Quake Post-Mortem: Morgan Stanley Rewires Its Momentum Bets After October's Massacre, Names 30 Stocks For 2027",
     "We are fixing things up so you can use remote directly through workspace accounts. Updates soon",
-    "MEMORY"
+    "MEMORY",
+    "Perplexity Teammates can build design hardware, place orders for parts, debug firmware issues and set up telemetry logging. Real-world engineering is getting a lot easier with the cloud-based persistent agent orchestration Perplexity offers."
   ]
 }
