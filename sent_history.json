@@ -972,7 +972,10 @@
     "2127826245090251201",
     "2127825554930090267",
     "2127828102856470601",
-    "2127844037407187436"
+    "2127844037407187436",
+    "2127830595841712381",
+    "2127834918751535306",
+    "2127840239540392054"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2265,12 +2268,14 @@
     "de267e06e27c1a8b",
     "5763a72fb7489420",
     "810ed4883223a8f5",
-    "683b9e4d239a716a"
+    "683b9e4d239a716a",
+    "fdb1968b947b4d9a",
+    "122e30205b25f730",
+    "9ac37b5f582f11fa",
+    "62af28dcf098b645",
+    "c74b9f65bc99ecb3"
   ],
   "recent_titles": [
-    "Perplexity Teammates can build design hardware, place orders for parts, debug firmware issues and set up telemetry logging. Real-world engineering is getting a lot easier with the cloud-based persistent agent orchestration Perplexity offers.",
-    "So, AI has finally started to create novel mathematical theory",
-    "Perplexity is always so far ahead",
     "ZeroHedge can't read??",
     "You: \"AI's greatest ability is bridging across different scientific literatures, what wonders will we discover!\" HP Lovecraft in Call of Cthulhu: \"The sciences, each straining in its own direction, have hitherto harmed us little; but some day the piecing together of diss",
     "Thanks to the AGY team for getting this quick/important step clarified for AGY devs. Met with the team today to prioritize more improvements across account security, processes and support - lot more improvements to come!",
@@ -2417,6 +2422,9 @@
     "\"4 GB SRAM per chip\" DAMN, nearly 700 mm2 of raw SRAM bitcell area per chip",
     "Prediction: $AMZN AWS going to have an inflection year revenue wise in 2027.",
     "Trainium4 on track for 10x the compute, 5x the memory bandwidth, and 2x the memory capacity of Trainium3. People are a little sleeping on our silicon business. Think they’ll be surprised.",
-    "No one company can do this alone. It takes a nation and a world to make this possible."
+    "No one company can do this alone. It takes a nation and a world to make this possible.",
+    "The arch is basically DeepSeek V3 style MoE with a hybrid GQA/sliding window attention They also released a DSpark speculative decoding draft model",
+    "I got this one wrong. The Nvidia–Cerebras partnership seems to have more to do with the AMD Helios situation than with Groq.",
+    "Prices for AI compute contracts starting in February or March have fallen 10% to 20%, based on daily quotes Luma receives from providers. Downpayments have dropped 20% to 30%, though prices remain higher than they were six months ago."
   ]
 }
