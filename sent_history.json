@@ -811,7 +811,8 @@
     "2127564272687325623",
     "2127573781384163487",
     "2127558678425256077",
-    "2127515811308814613"
+    "2127515811308814613",
+    "2127514171420147971"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1842,10 +1843,11 @@
     "d258a199a0c6ea75",
     "210270326979b3ec",
     "6ede1ddfa2cee813",
-    "7345a2618a66e8ef"
+    "7345a2618a66e8ef",
+    "3e031a7b0573962d",
+    "9ca2da27732f6633"
   ],
   "recent_titles": [
-    "Since the AI comments will all mention verification, Lean has already checked every proof in the gold part of the graph. What’s left to check is whether the AI proved the problem people actually asked, and whether someone had already solved it.",
     "Number of open math problems solved since the launch of the new Left to Solve site Almost all are likely extremely minor, but illustrates a problem coming for all of academia: we have no mechanism for absorbing new knowledge (even minor work, which it wo",
     "Self-driving taxi company Waymo is now doing over 1.5 million rides per month in California, a 40x increase over the past three years.",
     "Perplexity is really good at explaining real-world engineering concepts with videos. We’re going to release a skill next week that lets all Perplexity users try this on Computer.",
@@ -1994,6 +1996,7 @@
     "Turns out you can learn all of this in the first few months of life, and JEPA models can learn a lot of that by being trained to predict the content of videos.",
     "Less than four years from GPT-3.5 to the Riemann hypothesis.",
     "I didn't lose any bet. I never said (let alone bet) that LLMs were not worth working on.",
-    "1. I own a Tesla S with FSD. It's rated Level 2 (not 5 like any human with a driver's license)."
+    "1. I own a Tesla S with FSD. It's rated Level 2 (not 5 like any human with a driver's license).",
+    "It's really hard to get me enraged. But as a professor, I never miss an opportunity to teach a lesson."
   ]
 }
