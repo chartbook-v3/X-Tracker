@@ -819,7 +819,8 @@
     "2127578539746623567",
     "2127598572006744189",
     "2127598676520435854",
-    "2127461414310945275"
+    "2127461414310945275",
+    "2127593658778313032"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1861,10 +1862,10 @@
     "8a33078a4627880c",
     "3c8e5f1bc446bf70",
     "e549117993ad1062",
-    "b7d7f8939c9c2a38"
+    "b7d7f8939c9c2a38",
+    "cd69b4957f06cd81"
   ],
   "recent_titles": [
-    "We are fixing a bug in the 𝕏 software that caused video dwell time on iOS to be double-counted. This should reduce the amount of video slop you see. Sorry for the inconvenience.",
     "Nice of Bill Nix to write me this letter",
     "Automakers spent billions betting on an all-electric future only to discover that many consumers preferred hybrids. Toyota saw this coming, producing over 900,000 hybrids in North America last year.",
     "Made with Grok Imagine",
@@ -2013,6 +2014,7 @@
     "Posted \"I Want To Kill ICE\"? The ACLU Is Suing So Trump's DOJ Can't Find Out Who You Are",
     "Hey all, we heard your feedback that our previous Antigravity Terms of Service caused some confusion, so we’ve updated them to be more clear about what’s acceptable use, including allowing developers to call the AGY harness from other harnesses.",
     "Quant-Quake Post-Mortem: Morgan Stanley Rewires Its Momentum Bets After October's Massacre, Names 30 Stocks For 2027",
-    "We are fixing things up so you can use remote directly through workspace accounts. Updates soon"
+    "We are fixing things up so you can use remote directly through workspace accounts. Updates soon",
+    "MEMORY"
   ]
 }
