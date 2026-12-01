@@ -886,7 +886,8 @@
     "2127712471909638278",
     "2127725735259377989",
     "2127727212296380862",
-    "2127734468006080517"
+    "2127734468006080517",
+    "2127727214514823335"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2040,10 +2041,10 @@
     "0864826a337c988a",
     "5ee83126b4970d0c",
     "cc3505291d79ad9c",
-    "acbca6a5c5f09eb3"
+    "acbca6a5c5f09eb3",
+    "5c25ac4f98857b32"
   ],
   "recent_titles": [
-    "AWS re:Invent bound. Lots of meetings on AI infra, custom silicon, enterprise adoption of AI, etc. This is the first re:Invent where enterprise is finally moving to secured and governed production but we are still very early.",
     "USAID caused great harm in Africa",
     "US Technology Stocks From November 2026 Lows: 1. SanDisk, $SNDK: +41% 2. Nebius, $NBIS: +31% 3.",
     "FINALLY The majority of misaligned behavior in models stems from broken RL environments",
@@ -2192,6 +2193,7 @@
     "🆕 NVIDIA is expanding its open model portfolio to advance U.S. technology leadership and help enterprises build AI with their own data and expertise across virtually every domain — from enterprise agents to robotics, autonomous vehicles and healthcare.",
     "The 50 talks on my @ieee_iedm schedule (in order) Sat 12 Dec T1 (AMD) Evolution of the transistor T3 (Intel) Memory technologies and STCO for AI T6 (imec) Wafer-scale CPO Sun 13 Dec SC2-1 (Academic) CIM for GenAI SC2-2 (SK hynix) HBM DTCO SC2-",
     "At #NVIDIAGTC Washington, D.C., we’re expanding U.S. manufacturing and workforce training, bringing computing to orbit, and introducing open models you can make your own.",
-    "We’re bringing #NVIDIAGTC Washington, D.C. LIVE to X today. Join NVIDIA leaders for our Spotlight Sessions at 2:00 PM ET/11:00 AM PT, right here in your feed."
+    "We’re bringing #NVIDIAGTC Washington, D.C. LIVE to X today. Join NVIDIA leaders for our Spotlight Sessions at 2:00 PM ET/11:00 AM PT, right here in your feed.",
+    "New training for the Americans building and running our computing infrastructure."
   ]
 }
