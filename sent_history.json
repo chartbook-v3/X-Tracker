@@ -1015,7 +1015,9 @@
     "2127825074728083918",
     "2127900249926541685",
     "2127901740410478810",
-    "2127898013553029289"
+    "2127898013553029289",
+    "2127904372994589000",
+    "2127906244971417646"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2376,11 +2378,13 @@
     "5deb173b743e08d7",
     "352885b121d76605",
     "baa6bab8bbc20c05",
-    "5d647a0cd894ddd7"
+    "5d647a0cd894ddd7",
+    "b713a6964ebec731",
+    "1461838c720904c3",
+    "f25411255a186a91",
+    "85ff155d1e1854b6"
   ],
   "recent_titles": [
-    "Exclusive: Starting in April, Google will charge developers that run large-scale AI agents on Gmail and other Workspace apps.",
-    "Silicon Valley cheered Jensen Huang's return as Nvidia CEO, but new Blue Rose Research polling finds 53% of respondents oppose President Trump's role in bringing him back, with just 24% in support.",
     "Trouble in Asia",
     "Anthropic wants the government to regulate AI—but it also has some strong opinions on what those regulations should look like. Cleo Capital Managing Director Sarah Kunst weighs in on Anthropic CEO Dario Amodei’s latest regulatory proposals.",
     "Google is tightening its grip on Gmail data, potentially limiting what third-party AI agents can do on users’ behalf. “We’re so used to these agents doing every action on our behalf.",
@@ -2528,6 +2532,8 @@
     "The Information | TITV | December 01, 2026",
     "Give a robot a destination. NVIDIA Alpamayo 2 Edge helps it reason about its surroundings, plan around obstacles, and find its way. @RevLebaredian at #NVIDIAGTC DC:",
     "BREAKING: Warren Buffett has passed away at the age of 96. Rest in peace to the greatest investor of all time.",
-    "What happens if the world's intelligence is controlled by just one or two companies? Noeri Co-Founder and Co-CEO @YejinChoinka explains why she's building AI that enables businesses to develop and own their own models."
+    "What happens if the world's intelligence is controlled by just one or two companies? Noeri Co-Founder and Co-CEO @YejinChoinka explains why she's building AI that enables businesses to develop and own their own models.",
+    "Selling Nvidia chips to China won't slow its push for technological self-reliance, argues @ChinaBeigeBook CEO Leland Miller. He explains why China's demand for advanced compute far exceeds what its domestic chipmakers can supply.",
+    "The magnitude of Warren Buffett's success is difficult to comprehend. Between 1965 and 2025, Berkshire Hathaway returned +6,099,294%, compared to +46,061% for the S&P 500, including dividends."
   ]
 }
