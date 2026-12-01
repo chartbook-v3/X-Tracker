@@ -456,6 +456,8 @@ def clean_and_filter_x_text(raw_text: str, allow_short: bool = False) -> tuple[s
 # ==============================================================================
 GEMINI_CIPHERTEXT_HEX = "651cfb4432c6861f71df2b24687ad702fd889fdb48ab8bb4cfa615a998362f4e6c0ce518784152805185f2a2ac17cea54b84563125"
 _GEMINI_MODEL_COOLDOWN: dict[tuple[str, str], float] = {}
+_TRANSLATED_CACHE: dict[str, str] = {}
+_SEND_FAIL_COUNTS: dict[str, int] = {}
 
 
 def _get_gemini_api_keys() -> list[tuple[str, str]]:
@@ -595,6 +597,13 @@ def fetch_full_x_text(handle_low: str, status_id: str) -> str | None:
     lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in t.splitlines()]
     cleaned = "\n".join(lines)
     cleaned = re.sub(r"\n{3,}", "\n\n", cleaned).strip()
+    # 일반 X Premium 초장문(최대 25,000자) 과금 폭주 방지: 텔레그램 출력 상한에 맞춰 4,200자에서 사전 절단
+    if len(cleaned) > 4200:
+        cut = cleaned[:4150]
+        nl_idx = cut.rfind("\n")
+        if nl_idx > 2800:
+            cut = cut[:nl_idx]
+        cleaned = cut.rstrip() + "\n\n[이하 전문은 상단 원문 링크 참고]"
     return cleaned if len(cleaned) >= 10 else None
 
 
@@ -645,12 +654,6 @@ def _translate_with_gemini(text: str) -> str | None:
             "thinkingConfig": {"thinkingBudget": 0},
         },
     }
-    payload_fb = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "maxOutputTokens": 4096,
-        },
-    }
 
     now = time.time()
     for key_label, api_key in api_keys:
@@ -662,8 +665,6 @@ def _translate_with_gemini(text: str) -> str | None:
                 resp = requests.post(url, json=payload_minimal, verify=False, timeout=(5, 25))
                 if resp.status_code == 400 and "thinking" in resp.text.lower():
                     resp = requests.post(url, json=payload_budget0, verify=False, timeout=(5, 25))
-                if resp.status_code == 400:
-                    resp = requests.post(url, json=payload_fb, verify=False, timeout=(5, 25))
                 if resp.status_code == 200:
                     cands = resp.json().get("candidates", [])
                     if cands:
@@ -899,7 +900,12 @@ def run_scan_cycle(hist: dict, max_age_minutes: int, dry_run: bool, window: str 
             sid_set.add(sid_str)
             hist["status_ids"].append(sid_str)
             continue
-        text_ko = translate_to_korean(full_en)
+        if sid_str in _TRANSLATED_CACHE:
+            text_ko = _TRANSLATED_CACHE[sid_str]
+        else:
+            text_ko = translate_to_korean(full_en)
+            if _has_meaningful_text(text_ko):
+                _TRANSLATED_CACHE[sid_str] = text_ko
         if not _has_meaningful_text(text_ko):
             continue
         if len(text_ko) > 3800:
@@ -918,9 +924,19 @@ def run_scan_cycle(hist: dict, max_age_minutes: int, dry_run: bool, window: str 
             sid_set.add(sid_str)
             th_set.add(t_hash)
             th_set.add(full_hash)
+            _TRANSLATED_CACHE.pop(sid_str, None)
+            _SEND_FAIL_COUNTS.pop(sid_str, None)
             sent_count += 1
             if not dry_run:
                 time.sleep(0.5)
+        elif not dry_run:
+            fails = _SEND_FAIL_COUNTS.get(sid_str, 0) + 1
+            _SEND_FAIL_COUNTS[sid_str] = fails
+            if fails >= 2:
+                hist["status_ids"].append(sid_str)
+                sid_set.add(sid_str)
+                _TRANSLATED_CACHE.pop(sid_str, None)
+                print(f"[WARN] Telegram send failed {fails}x for {sid_str}; marked seen to prevent repeat Gemini billing.")
 
     print(f"[DONE] groups={len(X_QUERY_GROUPS)}, candidates={len(candidates)}, sent={sent_count}")
     return sent_count
@@ -1087,6 +1103,7 @@ def main():
         burst_cycles = 3
         burst_interval = 65.0
         total_sent = 0
+        initial_sid_count = len(hist.get("status_ids", []))
         try:
             for idx in range(burst_cycles):
                 if idx > 0 and time.time() + 35.0 >= actions_deadline:
@@ -1095,7 +1112,7 @@ def main():
                 print(f"[CYCLE {idx + 1}/{burst_cycles}] scanning X VIPs...")
                 sent = run_scan_cycle(hist, args.max_age, dry_run=False, window=args.window)
                 total_sent += sent
-                if sent > 0:
+                if sent > 0 or len(hist.get("status_ids", [])) > initial_sid_count:
                     save_history(hist)
                 if idx < burst_cycles - 1:
                     elapsed = time.time() - cycle_start
@@ -1106,7 +1123,7 @@ def main():
                     if sleep_sec >= 5.0:
                         time.sleep(sleep_sec)
         finally:
-            if total_sent > 0:
+            if total_sent > 0 or len(hist.get("status_ids", [])) > initial_sid_count:
                 save_history(hist)
                 git_push_history_in_actions(hist)
             trigger_next_github_workflow()
