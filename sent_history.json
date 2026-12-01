@@ -901,7 +901,8 @@
     "2127751130671419619",
     "2127764199422009645",
     "2127763195146203539",
-    "2127765395704619064"
+    "2127765395704619064",
+    "2127764805792501850"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2079,10 +2080,11 @@
     "7ff050747c7c41ea",
     "3f50c73db3e7e06d",
     "0b07f6b668463b24",
-    "34fbc80a5ab16da6"
+    "34fbc80a5ab16da6",
+    "da963d5206d1cc33",
+    "cd1e2c3c95abd2e5"
   ],
   "recent_titles": [
-    "USAID sent $2.5B of your money to the Taliban",
     "The 6-week pretraining run pause is a bit overblown They will still focus on AI R&D to improve their algos and kernels They will use that time to improve the data mix for Model 5 pretraining and finally fix broken RL environments",
     "True, we were offered eminent domain and declined to use it or apply pressure tactics to homeowners to sell",
     "BREAKING: Anthropic stock, $ANT, surges over +10% and rises above $101/share. The stock is now +22% above its IPO price.",
@@ -2231,6 +2233,7 @@
     "These are not my figures (my estimates are higher) They are consensus estimates As for Combined ARR (60:40 split) December 2026 End: $140B-$150B December 2027 End: $350B-$360B",
     "BREAKING: Jensen Huang's prepared statement for today's congressional testimony has been released. Full statement below:",
     "BREAKING: In prepared remarks for today's congressional testimony, Nvidia, $NVDA, CEO Jensen Huang denies providing sensitive or confidential information to an alleged Chinese spy with whom he had an affair, per FT.",
-    "SUMMARY OF JENSEN HUANG'S STATEMENT TO CONGRESS: 1. Nvidia has \"complied with all applicable US export control and national security laws\" 2. Megaspeed \"did not divert chips to China,\" to the best of his knowledge 3."
+    "SUMMARY OF JENSEN HUANG'S STATEMENT TO CONGRESS: 1. Nvidia has \"complied with all applicable US export control and national security laws\" 2. Megaspeed \"did not divert chips to China,\" to the best of his knowledge 3.",
+    "Rental rates for some of Nvidia’s most advanced AI chips have fallen as much as 40% in recent weeks. If the trend persists, it could threaten Nvidia’s pricing power and squeeze the margins of cloud providers that borrowed heavily to buy its chips."
   ]
 }
