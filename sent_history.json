@@ -942,7 +942,10 @@
     "2127810570288255151",
     "2127747130647535732",
     "2127821586510094611",
-    "2127809322491261256"
+    "2127809322491261256",
+    "2127818428379693223",
+    "2127808569244565545",
+    "2127810191156781375"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2186,12 +2189,14 @@
     "dda77f4e65a03bdb",
     "e3a4dec5b6e562ff",
     "033d08370f5c395e",
-    "8d047569b8963fbc"
+    "8d047569b8963fbc",
+    "e720b266f030a7a0",
+    "577a2ca3deea03f6",
+    "7a1efc546f3f9b18",
+    "33509c21aea37c03",
+    "bdffd5074a09a329"
   ],
   "recent_titles": [
-    "how we rebuilt the gemini api docs in ai studio for coding agents, what live traffic taught us about how agents read documentation, and what to consider for your own site",
-    "Cyber security custom ASICs seem inevitable.",
-    "Another 1-2 for the @MercedesAMGF1 team. Congrats to @GeorgeRussell63 and Kimi Antonelli. What a performance in Qatar 🙌",
     "Great statement from the PM. \"That is a line we cannot simply allow technology to cross unchecked. Humans must always remain in control of AI.\"",
     "\"intellectual arrogance dressed up as moral responsibility\" \"Insufferable superiority complex disguised as concern for safety\" \"Medieval obscurantism shrouded behind delusions of AI grandeur\" Dario since GPT-2",
     "Perplexity Computer generated this explainer video on a potential scenario of quantum computers not being needed in case p=bqp. Enjoy!",
@@ -2338,6 +2343,9 @@
     "Read more:",
     "There's also the theory that it's way too expensive and users will quit once it stops being \"subsidized\", then all the big AI labs will go bust and stop providing or training models (The existence of competent open weight models hurts that one",
     "BREAKING: Anthropic stock, $ANT, extends gains to rise above $112/share, now up +51% from its November 25th low. The stock is now less than 3% away from hitting a new record high.",
-    "$AMZN has to be the best positioned inference cloud for enterprise AI."
+    "$AMZN has to be the best positioned inference cloud for enterprise AI.",
+    "Understand how strategic this is. The cloud that has enterprise data is the one that wins = is the most sticky. The neoclouds have very little to compete here.",
+    "Graviton is in the range of $5-8B business for $AMZN and growing. @mattsgarman sharing significant demand increase for Graviton AND this $ stat.",
+    "I like how $AMZN is basically saying how customers pick AWS for $NVDA GPUs because Nitro > Bluefield in their implementation. Fighting words perhaps."
   ]
 }
