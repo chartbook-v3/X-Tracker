@@ -962,7 +962,8 @@
     "2127801706490572815",
     "2127837955444338812",
     "2127836602580037855",
-    "2127838069529178259"
+    "2127838069529178259",
+    "2127838642726920292"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2240,10 +2241,11 @@
     "be3293f5bc45862d",
     "2ac670ff7890d6f5",
     "6c3d47892550d6b5",
-    "99d91b9e42f1cdeb"
+    "99d91b9e42f1cdeb",
+    "5056da2a2d85c4d1",
+    "dd70539f09257c05"
   ],
   "recent_titles": [
-    "1. I own a Tesla S with FSD. It's rated Level 2 (not 5 like any human with a driver's license).",
     "It's really hard to get me enraged. But as a professor, I never miss an opportunity to teach a lesson.",
     "It has to be discrete or else the whole probabilistic prediction and training with cross-entropy won't work.",
     "Enjoyed speaking w @maxjaderberg President of @IsomorphicLabs on all things bio & AI Bitter lesson in biology Drug discovery stagnation Bio datasets Drug combinations & personalization Curing diseases",
@@ -2392,6 +2394,7 @@
     "How close are open-weight models to the frontier? Are the best-performing models actually the most used?",
     "AI is now being \"blamed\" for 1 in every 5 announced job cuts in the US: US employers have announced 121,401 job cuts citing AI so far in 2026, according to Challenger. This is already more than double the 54,836 job cuts recorded in all of 2025.",
     "Today's @DiligenceStack report coincides with $AMZN re:Invent, for obvious reasons, and will not be popular with neocloud camps.",
-    "One of the first comprehensive results on how inference gains from VR comes from @nebiustf team"
+    "One of the first comprehensive results on how inference gains from VR comes from @nebiustf team",
+    "We're now live! Watch NVIDIA leaders live from #NVIDIAGTC Washington, D.C. as they share announcements across infrastructure, security, physical AI, open models, and agents."
   ]
 }
