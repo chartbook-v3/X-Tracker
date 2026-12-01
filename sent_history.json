@@ -874,7 +874,9 @@
     "2127526885710053735",
     "2127530629835129031",
     "2127567092732084734",
-    "2127569884767003057"
+    "2127569884767003057",
+    "2127475954708557835",
+    "2127565936609882275"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2006,11 +2008,12 @@
     "5c3a991039aec28c",
     "0b0bc54dfb2bec4d",
     "252833e614a7fa8e",
-    "c8ea50be14c184eb"
+    "c8ea50be14c184eb",
+    "8088ffb3a3e4c663",
+    "70fc5f1b4655ff3d",
+    "8f972893af41230a"
   ],
   "recent_titles": [
-    "\"Don't Hesitate, It's Go Time\"",
-    "China's Ministry of Commerce and General Administration of Customs Announce Decision to Implement Export Controls on Certain Legged Robot-Related Items According to mainland Chinese media reports, the Ministry of Commerce and the General Admini",
     "Breakdown of China’s New Robotics Export Controls: 1.",
     "BREAKING: Tesla stock, $TSLA, surges over +6% on reports that the company is moving toward an all-stock merger with SpaceX, $SPCX, by as soon as year-end.",
     "This #WorldAIDSDay marks 20 years of our partnership with @RED in the fight to end AIDS. With our customers, we’ve raised more than $250 million for the @GlobalFund. This new (RED) collection helps us continue our efforts.",
@@ -2158,6 +2161,8 @@
     "Rental prices for some of Nvidia’s most advanced AI chips are falling. The Information’s AI Finance Reporter @dakincampbell breaks down his latest exclusive reporting on the GPU rental market.",
     "With Anthropic's quick drop below its offering price dimming IPO hopes, cash-hungry tech companies are turning to warrants, at-the-market sales and SPACs. Full story:",
     "Plenty of reasons for people who can understand them. Like the folks who invested $1B in my company, and the thousands of scientists who authored the 4000+ papers on JEPA since I published the concept 4.5 years ago.",
-    "The only thing slightly wrong in this slide is the statement about tool use. The use of tools by LLMs (which was inaugurated by some of my colleagues at FAIR with \"toolformer\") improved a hell of a lot."
+    "The only thing slightly wrong in this slide is the statement about tool use. The use of tools by LLMs (which was inaugurated by some of my colleagues at FAIR with \"toolformer\") improved a hell of a lot.",
+    "In his latest essay, Dario claims his massive new regulatory regime is only for frontier models and won’t hamper smaller companies: “This has never been our intent; the AI regulation that we have supported applies entirely or disproportionately to frontier comp",
+    "Correct. And since the definition never updates as the frontier actually moves, eventually all models will be “frontier” models and regulated as such. Dario is too smart not to understand this."
   ]
 }
