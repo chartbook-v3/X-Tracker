@@ -882,7 +882,8 @@
     "2127709145100898696",
     "2127710345762337195",
     "2127712612825874839",
-    "2127714621377122552"
+    "2127714621377122552",
+    "2127712471909638278"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2028,10 +2029,11 @@
     "4edf3d9859220ba0",
     "f58523a40333ff91",
     "377b22333148e42a",
-    "519bd30a7976b844"
+    "519bd30a7976b844",
+    "1f7ad4dc9d1bc039",
+    "6ae82335fd5f5736"
   ],
   "recent_titles": [
-    "The \"stealth\" bear market is playing out as expected: ~65% of the MSCI USA Index stocks have outperformed the index over the last 6 months, the largest proportion in at least 22 years.",
     "Another way to put it is that they're amazing bargains.",
     "Who is the worst bond trader in history? The US Federal Reserve. They bought trillions of Treasury/Mortgage bonds in 2020 when yields were at all-time lows.",
     "The Fed's purchases of mortgage-backed securities helped fuel the biggest housing bubble in US history, leaving behind an affordability crisis that will take years, if not decades, to unwind.",
@@ -2180,6 +2182,7 @@
     "🆕 NVIDIA’s platforms and software are expanding U.S. productivity and research, driving advances in AI factory energy management, robotics, wireless sensing, fusion research, healthcare, and quantum computing.",
     "🆕 NVIDIA and U.S. technology leaders make agents faster and safer. New infrastructure and software accelerate the tools agents use to get work done and give organizations greater control over how agents operate.",
     "My read is that NVIDIA is teaming up with Cerebras because Groq just isn’t cutting it.",
-    "🆕 @cerebras and NVIDIA announce a multiyear collaboration to accelerate agents, combining NVIDIA accelerated computing and Dynamo inference software with Cerebras’ Wafer Scale Engine. News from #NVIDIAGTC:"
+    "🆕 @cerebras and NVIDIA announce a multiyear collaboration to accelerate agents, combining NVIDIA accelerated computing and Dynamo inference software with Cerebras’ Wafer Scale Engine. News from #NVIDIAGTC:",
+    "🆕 NVIDIA is expanding its open model portfolio to advance U.S. technology leadership and help enterprises build AI with their own data and expertise across virtually every domain — from enterprise agents to robotics, autonomous vehicles and healthcare."
   ]
 }
