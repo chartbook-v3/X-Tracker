@@ -952,7 +952,10 @@
     "2127826193231536552",
     "2127816628037648830",
     "2127818500609863721",
-    "2127824990779408592"
+    "2127824990779408592",
+    "2127828099622695164",
+    "2127821775446897049",
+    "2127823481358426376"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2212,12 +2215,15 @@
     "e88eff01900aa55e",
     "72bb8b51ba7a235b",
     "d764cbd67d38f193",
-    "d941431aa1ff4405"
+    "d941431aa1ff4405",
+    "4e3662a03bb22459",
+    "bda698e8c6b91962",
+    "c915956b270ebe35",
+    "854c0854b666affa",
+    "c024258e29a9c8ba",
+    "acc006c887138623"
   ],
   "recent_titles": [
-    "The Top 30 Charts From Goldman's Trading Desk",
-    "The part of our genome that distinguished us from chimpanzee (about 1%) fits in 8MB uncompressed. That's tiny. It's not like the knowledge of all the tasks of the modern world can be encoded there.",
-    "Chicago's Thanksgiving Day Parade Hijacked By Multiculturalism And LGBT?",
     "Corporate America Is Raking In Billions In Trump Tariff Refunds",
     "Here’s a link to Mobile Developer Teammate",
     "It's more like \"you are so deep digging your trench that you don't see this car passing you by\" \"you are so busy perfecting this propeller airplanes that you are ignoring the folks working on turbojets\"",
@@ -2364,6 +2370,9 @@
     "BREAKING: President Trump says the US is no longer looking for an agreement with Iran \"in any way, shape, or form.\" Trump says this is primarily because Iran \"has not lived up to what they were supposed to do.\" Oil prices are now up +5% on the day as the Ir",
     "Perplexity can carry out real-world research.",
     "We’re adding one new plugin / skill to our agent harness every single day for the next month. Today: Archify that lets you build an animated architecture diagram of any GitHub repository. Follow @jeffgrimes9 for daily updates on this.",
-    "Web apps built on Perplexity can now be turned into their own standalone desktop apps."
+    "Web apps built on Perplexity can now be turned into their own standalone desktop apps.",
+    "Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token. Fine-tune it, modify it, and build it into your commercial products.",
+    "$AMZN releasing their newest model Ergo. Peter DeSantis explaining how Amazon is the first best customer for this model, performing better than other models in what they refer to as unbiased (hold back) evals.",
+    "$AMZN releasing Tranium3 SR 👀 SR = SRAM \"a new decode-focused inference accelerator built entirely on SRAM, already deployed in AWS data centres and designed to slot into existing Trainium3 racks.\" SRAM-only decode accelerator; 4 GB SRAM per chi"
   ]
 }
