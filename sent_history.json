@@ -963,7 +963,8 @@
     "2127837955444338812",
     "2127836602580037855",
     "2127838069529178259",
-    "2127838642726920292"
+    "2127838642726920292",
+    "2127838793516683324"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2243,10 +2244,11 @@
     "6c3d47892550d6b5",
     "99d91b9e42f1cdeb",
     "5056da2a2d85c4d1",
-    "dd70539f09257c05"
+    "dd70539f09257c05",
+    "653c73e2c62b83a0",
+    "7388d0ab6e1089e4"
   ],
   "recent_titles": [
-    "It's really hard to get me enraged. But as a professor, I never miss an opportunity to teach a lesson.",
     "It has to be discrete or else the whole probabilistic prediction and training with cross-entropy won't work.",
     "Enjoyed speaking w @maxjaderberg President of @IsomorphicLabs on all things bio & AI Bitter lesson in biology Drug discovery stagnation Bio datasets Drug combinations & personalization Curing diseases",
     "Between the Bank of Nvidia fiasco and Anthropic's relentless crusade to lobby its entire competition away, some are starting to get concerns about the whole \"unlimited demand\" axiom",
@@ -2395,6 +2397,7 @@
     "AI is now being \"blamed\" for 1 in every 5 announced job cuts in the US: US employers have announced 121,401 job cuts citing AI so far in 2026, according to Challenger. This is already more than double the 54,836 job cuts recorded in all of 2025.",
     "Today's @DiligenceStack report coincides with $AMZN re:Invent, for obvious reasons, and will not be popular with neocloud camps.",
     "One of the first comprehensive results on how inference gains from VR comes from @nebiustf team",
-    "We're now live! Watch NVIDIA leaders live from #NVIDIAGTC Washington, D.C. as they share announcements across infrastructure, security, physical AI, open models, and agents."
+    "We're now live! Watch NVIDIA leaders live from #NVIDIAGTC Washington, D.C. as they share announcements across infrastructure, security, physical AI, open models, and agents.",
+    "Just like in the early days of enterprise cloud, AWS saw customer telemetry that allowed them to build solutions customers needed to solve their pain points in moving workloads to the cloud."
   ]
 }
