@@ -926,7 +926,8 @@
     "2127797307953603035",
     "2127801696055398465",
     "2127806398427971988",
-    "2127608109371998527"
+    "2127608109371998527",
+    "2127801586046873916"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2145,10 +2146,11 @@
     "3864825650fb2300",
     "6e052a4ee3a8bee4",
     "36d6856476890d14",
-    "4935643f73139606"
+    "4935643f73139606",
+    "532e3957276e0f4f",
+    "4d2a6fc4ef14bbde"
   ],
   "recent_titles": [
-    "BREAKING: The Nasdaq Composite closes the day up +1.5%, now up +9% from its November 20th low. US stocks added over +$400 billion worth of market cap today.",
     "We now have a Perplexity Teammate that can turn any website into an iOS or Android app, closing the loop with an emulator and preview. Try it out!",
     "More performance for demanding cloud workloads. 6th Gen AMD EPYC CPUs power Amazon EC2 C9a instances, delivering up to 37% faster CPU-based AI inference and 20% higher compute performance compared with C8a, according to @AWSCloud.",
     "Inflationary pressures are surging in the US manufacturing sector: The Richmond Fed Manufacturing Index's prices paid component jumped +0.5 percentage points in November, to an annualized 7.6%, its highest since February 2023.",
@@ -2297,6 +2299,7 @@
     "And yet enterprise AI is under penetrated and we aren’t even in governed/secure production yet. We need so much more compute.",
     "welcome Paul Vogel as CFO to @scale_AI! scale mafia continues to grow :)",
     "My love for DPUs runs deep. Via @mattsgarman \"Nitro provides a high-performance foundation that anchors all of our AWS infrastructure with industry-leading security, and it serves as our core root of trust.",
-    "Full terms here:"
+    "Full terms here:",
+    "A weak November has historically set the stage for a \"Santa rally.\" The S&P 500 fell -3.1% in November, marking its worst November performance since the 2008 Financial Crisis."
   ]
 }
