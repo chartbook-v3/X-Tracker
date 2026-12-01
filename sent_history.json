@@ -1004,7 +1004,12 @@
     "2127869886210679233",
     "2127870396347130204",
     "2127881301252522399",
-    "2127727229002035308"
+    "2127727229002035308",
+    "2127879238229315845",
+    "2127885519572922613",
+    "2127886337613427117",
+    "2127887601965339018",
+    "2127893074487734512"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2346,14 +2351,18 @@
     "3f03173bb05aac88",
     "77a03be7c5a375fa",
     "8922e2317c153783",
-    "3c9c4c718269f119"
+    "3c9c4c718269f119",
+    "255f466dd8fe19ff",
+    "815c5cba3f18ddb9",
+    "d7cc86a9e22b96b4",
+    "31c6562a6a30c597",
+    "b1a3c53b297fdf86",
+    "5c5c5dc3c394bf2d",
+    "a32d2c75b117d54f",
+    "5cfd7a71d47b9fa9",
+    "d4127aad5b76515b"
   ],
   "recent_titles": [
-    "“In all the rooms I am in, no one has ever said, ‘I want less compute.’” At The Information’s WTF Summit, @nscale President of AI Infrastructure Nidhi Chappell explained how the company transformed an empty steel shed in Texas into a fully functioning AI facto",
-    "OpenAI chief financial officer Sarah Friar says estimates putting the cybersecurity market above $300 billion far underestimate its potential, and Brockman says there's \"no question\" cyber will become a bigger business than coding.",
-    "Exclusive: Anthropic reportedly paid $400 million for drug startup Coefficient Bio as it pushes to make Claude \"better than humans at biology.\" Now it needs proprietary data from biotechs, and many are refusing to sell.",
-    "Exclusive: Grubhub is expected to lose $97 million on an Ebitda basis in 2026 because of heavy marketing and operating costs, internal documents show. Its owner, Wonder, is preparing for an IPO as soon as early 2027.",
-    "Decagon is testing investor appetite at a $6 billion valuation while also gauging what acquirers might pay.",
     "Today on TITV 📺 Tune in at 10 am PT / 1 pm ET on:",
     "The Information | TITV | November 30, 2026",
     "Exclusive: Rental prices for multiyear contracts on some of Nvidia's most advanced server chips have dropped 30% to 40% in a couple of weeks, one inference provider executive said.",
@@ -2498,6 +2507,11 @@
     "What does it take to bring AI computing to space? Between Spotlight Sessions at #NVIDIAGTC, Dion Harris shares a closer look at an NVIDIA system designed to power computing platforms in orbit.",
     "Feed any old paper into an LLM and you are going to find that it is full of very human faults and issues (and some will be dodgy, but many will be the best someone could do at the time). The empiricists will come to envy the theorists.",
     "Coding agents are one of the most common ways businesses are putting AI agents to work. NVIDIA’s Chris White breaks down what makes up an agent and where security comes in at #NVIDIAGTC:",
-    "You set the limits on what agents can access and do."
+    "You set the limits on what agents can access and do.",
+    "The 46% decline in the $VIX over the last 6 trading days is the 2nd biggest volatility crash in history.",
+    "Anthropic’s push to develop AI for specialized fields is running up against a problem: potential customers fear becoming its future competitors. Read more:",
+    "Introducing NVIDIA Nemotron 4, supporting long-running coding agents that work for days — and soon, weeks. @karibriski at #NVIDIAGTC DC:",
+    "NVIDIA BioNeMo RFD4-Proteina shows potential to help design proteins for HIV prevention and cancer treatments. #NVIDIAGTC",
+    "P/E Ratio (TTM Month EPS) Apple $AAPL: 39.2x Nvidia $NVDA: 16.8x Analyst Estimates: 1-Year Forward EPS Growth Apple: +4% Nvidia: +54% Nvidia is trading at less than half the multiple of Apple but is expected to grow its EPS 13x more than Apple over th"
   ]
 }
