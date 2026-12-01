@@ -924,7 +924,9 @@
     "2127787351476777456",
     "2127795071323975910",
     "2127797307953603035",
-    "2127801696055398465"
+    "2127801696055398465",
+    "2127806398427971988",
+    "2127608109371998527"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2140,11 +2142,12 @@
     "b4be18d061cbdc2c",
     "e0811eeb3b22beaf",
     "f6dc67d118943431",
-    "3864825650fb2300"
+    "3864825650fb2300",
+    "6e052a4ee3a8bee4",
+    "36d6856476890d14",
+    "4935643f73139606"
   ],
   "recent_titles": [
-    "ai studio is now home to all Gemini API docs here's what's new: - full API reference + OpenAPI spec alongside the guides - llms.txt and .md for every page - built for your agents, with automatic markdown delivery to keep those token costs down",
-    "EPYC momentum continues. The latest Mercury Research data shows AMD reached a new record for server CPU unit share in Q3. The story by the numbers 👇",
     "BREAKING: The Nasdaq Composite closes the day up +1.5%, now up +9% from its November 20th low. US stocks added over +$400 billion worth of market cap today.",
     "We now have a Perplexity Teammate that can turn any website into an iOS or Android app, closing the loop with an emulator and preview. Try it out!",
     "More performance for demanding cloud workloads. 6th Gen AMD EPYC CPUs power Amazon EC2 C9a instances, delivering up to 37% faster CPU-based AI inference and 20% higher compute performance compared with C8a, according to @AWSCloud.",
@@ -2292,6 +2295,8 @@
     "Most of our readers oppose Jensen Huang's return to Nvidia, yet 71% are confident in the company's three-year outlook. Full story:",
     "Exclusive: OpenAI is warning researchers against using AI, including models available only to its employees, to work on integer factorization, discrete logarithms and other math that helps protect information.",
     "And yet enterprise AI is under penetrated and we aren’t even in governed/secure production yet. We need so much more compute.",
-    "welcome Paul Vogel as CFO to @scale_AI! scale mafia continues to grow :)"
+    "welcome Paul Vogel as CFO to @scale_AI! scale mafia continues to grow :)",
+    "My love for DPUs runs deep. Via @mattsgarman \"Nitro provides a high-performance foundation that anchors all of our AWS infrastructure with industry-leading security, and it serves as our core root of trust.",
+    "Full terms here:"
   ]
 }
