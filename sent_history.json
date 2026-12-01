@@ -812,7 +812,8 @@
     "2127573781384163487",
     "2127558678425256077",
     "2127515811308814613",
-    "2127514171420147971"
+    "2127514171420147971",
+    "2127563518547284321"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1845,10 +1846,10 @@
     "6ede1ddfa2cee813",
     "7345a2618a66e8ef",
     "3e031a7b0573962d",
-    "9ca2da27732f6633"
+    "9ca2da27732f6633",
+    "6139a6f0257e8551"
   ],
   "recent_titles": [
-    "Number of open math problems solved since the launch of the new Left to Solve site Almost all are likely extremely minor, but illustrates a problem coming for all of academia: we have no mechanism for absorbing new knowledge (even minor work, which it wo",
     "Self-driving taxi company Waymo is now doing over 1.5 million rides per month in California, a 40x increase over the past three years.",
     "Perplexity is really good at explaining real-world engineering concepts with videos. We’re going to release a skill next week that lets all Perplexity users try this on Computer.",
     "The Kobeissi Letter for the week of November 30th has been published and may be viewed through the link below: The Chart of the Week for the week of November 30th has been published.",
@@ -1997,6 +1998,7 @@
     "Less than four years from GPT-3.5 to the Riemann hypothesis.",
     "I didn't lose any bet. I never said (let alone bet) that LLMs were not worth working on.",
     "1. I own a Tesla S with FSD. It's rated Level 2 (not 5 like any human with a driver's license).",
-    "It's really hard to get me enraged. But as a professor, I never miss an opportunity to teach a lesson."
+    "It's really hard to get me enraged. But as a professor, I never miss an opportunity to teach a lesson.",
+    "It has to be discrete or else the whole probabilistic prediction and training with cross-entropy won't work."
   ]
 }
