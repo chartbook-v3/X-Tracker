@@ -885,7 +885,8 @@
     "2127714621377122552",
     "2127712471909638278",
     "2127725735259377989",
-    "2127727212296380862"
+    "2127727212296380862",
+    "2127734468006080517"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2037,10 +2038,11 @@
     "001157d47d211c8f",
     "6c8586a4f8401e9b",
     "0864826a337c988a",
-    "5ee83126b4970d0c"
+    "5ee83126b4970d0c",
+    "cc3505291d79ad9c",
+    "acbca6a5c5f09eb3"
   ],
   "recent_titles": [
-    "The Fed's purchases of mortgage-backed securities helped fuel the biggest housing bubble in US history, leaving behind an affordability crisis that will take years, if not decades, to unwind.",
     "AWS re:Invent bound. Lots of meetings on AI infra, custom silicon, enterprise adoption of AI, etc. This is the first re:Invent where enterprise is finally moving to secured and governed production but we are still very early.",
     "USAID caused great harm in Africa",
     "US Technology Stocks From November 2026 Lows: 1. SanDisk, $SNDK: +41% 2. Nebius, $NBIS: +31% 3.",
@@ -2189,6 +2191,7 @@
     "🆕 @cerebras and NVIDIA announce a multiyear collaboration to accelerate agents, combining NVIDIA accelerated computing and Dynamo inference software with Cerebras’ Wafer Scale Engine. News from #NVIDIAGTC:",
     "🆕 NVIDIA is expanding its open model portfolio to advance U.S. technology leadership and help enterprises build AI with their own data and expertise across virtually every domain — from enterprise agents to robotics, autonomous vehicles and healthcare.",
     "The 50 talks on my @ieee_iedm schedule (in order) Sat 12 Dec T1 (AMD) Evolution of the transistor T3 (Intel) Memory technologies and STCO for AI T6 (imec) Wafer-scale CPO Sun 13 Dec SC2-1 (Academic) CIM for GenAI SC2-2 (SK hynix) HBM DTCO SC2-",
-    "At #NVIDIAGTC Washington, D.C., we’re expanding U.S. manufacturing and workforce training, bringing computing to orbit, and introducing open models you can make your own."
+    "At #NVIDIAGTC Washington, D.C., we’re expanding U.S. manufacturing and workforce training, bringing computing to orbit, and introducing open models you can make your own.",
+    "We’re bringing #NVIDIAGTC Washington, D.C. LIVE to X today. Join NVIDIA leaders for our Spotlight Sessions at 2:00 PM ET/11:00 AM PT, right here in your feed."
   ]
 }
