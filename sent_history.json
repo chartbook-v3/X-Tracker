@@ -821,7 +821,9 @@
     "2127598676520435854",
     "2127461414310945275",
     "2127593658778313032",
-    "2127578853849903555"
+    "2127578853849903555",
+    "2127591078421582267",
+    "2127597988566736978"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1865,11 +1867,11 @@
     "e549117993ad1062",
     "b7d7f8939c9c2a38",
     "cd69b4957f06cd81",
-    "d3f97321770aa5bc"
+    "d3f97321770aa5bc",
+    "adcb500528afb59d",
+    "334d00a407ed52a9"
   ],
   "recent_titles": [
-    "Automakers spent billions betting on an all-electric future only to discover that many consumers preferred hybrids. Toyota saw this coming, producing over 900,000 hybrids in North America last year.",
-    "Made with Grok Imagine",
     "Starbase progress is even faster, as we have an epic team already there",
     "What is this, Self-Awareness Day? 😂",
     "We’ve taken the latest in AI from San Jose to Berlin, and now we’re heading to Washington, D.C. #NVIDIAGTC DC stars on Tuesday. Who's ready? 🙌",
@@ -2017,6 +2019,8 @@
     "Quant-Quake Post-Mortem: Morgan Stanley Rewires Its Momentum Bets After October's Massacre, Names 30 Stocks For 2027",
     "We are fixing things up so you can use remote directly through workspace accounts. Updates soon",
     "MEMORY",
-    "Perplexity Teammates can build design hardware, place orders for parts, debug firmware issues and set up telemetry logging. Real-world engineering is getting a lot easier with the cloud-based persistent agent orchestration Perplexity offers."
+    "Perplexity Teammates can build design hardware, place orders for parts, debug firmware issues and set up telemetry logging. Real-world engineering is getting a lot easier with the cloud-based persistent agent orchestration Perplexity offers.",
+    "So, AI has finally started to create novel mathematical theory",
+    "Perplexity is always so far ahead"
   ]
 }
