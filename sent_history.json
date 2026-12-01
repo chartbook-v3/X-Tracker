@@ -840,7 +840,8 @@
     "2127570192616280114",
     "2127631975569903791",
     "2127632337513140249",
-    "2127635994862408103"
+    "2127635994862408103",
+    "2127639667273244939"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1912,10 +1913,11 @@
     "4493d009ade57494",
     "fb87b1897f6143a1",
     "5ed5765ac22bf166",
-    "055b77f855e0f02b"
+    "055b77f855e0f02b",
+    "747e087d1c442a70",
+    "f81689dff79a778a"
   ],
   "recent_titles": [
-    "Study for the Official Portrait of Kaiser Franz I of Austria, executed during his Majesty’s Luncheon, March 27th 1832, Vienna.",
     "USAID did the dirty work",
     "Tencent's HY-World Panorama model turns lets you create high-res panoramas: a full 360° by 180° view in a single image. Model pages on OpenRouter now open panoramas in an interactive 360° viewer, so you can look around the scene.",
     "This conversation was a ton of fun! We talked coding agents, Deep Blue, vibe game development, AI-assisted security research, recursive self-improvement, and snuck in an update on kākāpō breeding season",
@@ -2064,6 +2066,7 @@
     "That is 100% still true. It's just that modern AI systems are no-longer auto-regressive LLMs, particularly when they are used for coding and mathematics (they perform searches)",
     "OpenAI is struggling to raise $20 billion — FT Masa is out of cash too... who does sama turn to for money now?",
     "BAD NEWS",
-    "\"OpenAI has told investors it expects to book $105bn in revenue next year, up from $35bn in 2026.\" Sell-side is expecting Anthropic to generate $140B-150B in 2027. So, combined revenue of $250B-$260B in 2027, up from $85B-$90B."
+    "\"OpenAI has told investors it expects to book $105bn in revenue next year, up from $35bn in 2026.\" Sell-side is expecting Anthropic to generate $140B-150B in 2027. So, combined revenue of $250B-$260B in 2027, up from $85B-$90B.",
+    "This should never have been called Projects (especially because there are already Projects in Claude) but it is my favorite way of getting complex work done inside Claude."
   ]
 }
