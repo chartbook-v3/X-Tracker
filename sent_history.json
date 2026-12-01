@@ -827,7 +827,9 @@
     "2127600558349692976",
     "2127604739336462664",
     "2127606738878874103",
-    "2127607084657279066"
+    "2127607084657279066",
+    "2127567726914986266",
+    "2127612364896026629"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1879,11 +1881,12 @@
     "20599a16820b1648",
     "583ebacad18d98dc",
     "43477066f1064702",
-    "754dd1fabc1951c8"
+    "754dd1fabc1951c8",
+    "678e5f376fde4f0c",
+    "8eeb2f045698074f",
+    "4c9352ab0b24285e"
   ],
   "recent_titles": [
-    "Morgan, let’s try and debug why the verification process didn’t work. Right now, we cannot enable AGY usage for unverified accounts for abuse reasons but you shouldn’t need to log into YouTube. DM?",
-    "Something like this is what we have been expecting.",
     "This is awesome! Tokens wisely spent!",
     "Why restaurant food tastes so good.",
     "Two years ago.",
@@ -2031,6 +2034,8 @@
     "ZeroHedge can't read??",
     "You: \"AI's greatest ability is bridging across different scientific literatures, what wonders will we discover!\" HP Lovecraft in Call of Cthulhu: \"The sciences, each straining in its own direction, have hitherto harmed us little; but some day the piecing together of diss",
     "Thanks to the AGY team for getting this quick/important step clarified for AGY devs. Met with the team today to prioritize more improvements across account security, processes and support - lot more improvements to come!",
-    "Well I wish it was Metallica but Amazon throws a good event with the Eagles."
+    "Well I wish it was Metallica but Amazon throws a good event with the Eagles.",
+    "Since you are following me, I shall relieve you of your suffering by blocking you, as I do with followers who post gratuitous insults.",
+    "Almost all enterprise networking needs to be updated in the era of agentic AI. 👇"
   ]
 }
