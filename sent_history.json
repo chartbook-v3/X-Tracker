@@ -941,7 +941,8 @@
     "2127809179851382795",
     "2127810570288255151",
     "2127747130647535732",
-    "2127821586510094611"
+    "2127821586510094611",
+    "2127809322491261256"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2184,10 +2185,10 @@
     "5de8858b8dbcfcfb",
     "dda77f4e65a03bdb",
     "e3a4dec5b6e562ff",
-    "033d08370f5c395e"
+    "033d08370f5c395e",
+    "8d047569b8963fbc"
   ],
   "recent_titles": [
-    "The right answers are Douglas Adams and Stanislaw Lem.",
     "how we rebuilt the gemini api docs in ai studio for coding agents, what live traffic taught us about how agents read documentation, and what to consider for your own site",
     "Cyber security custom ASICs seem inevitable.",
     "Another 1-2 for the @MercedesAMGF1 team. Congrats to @GeorgeRussell63 and Kimi Antonelli. What a performance in Qatar 🙌",
@@ -2336,6 +2337,7 @@
     "$AMZN $NVDA \"Since our first GPU since launch in 2008, and continue to this day, the most popular AI hardware choice is still NVIDIA GPUs, which is why we continue to ensure that AWS is by far the best place to run.",
     "Read more:",
     "There's also the theory that it's way too expensive and users will quit once it stops being \"subsidized\", then all the big AI labs will go bust and stop providing or training models (The existence of competent open weight models hurts that one",
-    "BREAKING: Anthropic stock, $ANT, extends gains to rise above $112/share, now up +51% from its November 25th low. The stock is now less than 3% away from hitting a new record high."
+    "BREAKING: Anthropic stock, $ANT, extends gains to rise above $112/share, now up +51% from its November 25th low. The stock is now less than 3% away from hitting a new record high.",
+    "$AMZN has to be the best positioned inference cloud for enterprise AI."
   ]
 }
