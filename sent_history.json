@@ -935,7 +935,8 @@
     "2127803090002972770",
     "2127810568619012413",
     "2127805205546995918",
-    "2127817882176192963"
+    "2127817882176192963",
+    "2127807218372555127"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2168,10 +2169,11 @@
     "643d7964d6c28a7e",
     "2ee17ff75b75e03b",
     "4a0d80a0f7784993",
-    "f28e60c07604a17c"
+    "f28e60c07604a17c",
+    "f2dc92165351cdfa",
+    "fc4e1b026b91b54f"
   ],
   "recent_titles": [
-    "The 90th percentile Perplexity employee uses 141 agent hours weekly, well above the 9-9-6, and a number that’s growing at 28% week over week, 8x-ing in two months. Acceleration from agents is what differentiates a real AI native company.",
     "All mediocre software is going to get hacked. Which is most software.",
     "Nice watch. But this is an automatic; it doesn't need to be wound.",
     "Just wait until you see how much more compute this takes and then how much more reasoning models will require in compute when enterprises need to run secure governance on top of today's current models.",
@@ -2320,6 +2322,7 @@
     "Been having a lot of these same conversations with execs at Amazon/AWS.",
     "Exciting milestone for AI in biology! Our new open foundation model CellGemma predicts how human cells react to medicines to help accelerate cancer research.",
     "Published some thoughts on @NUVACOREAI on the back of an insightful architecture discussion (philosophy) I had with @gerard3805.",
-    "Corporate insiders are rushing to buy their own stock amid the market's downturn: The insider buy-to-sell ratio rose to 0.56 in November, its highest since May 2025. This marks a sharp increase from July, when this figure stood at ~0.28."
+    "Corporate insiders are rushing to buy their own stock amid the market's downturn: The insider buy-to-sell ratio rose to 0.56 in November, its highest since May 2025. This marks a sharp increase from July, when this figure stood at ~0.28.",
+    "$AMZN Nitro V7. Let's normalize talking up DPU specs please. These will inevitably handle key parts of secure AI in scaled production and arch evolution will be competitive here."
   ]
 }
