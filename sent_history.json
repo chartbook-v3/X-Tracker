@@ -785,7 +785,10 @@
     "2127542045640384672",
     "2127499899629347103",
     "2127537949768372703",
-    "2127539856800989584"
+    "2127539856800989584",
+    "2127529913250898120",
+    "2127541388502053091",
+    "2127552735553978816"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1777,12 +1780,14 @@
     "283cb94d2daece5b",
     "4142b0e197d558e6",
     "b99c686449756486",
-    "b886522c0554e1a1"
+    "b886522c0554e1a1",
+    "6ae0cc5a71344b57",
+    "6e1a1b79e53b77e2",
+    "49eec098020c25ff",
+    "e59033f91e4c3b2b",
+    "910b94b70e3e4d6b"
   ],
   "recent_titles": [
-    "Just to make clear what happened here: the account ban was related to account inactivity and trial activation after a long time and not Antigravity usage.",
-    "What are you building with Gemini 4 Neon this weekend?",
-    "YouTube now accounts for more US television viewing time (14.2%) than Disney, Amazon Prime Video, Peacock and Paramount combined (13.7%).",
     "BREAKING: Retail investors have purchased a combined +$4.4 billion worth of shares in Nvidia, $NVDA, and Anthropic, $ANT, so far in November. Over the same timeperiod, they sold -$1.4 billion in all other single stocks combined.",
     "The S&P 500 Equal Weight Index is outperforming the S&P 500 by nearly 8 percentage points this year, a major reversal from the record outperformance of the cap-weighted index over the prior 3 years.",
     "Dude, if you want to do character assassinations, you better stick with me than attack @KenRoth.",
@@ -1929,6 +1934,9 @@
     "muse will fight for you!",
     "You may think I'm out of touch. You may think it's because I'm 10 years behind. But it's actually because I'm 5 years ahead.",
     "The 90th percentile Perplexity employee uses 141 agent hours weekly, well above the 9-9-6, and a number that’s growing at 28% week over week, 8x-ing in two months. Acceleration from agents is what differentiates a real AI native company.",
-    "All mediocre software is going to get hacked. Which is most software."
+    "All mediocre software is going to get hacked. Which is most software.",
+    "Nice watch. But this is an automatic; it doesn't need to be wound.",
+    "Just wait until you see how much more compute this takes and then how much more reasoning models will require in compute when enterprises need to run secure governance on top of today's current models.",
+    "High-yield credit risk continues to rise: The effective yield on US CCC-rated and lower-rated high-yield corporate bonds is up to 18.7%, its highest since April 2020. Excluding March-April 2020, this is the highest level since March 2016."
   ]
 }
