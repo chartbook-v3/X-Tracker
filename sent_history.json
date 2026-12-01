@@ -987,7 +987,8 @@
     "2127801708810277340",
     "2127853657442169151",
     "2127845883031245097",
-    "2127854254463590644"
+    "2127854254463590644",
+    "2127861974222664158"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2303,10 +2304,10 @@
     "e7f901606e418c44",
     "7a33892c645ecdc6",
     "37887e57d0dc93f6",
-    "e6a7e72153d96cac"
+    "e6a7e72153d96cac",
+    "68d871ffeedc6223"
   ],
   "recent_titles": [
-    "Look at this Google Scholar search. As of today, 4130 papers on JEPA have been published. This is a concept I published a mere 4.5 years ago.",
     "That is 100% still true. It's just that modern AI systems are no-longer auto-regressive LLMs, particularly when they are used for coding and mathematics (they perform searches)",
     "OpenAI is struggling to raise $20 billion — FT Masa is out of cash too... who does sama turn to for money now?",
     "BAD NEWS",
@@ -2455,6 +2456,7 @@
     "Watch the full State of Models conversation:",
     "Very interesting conversation about what AWS is seeing in demand for these outpost racks now that services and ISV vendors are looking to managed services. Roadmap for this service could be interesting.",
     "Time for the real boots on the ground work at re:Invent.",
-    "Gauge this as you will for thinking about Tranium being sold externally. You have to buy a full AI factory from Amazon which they help manage for you."
+    "Gauge this as you will for thinking about Tranium being sold externally. You have to buy a full AI factory from Amazon which they help manage for you.",
+    "My interview with Bloomberg @business today on frontier model regulation, RSI, and chip export policy. Kudos to @EdLudlow’s moderation — he actually gave me time to make my arguments."
   ]
 }
