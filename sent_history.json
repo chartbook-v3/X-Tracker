@@ -921,7 +921,8 @@
     "2127784319620149305",
     "2127785164009029944",
     "2127787947143418364",
-    "2127787351476777456"
+    "2127787351476777456",
+    "2127795071323975910"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2131,10 +2132,11 @@
     "95cbbb14960d3990",
     "6eb691c69651818d",
     "52889da8d2c16acd",
-    "0c7f0c0e5a2caece"
+    "0c7f0c0e5a2caece",
+    "f545fbf588b12fdc",
+    "90ed8226aebc0d9f"
   ],
   "recent_titles": [
-    "NVIDIA, @CrusoeAI, Highrise AI, @nebiusai, and SDS AI are expanding AI infrastructure in Israel. New AI factories, coming online in phases through 2030, will give local startups, researchers, and businesses more capacity to build and run AI.",
     "Big events this week with NVIDIA GTC DC, follow our @StephenNellis for that coverage. And AWS re:Invent follow @caro_milanesi and my coverage from the event. Will have coverage notes/analysis live in CS Atlas for clients/subscribers by end of week.",
     "CapCut plugin in ChatGPT for creating great videos:",
     "ai studio is now home to all Gemini API docs here's what's new: - full API reference + OpenAPI spec alongside the guides - llms.txt and .md for every page - built for your agents, with automatic markdown delivery to keep those token costs down",
@@ -2283,6 +2285,7 @@
     "AI demand remains robust. Shocker.",
     "Turnover measures appear to tell a similar story (though this series is a bit revision prone so maybe give it another month before drawing conclusions): The job-vacancy rate and job-quit rate for private sector has turned up this fall.",
     "SpaceX renamed Cursor as Grok Build after paying $60 billion.",
-    "Most of our readers oppose Jensen Huang's return to Nvidia, yet 71% are confident in the company's three-year outlook. Full story:"
+    "Most of our readers oppose Jensen Huang's return to Nvidia, yet 71% are confident in the company's three-year outlook. Full story:",
+    "Exclusive: OpenAI is warning researchers against using AI, including models available only to its employees, to work on integer factorization, discrete logarithms and other math that helps protect information."
   ]
 }
