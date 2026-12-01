@@ -918,7 +918,9 @@
     "2127776706257961452",
     "2127781701451399232",
     "2127727216771387551",
-    "2127784319620149305"
+    "2127784319620149305",
+    "2127785164009029944",
+    "2127787947143418364"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2123,11 +2125,12 @@
     "8cf5df2ae9bb1e33",
     "2e639ae21ece285c",
     "347c1129faea357d",
-    "5397d756bc5db30d"
+    "5397d756bc5db30d",
+    "9ec21ef93788919c",
+    "95cbbb14960d3990",
+    "6eb691c69651818d"
   ],
   "recent_titles": [
-    "You will be fine, we’re going to make TOS more clear so there’s no worry from our users",
-    "NVIDIA is expanding its national security and export control compliance programs to strengthen oversight of how its technology is sold, deployed, and accessed worldwide. Read the release:",
     "BREAKING: The average interest rate on US Treasury debt is up to 3.6%, its highest since 2009. Since 2022, this figure has risen +2.0 percentage points.",
     "NVIDIA, @CrusoeAI, Highrise AI, @nebiusai, and SDS AI are expanding AI infrastructure in Israel. New AI factories, coming online in phases through 2030, will give local startups, researchers, and businesses more capacity to build and run AI.",
     "Big events this week with NVIDIA GTC DC, follow our @StephenNellis for that coverage. And AWS re:Invent follow @caro_milanesi and my coverage from the event. Will have coverage notes/analysis live in CS Atlas for clients/subscribers by end of week.",
@@ -2275,6 +2278,8 @@
     "Like we have been saying. When you talk to those in the trenches building, deploying, all around the ecosystem you see and hear very different demand trends. I believe some call this being in the arena or spectating :)",
     "A firming job market: The increase in job openings in October brought the three-month average in unfilled postings to its highest level in more than two years.",
     "Bringing computing closer to satellite data with @SpaceX, helping us better understand what’s happening on Earth.",
-    "AI demand remains robust. Shocker."
+    "AI demand remains robust. Shocker.",
+    "Turnover measures appear to tell a similar story (though this series is a bit revision prone so maybe give it another month before drawing conclusions): The job-vacancy rate and job-quit rate for private sector has turned up this fall.",
+    "SpaceX renamed Cursor as Grok Build after paying $60 billion."
   ]
 }
