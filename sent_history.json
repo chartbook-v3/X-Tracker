@@ -955,7 +955,8 @@
     "2127824990779408592",
     "2127828099622695164",
     "2127821775446897049",
-    "2127823481358426376"
+    "2127823481358426376",
+    "2127829582284026170"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2221,10 +2222,11 @@
     "c915956b270ebe35",
     "854c0854b666affa",
     "c024258e29a9c8ba",
-    "acc006c887138623"
+    "acc006c887138623",
+    "9f438ca0d635b23b",
+    "89329851cd68590c"
   ],
   "recent_titles": [
-    "Corporate America Is Raking In Billions In Trump Tariff Refunds",
     "Here’s a link to Mobile Developer Teammate",
     "It's more like \"you are so deep digging your trench that you don't see this car passing you by\" \"you are so busy perfecting this propeller airplanes that you are ignoring the folks working on turbojets\"",
     "Bitcoin Hit $58K On \"AI Broke Encryption\" Panic; Then Anthropic Released The Papers: Nothing Was Broken",
@@ -2373,6 +2375,7 @@
     "Web apps built on Perplexity can now be turned into their own standalone desktop apps.",
     "Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token. Fine-tune it, modify it, and build it into your commercial products.",
     "$AMZN releasing their newest model Ergo. Peter DeSantis explaining how Amazon is the first best customer for this model, performing better than other models in what they refer to as unbiased (hold back) evals.",
-    "$AMZN releasing Tranium3 SR 👀 SR = SRAM \"a new decode-focused inference accelerator built entirely on SRAM, already deployed in AWS data centres and designed to slot into existing Trainium3 racks.\" SRAM-only decode accelerator; 4 GB SRAM per chi"
+    "$AMZN releasing Tranium3 SR 👀 SR = SRAM \"a new decode-focused inference accelerator built entirely on SRAM, already deployed in AWS data centres and designed to slot into existing Trainium3 racks.\" SRAM-only decode accelerator; 4 GB SRAM per chi",
+    "🚨 MUSE CHARM ALERT 🚨 starting today: order charm exclusively via muse"
   ]
 }
