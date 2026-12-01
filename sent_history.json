@@ -932,7 +932,8 @@
     "2127795851443499195",
     "2127805651095327039",
     "2127802449578656171",
-    "2127803090002972770"
+    "2127803090002972770",
+    "2127810568619012413"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2159,10 +2160,11 @@
     "450a7305bede673a",
     "2fe378c4e0483997",
     "f4ab172877de216d",
-    "b72de7cd3b306174"
+    "b72de7cd3b306174",
+    "2d1cce0d0b8f3460",
+    "bbdec93440432658"
   ],
   "recent_titles": [
-    "Something I told 14 yo: When people copy something, they don't know which of its features are essential, so they always also copy a bunch of things that don't matter.",
     "muse will fight for you!",
     "You may think I'm out of touch. You may think it's because I'm 10 years behind. But it's actually because I'm 5 years ahead.",
     "The 90th percentile Perplexity employee uses 141 agent hours weekly, well above the 9-9-6, and a number that’s growing at 28% week over week, 8x-ing in two months. Acceleration from agents is what differentiates a real AI native company.",
@@ -2311,6 +2313,7 @@
     "GPT-6.2 for collaboration in real-world environments:",
     "AMD 🤝 @Waymo We're excited to announce a multiyear strategic partnership with Waymo, who has selected AMD embedded computing technologies, including x86 processors, to deliver a broad range of capabilities across its autonomous driving platform.",
     "Exclusive: Amazon is tightening its grip on the flood of AI-generated books by blocking payment routes African authors used to collect royalties.",
-    "Been having a lot of these same conversations with execs at Amazon/AWS."
+    "Been having a lot of these same conversations with execs at Amazon/AWS.",
+    "Exciting milestone for AI in biology! Our new open foundation model CellGemma predicts how human cells react to medicines to help accelerate cancer research."
   ]
 }
