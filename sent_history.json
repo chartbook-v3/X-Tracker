@@ -873,7 +873,8 @@
     "2127523113122287998",
     "2127526885710053735",
     "2127530629835129031",
-    "2127567092732084734"
+    "2127567092732084734",
+    "2127569884767003057"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2003,10 +2004,11 @@
     "febc6a677e5a3260",
     "d722dbe024ac023f",
     "5c3a991039aec28c",
-    "0b0bc54dfb2bec4d"
+    "0b0bc54dfb2bec4d",
+    "252833e614a7fa8e",
+    "c8ea50be14c184eb"
   ],
   "recent_titles": [
-    "From 2026 to 2027: My thoughts on what’s ahead for the global economy and markets…and why. #economy #markets @ft",
     "\"Don't Hesitate, It's Go Time\"",
     "China's Ministry of Commerce and General Administration of Customs Announce Decision to Implement Export Controls on Certain Legged Robot-Related Items According to mainland Chinese media reports, the Ministry of Commerce and the General Admini",
     "Breakdown of China’s New Robotics Export Controls: 1.",
@@ -2155,6 +2157,7 @@
     "Neocloud executives say giving Nvidia a list of end customers is now a prerequisite for getting its GPUs.",
     "Rental prices for some of Nvidia’s most advanced AI chips are falling. The Information’s AI Finance Reporter @dakincampbell breaks down his latest exclusive reporting on the GPU rental market.",
     "With Anthropic's quick drop below its offering price dimming IPO hopes, cash-hungry tech companies are turning to warrants, at-the-market sales and SPACs. Full story:",
-    "Plenty of reasons for people who can understand them. Like the folks who invested $1B in my company, and the thousands of scientists who authored the 4000+ papers on JEPA since I published the concept 4.5 years ago."
+    "Plenty of reasons for people who can understand them. Like the folks who invested $1B in my company, and the thousands of scientists who authored the 4000+ papers on JEPA since I published the concept 4.5 years ago.",
+    "The only thing slightly wrong in this slide is the statement about tool use. The use of tools by LLMs (which was inaugurated by some of my colleagues at FAIR with \"toolformer\") improved a hell of a lot."
   ]
 }
