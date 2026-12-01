@@ -928,7 +928,9 @@
     "2127806398427971988",
     "2127608109371998527",
     "2127801586046873916",
-    "2127807105923215416"
+    "2127807105923215416",
+    "2127795851443499195",
+    "2127805651095327039"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2150,10 +2152,11 @@
     "4935643f73139606",
     "532e3957276e0f4f",
     "4d2a6fc4ef14bbde",
-    "c9f390290e0091da"
+    "c9f390290e0091da",
+    "c7774b975469b27a",
+    "450a7305bede673a"
   ],
   "recent_titles": [
-    "More performance for demanding cloud workloads. 6th Gen AMD EPYC CPUs power Amazon EC2 C9a instances, delivering up to 37% faster CPU-based AI inference and 20% higher compute performance compared with C8a, according to @AWSCloud.",
     "Inflationary pressures are surging in the US manufacturing sector: The Richmond Fed Manufacturing Index's prices paid component jumped +0.5 percentage points in November, to an annualized 7.6%, its highest since February 2023.",
     "I wrote about the biggest gap in using AI in firms: it is primarily a single-player experience in a world of organizations that are built around groups of people working together.",
     "Something I told 14 yo: When people copy something, they don't know which of its features are essential, so they always also copy a bunch of things that don't matter.",
@@ -2302,6 +2305,7 @@
     "My love for DPUs runs deep. Via @mattsgarman \"Nitro provides a high-performance foundation that anchors all of our AWS infrastructure with industry-leading security, and it serves as our core root of trust.",
     "Full terms here:",
     "A weak November has historically set the stage for a \"Santa rally.\" The S&P 500 fell -3.1% in November, marking its worst November performance since the 2008 Financial Crisis.",
-    "GPT-6.2 for collaboration in real-world environments:"
+    "GPT-6.2 for collaboration in real-world environments:",
+    "AMD 🤝 @Waymo We're excited to announce a multiyear strategic partnership with Waymo, who has selected AMD embedded computing technologies, including x86 processors, to deliver a broad range of capabilities across its autonomous driving platform."
   ]
 }
