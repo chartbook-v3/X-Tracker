@@ -3,7 +3,7 @@
 X-Tracker - 글로벌 빅테크·AI·반도체·매크로·네오클라우드 주요 인사 및 공식 계정 67곳 X(트위터) 24시간 실시간 추적 봇
 - 출력 대상: 텔레그램 채널 (@chartbookx)
 - 핵심 개선 사항:
-  1) 고빈도 핵심 인물(일론 머스크 등) 단독 쿼리 + 나머지 소그룹 33개 분할 (저빈도 CEO·공식 그룹은 24h 윈도우 적용)
+  1) 고빈도 핵심 인물(일론 머스크 등) 단독 쿼리 + 나머지 소그룹 34개 분할 (저빈도 CEO·공식 그룹은 24h 윈도우 적용)
   2) 키워드 필터 전면 폐지(누락 방지) + 최소 위생 필터만 유지 (빈 리포스트 껍데기·초단문·짧은 답글·스포츠/연예 노이즈만 차단)
   3) X Article(장문 아티클) 블록 추출 지원 + URL 단독 입력 번역 환각 차단 가드레일
   4) X Snowflake 64비트 Status ID 기반 100% 정확한 UTC 발행시각 및 원작성자 핸들 검증
@@ -212,9 +212,10 @@ LOW_FREQ_GROUPS = {
     "X-VC1",
     "X-VC2",
     "X-VC3",
+    "X-Policy-Sacks",
 }
 
-# 고빈도 3개 그룹(when:2h) + 저/중빈도 및 색인 지연 방어 30개 그룹(when:1d) = 총 33개 정밀 분할 쿼리
+# 고빈도 3개 그룹(when:2h) + 저/중빈도 및 색인 지연 방어 31개 그룹(when:1d) = 총 34개 정밀 분할 쿼리
 X_QUERY_GROUPS = [
     # 고빈도 실시간 VIP 단독 쿼리 (when:2h)
     ("X-ElonMusk", ["elonmusk"]),
@@ -257,7 +258,8 @@ X_QUERY_GROUPS = [
     # 실리콘밸리 VC 소그룹 (when:1d)
     ("X-VC1", ["pmarca", "paulg", "garrytan"]),
     ("X-VC2", ["eladgil", "MKBHD"]),
-    ("X-VC3", ["GavinSBaker", "peterthiel", "DavidSacks"]),
+    ("X-VC3", ["GavinSBaker", "peterthiel"]),
+    ("X-Policy-Sacks", ["DavidSacks"]),
 ]
 
 
