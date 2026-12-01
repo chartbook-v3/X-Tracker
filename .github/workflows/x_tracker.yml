@@ -43,6 +43,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: '@chartbookx'
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           git fetch origin main && git reset --hard origin/main
           if [ "${{ inputs.test_send }}" = "true" ]; then

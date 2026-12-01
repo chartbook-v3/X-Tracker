@@ -455,13 +455,19 @@ def clean_and_filter_x_text(raw_text: str, allow_short: bool = False) -> tuple[s
 # 번역 엔진 (Gemini Flash 우선 + 무료 Google Translate 폴백)
 # ==============================================================================
 GEMINI_CIPHERTEXT_HEX = "651cfb4432c6861f71df2b24687ad702fd889fdb48ab8bb4cfa615a998362f4e6c0ce518784152805185f2a2ac17cea54b84563125"
-_GEMINI_MODEL_COOLDOWN: dict[str, float] = {}
+_GEMINI_MODEL_COOLDOWN: dict[tuple[str, str], float] = {}
 
 
-def _get_gemini_api_key() -> str | None:
-    api_key = os.getenv("GEMINI_API_KEY", "").strip()
-    if api_key:
-        return api_key
+def _get_gemini_api_keys() -> list[tuple[str, str]]:
+    """유료 US Earning 키(GEMINI_API_KEY)를 최우선 사용하고, 미설정/장애 시 기존 백업 키로 폴백합니다."""
+    keys: list[tuple[str, str]] = []
+    seen: set[str] = set()
+
+    env_key = os.getenv("GEMINI_API_KEY", "").strip()
+    if env_key:
+        keys.append(("GEMINI_API_KEY", env_key))
+        seen.add(env_key)
+
     if TELEGRAM_BOT_TOKEN:
         try:
             tg_bytes = TELEGRAM_BOT_TOKEN.encode("utf-8")
@@ -470,10 +476,18 @@ def _get_gemini_api_key() -> str | None:
                 + hashlib.sha256(tg_bytes + b"::chartbook_gemini_v2").digest()
             )
             enc_bytes = bytes.fromhex(GEMINI_CIPHERTEXT_HEX)
-            return bytes([b ^ key[i] for i, b in enumerate(enc_bytes)]).decode("utf-8")
+            dec = bytes([b ^ key[i] for i, b in enumerate(enc_bytes)]).decode("utf-8").strip()
+            if dec and dec not in seen:
+                keys.append(("FALLBACK_SHARED_KEY", dec))
+                seen.add(dec)
         except Exception:
             pass
-    return None
+    return keys
+
+
+def _get_gemini_api_key() -> str | None:
+    keys = _get_gemini_api_keys()
+    return keys[0][1] if keys else None
 
 
 def _extract_article_text(article: dict, max_chars: int = 4800) -> str:
@@ -595,12 +609,13 @@ def _has_meaningful_text(text: str) -> bool:
 def _translate_with_gemini(text: str) -> str | None:
     if not _has_meaningful_text(text):
         return None
-    api_key = _get_gemini_api_key()
-    if not api_key:
+    api_keys = _get_gemini_api_keys()
+    if not api_keys:
         return None
 
     models = [
-        "gemini-flash-lite-latest",
+        "gemini-3.6-flash",
+        "gemini-3.5-flash-lite",
         "gemini-3.1-flash-lite",
         "gemini-3-flash-preview",
     ]
@@ -615,7 +630,14 @@ def _translate_with_gemini(text: str) -> str | None:
         "5. 원문에 없는 내용이나 다른 기업·제품 이야기를 절대 창작하거나 추측해 덧붙이지 마세요. 번역할 텍스트가 없거나 URL만 주어진 경우 아무 내용도 지어내지 말고 빈 문자열만 출력하세요.\n\n"
         f"원문:\n{text}"
     )
-    payload_fast = {
+    payload_minimal = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "maxOutputTokens": 4096,
+            "thinkingConfig": {"thinkingLevel": "minimal"},
+        },
+    }
+    payload_budget0 = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
             "temperature": 0.1,
@@ -626,38 +648,45 @@ def _translate_with_gemini(text: str) -> str | None:
     payload_fb = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
-            "temperature": 0.1,
             "maxOutputTokens": 4096,
         },
     }
 
     now = time.time()
-    for model in models:
-        if now < _GEMINI_MODEL_COOLDOWN.get(model, 0.0):
-            continue
-        try:
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
-            resp = requests.post(url, json=payload_fast, verify=False, timeout=(4, 10))
-            if resp.status_code == 400 and "thinking" in resp.text.lower():
-                resp = requests.post(url, json=payload_fb, verify=False, timeout=(4, 10))
-            if resp.status_code == 200:
-                cands = resp.json().get("candidates", [])
-                if cands:
-                    for part in cands[0].get("content", {}).get("parts", []):
-                        if part.get("thought"):
-                            continue
-                        raw_out = (part.get("text") or "").strip()
-                        raw_out = re.sub(r"\n{3,}", "\n\n", raw_out)
-                        if len(raw_out) >= 2 and raw_out[0] == raw_out[-1] and raw_out[0] in ('"', "'"):
-                            raw_out = raw_out[1:-1].strip()
-                        if raw_out:
-                            return raw_out
-            elif resp.status_code == 429:
-                _GEMINI_MODEL_COOLDOWN[model] = now + 600.0
-            elif resp.status_code == 404:
-                _GEMINI_MODEL_COOLDOWN[model] = now + 3600.0
-        except Exception:
-            pass
+    for key_label, api_key in api_keys:
+        for model in models:
+            if now < _GEMINI_MODEL_COOLDOWN.get((key_label, model), 0.0):
+                continue
+            try:
+                url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+                resp = requests.post(url, json=payload_minimal, verify=False, timeout=(5, 25))
+                if resp.status_code == 400 and "thinking" in resp.text.lower():
+                    resp = requests.post(url, json=payload_budget0, verify=False, timeout=(5, 25))
+                if resp.status_code == 400:
+                    resp = requests.post(url, json=payload_fb, verify=False, timeout=(5, 25))
+                if resp.status_code == 200:
+                    cands = resp.json().get("candidates", [])
+                    if cands:
+                        for part in cands[0].get("content", {}).get("parts", []):
+                            if part.get("thought"):
+                                continue
+                            raw_out = (part.get("text") or "").strip()
+                            raw_out = re.sub(r"\n{3,}", "\n\n", raw_out)
+                            if len(raw_out) >= 2 and raw_out[0] == raw_out[-1] and raw_out[0] in ('"', "'"):
+                                raw_out = raw_out[1:-1].strip()
+                            if raw_out:
+                                print(f"[GEMINI] translated via {model} ({key_label})")
+                                return raw_out
+                elif resp.status_code == 429:
+                    _GEMINI_MODEL_COOLDOWN[(key_label, model)] = now + 600.0
+                    print(f"[WARN] Gemini 429 quota on {model} ({key_label})")
+                elif resp.status_code == 404:
+                    _GEMINI_MODEL_COOLDOWN[(key_label, model)] = now + 3600.0
+                    print(f"[WARN] Gemini 404 on {model} ({key_label})")
+                else:
+                    print(f"[WARN] Gemini HTTP {resp.status_code} on {model} ({key_label})")
+            except Exception as e:
+                print(f"[WARN] Gemini exception on {model} ({key_label}): {e}")
     return None
 
 
