@@ -268,7 +268,7 @@ def build_gnews_x_url(handles: list[str], window: str = "2h") -> str:
     return f"https://news.google.com/rss/search?q={urllib.parse.quote(q)}&hl=en-US&gl=US&ceid=US:en"
 
 
-# 명백한 비시장 잡담·스포츠·연예 노이즈 차단 (키워드 필터 전면 폐지, 최소 위생 필터만 유지)
+# 명백한 비시장 잡담·스포츠·연예 노이즈 차단 (일반 VIP는 최소 위생 필터만 유지)
 NOISE_REGEX = re.compile(
     r"\b("
     r"nba|nfl|mlb|nhl|premier\s*league|world\s*cup|olympics|grammy|oscar|box\s*office|"
@@ -277,6 +277,63 @@ NOISE_REGEX = re.compile(
     r")\b",
     flags=re.IGNORECASE,
 )
+
+# @zerohedge 전용: 정치 가십·범죄·이민·종교·연예·재해 노이즈 차단 + 시장/경제/거시/AI 핵심 글만 통과
+ZEROHEDGE_EXCLUDE_REGEX = re.compile(
+    r"(?:\b("
+    r"migrant|migrants|illegal\s+(?:alien|aliens|immigrant|immigrants)|asylum|green\s+cards?|deport(?:ed|ation)?|"
+    r"murder|shooter|execution|stabbing|rape|sex\s+offender|epstein|melania|"
+    r"muslim|islam(?:ization|ic)?|mosque|imam|synagogue|street\s+prayers?|"
+    r"transgender|woke|leftist|lefty|propaganda\s+outlets?|disinformation|fake\s+news|"
+    r"denny'?s|plaque|film\s+label|new\s+ad|super\s+bowl|le\s+mans|spy\s+app|"
+    r"earthquake|el\s+nino|burn\s+scars|evacuation\s+warnings?|winter\s+arrives|"
+    r"search\s+setting|opt\s+out\s+of\s+training|ro\s+khanna|house\s+intel|grilling|"
+    r"college\s+board|food\s+supply|shelter\s+residents?|haitian|honduran"
+    r")\b|^(?:there\s+it\s+is|something\s+to\s+be\s+thankful\s+for)\b)",
+    flags=re.IGNORECASE,
+)
+
+ZEROHEDGE_MARKET_REGEX = re.compile(
+    r"(?:\b("
+    # 중앙은행 · 금리 · 매크로 지표 · 채권
+    r"fed|federal\s+reserve|fomc|powell|ecb|boj|pboc|boe|rba|central\s+bank|"
+    r"rate\s+(?:cut|cuts|hike|hikes)|interest\s+rates?|yields?|treasur(?:y|ies)|bonds?|"
+    r"liquidity|repo|qe|qt|inflation|deflation|stagflation|cpi|pce|ppi|pmi|isms?|gdp|"
+    r"payrolls?|nonfarm|jobs(?:\s+report|\s+data)?|jobless|unemployment|retail\s+sales|reserves?|deficit|national\s+debt|"
+    # 증시 · IB · 실적 · 기업 금융
+    r"stocks?|equit(?:y|ies)|s&p(?:\s*500)?|nasdaq|dow|russell|vix|volatility|etf|vega|gamma|"
+    r"hedge\s+funds?|wall\s+street|premarket|mag\s*7|bull\s+market|bear\s+market|correction|"
+    r"rally|selloff|sell-off|plunge[sd]?|surges?|surged|pares\s+losses|stock\s+rescue|"
+    r"ipo|m&a|merger|acquir(?:e|es|ed)|buyback|dividend|earnings?|revenue|guidance|capex|eps|"
+    r"fair\s+value|junk\s+bonds?|credit|spreads?|spv|loan|loans|banks?|banking|insolvent|circular\s+finance|"
+    r"goldman|jpmorgan|morgan\s+stanley|mizuho|jefferies|bernstein|citadel|blackrock|trading\s+desk|"
+    # 환율 · 원자재 · 에너지 · 통상/규제
+    r"dollar|usd|yen|jpy|yuan|rmb|euro|eur|korean\s+won|krw|rial|fx|currency|"
+    r"won\s+(?:pares|drops?|falls?|rises?|surges?|weakens?|strengthens?|hits?|trades?)|"
+    r"gold|silver|copper|uranium|lithium|rare\s+earth|"
+    r"oil|crude|brent|wti|opec|gas\s+prices?|lng|natural\s+gas|nuclear|reactor|gw|"
+    r"hormuz|tanker|blockade|pipeline|refiner(?:y|ies)|"
+    r"tariffs?|sanctions?|investment\s+climate|doing\s+business|export\s+(?:control|controls|ban|curb|compliance)|trade\s+(?:war|deal)|"
+    r"sec|ftc|doj|antitrust|bitcoin|btc|crypto|stablecoin|"
+    # 빅테크 · 반도체 · AI 인프라
+    r"nvidia|nvda|jensen(?:\s+huang)?|gtc|tsmc|asml|amd|intel|micron|sk\s+hynix|samsung|broadcom|qualcomm|"
+    r"apple|microsoft|google|alphabet|amazon|aws|meta|tesla|spacex|openai|anthropic|"
+    r"coreweave|nebius|bloom\s+energy|palantir|oracle|xai|blackwell|rubin|vera\s+rubin|"
+    r"tpu|gpu|gpus|hbm|ai\s+capex|data\s+center|datacenter|semiconductor|chip|chips|foundry|humanoid|robotaxi"
+    r")\b|\$\d+(?:\.\d+)?\s*(?:b|bn|m|mn|t|tn|billion|million|trillion)\b|\bexp\.\s*\d|\b\d+(?:\.\d+)?%|\b\d+bps?\b)",
+    flags=re.IGNORECASE,
+)
+
+
+def passes_account_specific_filter(handle_low: str, text_en: str, is_reply: bool) -> bool:
+    """특정 고빈도 계정에 대해서만 시장/경제 관련 전용 필터를 적용합니다."""
+    if handle_low != "zerohedge":
+        return True
+    if is_reply or len((text_en or "").strip()) < 18:
+        return False
+    if ZEROHEDGE_EXCLUDE_REGEX.search(text_en):
+        return False
+    return bool(ZEROHEDGE_MARKET_REGEX.search(text_en))
 
 # 본문 없는 껍데기 리포스트·프로필 헤더 차단
 REPOST_SHELL_RE = re.compile(
@@ -881,8 +938,10 @@ def run_scan_cycle(hist: dict, max_age_minutes: int, dry_run: bool, window: str 
         if not handle_low or not sid_str or handle_low not in X_VIP_PROFILES:
             continue
         if handle_low not in VIP_SHORT_ALLOW_HANDLES:
-            strict_cleaned, _ = clean_and_filter_x_text(item.get("raw_title", item["text_en"]), allow_short=False)
+            strict_cleaned, strict_reply = clean_and_filter_x_text(item.get("raw_title", item["text_en"]), allow_short=False)
             if not strict_cleaned:
+                continue
+            if not passes_account_specific_filter(handle_low, strict_cleaned, strict_reply):
                 continue
         if sid_str in sid_set:
             continue
