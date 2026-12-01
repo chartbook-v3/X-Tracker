@@ -989,7 +989,8 @@
     "2127845883031245097",
     "2127854254463590644",
     "2127861974222664158",
-    "2127867234987221206"
+    "2127867234987221206",
+    "2127867996064600143"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2307,10 +2308,11 @@
     "37887e57d0dc93f6",
     "e6a7e72153d96cac",
     "68d871ffeedc6223",
-    "1f21717ff7cd4097"
+    "1f21717ff7cd4097",
+    "12a348b0004859bc",
+    "931165a4448fb82c"
   ],
   "recent_titles": [
-    "OpenAI is struggling to raise $20 billion — FT Masa is out of cash too... who does sama turn to for money now?",
     "BAD NEWS",
     "\"OpenAI has told investors it expects to book $105bn in revenue next year, up from $35bn in 2026.\" Sell-side is expecting Anthropic to generate $140B-150B in 2027. So, combined revenue of $250B-$260B in 2027, up from $85B-$90B.",
     "This should never have been called Projects (especially because there are already Projects in Claude) but it is my favorite way of getting complex work done inside Claude.",
@@ -2459,6 +2461,7 @@
     "Time for the real boots on the ground work at re:Invent.",
     "Gauge this as you will for thinking about Tranium being sold externally. You have to buy a full AI factory from Amazon which they help manage for you.",
     "My interview with Bloomberg @business today on frontier model regulation, RSI, and chip export policy. Kudos to @EdLudlow’s moderation — he actually gave me time to make my arguments.",
-    "Playing Diablo with Groktimus and some friends"
+    "Playing Diablo with Groktimus and some friends",
+    "\"Many of the data centers that I'm working with right now, for those AI factories, for the big AI labs, they're 100% dry cooler."
   ]
 }
