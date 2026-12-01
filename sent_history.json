@@ -808,7 +808,8 @@
     "2127500717888004339",
     "2127562544655327724",
     "2127563691306496248",
-    "2127564272687325623"
+    "2127564272687325623",
+    "2127573781384163487"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -1834,10 +1835,10 @@
     "a291ec6f8124a096",
     "d9230c221666d58b",
     "1aa8d5bebad56b4a",
-    "c3da0863e1b10c48"
+    "c3da0863e1b10c48",
+    "774517e5677b5254"
   ],
   "recent_titles": [
-    "Perplexity is really good at orchestration for real world engineering tasks. It built an interactive explorer using half a terabyte of NVIDIA’s physical 3D assets meant for building simulations.",
     "The snowy-night example on the page took 97 seconds and $0.77 to generate. The viewer also has Inspect, which zooms into the full-resolution image, and Seam check, which shows where the left and right edges wrap. Try it here!",
     "Fair points",
     "Since the AI comments will all mention verification, Lean has already checked every proof in the gold part of the graph. What’s left to check is whether the AI proved the problem people actually asked, and whether someone had already solved it.",
@@ -1986,6 +1987,7 @@
     "Here’s a link to Mobile Developer Teammate",
     "It's more like \"you are so deep digging your trench that you don't see this car passing you by\" \"you are so busy perfecting this propeller airplanes that you are ignoring the folks working on turbojets\"",
     "Bitcoin Hit $58K On \"AI Broke Encryption\" Panic; Then Anthropic Released The Papers: Nothing Was Broken",
-    "Turns out you can learn all of this in the first few months of life, and JEPA models can learn a lot of that by being trained to predict the content of videos."
+    "Turns out you can learn all of this in the first few months of life, and JEPA models can learn a lot of that by being trained to predict the content of videos.",
+    "Less than four years from GPT-3.5 to the Riemann hypothesis."
   ]
 }
