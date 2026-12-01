@@ -883,7 +883,9 @@
     "2127710345762337195",
     "2127712612825874839",
     "2127714621377122552",
-    "2127712471909638278"
+    "2127712471909638278",
+    "2127725735259377989",
+    "2127727212296380862"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2031,11 +2033,13 @@
     "377b22333148e42a",
     "519bd30a7976b844",
     "1f7ad4dc9d1bc039",
-    "6ae82335fd5f5736"
+    "6ae82335fd5f5736",
+    "001157d47d211c8f",
+    "6c8586a4f8401e9b",
+    "0864826a337c988a",
+    "5ee83126b4970d0c"
   ],
   "recent_titles": [
-    "Another way to put it is that they're amazing bargains.",
-    "Who is the worst bond trader in history? The US Federal Reserve. They bought trillions of Treasury/Mortgage bonds in 2020 when yields were at all-time lows.",
     "The Fed's purchases of mortgage-backed securities helped fuel the biggest housing bubble in US history, leaving behind an affordability crisis that will take years, if not decades, to unwind.",
     "AWS re:Invent bound. Lots of meetings on AI infra, custom silicon, enterprise adoption of AI, etc. This is the first re:Invent where enterprise is finally moving to secured and governed production but we are still very early.",
     "USAID caused great harm in Africa",
@@ -2183,6 +2187,8 @@
     "🆕 NVIDIA and U.S. technology leaders make agents faster and safer. New infrastructure and software accelerate the tools agents use to get work done and give organizations greater control over how agents operate.",
     "My read is that NVIDIA is teaming up with Cerebras because Groq just isn’t cutting it.",
     "🆕 @cerebras and NVIDIA announce a multiyear collaboration to accelerate agents, combining NVIDIA accelerated computing and Dynamo inference software with Cerebras’ Wafer Scale Engine. News from #NVIDIAGTC:",
-    "🆕 NVIDIA is expanding its open model portfolio to advance U.S. technology leadership and help enterprises build AI with their own data and expertise across virtually every domain — from enterprise agents to robotics, autonomous vehicles and healthcare."
+    "🆕 NVIDIA is expanding its open model portfolio to advance U.S. technology leadership and help enterprises build AI with their own data and expertise across virtually every domain — from enterprise agents to robotics, autonomous vehicles and healthcare.",
+    "The 50 talks on my @ieee_iedm schedule (in order) Sat 12 Dec T1 (AMD) Evolution of the transistor T3 (Intel) Memory technologies and STCO for AI T6 (imec) Wafer-scale CPO Sun 13 Dec SC2-1 (Academic) CIM for GenAI SC2-2 (SK hynix) HBM DTCO SC2-",
+    "At #NVIDIAGTC Washington, D.C., we’re expanding U.S. manufacturing and workforce training, bringing computing to orbit, and introducing open models you can make your own."
   ]
 }
