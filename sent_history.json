@@ -958,7 +958,8 @@
     "2127823481358426376",
     "2127829582284026170",
     "2127827961491407348",
-    "2127817557554143561"
+    "2127817557554143561",
+    "2127801706490572815"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2229,10 +2230,11 @@
     "89329851cd68590c",
     "4f344f681c6b97d6",
     "6f6b803e28408219",
-    "2a5afa5bb83f6189"
+    "2a5afa5bb83f6189",
+    "1f31e8deb509e4bf",
+    "9e1ffcfc0cd600bd"
   ],
   "recent_titles": [
-    "Bitcoin Hit $58K On \"AI Broke Encryption\" Panic; Then Anthropic Released The Papers: Nothing Was Broken",
     "Turns out you can learn all of this in the first few months of life, and JEPA models can learn a lot of that by being trained to predict the content of videos.",
     "Less than four years from GPT-3.5 to the Riemann hypothesis.",
     "I didn't lose any bet. I never said (let alone bet) that LLMs were not worth working on.",
@@ -2381,6 +2383,7 @@
     "$AMZN releasing Tranium3 SR 👀 SR = SRAM \"a new decode-focused inference accelerator built entirely on SRAM, already deployed in AWS data centres and designed to slot into existing Trainium3 racks.\" SRAM-only decode accelerator; 4 GB SRAM per chi",
     "🚨 MUSE CHARM ALERT 🚨 starting today: order charm exclusively via muse",
     "The continued strengthening of the dollar is consistent with cross-country economic and financial conditions. It also complicates life for both developed and developing nations with unbalanced policies.",
-    "Zoom in."
+    "Zoom in.",
+    "How close are open-weight models to the frontier? Are the best-performing models actually the most used?"
   ]
 }
