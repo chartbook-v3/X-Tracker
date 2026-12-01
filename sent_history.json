@@ -1011,7 +1011,9 @@
     "2127887601965339018",
     "2127893074487734512",
     "2127896253975441520",
-    "2127899647691645096"
+    "2127899647691645096",
+    "2127825074728083918",
+    "2127900249926541685"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2365,11 +2367,12 @@
     "d4127aad5b76515b",
     "d97a51ef5f879674",
     "36b836fd131f833b",
-    "684a4636915a039b"
+    "684a4636915a039b",
+    "1b58af81711a35f1",
+    "ec5962b3f1f9a24f",
+    "724d760c3fae8c32"
   ],
   "recent_titles": [
-    "Exclusive: Rental prices for multiyear contracts on some of Nvidia's most advanced server chips have dropped 30% to 40% in a couple of weeks, one inference provider executive said.",
-    "Exclusive: Chinese AI firms are exploring ways to keep their remote access to Nvidia chips, including handing their data center leases to non-Chinese third parties and leasing the compute back. Full story:",
     "Democrats’ control of Congress could free up an estimated $2 billion in Biden-era energy grants that the Trump administration has bottled up, industry veterans and lobbyists say.",
     "More than 1,000 AI researchers and academics signed a statement accusing Anthropic of using safety branding to court investors while quietly weakening its safety pledges. Full story:",
     "Exclusive: Starting in April, Google will charge developers that run large-scale AI agents on Gmail and other Workspace apps.",
@@ -2517,6 +2520,8 @@
     "NVIDIA BioNeMo RFD4-Proteina shows potential to help design proteins for HIV prevention and cancer treatments. #NVIDIAGTC",
     "P/E Ratio (TTM Month EPS) Apple $AAPL: 39.2x Nvidia $NVDA: 16.8x Analyst Estimates: 1-Year Forward EPS Growth Apple: +4% Nvidia: +54% Nvidia is trading at less than half the multiple of Apple but is expected to grow its EPS 13x more than Apple over th",
     "Your data. Your tools. Your use case.",
-    "NVIDIA and our partners are turning $500 billion in U.S. investment into American jobs."
+    "NVIDIA and our partners are turning $500 billion in U.S. investment into American jobs.",
+    "The Information | TITV | December 01, 2026",
+    "Give a robot a destination. NVIDIA Alpamayo 2 Edge helps it reason about its surroundings, plan around obstacles, and find its way. @RevLebaredian at #NVIDIAGTC DC:"
   ]
 }
