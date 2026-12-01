@@ -945,7 +945,9 @@
     "2127809322491261256",
     "2127818428379693223",
     "2127808569244565545",
-    "2127810191156781375"
+    "2127810191156781375",
+    "2127813597728514352",
+    "2127816540758392999"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2194,11 +2196,13 @@
     "577a2ca3deea03f6",
     "7a1efc546f3f9b18",
     "33509c21aea37c03",
-    "bdffd5074a09a329"
+    "bdffd5074a09a329",
+    "ee508f2cfed940f6",
+    "8cbd1729f9b8af70",
+    "216e2f537f001c38",
+    "6765835c4198c2c4"
   ],
   "recent_titles": [
-    "Great statement from the PM. \"That is a line we cannot simply allow technology to cross unchecked. Humans must always remain in control of AI.\"",
-    "\"intellectual arrogance dressed up as moral responsibility\" \"Insufferable superiority complex disguised as concern for safety\" \"Medieval obscurantism shrouded behind delusions of AI grandeur\" Dario since GPT-2",
     "Perplexity Computer generated this explainer video on a potential scenario of quantum computers not being needed in case p=bqp. Enjoy!",
     "Interesting... It looks like China’s semiconductor localization efforts could take a hit because of Japanese photoresists.",
     "He literally killed millions by \"feeding USAID to the wood chipper\" (his words). He also attempted to destroy American democracy. Automatic Emergency Braking Systems already save millions of lives by reducing frontal collisions by 40%.",
@@ -2346,6 +2350,8 @@
     "$AMZN has to be the best positioned inference cloud for enterprise AI.",
     "Understand how strategic this is. The cloud that has enterprise data is the one that wins = is the most sticky. The neoclouds have very little to compete here.",
     "Graviton is in the range of $5-8B business for $AMZN and growing. @mattsgarman sharing significant demand increase for Graviton AND this $ stat.",
-    "I like how $AMZN is basically saying how customers pick AWS for $NVDA GPUs because Nitro > Bluefield in their implementation. Fighting words perhaps."
+    "I like how $AMZN is basically saying how customers pick AWS for $NVDA GPUs because Nitro > Bluefield in their implementation. Fighting words perhaps.",
+    "AWS highlighting the agentic data challenge I wrote about and proposing solutions to the challenges I laid out in this report on the agentic AI storage shock. Most read and most profitable report we published all year :)",
+    "Good takes from @StephenNellis on our GTC DC coverage of $NVDA news this AM. More coming!"
   ]
 }
