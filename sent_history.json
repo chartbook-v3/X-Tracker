@@ -964,7 +964,10 @@
     "2127836602580037855",
     "2127838069529178259",
     "2127838642726920292",
-    "2127838793516683324"
+    "2127838793516683324",
+    "2127832549401743545",
+    "2127833671453532383",
+    "2127839585019498980"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2246,12 +2249,12 @@
     "5056da2a2d85c4d1",
     "dd70539f09257c05",
     "653c73e2c62b83a0",
-    "7388d0ab6e1089e4"
+    "7388d0ab6e1089e4",
+    "c3b93168caa3c21b",
+    "23b4ebfd1a174cb2",
+    "4228031340e6c69e"
   ],
   "recent_titles": [
-    "It has to be discrete or else the whole probabilistic prediction and training with cross-entropy won't work.",
-    "Enjoyed speaking w @maxjaderberg President of @IsomorphicLabs on all things bio & AI Bitter lesson in biology Drug discovery stagnation Bio datasets Drug combinations & personalization Curing diseases",
-    "Between the Bank of Nvidia fiasco and Anthropic's relentless crusade to lobby its entire competition away, some are starting to get concerns about the whole \"unlimited demand\" axiom",
     "Posted \"I Want To Kill ICE\"? The ACLU Is Suing So Trump's DOJ Can't Find Out Who You Are",
     "Hey all, we heard your feedback that our previous Antigravity Terms of Service caused some confusion, so we’ve updated them to be more clear about what’s acceptable use, including allowing developers to call the AGY harness from other harnesses.",
     "Quant-Quake Post-Mortem: Morgan Stanley Rewires Its Momentum Bets After October's Massacre, Names 30 Stocks For 2027",
@@ -2398,6 +2401,9 @@
     "Today's @DiligenceStack report coincides with $AMZN re:Invent, for obvious reasons, and will not be popular with neocloud camps.",
     "One of the first comprehensive results on how inference gains from VR comes from @nebiustf team",
     "We're now live! Watch NVIDIA leaders live from #NVIDIAGTC Washington, D.C. as they share announcements across infrastructure, security, physical AI, open models, and agents.",
-    "Just like in the early days of enterprise cloud, AWS saw customer telemetry that allowed them to build solutions customers needed to solve their pain points in moving workloads to the cloud."
+    "Just like in the early days of enterprise cloud, AWS saw customer telemetry that allowed them to build solutions customers needed to solve their pain points in moving workloads to the cloud.",
+    "That should be \"They've got nothing to lose.\"",
+    "Did someone say Computer?",
+    "It's day 1 for enterprise adoption of agentic AI. This is a 5+ yr cycle or longer. Strap in."
   ]
 }
