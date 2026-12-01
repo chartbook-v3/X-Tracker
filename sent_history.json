@@ -984,7 +984,8 @@
     "2127848356768837910",
     "2127847733964779544",
     "2127849074569384305",
-    "2127801708810277340"
+    "2127801708810277340",
+    "2127853657442169151"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2296,10 +2297,11 @@
     "ed66629778c705ee",
     "bde62b1214e0bcac",
     "edbcb991a7c82de1",
-    "7543fc3740dd6a22"
+    "7543fc3740dd6a22",
+    "e7f901606e418c44",
+    "7a33892c645ecdc6"
   ],
   "recent_titles": [
-    "If You Can't Fix The Tape, Hide The Tape: Beijing Pulls The Plug On The Data That Tracked Its \"National Team\" Stock Bailout",
     "Me ten years ago on AI evolution (have changed many of my views on this since) In this old video was trying to extrapolate post-strong-RSI world (for now I view current AI as tools vs intelligent sentient species & obv systems not independently self evolving quit",
     "ChatGPT launched 4 years ago today. AI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.",
     "Look at this Google Scholar search. As of today, 4130 papers on JEPA have been published. This is a concept I published a mere 4.5 years ago.",
@@ -2448,6 +2450,7 @@
     "Our customers have already placed Vera Rubin in the hands of their customers and are in production today. #NVIDIAGTC",
     "Exclusive: OpenAI’s accelerating cash burn could complicate its efforts to go public near its $1.25 trillion private valuation. More details:",
     "Tranium 3SR board. Designed to slot in cleanly to Tr3 Ultra sever. Purple cables anyone?",
-    "Watch the full State of Models conversation:"
+    "Watch the full State of Models conversation:",
+    "Very interesting conversation about what AWS is seeing in demand for these outpost racks now that services and ISV vendors are looking to managed services. Roadmap for this service could be interesting."
   ]
 }
