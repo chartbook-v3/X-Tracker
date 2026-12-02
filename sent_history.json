@@ -1117,7 +1117,9 @@
     "2128170309836800443",
     "2128189454158582210",
     "2128185919564079420",
-    "2128201444952354867"
+    "2128201444952354867",
+    "2128188448100020729",
+    "2128190001368490247"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2632,11 +2634,12 @@
     "e210059ab181041c",
     "8f5edcf8d2be5f8b",
     "92609bddfbc02f2d",
-    "d43d10d9d0529ee4"
+    "d43d10d9d0529ee4",
+    "cb777e89843d2463",
+    "6a8f577c9b889fa3",
+    "b587c7decab2e085"
   ],
   "recent_titles": [
-    "Did someone say Computer?",
-    "It's day 1 for enterprise adoption of agentic AI. This is a 5+ yr cycle or longer. Strap in.",
     "A Cerebras-style chip from Amazon... interesting.",
     "\"4 GB SRAM per chip\" DAMN, nearly 700 mm2 of raw SRAM bitcell area per chip",
     "Prediction: $AMZN AWS going to have an inflection year revenue wise in 2027.",
@@ -2784,6 +2787,8 @@
     "is awesome and one of my favorite accounts!",
     "Lenny and his team ar so great at finding good snippets to clip",
     "A few practical takeaways for engineering and security teams: 1. Agent harnesses make probing cheap, tireless, and adaptive. One prompt can turn into hundreds of parallel tasks that route around failed checks on their own.",
-    "Another exhibit on how early we are in AI adoption and the compute needed to support enterprises running governed/production AI at scale. $AMZN $GOOG $MSFT"
+    "Another exhibit on how early we are in AI adoption and the compute needed to support enterprises running governed/production AI at scale. $AMZN $GOOG $MSFT",
+    "1. I like LLMs. Some of my best friends are LLMs.",
+    "Thanks to @geoffreyhinton for the kind quote in the FT article!"
   ]
 }
