@@ -1098,7 +1098,8 @@
     "2128173581372916065",
     "2128176058906399018",
     "2128176155400257774",
-    "2128175211971502504"
+    "2128175211971502504",
+    "2128177324956721495"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2582,10 +2583,11 @@
     "55337f4b75a03210",
     "d7bab8bbfedae2c7",
     "88b8f2ff1262b753",
-    "fbf1830b9a7e9a36"
+    "fbf1830b9a7e9a36",
+    "477ee7301fd97d01",
+    "041a1e70377ddfd4"
   ],
   "recent_titles": [
-    "Good takes from @StephenNellis on our GTC DC coverage of $NVDA news this AM. More coming!",
     "The New York Times is pure propaganda",
     "BREAKING: President Trump says the US is no longer looking for an agreement with Iran \"in any way, shape, or form.\" Trump says this is primarily because Iran \"has not lived up to what they were supposed to do.\" Oil prices are now up +5% on the day as the Ir",
     "Perplexity can carry out real-world research.",
@@ -2734,6 +2736,7 @@
     "Dense and intense! Future mass optimization will cut weight considerably.",
     "Today we’re launching Gemini 4 Live + Gemini 4 Live Translate. Gemini 4 Live is over 3x faster (0.39s TTFA) compared to Gemini 3.8 Live and reaches 79.6% on Tau Voice v2 with high thinking for multi-step tasks.",
     "OpenAI is on track to burn $45B this year, 80% above forecast.",
-    "Multiagent mode on Perplexity Computer is growing really fast in usage based revenue for us."
+    "Multiagent mode on Perplexity Computer is growing really fast in usage based revenue for us.",
+    "introducing two new models in the Gemini Audio family 1) Gemini 4 Live: cuts time to first audio by over 3x compared to Gemini 3.8 Live, with an optional high thinking level that improves multi-step reasoning for more reliable task completion try it today in AI Stu"
   ]
 }
