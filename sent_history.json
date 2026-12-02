@@ -1091,7 +1091,8 @@
     "2128163426531000549",
     "2128165230303945006",
     "2128168160855474657",
-    "2128168787803619548"
+    "2128168787803619548",
+    "2128168584144683470"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2562,10 +2563,11 @@
     "33ee49c118110623",
     "0e45dea1cf38ccc2",
     "b7f7d4485c9e1989",
-    "ff1c1ba8a17fec58"
+    "ff1c1ba8a17fec58",
+    "f2d863fbdf19c9dd",
+    "0181beedacc20656"
   ],
   "recent_titles": [
-    "There's also the theory that it's way too expensive and users will quit once it stops being \"subsidized\", then all the big AI labs will go bust and stop providing or training models (The existence of competent open weight models hurts that one",
     "BREAKING: Anthropic stock, $ANT, extends gains to rise above $112/share, now up +51% from its November 25th low. The stock is now less than 3% away from hitting a new record high.",
     "$AMZN has to be the best positioned inference cloud for enterprise AI.",
     "Understand how strategic this is. The cloud that has enterprise data is the one that wins = is the most sticky. The neoclouds have very little to compete here.",
@@ -2714,6 +2716,7 @@
     "hello internet i would like to find my spotify wrapped audio twin pls",
     "“You guys mind if I join you for just a second?” - @JensenHuang at GTC Washington, D.C.",
     "BREAKING: Market expectations for a merger between SpaceX, $SPCX, and Tesla, $TSLA, rise to a record high 92% chance by the end of 2027. There is now a 69% chance of the companies merging by the end of next month.",
-    "The explainer skill that allows Perplexity Computer to explain engineering and real world concepts is now in built and it’s also free to use until end of the year. It’s pretty good for learning new things, try it out!"
+    "The explainer skill that allows Perplexity Computer to explain engineering and real world concepts is now in built and it’s also free to use until end of the year. It’s pretty good for learning new things, try it out!",
+    "Exclusive: Tesla has held talks with Intel about making its AI chips in Intel's foundry, a contingency in case Terafab can't meet Elon Musk's aggressive timeline."
   ]
 }
