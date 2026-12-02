@@ -1058,7 +1058,8 @@
     "2128003580364001325",
     "2127996577134563698",
     "2128010783636549926",
-    "2127986174572839387"
+    "2127986174572839387",
+    "2127998618103959602"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2480,10 +2481,11 @@
     "f1dae3bcf42d0b2f",
     "b181dbaec88de089",
     "0fca123fd254b064",
-    "77afffdf7c973fd1"
+    "77afffdf7c973fd1",
+    "968addf463bba0b6",
+    "3408b3ec85d0944c"
   ],
   "recent_titles": [
-    "We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work in many fields if directed by a human with a good taste & deep knowledge for what is interesting Unclear how long t",
     "As oil prices fell toward $80/barrel we posted several alerts for our premium members. We called for a rebound toward $90.00 and continued to build our bullish outlook. Oil prices are now up nearly +10% from their low seen just days ago.",
     "The R stands for Ryzen.",
     "Who was buying trillions of bonds at the start of this drawdown? The US Federal Reserve...",
@@ -2632,6 +2634,7 @@
     "FYI, here's the link to this afternoon's conversation with Becky Quick about Warren Buffett's extraordinary life and incredible legacy. #warrenbuffett #cnbc @BeckyQuick @CNBC @SquawkCNBC",
     "Interesting Beef",
     "Meta's Muse is launching in Korea as early as this month!",
-    "He is too stupid to even understand that 90k/month is the cost for the 8-GPU server, not the rental cost of 1 GPU. DeepSeek literally has a margin of 83.4% on Ascend 950DT"
+    "He is too stupid to even understand that 90k/month is the cost for the 8-GPU server, not the rental cost of 1 GPU. DeepSeek literally has a margin of 83.4% on Ascend 950DT",
+    "GLM 5.4 from @Zai_org is live on OpenRouter. first flagship on a Loop Transformer: 28 layers of the 750B base model run twice. The first pass builds global context, the second refines it."
   ]
 }
