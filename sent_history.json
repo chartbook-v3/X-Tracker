@@ -1082,7 +1082,8 @@
     "2128146567425331643",
     "2128142325389946947",
     "2128148742809497633",
-    "2128150698877469154"
+    "2128150698877469154",
+    "2128153511409959066"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2541,10 +2542,11 @@
     "4d13e68ea62ba775",
     "959b87df87ce4f43",
     "bf94d9ec8c92c3f6",
-    "fe42faf435bad4b0"
+    "fe42faf435bad4b0",
+    "8c12437b66fca0ac",
+    "13f0715acb7f8705"
   ],
   "recent_titles": [
-    "Exclusive: Amazon is tightening its grip on the flood of AI-generated books by blocking payment routes African authors used to collect royalties.",
     "Been having a lot of these same conversations with execs at Amazon/AWS.",
     "Exciting milestone for AI in biology! Our new open foundation model CellGemma predicts how human cells react to medicines to help accelerate cancer research.",
     "Published some thoughts on @NUVACOREAI on the back of an insightful architecture discussion (philosophy) I had with @gerard3805.",
@@ -2693,6 +2695,7 @@
     "dots are a product that combines delight and utility, excited that so many more people can now have a dot helping them",
     "Through the @hackclub Stardance Challenge, more than 68,000 teenagers signed up to build, experiment and learn by doing.",
     "I'm delighted to announce that @DiscoLoopAI has raised our seed round of $1.2B to help us towards our mission of accelerating science and engineering.",
-    "Silver is extremely oversold: Silver prices are trading -34.6% below their 200-day moving average, near the largest negative deviation since the 2008 Financial Crisis."
+    "Silver is extremely oversold: Silver prices are trading -34.6% below their 200-day moving average, near the largest negative deviation since the 2008 Financial Crisis.",
+    "Anthropic found faster approaches to attacking the math behind ML-KEM and ML-DSA, two encryption methods built on lattice cryptography."
   ]
 }
