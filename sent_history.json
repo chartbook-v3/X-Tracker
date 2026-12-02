@@ -1024,7 +1024,8 @@
     "2127913162402124133",
     "2127910893258453413",
     "2127909918565126393",
-    "2127912859233653081"
+    "2127912859233653081",
+    "2127874219052765589"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2399,10 +2400,10 @@
     "5b7137db92763da0",
     "da7f540063f39692",
     "4c7a696c4a99d1ef",
-    "c0e0193cd78e593a"
+    "c0e0193cd78e593a",
+    "95d68aa173d06425"
   ],
   "recent_titles": [
-    "Plenty of reasons for people who can understand them. Like the folks who invested $1B in my company, and the thousands of scientists who authored the 4000+ papers on JEPA since I published the concept 4.5 years ago.",
     "The only thing slightly wrong in this slide is the statement about tool use. The use of tools by LLMs (which was inaugurated by some of my colleagues at FAIR with \"toolformer\") improved a hell of a lot.",
     "In his latest essay, Dario claims his massive new regulatory regime is only for frontier models and won’t hamper smaller companies: “This has never been our intent; the AI regulation that we have supported applies entirely or disproportionately to frontier comp",
     "Correct. And since the definition never updates as the frontier actually moves, eventually all models will be “frontier” models and regulated as such. Dario is too smart not to understand this.",
@@ -2551,6 +2552,7 @@
     "Rest in peace, Mr. Buffett. And just like that, your era comes to a close.",
     "Finding all sorts of AWS customers willing to chat about all things applied AI :) Have many notes and observations. We are still so early and we need so much more compute.",
     "Warren Buffett was one of a kind. He believed in Apple when others didn't, and was a man of extraordinary wisdom, kindness, and integrity. We will miss him greatly, and may he rest in peace.",
-    "Few people have ever shared so much of their knowledge so openly with the world. Warren Buffett was relentlessly curious, acted on what he learned, and shared the outcomes. His generosity will compound forever."
+    "Few people have ever shared so much of their knowledge so openly with the world. Warren Buffett was relentlessly curious, acted on what he learned, and shared the outcomes. His generosity will compound forever.",
+    "At #NVIDIAGTC D.C., Justin Boitano explains how NVIDIA Sentry helps keep AI agents secure by monitoring their activity, detecting threats and containing them in milliseconds."
   ]
 }
