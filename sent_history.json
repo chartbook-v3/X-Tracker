@@ -1028,7 +1028,10 @@
     "2127874219052765589",
     "2127914488288694589",
     "2127920511753633865",
-    "2127921497021046995"
+    "2127921497021046995",
+    "2127727220580041036",
+    "2127868709821890997",
+    "2127922680372633952"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2409,12 +2412,13 @@
     "b228a6bc3ce257b8",
     "520ea89fa028ba56",
     "0fab0aaf6db18ecf",
-    "ed99c175b584158b"
+    "ed99c175b584158b",
+    "7e290da543a75719",
+    "7d8d857a210b52a2",
+    "6bb8716467f4393b",
+    "22f5aec8c9e0251d"
   ],
   "recent_titles": [
-    "🆕 NVIDIA is working with supply chain partners to expand U.S. computing system production while preparing more Americans to build and run AI infrastructure through new data center courses and certifications.",
-    "🆕 Announcing the NVIDIA Space Computing platform, featuring NVIDIA Kyber Galaxy infrastructure codesigned with @SpaceX. 🛰️ News from #NVIDIAGTC:",
-    "🆕 NVIDIA’s platforms and software are expanding U.S. productivity and research, driving advances in AI factory energy management, robotics, wireless sensing, fusion research, healthcare, and quantum computing.",
     "🆕 NVIDIA and U.S. technology leaders make agents faster and safer. New infrastructure and software accelerate the tools agents use to get work done and give organizations greater control over how agents operate.",
     "My read is that NVIDIA is teaming up with Cerebras because Groq just isn’t cutting it.",
     "🆕 @cerebras and NVIDIA announce a multiyear collaboration to accelerate agents, combining NVIDIA accelerated computing and Dynamo inference software with Cerebras’ Wafer Scale Engine. News from #NVIDIAGTC:",
@@ -2561,6 +2565,9 @@
     "At #NVIDIAGTC D.C., Justin Boitano explains how NVIDIA Sentry helps keep AI agents secure by monitoring their activity, detecting threats and containing them in milliseconds.",
     "The more I think about this the more Groq LPX can be a step in the direction of custom compute for cyber security. Variant or dedicated SKU could be coming.",
     "Be sure to read this richly reported obituary for Buffett by @jasonzweigwsj There are so many treasures here.",
-    "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use."
+    "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use.",
+    "Better tools to study disease, develop safer robots, and explore new energy sources.",
+    "We’re proud to partner with @ENERGY on the Genesis Mission. @ia_buck at #NVIDIAGTC DC:",
+    "excited to expand our partnership with AWS. in less than 6 months running on Bedrock, OpenAI models have grown faster than any other provider!"
   ]
 }
