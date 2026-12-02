@@ -1027,7 +1027,8 @@
     "2127912859233653081",
     "2127874219052765589",
     "2127914488288694589",
-    "2127920511753633865"
+    "2127920511753633865",
+    "2127921497021046995"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2406,10 +2407,11 @@
     "95d68aa173d06425",
     "03c7b62a79a6bb34",
     "b228a6bc3ce257b8",
-    "520ea89fa028ba56"
+    "520ea89fa028ba56",
+    "0fab0aaf6db18ecf",
+    "ed99c175b584158b"
   ],
   "recent_titles": [
-    "Correct. And since the definition never updates as the frontier actually moves, eventually all models will be “frontier” models and regulated as such. Dario is too smart not to understand this.",
     "🆕 NVIDIA is working with supply chain partners to expand U.S. computing system production while preparing more Americans to build and run AI infrastructure through new data center courses and certifications.",
     "🆕 Announcing the NVIDIA Space Computing platform, featuring NVIDIA Kyber Galaxy infrastructure codesigned with @SpaceX. 🛰️ News from #NVIDIAGTC:",
     "🆕 NVIDIA’s platforms and software are expanding U.S. productivity and research, driving advances in AI factory energy management, robotics, wireless sensing, fusion research, healthcare, and quantum computing.",
@@ -2558,6 +2560,7 @@
     "Few people have ever shared so much of their knowledge so openly with the world. Warren Buffett was relentlessly curious, acted on what he learned, and shared the outcomes. His generosity will compound forever.",
     "At #NVIDIAGTC D.C., Justin Boitano explains how NVIDIA Sentry helps keep AI agents secure by monitoring their activity, detecting threats and containing them in milliseconds.",
     "The more I think about this the more Groq LPX can be a step in the direction of custom compute for cyber security. Variant or dedicated SKU could be coming.",
-    "Be sure to read this richly reported obituary for Buffett by @jasonzweigwsj There are so many treasures here."
+    "Be sure to read this richly reported obituary for Buffett by @jasonzweigwsj There are so many treasures here.",
+    "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use."
   ]
 }
