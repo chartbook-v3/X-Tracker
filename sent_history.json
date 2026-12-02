@@ -1097,7 +1097,8 @@
     "2128172498919297075",
     "2128173581372916065",
     "2128176058906399018",
-    "2128176155400257774"
+    "2128176155400257774",
+    "2128175211971502504"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2579,10 +2580,11 @@
     "9d990e11538af415",
     "c303725795d89490",
     "55337f4b75a03210",
-    "d7bab8bbfedae2c7"
+    "d7bab8bbfedae2c7",
+    "88b8f2ff1262b753",
+    "fbf1830b9a7e9a36"
   ],
   "recent_titles": [
-    "AWS highlighting the agentic data challenge I wrote about and proposing solutions to the challenges I laid out in this report on the agentic AI storage shock. Most read and most profitable report we published all year :)",
     "Good takes from @StephenNellis on our GTC DC coverage of $NVDA news this AM. More coming!",
     "The New York Times is pure propaganda",
     "BREAKING: President Trump says the US is no longer looking for an agreement with Iran \"in any way, shape, or form.\" Trump says this is primarily because Iran \"has not lived up to what they were supposed to do.\" Oil prices are now up +5% on the day as the Ir",
@@ -2731,6 +2733,7 @@
     "ByteDance and other Chinese companies have found they can train small AI models by connecting large numbers of Nvidia desktop chips.",
     "Dense and intense! Future mass optimization will cut weight considerably.",
     "Today we’re launching Gemini 4 Live + Gemini 4 Live Translate. Gemini 4 Live is over 3x faster (0.39s TTFA) compared to Gemini 3.8 Live and reaches 79.6% on Tau Voice v2 with high thinking for multi-step tasks.",
-    "OpenAI is on track to burn $45B this year, 80% above forecast."
+    "OpenAI is on track to burn $45B this year, 80% above forecast.",
+    "Multiagent mode on Perplexity Computer is growing really fast in usage based revenue for us."
   ]
 }
