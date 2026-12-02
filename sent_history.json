@@ -1032,7 +1032,9 @@
     "2127727220580041036",
     "2127868709821890997",
     "2127922680372633952",
-    "2127911931293860305"
+    "2127911931293860305",
+    "2127871506617127368",
+    "2127920438517116966"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2419,11 +2421,13 @@
     "6bb8716467f4393b",
     "22f5aec8c9e0251d",
     "fd4a101c61bbe618",
-    "981788c5cdda489e"
+    "981788c5cdda489e",
+    "b0bb1c271b14cce2",
+    "a710751f657d575e",
+    "c81748ae49e0eea2",
+    "c5f6cf2d984417d4"
   ],
   "recent_titles": [
-    "My read is that NVIDIA is teaming up with Cerebras because Groq just isn’t cutting it.",
-    "🆕 @cerebras and NVIDIA announce a multiyear collaboration to accelerate agents, combining NVIDIA accelerated computing and Dynamo inference software with Cerebras’ Wafer Scale Engine. News from #NVIDIAGTC:",
     "🆕 NVIDIA is expanding its open model portfolio to advance U.S. technology leadership and help enterprises build AI with their own data and expertise across virtually every domain — from enterprise agents to robotics, autonomous vehicles and healthcare.",
     "The 50 talks on my @ieee_iedm schedule (in order) Sat 12 Dec T1 (AMD) Evolution of the transistor T3 (Intel) Memory technologies and STCO for AI T6 (imec) Wafer-scale CPO Sun 13 Dec SC2-1 (Academic) CIM for GenAI SC2-2 (SK hynix) HBM DTCO SC2-",
     "At #NVIDIAGTC Washington, D.C., we’re expanding U.S. manufacturing and workforce training, bringing computing to orbit, and introducing open models you can make your own.",
@@ -2571,6 +2575,8 @@
     "Better tools to study disease, develop safer robots, and explore new energy sources.",
     "We’re proud to partner with @ENERGY on the Genesis Mission. @ia_buck at #NVIDIAGTC DC:",
     "excited to expand our partnership with AWS. in less than 6 months running on Bedrock, OpenAI models have grown faster than any other provider!",
-    "The AI infrastructure boom could reach a turning point in 2027 as years of data center development translate into operational capacity."
+    "The AI infrastructure boom could reach a turning point in 2027 as years of data center development translate into operational capacity.",
+    "Welcome to the stage @George_Kurtz 🤝. We're excited to expand our collaboration with @CrowdStrike to deliver real-time security for autonomous AI agents.",
+    "I've fallen way behind on cataloging the improvements we've made to @datasetteproj this year so I'm trying something new: an advent calendar of one video demo a day showcasing new features."
   ]
 }
