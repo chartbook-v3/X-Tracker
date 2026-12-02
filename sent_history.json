@@ -1031,7 +1031,8 @@
     "2127921497021046995",
     "2127727220580041036",
     "2127868709821890997",
-    "2127922680372633952"
+    "2127922680372633952",
+    "2127911931293860305"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2416,10 +2417,11 @@
     "7e290da543a75719",
     "7d8d857a210b52a2",
     "6bb8716467f4393b",
-    "22f5aec8c9e0251d"
+    "22f5aec8c9e0251d",
+    "fd4a101c61bbe618",
+    "981788c5cdda489e"
   ],
   "recent_titles": [
-    "🆕 NVIDIA and U.S. technology leaders make agents faster and safer. New infrastructure and software accelerate the tools agents use to get work done and give organizations greater control over how agents operate.",
     "My read is that NVIDIA is teaming up with Cerebras because Groq just isn’t cutting it.",
     "🆕 @cerebras and NVIDIA announce a multiyear collaboration to accelerate agents, combining NVIDIA accelerated computing and Dynamo inference software with Cerebras’ Wafer Scale Engine. News from #NVIDIAGTC:",
     "🆕 NVIDIA is expanding its open model portfolio to advance U.S. technology leadership and help enterprises build AI with their own data and expertise across virtually every domain — from enterprise agents to robotics, autonomous vehicles and healthcare.",
@@ -2568,6 +2570,7 @@
     "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use.",
     "Better tools to study disease, develop safer robots, and explore new energy sources.",
     "We’re proud to partner with @ENERGY on the Genesis Mission. @ia_buck at #NVIDIAGTC DC:",
-    "excited to expand our partnership with AWS. in less than 6 months running on Bedrock, OpenAI models have grown faster than any other provider!"
+    "excited to expand our partnership with AWS. in less than 6 months running on Bedrock, OpenAI models have grown faster than any other provider!",
+    "The AI infrastructure boom could reach a turning point in 2027 as years of data center development translate into operational capacity."
   ]
 }
