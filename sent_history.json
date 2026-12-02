@@ -1124,7 +1124,9 @@
     "2128186088044872173",
     "2128181740170629510",
     "2128205631903629757",
-    "2128208848460849199"
+    "2128208848460849199",
+    "2128209385264693384",
+    "2128209554270003221"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2651,11 +2653,12 @@
     "4a7d0abf7a4939dd",
     "5ffc36449406c90e",
     "75170589cb5ea588",
-    "7664e2e23b7cba01"
+    "7664e2e23b7cba01",
+    "eb84593889c83528",
+    "9c86722be5875be2",
+    "2a5b71a804c18556"
   ],
   "recent_titles": [
-    "The arch is basically DeepSeek V3 style MoE with a hybrid GQA/sliding window attention They also released a DSpark speculative decoding draft model",
-    "I got this one wrong. The Nvidia–Cerebras partnership seems to have more to do with the AMD Helios situation than with Groq.",
     "Prices for AI compute contracts starting in February or March have fallen 10% to 20%, based on daily quotes Luma receives from providers. Downpayments have dropped 20% to 30%, though prices remain higher than they were six months ago.",
     "Big deal here with AWS Greenlight. Addressing the challenge we heard from CSO that I detail in this report. \"Greenlight helps you define and reconcile the rules you want to set.",
     "Great open-weight model drop from Amazon (waiting for AA scores) 1.1T 55B Active \"Served at Standard Bedrock on Trainium3: >400 output tok/s at $1/M input, $3/M output ($0.03/M cache read) Its Turbo mode can reach 2,200 tokens per second on the new",
@@ -2803,6 +2806,8 @@
     "Unemployed: Executive Chairman at AMI Labs, Professor at NYU, General Partner at 224 Ventures, countless advisor positions. Spreading doubt and hatred: here is a complete list for your convenience:",
     "📺 Today on TITV Tune in at 10 am PT / 1 pm ET on:",
     "The future is in the details. Meet Carlos, the artist behind our #NVIDIAGTC Washington, D.C. T-shirt.",
-    "BREAKING: The number of unique addresses holding tokenized stocks has surged +3,800% year-to-date, to a record 6.3 million. This marks a +14% increase over the last month alone."
+    "BREAKING: The number of unique addresses holding tokenized stocks has surged +3,800% year-to-date, to a record 6.3 million. This marks a +14% increase over the last month alone.",
+    "Some really useful explainer content on security and encryption by Perplexity engineer @0x4D31",
+    "America’s industrial expansion is picking up speed. 🏭 NVIDIA and its partners are bringing agents, simulation, and accelerated computing into American manufacturing, from Nemotron-powered coding tools to factory digital twins built with Omniverse libraries"
   ]
 }
