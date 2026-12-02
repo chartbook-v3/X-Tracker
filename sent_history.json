@@ -1121,7 +1121,9 @@
     "2128188448100020729",
     "2128190001368490247",
     "2128200973415862751",
-    "2128186088044872173"
+    "2128186088044872173",
+    "2128181740170629510",
+    "2128205631903629757"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2642,11 +2644,13 @@
     "b587c7decab2e085",
     "2fe9f4381c7f4539",
     "5bf762c73488958c",
-    "32694f491b096964"
+    "32694f491b096964",
+    "b727838f2ac43d27",
+    "81217da5fc53650e",
+    "4a7d0abf7a4939dd",
+    "5ffc36449406c90e"
   ],
   "recent_titles": [
-    "Prediction: $AMZN AWS going to have an inflection year revenue wise in 2027.",
-    "Trainium4 on track for 10x the compute, 5x the memory bandwidth, and 2x the memory capacity of Trainium3. People are a little sleeping on our silicon business. Think they’ll be surprised.",
     "No one company can do this alone. It takes a nation and a world to make this possible.",
     "The arch is basically DeepSeek V3 style MoE with a hybrid GQA/sliding window attention They also released a DSpark speculative decoding draft model",
     "I got this one wrong. The Nvidia–Cerebras partnership seems to have more to do with the AMD Helios situation than with Groq.",
@@ -2794,6 +2798,8 @@
     "1. I like LLMs. Some of my best friends are LLMs.",
     "Thanks to @geoffreyhinton for the kind quote in the FT article!",
     "This Daunian pot from circa 300 BC has the earliest smiley face I've seen.",
-    "Unemployed: Executive Chairman at AMI Labs, Professor at NYU, General Partner at 224 Ventures, countless advisor positions. Spreading doubt and hatred: here is a complete list for your convenience:"
+    "Unemployed: Executive Chairman at AMI Labs, Professor at NYU, General Partner at 224 Ventures, countless advisor positions. Spreading doubt and hatred: here is a complete list for your convenience:",
+    "📺 Today on TITV Tune in at 10 am PT / 1 pm ET on:",
+    "The future is in the details. Meet Carlos, the artist behind our #NVIDIAGTC Washington, D.C. T-shirt."
   ]
 }
