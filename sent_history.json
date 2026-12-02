@@ -1102,7 +1102,10 @@
     "2128177324956721495",
     "2128176062148608336",
     "2128178781248692559",
-    "2128180279600877896"
+    "2128180279600877896",
+    "2128118830098526649",
+    "2128174507735355543",
+    "2128175843256275431"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2593,12 +2596,13 @@
     "7a0dbdf1a2f4eec4",
     "7a9c5a1e91dd1c9e",
     "da219fd07c30c369",
-    "0938c7dc99a7045c"
+    "0938c7dc99a7045c",
+    "7e3e9747ec263ee6",
+    "93bb5916d832316d",
+    "d6a9b015d1b50d60",
+    "ce166b7061f59459"
   ],
   "recent_titles": [
-    "We’re adding one new plugin / skill to our agent harness every single day for the next month. Today: Archify that lets you build an animated architecture diagram of any GitHub repository. Follow @jeffgrimes9 for daily updates on this.",
-    "Web apps built on Perplexity can now be turned into their own standalone desktop apps.",
-    "Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token. Fine-tune it, modify it, and build it into your commercial products.",
     "$AMZN releasing their newest model Ergo. Peter DeSantis explaining how Amazon is the first best customer for this model, performing better than other models in what they refer to as unbiased (hold back) evals.",
     "$AMZN releasing Tranium3 SR 👀 SR = SRAM \"a new decode-focused inference accelerator built entirely on SRAM, already deployed in AWS data centres and designed to slot into existing Trainium3 racks.\" SRAM-only decode accelerator; 4 GB SRAM per chi",
     "🚨 MUSE CHARM ALERT 🚨 starting today: order charm exclusively via muse",
@@ -2745,6 +2749,9 @@
     "introducing two new models in the Gemini Audio family 1) Gemini 4 Live: cuts time to first audio by over 3x compared to Gemini 3.8 Live, with an optional high thinking level that improves multi-step reasoning for more reliable task completion try it today in AI Stu",
     "Rolling out today in Google AI Studio and the Gemini Live API (with Gemini for business coming soon). Also rolling out across Gemini Live, Google Translate, Meet and coming to intelligent eyewear on Dec 10.",
     "I'd wager higher. We are starting to see applied enterprise AI start to take hold. $AMZN best positioned as the enterprise AI adoption cycle accelerates.",
-    "The global copper market is becoming even tighter: China's copper import premium over London Metal Exchange (LME) prices surged to a record $500 per metric ton on November 19th."
+    "The global copper market is becoming even tighter: China's copper import premium over London Metal Exchange (LME) prices surged to a record $500 per metric ton on November 19th.",
+    "Not giving is not killing. But single-handedly stopping a recurring gift established long ago through a collective decision process is definitely killing.",
+    "So folks think $SHAZ is a neocloud contender now?",
+    "Yesterday $AMZN addressed a range of security needs for applied enterprise AI at scale on AWS. Today they are addressing the data challenge. Both of these are the two biggest issues CIO/CTOs told us holding back their ability to scale production AI."
   ]
 }
