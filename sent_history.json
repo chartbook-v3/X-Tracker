@@ -1119,7 +1119,8 @@
     "2128185919564079420",
     "2128201444952354867",
     "2128188448100020729",
-    "2128190001368490247"
+    "2128190001368490247",
+    "2128200973415862751"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2637,10 +2638,10 @@
     "d43d10d9d0529ee4",
     "cb777e89843d2463",
     "6a8f577c9b889fa3",
-    "b587c7decab2e085"
+    "b587c7decab2e085",
+    "2fe9f4381c7f4539"
   ],
   "recent_titles": [
-    "A Cerebras-style chip from Amazon... interesting.",
     "\"4 GB SRAM per chip\" DAMN, nearly 700 mm2 of raw SRAM bitcell area per chip",
     "Prediction: $AMZN AWS going to have an inflection year revenue wise in 2027.",
     "Trainium4 on track for 10x the compute, 5x the memory bandwidth, and 2x the memory capacity of Trainium3. People are a little sleeping on our silicon business. Think they’ll be surprised.",
@@ -2789,6 +2790,7 @@
     "A few practical takeaways for engineering and security teams: 1. Agent harnesses make probing cheap, tireless, and adaptive. One prompt can turn into hundreds of parallel tasks that route around failed checks on their own.",
     "Another exhibit on how early we are in AI adoption and the compute needed to support enterprises running governed/production AI at scale. $AMZN $GOOG $MSFT",
     "1. I like LLMs. Some of my best friends are LLMs.",
-    "Thanks to @geoffreyhinton for the kind quote in the FT article!"
+    "Thanks to @geoffreyhinton for the kind quote in the FT article!",
+    "This Daunian pot from circa 300 BC has the earliest smiley face I've seen."
   ]
 }
