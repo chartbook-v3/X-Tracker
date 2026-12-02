@@ -1112,7 +1112,9 @@
     "2128177327402029451",
     "2128185900479975768",
     "2128189859361952102",
-    "2128178531171770879"
+    "2128178531171770879",
+    "2128193948124619259",
+    "2128170309836800443"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2619,11 +2621,12 @@
     "c624817648583b78",
     "b58965b556725028",
     "e33ded8cf550ea6c",
-    "db9672910adff33d"
+    "db9672910adff33d",
+    "f6663f545e3f06bb",
+    "a432f4e39b230eb0",
+    "12f43864de4b488e"
   ],
   "recent_titles": [
-    "Today's @DiligenceStack report coincides with $AMZN re:Invent, for obvious reasons, and will not be popular with neocloud camps.",
-    "One of the first comprehensive results on how inference gains from VR comes from @nebiustf team",
     "We're now live! Watch NVIDIA leaders live from #NVIDIAGTC Washington, D.C. as they share announcements across infrastructure, security, physical AI, open models, and agents.",
     "Just like in the early days of enterprise cloud, AWS saw customer telemetry that allowed them to build solutions customers needed to solve their pain points in moving workloads to the cloud.",
     "That should be \"They've got nothing to lose.\"",
@@ -2771,6 +2774,8 @@
     "2) Gemini 4 Live Translate: cuts initial live translation start time nearly in half across more than 70 languages, with higher overall translation accuracy, and automatic echo reduction for clearer playback on speakers and wearables try it today in AI Studio and via",
     "The attacker’s agent swept 28,000 guessed API routes, tried 3,681 S3 lookups hunting for files like .env.production and .aws/credentials, and tested our link-fetching features for SSRF.",
     "The @FT has the story on our $1.2B seed round. The short version: great investors, amazing team, and a lot of loops.",
-    "Guru3d now just links its sources via ChatGPT. Shame :("
+    "Guru3d now just links its sources via ChatGPT. Shame :(",
+    "Customers can now run our models inside their own data centers with AWS AI Factories through Amazon Bedrock. @AWScloud builds and operates the dedicated infrastructure.",
+    "is awesome and one of my favorite accounts!"
   ]
 }
