@@ -1099,7 +1099,10 @@
     "2128176058906399018",
     "2128176155400257774",
     "2128175211971502504",
-    "2128177324956721495"
+    "2128177324956721495",
+    "2128176062148608336",
+    "2128178781248692559",
+    "2128180279600877896"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2585,12 +2588,14 @@
     "88b8f2ff1262b753",
     "fbf1830b9a7e9a36",
     "477ee7301fd97d01",
-    "041a1e70377ddfd4"
+    "041a1e70377ddfd4",
+    "d70a61515e0f0616",
+    "7a0dbdf1a2f4eec4",
+    "7a9c5a1e91dd1c9e",
+    "da219fd07c30c369",
+    "0938c7dc99a7045c"
   ],
   "recent_titles": [
-    "The New York Times is pure propaganda",
-    "BREAKING: President Trump says the US is no longer looking for an agreement with Iran \"in any way, shape, or form.\" Trump says this is primarily because Iran \"has not lived up to what they were supposed to do.\" Oil prices are now up +5% on the day as the Ir",
-    "Perplexity can carry out real-world research.",
     "We’re adding one new plugin / skill to our agent harness every single day for the next month. Today: Archify that lets you build an animated architecture diagram of any GitHub repository. Follow @jeffgrimes9 for daily updates on this.",
     "Web apps built on Perplexity can now be turned into their own standalone desktop apps.",
     "Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token. Fine-tune it, modify it, and build it into your commercial products.",
@@ -2737,6 +2742,9 @@
     "Today we’re launching Gemini 4 Live + Gemini 4 Live Translate. Gemini 4 Live is over 3x faster (0.39s TTFA) compared to Gemini 3.8 Live and reaches 79.6% on Tau Voice v2 with high thinking for multi-step tasks.",
     "OpenAI is on track to burn $45B this year, 80% above forecast.",
     "Multiagent mode on Perplexity Computer is growing really fast in usage based revenue for us.",
-    "introducing two new models in the Gemini Audio family 1) Gemini 4 Live: cuts time to first audio by over 3x compared to Gemini 3.8 Live, with an optional high thinking level that improves multi-step reasoning for more reliable task completion try it today in AI Stu"
+    "introducing two new models in the Gemini Audio family 1) Gemini 4 Live: cuts time to first audio by over 3x compared to Gemini 3.8 Live, with an optional high thinking level that improves multi-step reasoning for more reliable task completion try it today in AI Stu",
+    "Rolling out today in Google AI Studio and the Gemini Live API (with Gemini for business coming soon). Also rolling out across Gemini Live, Google Translate, Meet and coming to intelligent eyewear on Dec 10.",
+    "I'd wager higher. We are starting to see applied enterprise AI start to take hold. $AMZN best positioned as the enterprise AI adoption cycle accelerates.",
+    "The global copper market is becoming even tighter: China's copper import premium over London Metal Exchange (LME) prices surged to a record $500 per metric ton on November 19th."
   ]
 }
