@@ -1115,7 +1115,8 @@
     "2128178531171770879",
     "2128193948124619259",
     "2128170309836800443",
-    "2128189454158582210"
+    "2128189454158582210",
+    "2128185919564079420"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2626,10 +2627,11 @@
     "f6663f545e3f06bb",
     "a432f4e39b230eb0",
     "12f43864de4b488e",
-    "b55db85263bf5b44"
+    "b55db85263bf5b44",
+    "e210059ab181041c",
+    "8f5edcf8d2be5f8b"
   ],
   "recent_titles": [
-    "Just like in the early days of enterprise cloud, AWS saw customer telemetry that allowed them to build solutions customers needed to solve their pain points in moving workloads to the cloud.",
     "That should be \"They've got nothing to lose.\"",
     "Did someone say Computer?",
     "It's day 1 for enterprise adoption of agentic AI. This is a 5+ yr cycle or longer. Strap in.",
@@ -2778,6 +2780,7 @@
     "Guru3d now just links its sources via ChatGPT. Shame :(",
     "Customers can now run our models inside their own data centers with AWS AI Factories through Amazon Bedrock. @AWScloud builds and operates the dedicated infrastructure.",
     "is awesome and one of my favorite accounts!",
-    "Lenny and his team ar so great at finding good snippets to clip"
+    "Lenny and his team ar so great at finding good snippets to clip",
+    "A few practical takeaways for engineering and security teams: 1. Agent harnesses make probing cheap, tireless, and adaptive. One prompt can turn into hundreds of parallel tasks that route around failed checks on their own."
   ]
 }
