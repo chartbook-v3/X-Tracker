@@ -1105,7 +1105,8 @@
     "2128180279600877896",
     "2128118830098526649",
     "2128174507735355543",
-    "2128175843256275431"
+    "2128175843256275431",
+    "2128185898470908147"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2600,10 +2601,11 @@
     "7e3e9747ec263ee6",
     "93bb5916d832316d",
     "d6a9b015d1b50d60",
-    "ce166b7061f59459"
+    "ce166b7061f59459",
+    "e656e391cc05090d",
+    "a13488b10d3797d4"
   ],
   "recent_titles": [
-    "$AMZN releasing their newest model Ergo. Peter DeSantis explaining how Amazon is the first best customer for this model, performing better than other models in what they refer to as unbiased (hold back) evals.",
     "$AMZN releasing Tranium3 SR 👀 SR = SRAM \"a new decode-focused inference accelerator built entirely on SRAM, already deployed in AWS data centres and designed to slot into existing Trainium3 racks.\" SRAM-only decode accelerator; 4 GB SRAM per chi",
     "🚨 MUSE CHARM ALERT 🚨 starting today: order charm exclusively via muse",
     "The continued strengthening of the dollar is consistent with cross-country economic and financial conditions. It also complicates life for both developed and developing nations with unbalanced policies.",
@@ -2752,6 +2754,7 @@
     "The global copper market is becoming even tighter: China's copper import premium over London Metal Exchange (LME) prices surged to a record $500 per metric ton on November 19th.",
     "Not giving is not killing. But single-handedly stopping a recurring gift established long ago through a collective decision process is definitely killing.",
     "So folks think $SHAZ is a neocloud contender now?",
-    "Yesterday $AMZN addressed a range of security needs for applied enterprise AI at scale on AWS. Today they are addressing the data challenge. Both of these are the two biggest issues CIO/CTOs told us holding back their ability to scale production AI."
+    "Yesterday $AMZN addressed a range of security needs for applied enterprise AI at scale on AWS. Today they are addressing the data challenge. Both of these are the two biggest issues CIO/CTOs told us holding back their ability to scale production AI.",
+    "In late October and early November, an attacker ran an autonomous AI agent against Perplexity for two weeks trying to steal Amazon Bedrock credentials for frontier model access. At its peak, it sent roughly 48,000 requests in 13 minutes."
   ]
 }
