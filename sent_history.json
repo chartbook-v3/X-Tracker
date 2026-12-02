@@ -1139,7 +1139,8 @@
     "2128227206942146744",
     "2128230879596364057",
     "2128227700875972892",
-    "2128234480670544267"
+    "2128234480670544267",
+    "2128234534420484258"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2689,10 +2690,10 @@
     "fe4300cb8fffd603",
     "0930f27f7bdde8d6",
     "c27704f7ae7a0bc5",
-    "98d3193abebfc2c9"
+    "98d3193abebfc2c9",
+    "0e7bf1645130cada"
   ],
   "recent_titles": [
-    "Playing Diablo with Groktimus and some friends",
     "\"Many of the data centers that I'm working with right now, for those AI factories, for the big AI labs, they're 100% dry cooler.",
     "Ergo is a great first step but the gap between Amazon and OAI/Anthropic on capabilities is huge rn",
     "Amazon Ergo Max on my shader test: \"create a visually interesting shader that can run in twigl-dot-app make it like an infinite city of neo-gothic towers partially drowned in a stormy ocean with large waves.\" \"Make it better\"",
@@ -2841,6 +2842,7 @@
     "on-prem deployments of our models now supported, in partnership with AWS:",
     "BREAKING: US job openings jumped +214,000 in October, to 7.74 million, the highest since May 2024, beating expectations of 7.43 million. Since December 2025, available vacancies have risen +1.19 million.",
     "As South Park put it, Bono is the world’s biggest turd",
-    "BREAKING: The Dow Jones Industrial Average closes higher for the 7th day in a row, posting its listing win streak since May 2025."
+    "BREAKING: The Dow Jones Industrial Average closes higher for the 7th day in a row, posting its listing win streak since May 2025.",
+    "We’re offering DeepSeek v4.1 Flash and GLM 5.3 Flash for free on Perplexity Orchestrator API for two weeks, starting today. Enjoy!"
   ]
 }
