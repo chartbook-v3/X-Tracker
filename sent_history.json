@@ -1053,7 +1053,8 @@
     "2127974776421716386",
     "2127963983273738734",
     "2127962563304403304",
-    "2127988645030515077"
+    "2127988645030515077",
+    "2127993628396335137"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2468,10 +2469,10 @@
     "e00aa1770c5806aa",
     "5cb758642ce0ca3a",
     "bbe91661a76c1501",
-    "56ef36617e05248d"
+    "56ef36617e05248d",
+    "4a6071b191c6b7db"
   ],
   "recent_titles": [
-    "Rental rates for some of Nvidia’s most advanced AI chips have fallen as much as 40% in recent weeks. If the trend persists, it could threaten Nvidia’s pricing power and squeeze the margins of cloud providers that borrowed heavily to buy its chips.",
     "This is interesting! Right on que for the secure AI theme for 2027.",
     "Performance is significantly higher than a standard Vera Rubin rack. How much higher? You’ll see.",
     "Earth is very tiny compared to space",
@@ -2620,6 +2621,7 @@
     "Can you dig it?",
     "Great recap and incredible progress 🚀",
     "I know it’s not great. There is an unnecessary gap in features we will be closing ASAP!",
-    "GLM 5.4 is likely mediocre"
+    "GLM 5.4 is likely mediocre",
+    "A simple cookbook on how to use decision models for routing across different LLMs, with rules based on model capabilities (rather than task descriptions)."
   ]
 }
