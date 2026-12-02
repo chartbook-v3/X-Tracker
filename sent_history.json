@@ -1154,7 +1154,9 @@
     "2128260511196397679",
     "2128240749078868222",
     "2128267975392211056",
-    "2128263011617903027"
+    "2128263011617903027",
+    "2128267464538489146",
+    "2128272228483568008"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2729,10 +2731,11 @@
     "415f191c9df2f92e",
     "d9279be9d0e16dbc",
     "fcd56c385f2ecc9c",
-    "24f88f8f030b59a8"
+    "24f88f8f030b59a8",
+    "196cd9ee3babe486",
+    "e0e104313b96af5d"
   ],
   "recent_titles": [
-    "You set the limits on what agents can access and do.",
     "The 46% decline in the $VIX over the last 6 trading days is the 2nd biggest volatility crash in history.",
     "Anthropic’s push to develop AI for specialized fields is running up against a problem: potential customers fear becoming its future competitors. Read more:",
     "Introducing NVIDIA Nemotron 4, supporting long-running coding agents that work for days — and soon, weeks. @karibriski at #NVIDIAGTC DC:",
@@ -2881,6 +2884,7 @@
     "Commerce Secretary Howard Lutnick fires back over his Dec. 17 Nvidia testimony:",
     "Build and host web apps on Perplexity Computer!",
     "South Korea’s economy just reached a historic milestone: South Korea's exports surged +100% YoY in November, to a record $121.6 billion, marking the strongest YoY growth since February 1974.",
-    "Elon Musk is taking the vertical integration playbook he used for batteries and chips down to the machines that make humanoid robot joints. Full story:"
+    "Elon Musk is taking the vertical integration playbook he used for batteries and chips down to the machines that make humanoid robot joints. Full story:",
+    "Modeling a billion grid scenarios in a day could help us plan for America’s growing electricity needs."
   ]
 }
