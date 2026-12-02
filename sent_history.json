@@ -1143,7 +1143,8 @@
     "2128234534420484258",
     "2128235894683648028",
     "2128248766792618217",
-    "2128248903640465600"
+    "2128248903640465600",
+    "2128251682588938651"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2700,10 +2701,11 @@
     "c79b9d5e2f14d09c",
     "97b6d1462379e697",
     "65ee48a354ee5635",
-    "8099217b5364f6b0"
+    "8099217b5364f6b0",
+    "665b1e1b128580d6",
+    "48b8d980d1cf9aec"
   ],
   "recent_titles": [
-    "In a lot of fields, there is a line between research before sophisticated statistical methods (say, pre-1990s) and after. Earlier work is interesting, but you accept flaws - they did the best they could!",
     "The @openclaw moment. 📈",
     "Leadership worth celebrating. 👏 Congratulations to Chair and CEO @LisaSu on being named a 2026 Best Leader by @usnews!",
     "Kimi K3 from July for comparison.",
@@ -2852,6 +2854,7 @@
     "We’re offering DeepSeek v4.1 Flash and GLM 5.3 Flash for free on Perplexity Orchestrator API for two weeks, starting today. Enjoy!",
     "We’re expanding our partnership with @Salesforce. The enhanced Salesforce plugin brings sales, marketing and revenue operations workflows to ChatGPT and dots, our proactive agents.",
     "Dots come to Plus today! And the EU. Also a redesign of the ChatGPT app I like much better.",
-    "A November to remember for investors, and not in a positive sense: Please find below the usual table on monthly performance across major assets and asset classes. #markets #stocks #bonds #oil #bitcoin #gold"
+    "A November to remember for investors, and not in a positive sense: Please find below the usual table on monthly performance across major assets and asset classes. #markets #stocks #bonds #oil #bitcoin #gold",
+    "Amazon is betting that speed will be just as important as intelligence in the race to build AI models. @awscloud Chief AI & Technology Officer Matt Wood explains how Amazon’s new open-weight model, Ergo, competes with leading proprietary models."
   ]
 }
