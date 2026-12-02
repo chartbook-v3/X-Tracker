@@ -1072,7 +1072,9 @@
     "2128092997925441988",
     "2127999644949229700",
     "2128072875647082511",
-    "2128125336286347715"
+    "2128125336286347715",
+    "2128134625146855762",
+    "2128136857540018274"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2512,11 +2514,13 @@
     "a395fe924316434d",
     "bf2c4709a15a7087",
     "2ab30e2945c414da",
-    "43bbc5f53ea6533a"
+    "43bbc5f53ea6533a",
+    "854fae14aa03eeea",
+    "64b88cc6ebfc7e92",
+    "d54beb09d8b2b72e",
+    "f4ffcf421e2983bc"
   ],
   "recent_titles": [
-    "SpaceX renamed Cursor as Grok Build after paying $60 billion.",
-    "Most of our readers oppose Jensen Huang's return to Nvidia, yet 71% are confident in the company's three-year outlook. Full story:",
     "Exclusive: OpenAI is warning researchers against using AI, including models available only to its employees, to work on integer factorization, discrete logarithms and other math that helps protect information.",
     "And yet enterprise AI is under penetrated and we aren’t even in governed/secure production yet. We need so much more compute.",
     "welcome Paul Vogel as CFO to @scale_AI! scale mafia continues to grow :)",
@@ -2664,6 +2668,8 @@
     "BREAKING: US oil prices rise above $87.50/barrel after President Trump says the US is no longer seeking a deal with Iran. Oil prices are now up +11% over the last week.",
     "GLM 5.4 also takes image and video input. GLM 5.3 was text only. credits gains in both coding and vision: it can write code to generate and edit videos, build complete games, and handle 3D modeling and mechanical design.",
     "Reading through these supposed @NVIDIA leaks on its supply chain. An AI report looks like a hit piece - it extrapolates a lot and interprets things very badly.",
-    "BREAKING: Silver prices extend gains to +4% on the day and gold nears $3,700/oz. Silver is now up +18% from its November 25th low."
+    "BREAKING: Silver prices extend gains to +4% on the day and gold nears $3,700/oz. Silver is now up +18% from its November 25th low.",
+    "OpenAI now expects to burn through $85 billion in cash over the next two years, as competition with Anthropic intensifies. The spending surge raises the stakes for its fundraising efforts and ambitions to go public.",
+    "December is historically the worst month for the US Dollar: Since 2000, the US Dollar Index has declined -0.86% on average in December, its weakest performance of any month of the year."
   ]
 }
