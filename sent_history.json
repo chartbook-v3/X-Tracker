@@ -1070,7 +1070,8 @@
     "2127932239216562466",
     "2128072877425492172",
     "2128092997925441988",
-    "2127999644949229700"
+    "2127999644949229700",
+    "2128072875647082511"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2506,10 +2507,11 @@
     "33e07ca397d746fe",
     "b97aad702ff810ea",
     "c306e05ccad18b4b",
-    "08aa15dc9416bb9c"
+    "08aa15dc9416bb9c",
+    "a395fe924316434d",
+    "bf2c4709a15a7087"
   ],
   "recent_titles": [
-    "AI demand remains robust. Shocker.",
     "Turnover measures appear to tell a similar story (though this series is a bit revision prone so maybe give it another month before drawing conclusions): The job-vacancy rate and job-quit rate for private sector has turned up this fall.",
     "SpaceX renamed Cursor as Grok Build after paying $60 billion.",
     "Most of our readers oppose Jensen Huang's return to Nvidia, yet 71% are confident in the company's three-year outlook. Full story:",
@@ -2658,6 +2660,7 @@
     "It streams - I've tested it successfully on a whole GB",
     "Will make a few phone calls. Might record something.",
     "BREAKING: US oil prices rise above $87.50/barrel after President Trump says the US is no longer seeking a deal with Iran. Oil prices are now up +11% over the last week.",
-    "GLM 5.4 also takes image and video input. GLM 5.3 was text only. credits gains in both coding and vision: it can write code to generate and edit videos, build complete games, and handle 3D modeling and mechanical design."
+    "GLM 5.4 also takes image and video input. GLM 5.3 was text only. credits gains in both coding and vision: it can write code to generate and edit videos, build complete games, and handle 3D modeling and mechanical design.",
+    "Reading through these supposed @NVIDIA leaks on its supply chain. An AI report looks like a hit piece - it extrapolates a lot and interprets things very badly."
   ]
 }
