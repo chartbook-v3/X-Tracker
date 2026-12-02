@@ -1059,7 +1059,8 @@
     "2127996577134563698",
     "2128010783636549926",
     "2127986174572839387",
-    "2127998618103959602"
+    "2127998618103959602",
+    "2128021334957711737"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2483,10 +2484,10 @@
     "0fca123fd254b064",
     "77afffdf7c973fd1",
     "968addf463bba0b6",
-    "3408b3ec85d0944c"
+    "3408b3ec85d0944c",
+    "21f0fff1cba8d7ec"
   ],
   "recent_titles": [
-    "As oil prices fell toward $80/barrel we posted several alerts for our premium members. We called for a rebound toward $90.00 and continued to build our bullish outlook. Oil prices are now up nearly +10% from their low seen just days ago.",
     "The R stands for Ryzen.",
     "Who was buying trillions of bonds at the start of this drawdown? The US Federal Reserve...",
     "BREAKING: The S&P 500 surges above 7,400 for the first time since November 19th, now up +7.5% from its low. As we stated on November 20th: the “doomers” sound smart, but those ignore the noise make money.",
@@ -2635,6 +2636,7 @@
     "Interesting Beef",
     "Meta's Muse is launching in Korea as early as this month!",
     "He is too stupid to even understand that 90k/month is the cost for the 8-GPU server, not the rental cost of 1 GPU. DeepSeek literally has a margin of 83.4% on Ascend 950DT",
-    "GLM 5.4 from @Zai_org is live on OpenRouter. first flagship on a Loop Transformer: 28 layers of the 750B base model run twice. The first pass builds global context, the second refines it."
+    "GLM 5.4 from @Zai_org is live on OpenRouter. first flagship on a Loop Transformer: 28 layers of the 750B base model run twice. The first pass builds global context, the second refines it.",
+    "And you can use Perplexity Decider on @OpenRouter. Perplexitys share of OpenRouter request volume steadily growing!"
   ]
 }
