@@ -1136,7 +1136,8 @@
     "2128212409844420782",
     "2128216516818825719",
     "2128213139863048304",
-    "2128227206942146744"
+    "2128227206942146744",
+    "2128230879596364057"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2682,10 +2683,11 @@
     "46dee2deb7d83681",
     "3c3e8f89da88458d",
     "f831b4858f3631c6",
-    "096339a9469be605"
+    "096339a9469be605",
+    "fe4300cb8fffd603",
+    "0930f27f7bdde8d6"
   ],
   "recent_titles": [
-    "Time for the real boots on the ground work at re:Invent.",
     "Gauge this as you will for thinking about Tranium being sold externally. You have to buy a full AI factory from Amazon which they help manage for you.",
     "My interview with Bloomberg @business today on frontier model regulation, RSI, and chip export policy. Kudos to @EdLudlow’s moderation — he actually gave me time to make my arguments.",
     "Playing Diablo with Groktimus and some friends",
@@ -2834,6 +2836,7 @@
     "Perplexity creates stunning explainer videos with just pure code. It looks like video generation models might be on their way out.",
     "A wonderful throwback that popped up on CNBC's Squawk Box this morning! #economy #markets #WarrenBuffett #cnbc @CNBC @SquawkCNBC",
     "Full research note in CS Atlas for clients/subs on AWS re:Invent.",
-    "on-prem deployments of our models now supported, in partnership with AWS:"
+    "on-prem deployments of our models now supported, in partnership with AWS:",
+    "BREAKING: US job openings jumped +214,000 in October, to 7.74 million, the highest since May 2024, beating expectations of 7.43 million. Since December 2025, available vacancies have risen +1.19 million."
   ]
 }
