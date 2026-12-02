@@ -1128,7 +1128,12 @@
     "2128209385264693384",
     "2128209554270003221",
     "2128209556132253840",
-    "2128185911905280094"
+    "2128185911905280094",
+    "2128134619665178678",
+    "2127895067151225017",
+    "2128148479994101878",
+    "2128210120777605486",
+    "2128212409844420782"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2661,14 +2666,17 @@
     "2a5b71a804c18556",
     "96eb082728e4198d",
     "4706ce4ae8027e1d",
-    "4be3f9435546e27f"
+    "4be3f9435546e27f",
+    "3f640e5cc36b1481",
+    "057ca70e31030657",
+    "d600c9879bae9b72",
+    "da091848b5f73828",
+    "03d3147b45a5af9d",
+    "f7b83ddbf88ead3d",
+    "4b45a732643a3562",
+    "5c22eaba704fa2a5"
   ],
   "recent_titles": [
-    "Great open-weight model drop from Amazon (waiting for AA scores) 1.1T 55B Active \"Served at Standard Bedrock on Trainium3: >400 output tok/s at $1/M input, $3/M output ($0.03/M cache read) Its Turbo mode can reach 2,200 tokens per second on the new",
-    "US open models will crush Chinese ones... No enterprise was ever going to use Chinese models anyway so now having Meta, NVIDIA, and Amazon options seals their fate.",
-    "BREAKING: The Nasdaq 100 index is up +135% since the launch of ChatGPT on November 30th, 2022, exactly 4 years ago. This represents a +23.8% annualized return over this period.",
-    "Our customers have already placed Vera Rubin in the hands of their customers and are in production today. #NVIDIAGTC",
-    "Exclusive: OpenAI’s accelerating cash burn could complicate its efforts to go public near its $1.25 trillion private valuation. More details:",
     "Tranium 3SR board. Designed to slot in cleanly to Tr3 Ultra sever. Purple cables anyone?",
     "Watch the full State of Models conversation:",
     "Very interesting conversation about what AWS is seeing in demand for these outpost racks now that services and ISV vendors are looking to managed services. Roadmap for this service could be interesting.",
@@ -2813,6 +2821,11 @@
     "Some really useful explainer content on security and encryption by Perplexity engineer @0x4D31",
     "America’s industrial expansion is picking up speed. 🏭 NVIDIA and its partners are bringing agents, simulation, and accelerated computing into American manufacturing, from Nemotron-powered coding tools to factory digital twins built with Omniverse libraries",
     "Building the tools and manufacturing capacity behind this effort with @AmkorTechnology, @Cadence, @Corning, @MicronTech, @ROKAutomation, @Siemens, SLB, @Synopsys, Wistron, and more. 🙌",
-    "Looking at those workspaces gave us a clear picture of how an autonomous offensive agent works under the hood."
+    "Looking at those workspaces gave us a clear picture of how an autonomous offensive agent works under the hood.",
+    "Congrats @AntonioNeri_HPE and our friends at @HPE on a great #HPEDiscover! Proud of what our teams are building together, from new EPYC servers to Helios and Helion racks.",
+    "A great step for the open weight model movement!",
+    "Can AI learn without humans? Tomorrow in NYC, the CEOs of @joinHandshake and @OpenRouter, @GarrettLord and @alexatallah will explore self-improving AI and the future of human work. Long waitlist, but we’re saving a few spots for our community.",
+    "Cyberstarts, the seed investor behind Wiz, Cyera and Island, has raised $460 million in fresh capital. The firm now manages nearly $2 billion after adding a $480 million opportunity fund in 2023 and a $380 million growth fund last fall.",
+    "Perplexity creates stunning explainer videos with just pure code. It looks like video generation models might be on their way out."
   ]
 }
