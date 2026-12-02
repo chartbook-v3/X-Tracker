@@ -1108,7 +1108,10 @@
     "2128175843256275431",
     "2128185898470908147",
     "2128130241314824654",
-    "2128189650829267329"
+    "2128189650829267329",
+    "2128177327402029451",
+    "2128185900479975768",
+    "2128189859361952102"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2609,12 +2612,14 @@
     "229c83abefb3b822",
     "fc5ae8bef8a0ad04",
     "5f16e99d9a5fab30",
-    "59575e5349e2a0b4"
+    "59575e5349e2a0b4",
+    "a1e9eaed2f24f72e",
+    "6a2cb8aa340f1e1d",
+    "c624817648583b78",
+    "b58965b556725028",
+    "e33ded8cf550ea6c"
   ],
   "recent_titles": [
-    "The continued strengthening of the dollar is consistent with cross-country economic and financial conditions. It also complicates life for both developed and developing nations with unbalanced policies.",
-    "Zoom in.",
-    "How close are open-weight models to the frontier? Are the best-performing models actually the most used?",
     "AI is now being \"blamed\" for 1 in every 5 announced job cuts in the US: US employers have announced 121,401 job cuts citing AI so far in 2026, according to Challenger. This is already more than double the 54,836 job cuts recorded in all of 2025.",
     "Today's @DiligenceStack report coincides with $AMZN re:Invent, for obvious reasons, and will not be popular with neocloud camps.",
     "One of the first comprehensive results on how inference gains from VR comes from @nebiustf team",
@@ -2761,6 +2766,9 @@
     "Yesterday $AMZN addressed a range of security needs for applied enterprise AI at scale on AWS. Today they are addressing the data challenge. Both of these are the two biggest issues CIO/CTOs told us holding back their ability to scale production AI.",
     "In late October and early November, an attacker ran an autonomous AI agent against Perplexity for two weeks trying to steal Amazon Bedrock credentials for frontier model access. At its peak, it sent roughly 48,000 requests in 13 minutes.",
     "At least I get a stratospheric IQ. But I don't believe in IQ 😅",
-    "BREAKING: President Trump and Nvidia, $NVDA, CEO Jensen Huang are considering a joint appearance in Phoenix, Arizona, on Friday, per MS NOW."
+    "BREAKING: President Trump and Nvidia, $NVDA, CEO Jensen Huang are considering a joint appearance in Phoenix, Arizona, on Friday, per MS NOW.",
+    "2) Gemini 4 Live Translate: cuts initial live translation start time nearly in half across more than 70 languages, with higher overall translation accuracy, and automatic echo reduction for clearer playback on speakers and wearables try it today in AI Studio and via",
+    "The attacker’s agent swept 28,000 guessed API routes, tried 3,681 S3 lookups hunting for files like .env.production and .aws/credentials, and tested our link-fetching features for SSRF.",
+    "The @FT has the story on our $1.2B seed round. The short version: great investors, amazing team, and a lot of loops."
   ]
 }
