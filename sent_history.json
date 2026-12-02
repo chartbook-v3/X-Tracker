@@ -1094,7 +1094,10 @@
     "2128168787803619548",
     "2128168584144683470",
     "2128173265210483114",
-    "2128172498919297075"
+    "2128172498919297075",
+    "2128173581372916065",
+    "2128176058906399018",
+    "2128176155400257774"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2570,12 +2573,15 @@
     "0181beedacc20656",
     "524c63afee51375a",
     "ee243eedfe7aaa68",
-    "318a52d1f92af561"
+    "318a52d1f92af561",
+    "5a843f39f364794f",
+    "f9f2be4be01db6b9",
+    "9d990e11538af415",
+    "c303725795d89490",
+    "55337f4b75a03210",
+    "d7bab8bbfedae2c7"
   ],
   "recent_titles": [
-    "Understand how strategic this is. The cloud that has enterprise data is the one that wins = is the most sticky. The neoclouds have very little to compete here.",
-    "Graviton is in the range of $5-8B business for $AMZN and growing. @mattsgarman sharing significant demand increase for Graviton AND this $ stat.",
-    "I like how $AMZN is basically saying how customers pick AWS for $NVDA GPUs because Nitro > Bluefield in their implementation. Fighting words perhaps.",
     "AWS highlighting the agentic data challenge I wrote about and proposing solutions to the challenges I laid out in this report on the agentic AI storage shock. Most read and most profitable report we published all year :)",
     "Good takes from @StephenNellis on our GTC DC coverage of $NVDA news this AM. More coming!",
     "The New York Times is pure propaganda",
@@ -2722,6 +2728,9 @@
     "The explainer skill that allows Perplexity Computer to explain engineering and real world concepts is now in built and it’s also free to use until end of the year. It’s pretty good for learning new things, try it out!",
     "Exclusive: Tesla has held talks with Intel about making its AI chips in Intel's foundry, a contingency in case Terafab can't meet Elon Musk's aggressive timeline.",
     "Maximize the light cone of consciousness",
-    "ByteDance and other Chinese companies have found they can train small AI models by connecting large numbers of Nvidia desktop chips."
+    "ByteDance and other Chinese companies have found they can train small AI models by connecting large numbers of Nvidia desktop chips.",
+    "Dense and intense! Future mass optimization will cut weight considerably.",
+    "Today we’re launching Gemini 4 Live + Gemini 4 Live Translate. Gemini 4 Live is over 3x faster (0.39s TTFA) compared to Gemini 3.8 Live and reaches 79.6% on Tau Voice v2 with high thinking for multi-step tasks.",
+    "OpenAI is on track to burn $45B this year, 80% above forecast."
   ]
 }
