@@ -1135,7 +1135,8 @@
     "2128210120777605486",
     "2128212409844420782",
     "2128216516818825719",
-    "2128213139863048304"
+    "2128213139863048304",
+    "2128227206942146744"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2680,10 +2681,10 @@
     "17354789797122b1",
     "46dee2deb7d83681",
     "3c3e8f89da88458d",
-    "f831b4858f3631c6"
+    "f831b4858f3631c6",
+    "096339a9469be605"
   ],
   "recent_titles": [
-    "Very interesting conversation about what AWS is seeing in demand for these outpost racks now that services and ISV vendors are looking to managed services. Roadmap for this service could be interesting.",
     "Time for the real boots on the ground work at re:Invent.",
     "Gauge this as you will for thinking about Tranium being sold externally. You have to buy a full AI factory from Amazon which they help manage for you.",
     "My interview with Bloomberg @business today on frontier model regulation, RSI, and chip export policy. Kudos to @EdLudlow’s moderation — he actually gave me time to make my arguments.",
@@ -2832,6 +2833,7 @@
     "Cyberstarts, the seed investor behind Wiz, Cyera and Island, has raised $460 million in fresh capital. The firm now manages nearly $2 billion after adding a $480 million opportunity fund in 2023 and a $380 million growth fund last fall.",
     "Perplexity creates stunning explainer videos with just pure code. It looks like video generation models might be on their way out.",
     "A wonderful throwback that popped up on CNBC's Squawk Box this morning! #economy #markets #WarrenBuffett #cnbc @CNBC @SquawkCNBC",
-    "Full research note in CS Atlas for clients/subs on AWS re:Invent."
+    "Full research note in CS Atlas for clients/subs on AWS re:Invent.",
+    "on-prem deployments of our models now supported, in partnership with AWS:"
   ]
 }
