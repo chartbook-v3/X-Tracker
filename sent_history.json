@@ -1323,7 +1323,9 @@
     "2128621693795205176",
     "2128618822261243933",
     "2128614053752770658",
-    "2128632619307045194"
+    "2128632619307045194",
+    "2128633482310262811",
+    "2128634289826988095"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3153,11 +3155,13 @@
     "5d941f2386fd294b",
     "c3df1095a80e5eca",
     "b0de127f28c71e5c",
-    "2a66161281ab69cd"
+    "2a66161281ab69cd",
+    "912a5cd1f497274b",
+    "db003c32d8c5bb56",
+    "d200efa31f3d9229",
+    "f882c2b201ea5d17"
   ],
   "recent_titles": [
-    "24 cents for visualizing weather buoy pages with Perplexity Context API.",
-    "Today's video is a demo of Datasette Charts - - the new charting library for Datasette which suggests charts automatically based on the shape of your data",
     "US consumer spending is losing momentum: US personal consumption expenditures (PCE) rose at an annualized rate of +3.5% in October, the lowest growth rate since July 2026 and 3rd-lowest this year.",
     "$GOOGL’S GEMINI IS NOW THE OVERWHELMING FAVORITE ON KALSHI TO BE THE BEST AI MODEL BY THE END OF 2026, WITH ODDS SURGING SINCE THE RELEASE OF GEMINI 4 CARBON & 4 NEON.",
     "Tesla FSD V15.0.2 is now starting to roll out. Downloading on my Model Y right now.",
@@ -3305,6 +3309,8 @@
     "According to Korean media reports citing Omdia data, China's YMTC is projected to surpass SK hynix in NAND output in Q4 2027.",
     "At first I thought this was a joke but then I realized it's probably true.",
     "The maker of GTA VI, Take-Two, should consider selling itself now following the game’s blockbuster launch, argues The Information’s @AnitaRamaswamy.",
-    "Customers are using Perplexity Multiagent for supply chain research: identifying suppliers who can get you the same parts while saving on tariff duties."
+    "Customers are using Perplexity Multiagent for supply chain research: identifying suppliers who can get you the same parts while saving on tariff duties.",
+    "Given we have been writing on the topic of agentic security/cyber security since June, because its timely again, resurfacing our CSO report. We did two studies with decision makers on AI adoption trends this year.",
+    "Took a while to get $CRDO note to CS Atlas but its there now for clients/subs. We still think they are one of the best beneficiaries as compute moves to the scale up (row) domain."
   ]
 }
