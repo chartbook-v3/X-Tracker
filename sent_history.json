@@ -1273,7 +1273,10 @@
     "2128536736003481743",
     "2128536733155479702",
     "2128539122499195309",
-    "2128535017294893497"
+    "2128535017294893497",
+    "2128523063184781474",
+    "2128535351807578333",
+    "2128536731867869624"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3024,12 +3027,13 @@
     "6c74e7d0f33fb901",
     "b3acd33d9366eed3",
     "e31c3e40f9a3016d",
-    "104bb6ac80bbd893"
+    "104bb6ac80bbd893",
+    "5d8d7daeb45e2496",
+    "f8097783481314bd",
+    "578890b9469222f8",
+    "8265ee887502363f"
   ],
   "recent_titles": [
-    "Unemployed: Executive Chairman at AMI Labs, Professor at NYU, General Partner at 224 Ventures, countless advisor positions. Spreading doubt and hatred: here is a complete list for your convenience:",
-    "📺 Today on TITV Tune in at 10 am PT / 1 pm ET on:",
-    "The future is in the details. Meet Carlos, the artist behind our #NVIDIAGTC Washington, D.C. T-shirt.",
     "BREAKING: The number of unique addresses holding tokenized stocks has surged +3,800% year-to-date, to a record 6.3 million. This marks a +14% increase over the last month alone.",
     "Some really useful explainer content on security and encryption by Perplexity engineer @0x4D31",
     "America’s industrial expansion is picking up speed. 🏭 NVIDIA and its partners are bringing agents, simulation, and accelerated computing into American manufacturing, from Nemotron-powered coding tools to factory digital twins built with Omniverse libraries",
@@ -3176,6 +3180,9 @@
     "MedGemma 2 is now available on Hugging Face, LiteRT-LM, Ollama, and Google Cloud Gemini platform. Read more:",
     "MedGemma 2 is our most advanced open model for healthcare, built on Gemma 4.",
     "BREAKING: US Commerce Secretary Howard Lutnick confirms he will attend a public hearing on December 17th. “See you on the 17th means I will be at the public hearing on the 17th. I WILL see you then,” he says.",
-    "Say hello to AMD Ryzen AI Halo. 👋 Big local AI capability, packed into a full x86 PC."
+    "Say hello to AMD Ryzen AI Halo. 👋 Big local AI capability, packed into a full x86 PC.",
+    "Minimax M4 looks great",
+    "Jensen was worried about this",
+    "MAI-Transcribe 2.5 from @MicrosoftAI is live on OpenRouter Microsoft AI's newest speech-to-text model transcribes an hour of audio in 6 seconds, with keyword biasing for up to 10,000 terms for product names, jargon and proper nouns."
   ]
 }
