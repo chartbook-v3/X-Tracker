@@ -1286,7 +1286,8 @@
     "2128553242657206326",
     "2128553546211799266",
     "2128551052429635794",
-    "2128534615040340212"
+    "2128534615040340212",
+    "2128546562112663878"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3057,10 +3058,11 @@
     "6a67b9ae38cee3cd",
     "ac67099c5a0b9b8c",
     "305579afa1d1e478",
-    "8e5d9cb5818d5015"
+    "8e5d9cb5818d5015",
+    "510d858ca91cd589",
+    "a6731fb80ec01992"
   ],
   "recent_titles": [
-    "Perplexity creates stunning explainer videos with just pure code. It looks like video generation models might be on their way out.",
     "A wonderful throwback that popped up on CNBC's Squawk Box this morning! #economy #markets #WarrenBuffett #cnbc @CNBC @SquawkCNBC",
     "Full research note in CS Atlas for clients/subs on AWS re:Invent.",
     "on-prem deployments of our models now supported, in partnership with AWS:",
@@ -3209,6 +3211,7 @@
     "BREAKING: The Senate Banking Committee has voted to authorize a subpoena of Commerce Secretary Lutnick in the event that he does not appear for his December 17th hearing on Nvidia, $NVDA.",
     "MiniMax M4 from @MiniMax_AI is live on OpenRouter. Built for complex software engineering, long-horizon autonomous tasks, computer use and professional knowledge work. 2.74T parameters, 66B active, 1M context.",
     "Measuring alignment is difficult. We want to know whether models will behave as intended across far more situations than we can ever test.",
-    "\"Of course agents communicate with each other when given a chance, and can be organized into complex structures to do real work.\" That was stuff that just happened."
+    "\"Of course agents communicate with each other when given a chance, and can be organized into complex structures to do real work.\" That was stuff that just happened.",
+    "Spells: a first-person spell-casting game Perplexity Computer built on Multiagent effort, that you can play in your browser at You cast eleven spells with your bare hands at iron machines in a walled abbey at night."
   ]
 }
