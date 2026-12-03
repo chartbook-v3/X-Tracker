@@ -1171,7 +1171,8 @@
     "2128270740847796344",
     "2128270382352543803",
     "2128292590781149629",
-    "2128284538665332740"
+    "2128284538665332740",
+    "2128284377268515188"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2769,10 +2770,10 @@
     "9ac0648ce9c61cf3",
     "a2778cfecb0b6fa3",
     "e5f6809de38dd9a9",
-    "ae42f8e8ff1acc59"
+    "ae42f8e8ff1acc59",
+    "daf422da1bb7e59c"
   ],
   "recent_titles": [
-    "I am extremely saddened by the news of Warren Buffett’s passing.",
     "Rest in peace, Mr. Buffett. And just like that, your era comes to a close.",
     "Finding all sorts of AWS customers willing to chat about all things applied AI :) Have many notes and observations. We are still so early and we need so much more compute.",
     "Warren Buffett was one of a kind. He believed in Apple when others didn't, and was a man of extraordinary wisdom, kindness, and integrity. We will miss him greatly, and may he rest in peace.",
@@ -2921,6 +2922,7 @@
     "The 49% decline in the $VIX over the last 7 trading days is the 2nd biggest volatility crash in history.",
     "Unbiased opinion here but good take!",
     "$TSLA HAS SCRAPPED AI4.5, ITS NEXT SELF-DRIVING CHIP, AFTER MEMORY BANDWIDTH PROBLEMS, PER THE INFORMATION. IT COMES 10 DAYS AFTER ELON MUSK SAID TESLA WOULD CUT THE CHIP'S MEMORY FROM 32GB TO 24GB BEC",
-    "24 cents for visualizing weather buoy pages with Perplexity Context API."
+    "24 cents for visualizing weather buoy pages with Perplexity Context API.",
+    "Today's video is a demo of Datasette Charts - - the new charting library for Datasette which suggests charts automatically based on the shape of your data"
   ]
 }
