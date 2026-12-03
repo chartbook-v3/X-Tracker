@@ -1219,7 +1219,8 @@
     "2128416386242523512",
     "2128190001448124465",
     "2128423550977774037",
-    "2128190564457742791"
+    "2128190564457742791",
+    "2128421415821173115"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2886,10 +2887,10 @@
     "7d99b60b4359ddc8",
     "5e28ed0f36fefdfc",
     "7577f81834e057dd",
-    "b7550d4f0ca8ae36"
+    "b7550d4f0ca8ae36",
+    "6a8b82e5c7ba482f"
   ],
   "recent_titles": [
-    "Will make a few phone calls. Might record something.",
     "BREAKING: US oil prices rise above $87.50/barrel after President Trump says the US is no longer seeking a deal with Iran. Oil prices are now up +11% over the last week.",
     "GLM 5.4 also takes image and video input. GLM 5.3 was text only. credits gains in both coding and vision: it can write code to generate and edit videos, build complete games, and handle 3D modeling and mechanical design.",
     "Reading through these supposed @NVIDIA leaks on its supply chain. An AI report looks like a hit piece - it extrapolates a lot and interprets things very badly.",
@@ -3038,6 +3039,7 @@
     "CLOUDFLARE $NET CEO ON THE AI ENCRYPTION THREAT: \"WE'RE NOT DOOMED… BUT THIS IS NO LONGER A DRILL\"",
     "Inference through search, which is basically what has made recent progress in math and coding possible, is what I've been advocating for many years. Once a system does search, it's no-longer auto-regressive.",
     "$NET CEO posted this earlier but has since deleted it.",
-    "Math and coding are done through massive search for good answers. Kind of like chess and go playing. That's no-longer auto-regressive prediction."
+    "Math and coding are done through massive search for good answers. Kind of like chess and go playing. That's no-longer auto-regressive prediction.",
+    "so many subagents on my laptop, such limited ram"
   ]
 }
