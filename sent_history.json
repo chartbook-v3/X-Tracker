@@ -1209,7 +1209,8 @@
     "2128140116573241756",
     "2128230439781625890",
     "2128378345796902940",
-    "2128390246526259502"
+    "2128390246526259502",
+    "2128388655459004626"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2859,10 +2860,10 @@
     "d93275bdd16822d2",
     "c49926879d87d6ea",
     "52793bf9770e985e",
-    "44d0eda6b2b53e63"
+    "44d0eda6b2b53e63",
+    "8234f24be06b2985"
   ],
   "recent_titles": [
-    "Meta's Muse is launching in Korea as early as this month!",
     "He is too stupid to even understand that 90k/month is the cost for the 8-GPU server, not the rental cost of 1 GPU. DeepSeek literally has a margin of 83.4% on Ascend 950DT",
     "GLM 5.4 from @Zai_org is live on OpenRouter. first flagship on a Loop Transformer: 28 layers of the 750B base model run twice. The first pass builds global context, the second refines it.",
     "And you can use Perplexity Decider on @OpenRouter. Perplexitys share of OpenRouter request volume steadily growing!",
@@ -3011,6 +3012,7 @@
     "Can your dot help you find exactly what you’re looking for without having to endlessly scroll? Yes, it can.",
     "I get not everyone is invested in the fundamentals of this AI buildout, but I still find it fascinating I have to educate so many people on why the MOST important research you can do right now is study enterprise adoption of AI.",
     "Very strong day",
-    "Welcome to the singularity"
+    "Welcome to the singularity",
+    "Now that you mention it, the four of us plus my high school friend Jonathan visited Google a couple of weeks ago for the first time since we formed @DiscoLoopAI. I got my first Google visitor badge!"
   ]
 }
