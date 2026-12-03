@@ -1263,7 +1263,8 @@
     "2128519789110833408",
     "2128525919627391365",
     "2128527171966693655",
-    "2128525957765976489"
+    "2128525957765976489",
+    "2128527216514380136"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2996,10 +2997,11 @@
     "0f903fd586e64a61",
     "acd29d59a099b4f7",
     "fc9c227a8e76c5c5",
-    "d0d55fa474ba9b56"
+    "d0d55fa474ba9b56",
+    "609caadae52b85ee",
+    "c2fcfe89ee9fb95f"
   ],
   "recent_titles": [
-    "The @FT has the story on our $1.2B seed round. The short version: great investors, amazing team, and a lot of loops.",
     "Guru3d now just links its sources via ChatGPT. Shame :(",
     "Customers can now run our models inside their own data centers with AWS AI Factories through Amazon Bedrock. @AWScloud builds and operates the dedicated infrastructure.",
     "is awesome and one of my favorite accounts!",
@@ -3148,6 +3150,7 @@
     "Take-Two’s stock has fallen 6% this year despite the record-breaking launch of Grand Theft Auto VI. Its $45 billion market capitalization and depressed valuation make it a logical acquisition target.",
     "Both Neon and Argon have surpassed Claude for data extraction tasks, which include summarization and context-grounded Q&A",
     "BREAKING: President Trump releases a statement on the ongoing testimony of Nvidia CEO Jensen Huang: Trump says Jensen Huang \"must be allowed\" to lead Nvidia \"if nothing important is found\" in the investigation of the situation.",
-    "What can quadrillions of tokens tell us about AI in 2026? Find out next week."
+    "What can quadrillions of tokens tell us about AI in 2026? Find out next week.",
+    "Tesla is considering adapting AI chips designed primarily for its Optimus humanoid robot and data centers for use in cars. But the chips’ higher power consumption could reduce vehicles’ driving range."
   ]
 }
