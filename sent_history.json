@@ -1189,7 +1189,9 @@
     "2128358091607642482",
     "2128241305461702727",
     "2128358917470318873",
-    "2128359622419362100"
+    "2128359622419362100",
+    "2128359354445553969",
+    "2128364304336671126"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2813,11 +2815,11 @@
     "730b5650cca69f43",
     "bd3b5bf29dc5cdd6",
     "17e1d90c47ecd05a",
-    "3d5ae9ec4a031c47"
+    "3d5ae9ec4a031c47",
+    "bd00c113b10a8434",
+    "b85e27d1f35ff1f2"
   ],
   "recent_titles": [
-    "Congrats Tesla Fremont team!",
-    "More freedom to build with your own data and run models on your preferred infrastructure.",
     "Amazing collaboration and partnership with scientists!",
     "Sharp rebound in AI infra/semis over the last 7 days",
     "I suspect a lot of small-time embezzlement and petty financial crimes that would have gone unnoticed or would have not been worth exploring are going to be identified once folks point LLMs at their financial records.",
@@ -2965,6 +2967,8 @@
     "Very important to upgrade your cryptography. Older protocols are no longer secure.",
     "You can just iterate with the agent",
     "Highway operations coming soon",
-    "Elon confirms Tesla's robotaxis will soon operate on highways. This will drastically cut down travel times, in some cases by more than half."
+    "Elon confirms Tesla's robotaxis will soon operate on highways. This will drastically cut down travel times, in some cases by more than half.",
+    "I’ve been meeting triage all day and missed the request to include SpaceX",
+    "Thank you, @JordanJacobs10 and @radicalvcfund's whole team for the amazing partnership! We could not have gotten to this point without all your collective amazing help. 🙏"
   ]
 }
