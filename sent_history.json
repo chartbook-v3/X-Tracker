@@ -1288,7 +1288,8 @@
     "2128551052429635794",
     "2128534615040340212",
     "2128546562112663878",
-    "2128353575755825574"
+    "2128353575755825574",
+    "2128544886693736453"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3062,10 +3063,11 @@
     "8e5d9cb5818d5015",
     "510d858ca91cd589",
     "a6731fb80ec01992",
-    "78a9ee3cd323b6f5"
+    "78a9ee3cd323b6f5",
+    "596b803cc9cf9474",
+    "5d16ce43358e07ae"
   ],
   "recent_titles": [
-    "Full research note in CS Atlas for clients/subs on AWS re:Invent.",
     "on-prem deployments of our models now supported, in partnership with AWS:",
     "BREAKING: US job openings jumped +214,000 in October, to 7.74 million, the highest since May 2024, beating expectations of 7.43 million. Since December 2025, available vacancies have risen +1.19 million.",
     "As South Park put it, Bono is the world’s biggest turd",
@@ -3214,6 +3216,7 @@
     "Measuring alignment is difficult. We want to know whether models will behave as intended across far more situations than we can ever test.",
     "\"Of course agents communicate with each other when given a chance, and can be organized into complex structures to do real work.\" That was stuff that just happened.",
     "Spells: a first-person spell-casting game Perplexity Computer built on Multiagent effort, that you can play in your browser at You cast eleven spells with your bare hands at iron machines in a walled abbey at night.",
-    "Looks like it's over"
+    "Looks like it's over",
+    "Too early for AWS to be talking about their honeypot solutions to fool threats? JK sort of lol. This technical keynote from AWS at re:Invent is excellent."
   ]
 }
