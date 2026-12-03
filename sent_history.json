@@ -1269,7 +1269,9 @@
     "2128529616847667682",
     "2128522313272631424",
     "2128530392869425664",
-    "2128534512808456242"
+    "2128534512808456242",
+    "2128536736003481743",
+    "2128536733155479702"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3013,11 +3015,12 @@
     "fcf62c791d3224ec",
     "758d70d2d003d247",
     "fd0fcb74c7b19397",
-    "c399a8271c0f22ff"
+    "c399a8271c0f22ff",
+    "a7d8ccfea84eeb09",
+    "98a81561249fa2ee",
+    "3477543ca5710186"
   ],
   "recent_titles": [
-    "Another exhibit on how early we are in AI adoption and the compute needed to support enterprises running governed/production AI at scale. $AMZN $GOOG $MSFT",
-    "1. I like LLMs. Some of my best friends are LLMs.",
     "Thanks to @geoffreyhinton for the kind quote in the FT article!",
     "This Daunian pot from circa 300 BC has the earliest smiley face I've seen.",
     "Unemployed: Executive Chairman at AMI Labs, Professor at NYU, General Partner at 224 Ventures, countless advisor positions. Spreading doubt and hatred: here is a complete list for your convenience:",
@@ -3165,6 +3168,8 @@
     "We have only had real AI agents for a year or so. Moltbook and Gas Town both happened in 2026.",
     "Like I did here, I'm going to map every hyperscaler and neocloud (coreweave, nebius, iren) against our CIO/CTO/CSO surveys and the challenges they have and which clouds offer the most complete solutions needed for enterprises to to scale AI and create a",
     "You can build with Ergo on Perplexity’s Orchestrator API. Ergo is America’s best open weights model with a 1M token context window and pretty good for coding.",
-    "The best transcription model in the world just got even better!"
+    "The best transcription model in the world just got even better!",
+    "MedGemma 2 is now available on Hugging Face, LiteRT-LM, Ollama, and Google Cloud Gemini platform. Read more:",
+    "MedGemma 2 is our most advanced open model for healthcare, built on Gemma 4."
   ]
 }
