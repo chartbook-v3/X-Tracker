@@ -1264,7 +1264,9 @@
     "2128525919627391365",
     "2128527171966693655",
     "2128525957765976489",
-    "2128527216514380136"
+    "2128527216514380136",
+    "2128519301858738389",
+    "2128529616847667682"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2999,11 +3001,13 @@
     "fc9c227a8e76c5c5",
     "d0d55fa474ba9b56",
     "609caadae52b85ee",
-    "c2fcfe89ee9fb95f"
+    "c2fcfe89ee9fb95f",
+    "a7565a974afb6844",
+    "db6984a37699aec0",
+    "12c8415fe2d2bcfa",
+    "cc33cf21c757147b"
   ],
   "recent_titles": [
-    "Guru3d now just links its sources via ChatGPT. Shame :(",
-    "Customers can now run our models inside their own data centers with AWS AI Factories through Amazon Bedrock. @AWScloud builds and operates the dedicated infrastructure.",
     "is awesome and one of my favorite accounts!",
     "Lenny and his team ar so great at finding good snippets to clip",
     "A few practical takeaways for engineering and security teams: 1. Agent harnesses make probing cheap, tireless, and adaptive. One prompt can turn into hundreds of parallel tasks that route around failed checks on their own.",
@@ -3151,6 +3155,8 @@
     "Both Neon and Argon have surpassed Claude for data extraction tasks, which include summarization and context-grounded Q&A",
     "BREAKING: President Trump releases a statement on the ongoing testimony of Nvidia CEO Jensen Huang: Trump says Jensen Huang \"must be allowed\" to lead Nvidia \"if nothing important is found\" in the investigation of the situation.",
     "What can quadrillions of tokens tell us about AI in 2026? Find out next week.",
-    "Tesla is considering adapting AI chips designed primarily for its Optimus humanoid robot and data centers for use in cars. But the chips’ higher power consumption could reduce vehicles’ driving range."
+    "Tesla is considering adapting AI chips designed primarily for its Optimus humanoid robot and data centers for use in cars. But the chips’ higher power consumption could reduce vehicles’ driving range.",
+    "I know there's a lot going on. But this is also really important. People need to wrap their heads around this risk.",
+    "We have only had real AI agents for a year or so. Moltbook and Gas Town both happened in 2026."
   ]
 }
