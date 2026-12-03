@@ -1259,7 +1259,10 @@
     "2128317584328331375",
     "2128504661753663696",
     "2128520801557311511",
-    "2128519707951341864"
+    "2128519707951341864",
+    "2128519789110833408",
+    "2128525919627391365",
+    "2128527171966693655"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2985,12 +2988,14 @@
     "691283e41beeb5e3",
     "1a6ad1936894b0a0",
     "2abaf5b0443f8758",
-    "a27069d568ead8b4"
+    "a27069d568ead8b4",
+    "0e9762cc7954c45f",
+    "39fb7aba2e0eafa7",
+    "9e0e8a56fc99f6e5",
+    "0f903fd586e64a61",
+    "acd29d59a099b4f7"
   ],
   "recent_titles": [
-    "At least I get a stratospheric IQ. But I don't believe in IQ 😅",
-    "BREAKING: President Trump and Nvidia, $NVDA, CEO Jensen Huang are considering a joint appearance in Phoenix, Arizona, on Friday, per MS NOW.",
-    "2) Gemini 4 Live Translate: cuts initial live translation start time nearly in half across more than 70 languages, with higher overall translation accuracy, and automatic echo reduction for clearer playback on speakers and wearables try it today in AI Studio and via",
     "The attacker’s agent swept 28,000 guessed API routes, tried 3,681 S3 lookups hunting for files like .env.production and .aws/credentials, and tested our link-fetching features for SSRF.",
     "The @FT has the story on our $1.2B seed round. The short version: great investors, amazing team, and a lot of loops.",
     "Guru3d now just links its sources via ChatGPT. Shame :(",
@@ -3137,6 +3142,9 @@
     "Perhaps @infoxiao 's post shows our love of Cafe Venetia more visually ☕🧡",
     "Exclusive: Chaos Industries is in talks to raise funding at an $8.25 billion valuation, nearly double the $4.5 billion investors gave it a year ago.",
     "BREAKING: The S&P 500 erases all losses and turns green on the day as Jensen Huang’s testimony hits the one-hour mark.",
-    "Me pretending to be shocked at my Spotify wrapped"
+    "Me pretending to be shocked at my Spotify wrapped",
+    "Take-Two’s stock has fallen 6% this year despite the record-breaking launch of Grand Theft Auto VI. Its $45 billion market capitalization and depressed valuation make it a logical acquisition target.",
+    "Both Neon and Argon have surpassed Claude for data extraction tasks, which include summarization and context-grounded Q&A",
+    "BREAKING: President Trump releases a statement on the ongoing testimony of Nvidia CEO Jensen Huang: Trump says Jensen Huang \"must be allowed\" to lead Nvidia \"if nothing important is found\" in the investigation of the situation."
   ]
 }
