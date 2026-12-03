@@ -1311,7 +1311,8 @@
     "2128597848690511975",
     "2128601953714249849",
     "2128582563128385672",
-    "2128597342056014012"
+    "2128597342056014012",
+    "2128604032272883998"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3122,10 +3123,11 @@
     "c48207841bb120c9",
     "850299688e494d5c",
     "54aea0203779bebb",
-    "3e72ed8cbd56416a"
+    "3e72ed8cbd56416a",
+    "f50feab6440e3f19",
+    "acec07d7667a4009"
   ],
   "recent_titles": [
-    "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).",
     "Any idea why Meta can power its AI agents with in-house models, whereas xAI struggles with Grok and has to fall back on Opus 5.5?",
     "OPENAI AND SPACEX $SPCX HAVE REACHED A DEAL TO BRING OPENAI'S MODELS, INCLUDING THE ENTIRE GPT-6 FAMILY, TO XAI'S GROK BUILD",
     "CHINESE AI LABS HAVE TURNED TO DISTILLING GOOGLE'S GEMINI 4 AFTER ANTHROPIC AND OPENAI CRACKED DOWN. $GOOGL DEEPMIND IS NOW BANNING SUSPICIOUS ACCOUNTS AND READYING ANTI-DISTILLATION MEASURES - THE IN",
@@ -3274,6 +3276,7 @@
     "BREAKING: President Trump says Fed Chair Warsh called him this morning and said “high” jobs numbers are expected. The November jobs report is set to be released at 8:30 AM ET tomorrow. Trump also says it is time for the Fed to lower interest rates.",
     "Let’s make the last race our fastest yet. Good luck to the number 1 team.",
     "Cutting out redundant round-trips and keeping raw payloads out of context improves both accuracy and cost with the exact same models.",
-    "Tesla shareholder meeting underway!"
+    "Tesla shareholder meeting underway!",
+    "Tesla’s decision to scrap its next AI chip for self-driving vehicles highlights how the memory crunch is complicating Elon Musk’s hardware ambitions."
   ]
 }
