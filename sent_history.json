@@ -1203,7 +1203,11 @@
     "2128235361063371100",
     "2128383114523123984",
     "2128381821033279951",
-    "2128384715107537258"
+    "2128384715107537258",
+    "2128136991359504664",
+    "2128137041762533531",
+    "2128140116573241756",
+    "2128230439781625890"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2843,13 +2847,17 @@
     "574732db879342b7",
     "754afc701f3a3c64",
     "d37efe96ca1d53bd",
-    "f490f1c270ac9b5e"
+    "f490f1c270ac9b5e",
+    "79f0a3e4ac565899",
+    "59e51c5cc5a2df9b",
+    "b25a101a8b8d009e",
+    "65c3c050f087a487",
+    "c0d1de1fac9f7681",
+    "27a187a645de47eb",
+    "d93275bdd16822d2",
+    "c49926879d87d6ea"
   ],
   "recent_titles": [
-    "Great recap and incredible progress 🚀",
-    "I know it’s not great. There is an unnecessary gap in features we will be closing ASAP!",
-    "GLM 5.4 is likely mediocre",
-    "A simple cookbook on how to use decision models for routing across different LLMs, with rules based on model capabilities (rather than task descriptions).",
     "FYI, here's the link to this afternoon's conversation with Becky Quick about Warren Buffett's extraordinary life and incredible legacy. #warrenbuffett #cnbc @BeckyQuick @CNBC @SquawkCNBC",
     "Interesting Beef",
     "Meta's Muse is launching in Korea as early as this month!",
@@ -2995,6 +3003,10 @@
     "First Neuralink Blindsight implant coming soon",
     "Both models are served in the United States with Perplexity’s compute and inference engine",
     "Starlink helps rescue people in Kazakhstan",
-    "Neuralink story"
+    "Neuralink story",
+    "We’re also rolling out a new mobile experience for Plus, Pro, and Business users. It makes it easier to access your favorite features, get to your dot faster, and discover more of what you can do.",
+    "What can your dot do? Spot an opportunity and act on it. Like catching a price drop and helping you get the difference back.",
+    "Can your dot help you find exactly what you’re looking for without having to endlessly scroll? Yes, it can.",
+    "I get not everyone is invested in the fundamentals of this AI buildout, but I still find it fascinating I have to educate so many people on why the MOST important research you can do right now is study enterprise adoption of AI."
   ]
 }
