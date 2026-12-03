@@ -1161,7 +1161,8 @@
     "2128274711641747576",
     "2128275305320399293",
     "2128279527923315143",
-    "2128280685140234664"
+    "2128280685140234664",
+    "2128281116520124665"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2745,10 +2746,11 @@
     "7d592ff4925991a0",
     "650993ce74abf4ce",
     "2ef4d0559dc4b091",
-    "047df5f71ba8ab0f"
+    "047df5f71ba8ab0f",
+    "acea8c2b839b44e8",
+    "a9287f5054c034ad"
   ],
   "recent_titles": [
-    "Your data. Your tools. Your use case.",
     "NVIDIA and our partners are turning $500 billion in U.S. investment into American jobs.",
     "The Information | TITV | December 01, 2026",
     "Give a robot a destination. NVIDIA Alpamayo 2 Edge helps it reason about its surroundings, plan around obstacles, and find its way. @RevLebaredian at #NVIDIAGTC DC:",
@@ -2897,6 +2899,7 @@
     "HOUSE INTELLIGENCE COMMITTEE CHAIRMAN RICK CRAWFORD HAS ASKED NVIDIA CEO JENSEN HUANG TO TESTIFY AT A CLOSED-DOOR CLASSIFIED HEARING ON DEC. 9.",
     "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).",
     "Any idea why Meta can power its AI agents with in-house models, whereas xAI struggles with Grok and has to fall back on Opus 5.5?",
-    "OPENAI AND SPACEX $SPCX HAVE REACHED A DEAL TO BRING OPENAI'S MODELS, INCLUDING THE ENTIRE GPT-6 FAMILY, TO XAI'S GROK BUILD"
+    "OPENAI AND SPACEX $SPCX HAVE REACHED A DEAL TO BRING OPENAI'S MODELS, INCLUDING THE ENTIRE GPT-6 FAMILY, TO XAI'S GROK BUILD",
+    "CHINESE AI LABS HAVE TURNED TO DISTILLING GOOGLE'S GEMINI 4 AFTER ANTHROPIC AND OPENAI CRACKED DOWN. $GOOGL DEEPMIND IS NOW BANNING SUSPICIOUS ACCOUNTS AND READYING ANTI-DISTILLATION MEASURES - THE IN"
   ]
 }
