@@ -1268,7 +1268,8 @@
     "2128519301858738389",
     "2128529616847667682",
     "2128522313272631424",
-    "2128530392869425664"
+    "2128530392869425664",
+    "2128534512808456242"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3010,10 +3011,11 @@
     "cc33cf21c757147b",
     "bd7db21a8cacac79",
     "fcf62c791d3224ec",
-    "758d70d2d003d247"
+    "758d70d2d003d247",
+    "fd0fcb74c7b19397",
+    "c399a8271c0f22ff"
   ],
   "recent_titles": [
-    "A few practical takeaways for engineering and security teams: 1. Agent harnesses make probing cheap, tireless, and adaptive. One prompt can turn into hundreds of parallel tasks that route around failed checks on their own.",
     "Another exhibit on how early we are in AI adoption and the compute needed to support enterprises running governed/production AI at scale. $AMZN $GOOG $MSFT",
     "1. I like LLMs. Some of my best friends are LLMs.",
     "Thanks to @geoffreyhinton for the kind quote in the FT article!",
@@ -3162,6 +3164,7 @@
     "I know there's a lot going on. But this is also really important. People need to wrap their heads around this risk.",
     "We have only had real AI agents for a year or so. Moltbook and Gas Town both happened in 2026.",
     "Like I did here, I'm going to map every hyperscaler and neocloud (coreweave, nebius, iren) against our CIO/CTO/CSO surveys and the challenges they have and which clouds offer the most complete solutions needed for enterprises to to scale AI and create a",
-    "You can build with Ergo on Perplexity’s Orchestrator API. Ergo is America’s best open weights model with a 1M token context window and pretty good for coding."
+    "You can build with Ergo on Perplexity’s Orchestrator API. Ergo is America’s best open weights model with a 1M token context window and pretty good for coding.",
+    "The best transcription model in the world just got even better!"
   ]
 }
