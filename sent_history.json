@@ -1312,7 +1312,8 @@
     "2128601953714249849",
     "2128582563128385672",
     "2128597342056014012",
-    "2128604032272883998"
+    "2128604032272883998",
+    "2128591952270729370"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3125,10 +3126,10 @@
     "54aea0203779bebb",
     "3e72ed8cbd56416a",
     "f50feab6440e3f19",
-    "acec07d7667a4009"
+    "acec07d7667a4009",
+    "7961c3a81b1e9ebd"
   ],
   "recent_titles": [
-    "Any idea why Meta can power its AI agents with in-house models, whereas xAI struggles with Grok and has to fall back on Opus 5.5?",
     "OPENAI AND SPACEX $SPCX HAVE REACHED A DEAL TO BRING OPENAI'S MODELS, INCLUDING THE ENTIRE GPT-6 FAMILY, TO XAI'S GROK BUILD",
     "CHINESE AI LABS HAVE TURNED TO DISTILLING GOOGLE'S GEMINI 4 AFTER ANTHROPIC AND OPENAI CRACKED DOWN. $GOOGL DEEPMIND IS NOW BANNING SUSPICIOUS ACCOUNTS AND READYING ANTI-DISTILLATION MEASURES - THE IN",
     "Hmmm... Looks like SpaceX will sell compute to OAI as well",
@@ -3277,6 +3278,7 @@
     "Let’s make the last race our fastest yet. Good luck to the number 1 team.",
     "Cutting out redundant round-trips and keeping raw payloads out of context improves both accuracy and cost with the exact same models.",
     "Tesla shareholder meeting underway!",
-    "Tesla’s decision to scrap its next AI chip for self-driving vehicles highlights how the memory crunch is complicating Elon Musk’s hardware ambitions."
+    "Tesla’s decision to scrap its next AI chip for self-driving vehicles highlights how the memory crunch is complicating Elon Musk’s hardware ambitions.",
+    "No, CEA and Fed gets the jobs number this afternoon, but the Tealbook (which includes draft FOMC statements) would have already gone out to the FOMC last weekend."
   ]
 }
