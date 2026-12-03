@@ -1159,7 +1159,8 @@
     "2128272228483568008",
     "2128274415137984837",
     "2128274711641747576",
-    "2128275305320399293"
+    "2128275305320399293",
+    "2128279527923315143"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2740,10 +2741,11 @@
     "1187bf4966e76e8a",
     "83217c4d42ef4b98",
     "792de3ad5b52f16f",
-    "7d592ff4925991a0"
+    "7d592ff4925991a0",
+    "650993ce74abf4ce",
+    "2ef4d0559dc4b091"
   ],
   "recent_titles": [
-    "NVIDIA BioNeMo RFD4-Proteina shows potential to help design proteins for HIV prevention and cancer treatments. #NVIDIAGTC",
     "P/E Ratio (TTM Month EPS) Apple $AAPL: 39.2x Nvidia $NVDA: 16.8x Analyst Estimates: 1-Year Forward EPS Growth Apple: +4% Nvidia: +54% Nvidia is trading at less than half the multiple of Apple but is expected to grow its EPS 13x more than Apple over th",
     "Your data. Your tools. Your use case.",
     "NVIDIA and our partners are turning $500 billion in U.S. investment into American jobs.",
@@ -2892,6 +2894,7 @@
     "Modeling a billion grid scenarios in a day could help us plan for America’s growing electricity needs.",
     "HOUSE FOREIGN AFFAIRS CHAIRMAN BRIAN MAST SAYS NVIDIA $NVDA GENERAL COUNSEL TIM TETER WAS \"BEYOND FORTHRIGHT\" DURING HIS CLOSED-DOOR TESTIMONY TODAY",
     "HOUSE INTELLIGENCE COMMITTEE CHAIRMAN RICK CRAWFORD HAS ASKED NVIDIA CEO JENSEN HUANG TO TESTIFY AT A CLOSED-DOOR CLASSIFIED HEARING ON DEC. 9.",
-    "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor)."
+    "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).",
+    "Any idea why Meta can power its AI agents with in-house models, whereas xAI struggles with Grok and has to fall back on Opus 5.5?"
   ]
 }
