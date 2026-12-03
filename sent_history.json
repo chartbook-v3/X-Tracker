@@ -1284,7 +1284,8 @@
     "2128548445610995988",
     "2128550175950135454",
     "2128553242657206326",
-    "2128553546211799266"
+    "2128553546211799266",
+    "2128551052429635794"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3051,10 +3052,11 @@
     "2c71f020d1ee4fe0",
     "95d4348485cf4437",
     "8ce45cc8b6459803",
-    "b2fd257607dd3526"
+    "b2fd257607dd3526",
+    "6a67b9ae38cee3cd",
+    "ac67099c5a0b9b8c"
   ],
   "recent_titles": [
-    "Can AI learn without humans? Tomorrow in NYC, the CEOs of @joinHandshake and @OpenRouter, @GarrettLord and @alexatallah will explore self-improving AI and the future of human work. Long waitlist, but we’re saving a few spots for our community.",
     "Cyberstarts, the seed investor behind Wiz, Cyera and Island, has raised $460 million in fresh capital. The firm now manages nearly $2 billion after adding a $480 million opportunity fund in 2023 and a $380 million growth fund last fall.",
     "Perplexity creates stunning explainer videos with just pure code. It looks like video generation models might be on their way out.",
     "A wonderful throwback that popped up on CNBC's Squawk Box this morning! #economy #markets #WarrenBuffett #cnbc @CNBC @SquawkCNBC",
@@ -3203,6 +3205,7 @@
     "Interesting awakening to $LSCC, even though I deep dove them and their entire solution including the security/crypto layers their FPGAs offer. Screen shot is from their excellent white paper on this matter.",
     "I like this quote from AWS Matt Wood \"where you build determines what you build.\" This is apt IMO and the cloud competitive battlefield for the diffusion of enterprise AI is ripe!",
     "BREAKING: The Senate Banking Committee has voted to authorize a subpoena of Commerce Secretary Lutnick in the event that he does not appear for his December 17th hearing on Nvidia, $NVDA.",
-    "MiniMax M4 from @MiniMax_AI is live on OpenRouter. Built for complex software engineering, long-horizon autonomous tasks, computer use and professional knowledge work. 2.74T parameters, 66B active, 1M context."
+    "MiniMax M4 from @MiniMax_AI is live on OpenRouter. Built for complex software engineering, long-horizon autonomous tasks, computer use and professional knowledge work. 2.74T parameters, 66B active, 1M context.",
+    "Measuring alignment is difficult. We want to know whether models will behave as intended across far more situations than we can ever test."
   ]
 }
