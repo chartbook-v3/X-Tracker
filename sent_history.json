@@ -1172,7 +1172,8 @@
     "2128270382352543803",
     "2128292590781149629",
     "2128284538665332740",
-    "2128284377268515188"
+    "2128284377268515188",
+    "2128311041998127119"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2771,10 +2772,11 @@
     "a2778cfecb0b6fa3",
     "e5f6809de38dd9a9",
     "ae42f8e8ff1acc59",
-    "daf422da1bb7e59c"
+    "daf422da1bb7e59c",
+    "67682165c481d79c",
+    "913f1dc50a02801a"
   ],
   "recent_titles": [
-    "Rest in peace, Mr. Buffett. And just like that, your era comes to a close.",
     "Finding all sorts of AWS customers willing to chat about all things applied AI :) Have many notes and observations. We are still so early and we need so much more compute.",
     "Warren Buffett was one of a kind. He believed in Apple when others didn't, and was a man of extraordinary wisdom, kindness, and integrity. We will miss him greatly, and may he rest in peace.",
     "Few people have ever shared so much of their knowledge so openly with the world. Warren Buffett was relentlessly curious, acted on what he learned, and shared the outcomes. His generosity will compound forever.",
@@ -2923,6 +2925,7 @@
     "Unbiased opinion here but good take!",
     "$TSLA HAS SCRAPPED AI4.5, ITS NEXT SELF-DRIVING CHIP, AFTER MEMORY BANDWIDTH PROBLEMS, PER THE INFORMATION. IT COMES 10 DAYS AFTER ELON MUSK SAID TESLA WOULD CUT THE CHIP'S MEMORY FROM 32GB TO 24GB BEC",
     "24 cents for visualizing weather buoy pages with Perplexity Context API.",
-    "Today's video is a demo of Datasette Charts - - the new charting library for Datasette which suggests charts automatically based on the shape of your data"
+    "Today's video is a demo of Datasette Charts - - the new charting library for Datasette which suggests charts automatically based on the shape of your data",
+    "US consumer spending is losing momentum: US personal consumption expenditures (PCE) rose at an annualized rate of +3.5% in October, the lowest growth rate since July 2026 and 3rd-lowest this year."
   ]
 }
