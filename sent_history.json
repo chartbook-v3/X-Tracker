@@ -1211,7 +1211,8 @@
     "2128378345796902940",
     "2128390246526259502",
     "2128388655459004626",
-    "2128391336529436701"
+    "2128391336529436701",
+    "2128384670551146590"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2863,10 +2864,11 @@
     "52793bf9770e985e",
     "44d0eda6b2b53e63",
     "8234f24be06b2985",
-    "12e761f97c3c4d35"
+    "12e761f97c3c4d35",
+    "642fa965d0d26610",
+    "ad16cf0a04dc86a9"
   ],
   "recent_titles": [
-    "GLM 5.4 from @Zai_org is live on OpenRouter. first flagship on a Loop Transformer: 28 layers of the 750B base model run twice. The first pass builds global context, the second refines it.",
     "And you can use Perplexity Decider on @OpenRouter. Perplexitys share of OpenRouter request volume steadily growing!",
     "Nice find. Your Muse can take it from here -- just ask.",
     "950DT is 900W while Atlas 650E (8 card server) has a max TDP of 14kW",
@@ -3015,6 +3017,7 @@
     "Very strong day",
     "Welcome to the singularity",
     "Now that you mention it, the four of us plus my high school friend Jonathan visited Google a couple of weeks ago for the first time since we formed @DiscoLoopAI. I got my first Google visitor badge!",
-    "IDC: Smartphone shipments projected to fall 12.6% and PC shipments 11.2% in 2027 due to memory shortages. Supply constraints are not expected to ease until H2 2028."
+    "IDC: Smartphone shipments projected to fall 12.6% and PC shipments 11.2% in 2027 due to memory shortages. Supply constraints are not expected to ease until H2 2028.",
+    "Warm congratulations to Sebastian Mallaby on winning this year’s FT Business Book of the Year award. \"The Infinity Machine\" prevailed amid a strong shortlist—my congratulations as well to all the shortlisted authors."
   ]
 }
