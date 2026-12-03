@@ -1266,7 +1266,8 @@
     "2128525957765976489",
     "2128527216514380136",
     "2128519301858738389",
-    "2128529616847667682"
+    "2128529616847667682",
+    "2128522313272631424"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3005,10 +3006,11 @@
     "a7565a974afb6844",
     "db6984a37699aec0",
     "12c8415fe2d2bcfa",
-    "cc33cf21c757147b"
+    "cc33cf21c757147b",
+    "bd7db21a8cacac79",
+    "fcf62c791d3224ec"
   ],
   "recent_titles": [
-    "is awesome and one of my favorite accounts!",
     "Lenny and his team ar so great at finding good snippets to clip",
     "A few practical takeaways for engineering and security teams: 1. Agent harnesses make probing cheap, tireless, and adaptive. One prompt can turn into hundreds of parallel tasks that route around failed checks on their own.",
     "Another exhibit on how early we are in AI adoption and the compute needed to support enterprises running governed/production AI at scale. $AMZN $GOOG $MSFT",
@@ -3157,6 +3159,7 @@
     "What can quadrillions of tokens tell us about AI in 2026? Find out next week.",
     "Tesla is considering adapting AI chips designed primarily for its Optimus humanoid robot and data centers for use in cars. But the chips’ higher power consumption could reduce vehicles’ driving range.",
     "I know there's a lot going on. But this is also really important. People need to wrap their heads around this risk.",
-    "We have only had real AI agents for a year or so. Moltbook and Gas Town both happened in 2026."
+    "We have only had real AI agents for a year or so. Moltbook and Gas Town both happened in 2026.",
+    "Like I did here, I'm going to map every hyperscaler and neocloud (coreweave, nebius, iren) against our CIO/CTO/CSO surveys and the challenges they have and which clouds offer the most complete solutions needed for enterprises to to scale AI and create a"
   ]
 }
