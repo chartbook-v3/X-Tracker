@@ -1178,7 +1178,9 @@
     "2128320571155128576",
     "2128323127016841536",
     "2128326972946162045",
-    "2128319771779473409"
+    "2128319771779473409",
+    "2128332133638779191",
+    "2128331825252823318"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -2786,11 +2788,12 @@
     "e5d245807f7b024d",
     "87ed65608a10b5f0",
     "ea61e2471bacd599",
-    "131d7c62e57ea780"
+    "131d7c62e57ea780",
+    "25143a16615fb09a",
+    "c608bd266aafd27f",
+    "25ae19022505d3b3"
   ],
   "recent_titles": [
-    "Be sure to read this richly reported obituary for Buffett by @jasonzweigwsj There are so many treasures here.",
-    "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use.",
     "Better tools to study disease, develop safer robots, and explore new energy sources.",
     "We’re proud to partner with @ENERGY on the Genesis Mission. @ia_buck at #NVIDIAGTC DC:",
     "excited to expand our partnership with AWS. in less than 6 months running on Bedrock, OpenAI models have grown faster than any other provider!",
@@ -2938,6 +2941,8 @@
     "Tesla FSD V15.0.2 is now starting to roll out. Downloading on my Model Y right now.",
     "Tesla has opened its second Megacharger station in Texas for Tesla Semi trucks. • 6 Megacharging stalls • Up to 1.2MW (1,200kW) peak charging speed Tesla now has 9 Megacharger stations open across 5 states, with another 62 stations coming soon acros",
     "BREAKING: US household equity holdings as a % of disposable personal income are now up to a record 309%. This ratio has more than doubled since the 2020 pandemic.",
-    "Actually, we built our own version control system 😅"
+    "Actually, we built our own version control system 😅",
+    "Tesla just registered another 117 Cybercabs for its Robotaxi fleet, bringing the total number registered to date to 1,224, according to the Texas DMV.",
+    "Good to see the industry coming together to drive this important transition to post-quantum crypto!"
   ]
 }
