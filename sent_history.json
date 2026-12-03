@@ -1309,7 +1309,9 @@
     "2128591877855436941",
     "2128591642630221873",
     "2128597848690511975",
-    "2128601953714249849"
+    "2128601953714249849",
+    "2128582563128385672",
+    "2128597342056014012"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3118,11 +3120,11 @@
     "dd5045d5f5e59123",
     "bb93d876a7440827",
     "c48207841bb120c9",
-    "850299688e494d5c"
+    "850299688e494d5c",
+    "54aea0203779bebb",
+    "3e72ed8cbd56416a"
   ],
   "recent_titles": [
-    "HOUSE FOREIGN AFFAIRS CHAIRMAN BRIAN MAST SAYS NVIDIA $NVDA GENERAL COUNSEL TIM TETER WAS \"BEYOND FORTHRIGHT\" DURING HIS CLOSED-DOOR TESTIMONY TODAY",
-    "HOUSE INTELLIGENCE COMMITTEE CHAIRMAN RICK CRAWFORD HAS ASKED NVIDIA CEO JENSEN HUANG TO TESTIFY AT A CLOSED-DOOR CLASSIFIED HEARING ON DEC. 9.",
     "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).",
     "Any idea why Meta can power its AI agents with in-house models, whereas xAI struggles with Grok and has to fall back on Opus 5.5?",
     "OPENAI AND SPACEX $SPCX HAVE REACHED A DEAL TO BRING OPENAI'S MODELS, INCLUDING THE ENTIRE GPT-6 FAMILY, TO XAI'S GROK BUILD",
@@ -3270,6 +3272,8 @@
     "Apparently someone using the GMail account pgraham.me@gmail.com has been impersonating me. If you get an email from this address, it's not from me.",
     "From earlier: \"Protecting the Fed’s independence, or its ability to set interest rates without White House interference, might now require managing the president rather than standing apart from him, said Ellen Meade, a former Fed adviser and now a professor at",
     "BREAKING: President Trump says Fed Chair Warsh called him this morning and said “high” jobs numbers are expected. The November jobs report is set to be released at 8:30 AM ET tomorrow. Trump also says it is time for the Fed to lower interest rates.",
-    "Let’s make the last race our fastest yet. Good luck to the number 1 team."
+    "Let’s make the last race our fastest yet. Good luck to the number 1 team.",
+    "Cutting out redundant round-trips and keeping raw payloads out of context improves both accuracy and cost with the exact same models.",
+    "Tesla shareholder meeting underway!"
   ]
 }
