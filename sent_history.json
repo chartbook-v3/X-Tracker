@@ -1279,7 +1279,9 @@
     "2128536731867869624",
     "2128536818081755305",
     "2128546347993518372",
-    "2128547579759591611"
+    "2128547579759591611",
+    "2128525649287741728",
+    "2128548445610995988"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3039,11 +3041,13 @@
     "98f853b2b83c6ba0",
     "f68f3ef4ccd0fd7b",
     "8f17a08bde19253b",
-    "e70ef515c1608230"
+    "e70ef515c1608230",
+    "714a3df631588aab",
+    "2b1112e9738980ca",
+    "f365e7196d3ed6ae",
+    "2c71f020d1ee4fe0"
   ],
   "recent_titles": [
-    "Building the tools and manufacturing capacity behind this effort with @AmkorTechnology, @Cadence, @Corning, @MicronTech, @ROKAutomation, @Siemens, SLB, @Synopsys, Wistron, and more. 🙌",
-    "Looking at those workspaces gave us a clear picture of how an autonomous offensive agent works under the hood.",
     "Congrats @AntonioNeri_HPE and our friends at @HPE on a great #HPEDiscover! Proud of what our teams are building together, from new EPYC servers to Helios and Helion racks.",
     "A great step for the open weight model movement!",
     "Can AI learn without humans? Tomorrow in NYC, the CEOs of @joinHandshake and @OpenRouter, @GarrettLord and @alexatallah will explore self-improving AI and the future of human work. Long waitlist, but we’re saving a few spots for our community.",
@@ -3191,6 +3195,8 @@
     "MAI-Transcribe 2.5 from @MicrosoftAI is live on OpenRouter Microsoft AI's newest speech-to-text model transcribes an hour of audio in 6 seconds, with keyword biasing for up to 10,000 terms for product names, jargon and proper nouns.",
     "🚨 MUSE LAUNCH ALERT 🚨 bom dia brasil, muse is live!! 🇧🇷 keep it away from the caipirinhas 🍸",
     "Yes - it was a bipartisan consensus until very recently. And that bipartisan consensus was *working* in every way. We are now embarking on a very risky path.",
-    "The biggest lie the legacy media tells is choosing what to talk about in the first place! Choosing the narrative is the primary tool of propaganda. It is not technically a falsehood, which is what makes it so effective."
+    "The biggest lie the legacy media tells is choosing what to talk about in the first place! Choosing the narrative is the primary tool of propaganda. It is not technically a falsehood, which is what makes it so effective.",
+    "Interesting awakening to $LSCC, even though I deep dove them and their entire solution including the security/crypto layers their FPGAs offer. Screen shot is from their excellent white paper on this matter.",
+    "I like this quote from AWS Matt Wood \"where you build determines what you build.\" This is apt IMO and the cloud competitive battlefield for the diffusion of enterprise AI is ripe!"
   ]
 }
