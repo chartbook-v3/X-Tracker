@@ -1301,7 +1301,8 @@
     "2128583660668682687",
     "2128582556442669301",
     "2128571619237138797",
-    "2128575376754667619"
+    "2128575376754667619",
+    "2128582554756501684"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3097,10 +3098,11 @@
     "b22ef0310dd6df97",
     "faa82be7f724cbbe",
     "c692045629ba7350",
-    "7c5e4b618ea7b5de"
+    "7c5e4b618ea7b5de",
+    "56c06df1f8ee9382",
+    "31b99aaa8341f521"
   ],
   "recent_titles": [
-    "WILLIAMS $WMB SIGNS A 20-YEAR DEAL WITH AN INVESTMENT-GRADE HYPERSCALER FOR PROJECT ARGO, A 2.5-GIGAWATT TEXAS POWER PROJECT. FIRST POWER EXPECTED IN Q4'28",
     "NHTSA says final rules allowing vehicles without steering wheels or pedals are coming \"in the near future.\" NHTSA Administrator Jonathan Morrison said: • Draft AV guidance is \"moving along,\" and parts of it should be shared soon. • NHTSA has proposed cha",
     "$CRWD CEO GEORGE KURTZ ON THE COST OF FINDING ONE SOFTWARE VULNERABILITY: FRONTIER AI MODEL: $10 CROWDSTRIKE'S OWN MODELS: $0.03 CROWDSTRIKE IS \"AT PARITY OR BETTER\" ON ACCURACY IN MANY USE CASES.",
     "Commerce Secretary Howard Lutnick fires back over his Dec. 17 Nvidia testimony:",
@@ -3249,6 +3251,7 @@
     "Perplexity Teammates can work for you while you drive.",
     "Standard tool calling treats the LLM like a slow, expensive for-loop. Every search, page fetch, or API call forces a full model round-trip and dumps raw payloads (HTML, transcripts, JSON) into the context window.",
     "the early birds are loving the muse charm! excited to keep improving it for everyone!",
-    "muse charm is the most delightful little camera 📸 ♥️"
+    "muse charm is the most delightful little camera 📸 ♥️",
+    "We added Code Mode (programmatic_tool_calling) to the Perplexity Agent API."
   ]
 }
