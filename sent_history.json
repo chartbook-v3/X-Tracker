@@ -1289,7 +1289,8 @@
     "2128534615040340212",
     "2128546562112663878",
     "2128353575755825574",
-    "2128544886693736453"
+    "2128544886693736453",
+    "2128566267380736350"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3065,10 +3066,11 @@
     "a6731fb80ec01992",
     "78a9ee3cd323b6f5",
     "596b803cc9cf9474",
-    "5d16ce43358e07ae"
+    "5d16ce43358e07ae",
+    "f183aa797e6dd09e",
+    "ae3ac5dc3dc4e77c"
   ],
   "recent_titles": [
-    "on-prem deployments of our models now supported, in partnership with AWS:",
     "BREAKING: US job openings jumped +214,000 in October, to 7.74 million, the highest since May 2024, beating expectations of 7.43 million. Since December 2025, available vacancies have risen +1.19 million.",
     "As South Park put it, Bono is the world’s biggest turd",
     "BREAKING: The Dow Jones Industrial Average closes higher for the 7th day in a row, posting its listing win streak since May 2025.",
@@ -3217,6 +3219,7 @@
     "\"Of course agents communicate with each other when given a chance, and can be organized into complex structures to do real work.\" That was stuff that just happened.",
     "Spells: a first-person spell-casting game Perplexity Computer built on Multiagent effort, that you can play in your browser at You cast eleven spells with your bare hands at iron machines in a walled abbey at night.",
     "Looks like it's over",
-    "Too early for AWS to be talking about their honeypot solutions to fool threats? JK sort of lol. This technical keynote from AWS at re:Invent is excellent."
+    "Too early for AWS to be talking about their honeypot solutions to fool threats? JK sort of lol. This technical keynote from AWS at re:Invent is excellent.",
+    "SETEC ASTRONOMY (No, I don't have any private cryptography knowledge I am alluding to, and this is mostly a joke. Mostly)"
   ]
 }
