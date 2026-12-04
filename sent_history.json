@@ -1443,7 +1443,8 @@
     "2128796425622552680",
     "2128798065846817220",
     "2128800442318799015",
-    "2128830129464078800"
+    "2128830129464078800",
+    "2128844686378827875"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3457,10 +3458,11 @@
     "bfb16e4f195c4b03",
     "cee04b2d822fe49d",
     "9a918dba59fef649",
-    "e38b0e17e9094807"
+    "e38b0e17e9094807",
+    "349cea30298faaf3",
+    "20bea26fbbc705c1"
   ],
   "recent_titles": [
-    "Looks like it's over",
     "Too early for AWS to be talking about their honeypot solutions to fool threats? JK sort of lol. This technical keynote from AWS at re:Invent is excellent.",
     "SETEC ASTRONOMY (No, I don't have any private cryptography knowledge I am alluding to, and this is mostly a joke. Mostly)",
     "In just 4 months, @mercor doubled its inference volume on OpenRouter for the same spend. Today, Mercor runs 90%+ of its tokens on open-weight models and pays ~80% less per token, with security gaurdrails enforced on every request.",
@@ -3609,6 +3611,7 @@
     "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency",
     "Just ask Grok",
     "\"A third round of mediation between Micron and a union in Taoyuan, Taiwan, ended without agreement on December 4, and the union now plans an open-ended hunger strike starting December 7.\" $MU",
-    "Welcome to US Jobs Friday."
+    "Welcome to US Jobs Friday.",
+    "BREAKING: The US economy unexpectedly loses -6,000 jobs in November, well below expectations of +92,000. The unemployment rate fell to 4.0%, below expectations of 4.1%. October's job number was also revised down by -21,000 jobs."
   ]
 }
