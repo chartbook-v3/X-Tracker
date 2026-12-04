@@ -1494,7 +1494,8 @@
     "2128904237568639070",
     "2128922449806831673",
     "2128930081397510319",
-    "2128930687721877601"
+    "2128930687721877601",
+    "2128929750450098670"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3593,10 +3594,11 @@
     "01d5c33fc0f0e4af",
     "f894dacd2fcaea79",
     "c6adfa10cfb720ec",
-    "d730281172a1b349"
+    "d730281172a1b349",
+    "df237c62869d3498",
+    "dde1e4d42a12cd03"
   ],
   "recent_titles": [
-    "BREAKING: Anthropic, $ANT, is joining the Nasdaq 100 on December 21st. The stock surges to a new record high on the news, now worth over $1.6 trillion.",
     "A $30 gadget can beat you at chess. Is it smarter than you? Where is the domestic robot that can load your dishwasher and clean your house?",
     "Introducing the best work song I’ve been listening to lately. 100% my personal taste.",
     "Haha soon, I see people finding features hidden in the software 😉",
@@ -3745,6 +3747,7 @@
     "\"Most of the Claude models we released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs\" Well, he is clearly not talking about the big teacher models here",
     "One day, there will be Cybertruck V2 made using SI and Optimus that can be highly customized per owner. Doesn’t get cooler than that.",
     "𝕏 keeps reaching new all-time highs of usage!",
-    "BREAKING: MicroStrategy, $MSTR, extends losses to nearly -10% on the day as unrealized losses on the company’s Bitcoin holdings near -$23 billion. The stock is now down -88% from its record high."
+    "BREAKING: MicroStrategy, $MSTR, extends losses to nearly -10% on the day as unrealized losses on the company’s Bitcoin holdings near -$23 billion. The stock is now down -88% from its record high.",
+    "Wireless networks are opening new possibilities for AI in the physical world. That could mean less time looking for stadium parking, faster conversations with robots, and machines that can navigate more flexibly through factories."
   ]
 }
