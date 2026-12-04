@@ -1464,7 +1464,8 @@
     "2128865683492450607",
     "2128867034301694144",
     "2128868427930472734",
-    "2128870033157738777"
+    "2128870033157738777",
+    "2128879171405258983"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3515,10 +3516,11 @@
     "0aafc5a199017b82",
     "8b9c33ab153e522e",
     "4e81a4955f9d240f",
-    "749022b732a980fa"
+    "749022b732a980fa",
+    "620a54591e637fe6",
+    "c20baaa686c3db52"
   ],
   "recent_titles": [
-    "Let’s make the last race our fastest yet. Good luck to the number 1 team.",
     "Cutting out redundant round-trips and keeping raw payloads out of context improves both accuracy and cost with the exact same models.",
     "Tesla shareholder meeting underway!",
     "Tesla’s decision to scrap its next AI chip for self-driving vehicles highlights how the memory crunch is complicating Elon Musk’s hardware ambitions.",
@@ -3667,6 +3669,7 @@
     "A puzzling jobs report: payrolls fell, but so did the unemployment rate. For the Fed, the jobless rate is the better gauge, so inflation is still calling the shots. But the labor-market acceleration story can go on vacation until next month.",
     "Snowflake’s usage-based pricing lets it earn more as customers use more of its software.",
     "Market volatility has fallen sharply: On Wednesday, the S&P 500’s intraday trading range was just 0.62%, its lowest since October 29th. This marks a sharp decline from the 4.42% recorded on Friday, November 20th, the highest reading since April 2025.",
-    "BREAKING: The S&P 500 extends losses to nearly -1.5% on the day after the US economy loses jobs in November and reports emerge that Nvidia, $NVDA, is set to delay its 10-Q filing. The Nasdaq 100 is now down -2.5% on the day."
+    "BREAKING: The S&P 500 extends losses to nearly -1.5% on the day after the US economy loses jobs in November and reports emerge that Nvidia, $NVDA, is set to delay its 10-Q filing. The Nasdaq 100 is now down -2.5% on the day.",
+    "BREAKING: Oracle stock, $ORCL, extends losses to -71% from its record high, now trading at its lowest level since May 2023. Oracle's 5-year credit default swap spreads have widened to a new record high."
   ]
 }
