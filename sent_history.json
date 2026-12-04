@@ -1505,7 +1505,8 @@
     "2128942479470645543",
     "2128941754313269431",
     "2128934888157896853",
-    "2128949995361493013"
+    "2128949995361493013",
+    "2128953269246448061"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3619,10 +3620,11 @@
     "0c28bbd2608253dd",
     "803f6e84acde1b0a",
     "263c2969fdc1fadf",
-    "02a569c88baa00f1"
+    "02a569c88baa00f1",
+    "78409ea0708b8a87",
+    "4398780acba32081"
   ],
   "recent_titles": [
-    "If they have solved some fundamental challenge in building a usable quantum computer then I'd very much like to see them pointed at fusion reactors instead",
     "Tibo's resets didn't work They need to launch better models Neon and Opus 5.5 are stealing the show",
     "BREAKING: US household debt surged +$334 billion in Q3 2026, to a record $19.1 trillion. This marks the largest quarterly increase since Q4 2022. Since the start of 2022, total household debt has risen +$4.96 trillion.",
     "I caused Claude to do an analysis of the changelog, and there is no sign of an acceleration in major launches, though updates are increasing.",
@@ -3771,6 +3773,7 @@
     "Some AI developers are reselling GPU capacity they rented but no longer need.",
     "new guide: getting started with the Gemini Decisions API why use it: - calibrated yes/no, choice, and rubric scores (up to 1,000 per call) - fast (50-100 ms) compute, low cost ($0.10/1M input, $0 output) - multimodal: text, images, audio, video, PDFs",
     "DoNotPay CEO Joshua Browder has raised a $100 million venture fund, for those who have dropped out of or skipped attending college, he told The Information exclusively.",
-    "Amazon used Nvidia GPUs to pretrain Ergo, its new open-weight AI model. AWS CTO Matt Wood said Amazon had a fixed supply of Trainium chips and prioritized using them to make the model run more efficiently."
+    "Amazon used Nvidia GPUs to pretrain Ergo, its new open-weight AI model. AWS CTO Matt Wood said Amazon had a fixed supply of Trainium chips and prioritized using them to make the model run more efficiently.",
+    "BREAKING: Chinese hackers are most likely responsible for the several recent cyberattacks on US government systems, including networks used by the CIA and FBI, per NY Times. Details include: 1."
   ]
 }
