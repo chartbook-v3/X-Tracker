@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """
-X-Tracker - 글로벌 빅테크·AI·반도체·매크로·네오클라우드 주요 인사 및 공식 계정 68곳 X(트위터) 24시간 실시간 추적 봇
+X-Tracker - 글로벌 빅테크·AI·반도체·매크로·네오클라우드 주요 인사 및 공식 계정 69곳 X(트위터) 24시간 실시간 추적 봇
 - 출력 대상: 텔레그램 채널 (@chartbookx)
 - 핵심 개선 사항:
-  1) 고빈도 핵심 인물(일론 머스크 등) 단독 쿼리 + 나머지 소그룹 35개 분할 (저빈도 CEO·공식 그룹은 24h 윈도우 적용)
+  1) 고빈도 핵심 인물(일론 머스크 등) 단독 쿼리 + 나머지 소그룹 36개 분할 (저빈도 CEO·공식 그룹은 24h 윈도우 적용)
   2) 키워드 필터 전면 폐지(누락 방지) + 최소 위생 필터만 유지 (빈 리포스트 껍데기·초단문·짧은 답글·스포츠/연예 노이즈만 차단)
   3) X Article(장문 아티클) 블록 추출 지원 + URL 단독 입력 번역 환각 차단 가드레일
   4) X Snowflake 64비트 Status ID 기반 100% 정확한 UTC 발행시각 및 원작성자 핸들 검증
@@ -87,7 +87,7 @@ X_VIP_PROFILES = {
     "iancutress": "X ｜ 이안 커트리스(모어댄무어 대표·테크테크포테이토)",
     "markgurman": "X ｜ 마크 거먼(블룸버그 글로벌 테크 에디터)",
     "jukan05": "X ｜ 주칸(반도체 공급망 분석가)",
-    # 2. 거시경제(매크로) · 월가 시장 전략가 (7명)
+    # 2. 거시경제(매크로) · 월가 시장 전략가 (8명)
     "nicktimiraos": "X ｜ 닉 티미라오스(월스트리트저널 수석경제기자)",
     "elerianm": "X ｜ 모하메드 엘-에리언(알리안츠 수석경제고문·와튼스쿨 교수)",
     "schuldensuehner": "X ｜ 홀거 츠셰피츠(디 벨트 선임경제에디터)",
@@ -95,6 +95,7 @@ X_VIP_PROFILES = {
     "kobeissiletter": "X ｜ 코베이시 레터(애덤 코베이시 편집장)",
     "gavinsbaker": "X ｜ 개빈 베이커(아트레이디스 경영총괄 CIO)",
     "markzandi": "X ｜ 마크 잔디(무디스 애널리틱스 수석 이코노미스트)",
+    "tickerplus": "X ｜ 티커트렌드(대체데이터·AI 매출 분석)",
     # 3. AI 연구자 · 빌더 · 뉴스 큐레이터 (11명)
     "karpathy": "X ｜ 안드레이 카파시(앤트로픽 사전학습 연구원)",
     "jeffdean": "X ｜ 제프 딘(디스커버리 루프 공동창립자·CEO)",
@@ -206,6 +207,7 @@ LOW_FREQ_GROUPS = {
     "X-Macro1",
     "X-Macro2",
     "X-Macro3",
+    "X-Macro-TickerPlus",
     "X-AI-Res1",
     "X-AI-Res2",
     "X-AI-Res3",
@@ -217,7 +219,7 @@ LOW_FREQ_GROUPS = {
     "X-Policy-Sacks",
 }
 
-# 고빈도 3개 그룹(when:2h) + 저/중빈도 및 색인 지연 방어 32개 그룹(when:1d) = 총 35개 정밀 분할 쿼리
+# 고빈도 3개 그룹(when:2h) + 저/중빈도 및 색인 지연 방어 33개 그룹(when:1d) = 총 36개 정밀 분할 쿼리
 X_QUERY_GROUPS = [
     # 고빈도 실시간 VIP 단독 쿼리 (when:2h)
     ("X-ElonMusk", ["elonmusk"]),
@@ -252,6 +254,7 @@ X_QUERY_GROUPS = [
     ("X-Macro1", ["NickTimiraos", "elerianm", "Schuldensuehner"]),
     ("X-Macro2", ["charliebilello"]),
     ("X-Macro3", ["Markzandi"]),
+    ("X-Macro-TickerPlus", ["tickerplus"]),
     # AI 연구자·빌더 소그룹 (when:1d)
     ("X-AI-Res1", ["AndrewYNg", "ylecun", "DrJimFan"]),
     ("X-AI-Res2", ["emollick", "rowancheung"]),
