@@ -1480,7 +1480,8 @@
     "2128891957984559345",
     "2128896490370114014",
     "2128870733111586953",
-    "2128899141518623106"
+    "2128899141518623106",
+    "2128866992077603250"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3555,10 +3556,11 @@
     "991153f97715f2fc",
     "56571aa179d68bdb",
     "a63e2d1047d8451a",
-    "d09655433ec185bc"
+    "d09655433ec185bc",
+    "608bf7786f71283b",
+    "eb4fb4acabbaf420"
   ],
   "recent_titles": [
-    "Customers are using Perplexity Multiagent for supply chain research: identifying suppliers who can get you the same parts while saving on tariff duties.",
     "Given we have been writing on the topic of agentic security/cyber security since June, because its timely again, resurfacing our CSO report. We did two studies with decision makers on AI adoption trends this year.",
     "Took a while to get $CRDO note to CS Atlas but its there now for clients/subs. We still think they are one of the best beneficiaries as compute moves to the scale up (row) domain.",
     "New Video: The State of the Markets...",
@@ -3707,6 +3709,7 @@
     "One reason Seinfeld is so great is that they're so generous with plot. Ideas that other writers would dole out over several episodes they combine into one.",
     "Let's get this straight: The narrative is now that Nvidia, $NVDA, is \"the next Enron\" because of an anticipated delay in its 10-Q filing?",
     "YouTube has discussed letting outside ad tech firms such as Yahoo sell its ads, a major shift for one of digital media's most closed ad systems.",
-    "you have got to be kidding me…"
+    "you have got to be kidding me…",
+    "If you use stochastic auto-regressive prediction as a way to generate many hypotheses, and then evaluate the various hypotheses and output the best one, the overall process: 1. is no-longer auto-regressive (the argument in this slide only applies to the auto-r"
   ]
 }
