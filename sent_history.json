@@ -1342,7 +1342,8 @@
     "2128610260156117235",
     "2128663976989081662",
     "2128646865981944088",
-    "2128653093068042563"
+    "2128653093068042563",
+    "2128670372413493736"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3202,10 +3203,11 @@
     "76a145594610fff0",
     "75a2d68e27d22f5e",
     "55fd978983540160",
-    "c219729699a548cd"
+    "c219729699a548cd",
+    "9571679390709c5d",
+    "a522124d09d02560"
   ],
   "recent_titles": [
-    "Elon confirms Tesla's robotaxis will soon operate on highways. This will drastically cut down travel times, in some cases by more than half.",
     "I’ve been meeting triage all day and missed the request to include SpaceX",
     "Thank you, @JordanJacobs10 and @radicalvcfund's whole team for the amazing partnership! We could not have gotten to this point without all your collective amazing help. 🙏",
     "CEO of Cloudflare. The rumored big cryptoanalysis AI breakthrough seems to be a real thing. Crazy times.",
@@ -3354,6 +3356,7 @@
     "A $30 gadget can beat you at chess. Is it smarter than you? Where is the domestic robot that can load your dishwasher and clean your house?",
     "Introducing the best work song I’ve been listening to lately. 100% my personal taste.",
     "Haha soon, I see people finding features hidden in the software 😉",
-    "Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-to-many relationships between tables It starts with \"uvx --pre datasette sightings.db --create --root\" - no install needed http"
+    "Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-to-many relationships between tables It starts with \"uvx --pre datasette sightings.db --create --root\" - no install needed http",
+    "BREAKING: US corporate profits after tax as a % of GDP rose +0.3 percentage points in Q3 2025, to a record 12.2%. This ratio has surged +3.1 percentage points since the 2020 pandemic."
   ]
 }
