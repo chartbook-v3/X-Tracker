@@ -1500,7 +1500,8 @@
     "2128912238547173797",
     "2128937274415231065",
     "2128931318352560163",
-    "2128937271537861069"
+    "2128937271537861069",
+    "2128941408497332415"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3604,10 +3605,11 @@
     "dde1e4d42a12cd03",
     "8fc70fd600274f67",
     "abaf7c4a8f935267",
-    "0939802f4d6f74c4"
+    "0939802f4d6f74c4",
+    "f29df23f603c156a",
+    "bf88353d54b2e3f7"
   ],
   "recent_titles": [
-    "Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-to-many relationships between tables It starts with \"uvx --pre datasette sightings.db --create --root\" - no install needed http",
     "BREAKING: US corporate profits after tax as a % of GDP rose +0.3 percentage points in Q3 2025, to a record 12.2%. This ratio has surged +3.1 percentage points since the 2020 pandemic.",
     "Definitely NOT The case for smaller or local models - I only just about trust Opus 5.5 and Fable 5.2 not to fall for attacks",
     "He published that before the \"joint statement\" by those 8 huge companies came out, I've been hoping he might post an update based on the (thin) new information we got from that",
@@ -3756,6 +3758,7 @@
     "Wireless networks are opening new possibilities for AI in the physical world. That could mean less time looking for stadium parking, faster conversations with robots, and machines that can navigate more flexibly through factories.",
     "Here is a copy on YouTube in case that is useful. Fable wrote the text and used the ElevenLabs API for narration. I only gave a couple prompts of minor guidance.",
     "The Information | TITV | December 04, 2026",
-    "Blender usage on Perplexity is growing. Here’s one example of reconstructing the International Space Station to photorealistic accuracy."
+    "Blender usage on Perplexity is growing. Here’s one example of reconstructing the International Space Station to photorealistic accuracy.",
+    "Sentiment update: The newest narrative is now that Nvidia, $NVDA, is the next Enron and the entire AI Revolution is built on an accounting illusion."
   ]
 }
