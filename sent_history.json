@@ -1503,7 +1503,9 @@
     "2128937271537861069",
     "2128941408497332415",
     "2128942479470645543",
-    "2128941754313269431"
+    "2128941754313269431",
+    "2128934888157896853",
+    "2128949995361493013"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3613,11 +3615,13 @@
     "725dc1730987c9b8",
     "f172dad4b5ae88b7",
     "8dd8c9c1f59c93b6",
-    "df604c3f8270a3d2"
+    "df604c3f8270a3d2",
+    "0c28bbd2608253dd",
+    "803f6e84acde1b0a",
+    "263c2969fdc1fadf",
+    "02a569c88baa00f1"
   ],
   "recent_titles": [
-    "He published that before the \"joint statement\" by those 8 huge companies came out, I've been hoping he might post an update based on the (thin) new information we got from that",
-    "Marion Tinsley, checkers \"Psyho\" Dębiak, heuristic programming. Lee Sedol, Go Ruslan Ponomariov, chess All are what I would call “John Henrys,” the last human to beat the best AI at a particular task.",
     "If they have solved some fundamental challenge in building a usable quantum computer then I'd very much like to see them pointed at fusion reactors instead",
     "Tibo's resets didn't work They need to launch better models Neon and Opus 5.5 are stealing the show",
     "BREAKING: US household debt surged +$334 billion in Q3 2026, to a record $19.1 trillion. This marks the largest quarterly increase since Q4 2022. Since the start of 2022, total household debt has risen +$4.96 trillion.",
@@ -3765,6 +3769,8 @@
     "Blender usage on Perplexity is growing. Here’s one example of reconstructing the International Space Station to photorealistic accuracy.",
     "Sentiment update: The newest narrative is now that Nvidia, $NVDA, is the next Enron and the entire AI Revolution is built on an accounting illusion.",
     "Some AI developers are reselling GPU capacity they rented but no longer need.",
-    "new guide: getting started with the Gemini Decisions API why use it: - calibrated yes/no, choice, and rubric scores (up to 1,000 per call) - fast (50-100 ms) compute, low cost ($0.10/1M input, $0 output) - multimodal: text, images, audio, video, PDFs"
+    "new guide: getting started with the Gemini Decisions API why use it: - calibrated yes/no, choice, and rubric scores (up to 1,000 per call) - fast (50-100 ms) compute, low cost ($0.10/1M input, $0 output) - multimodal: text, images, audio, video, PDFs",
+    "DoNotPay CEO Joshua Browder has raised a $100 million venture fund, for those who have dropped out of or skipped attending college, he told The Information exclusively.",
+    "Amazon used Nvidia GPUs to pretrain Ergo, its new open-weight AI model. AWS CTO Matt Wood said Amazon had a fixed supply of Trainium chips and prioritized using them to make the model run more efficiently."
   ]
 }
