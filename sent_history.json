@@ -1502,7 +1502,8 @@
     "2128931318352560163",
     "2128937271537861069",
     "2128941408497332415",
-    "2128942479470645543"
+    "2128942479470645543",
+    "2128941754313269431"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3610,10 +3611,11 @@
     "f29df23f603c156a",
     "bf88353d54b2e3f7",
     "725dc1730987c9b8",
-    "f172dad4b5ae88b7"
+    "f172dad4b5ae88b7",
+    "8dd8c9c1f59c93b6",
+    "df604c3f8270a3d2"
   ],
   "recent_titles": [
-    "Definitely NOT The case for smaller or local models - I only just about trust Opus 5.5 and Fable 5.2 not to fall for attacks",
     "He published that before the \"joint statement\" by those 8 huge companies came out, I've been hoping he might post an update based on the (thin) new information we got from that",
     "Marion Tinsley, checkers \"Psyho\" Dębiak, heuristic programming. Lee Sedol, Go Ruslan Ponomariov, chess All are what I would call “John Henrys,” the last human to beat the best AI at a particular task.",
     "If they have solved some fundamental challenge in building a usable quantum computer then I'd very much like to see them pointed at fusion reactors instead",
@@ -3762,6 +3764,7 @@
     "The Information | TITV | December 04, 2026",
     "Blender usage on Perplexity is growing. Here’s one example of reconstructing the International Space Station to photorealistic accuracy.",
     "Sentiment update: The newest narrative is now that Nvidia, $NVDA, is the next Enron and the entire AI Revolution is built on an accounting illusion.",
-    "Some AI developers are reselling GPU capacity they rented but no longer need."
+    "Some AI developers are reselling GPU capacity they rented but no longer need.",
+    "new guide: getting started with the Gemini Decisions API why use it: - calibrated yes/no, choice, and rubric scores (up to 1,000 per call) - fast (50-100 ms) compute, low cost ($0.10/1M input, $0 output) - multimodal: text, images, audio, video, PDFs"
   ]
 }
