@@ -1450,7 +1450,9 @@
     "2128703828820443219",
     "2128845448265990201",
     "2128846567838998573",
-    "2128847271483830404"
+    "2128847271483830404",
+    "2128848825380995439",
+    "2128849168248824084"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3476,11 +3478,12 @@
     "7e729d580e89f17e",
     "f470edb0b916ae5d",
     "33d97bc96a3851f7",
-    "c01de96af1a4aeb6"
+    "c01de96af1a4aeb6",
+    "d483bf74f375b5c0",
+    "5941cd1c917d987b",
+    "b69438dbda897f1d"
   ],
   "recent_titles": [
-    "lots of fun little details in the muse charm ♥️",
-    "Introducing ChatGPTforce — expanding our partnership with @salesforce",
     "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit their communities. Nonprofits can choose whichever AI tools best serve their work.",
     "Perplexity Teammates can work for you while you drive.",
     "Standard tool calling treats the LLM like a slow, expensive for-loop. Every search, page fetch, or API call forces a full model round-trip and dumps raw payloads (HTML, transcripts, JSON) into the context window.",
@@ -3628,6 +3631,8 @@
     "SMOOVE OFF",
     "BREAKING: Gold and silver prices rise after the US economy unexpectedly loses -6,000 jobs in November.",
     "Private-sector employers added 61,000 jobs on average over the six months ended November. While that's lower than recent months, it is still up from a 26,000 jobs-per-month average in the year-earlier period.",
-    "BREAKING: President Trump says he \"saw nothing criminal\" in Nvidia, $NVDA, CEO Jensen Huang’s testimony, and wants Congress to conclude the hearings. Trump also says that Jensen Huang is \"going to have to go through this for a little while.\""
+    "BREAKING: President Trump says he \"saw nothing criminal\" in Nvidia, $NVDA, CEO Jensen Huang’s testimony, and wants Congress to conclude the hearings. Trump also says that Jensen Huang is \"going to have to go through this for a little while.\"",
+    "The US November Jobs Report came in weaker than expected, and not just on the demand side. Specifically: The economy lost 6,000 jobs, with the prior two months’ job creation revised down by 78,000; and Weekly earnings grew by just 0.2%.",
+    "The US Unemployment Rate moved down to 4.0% in November, its lowest level since January 2025. The Fed will hike rates 25 bps next week (up to 4.00-4.25%)."
   ]
 }
