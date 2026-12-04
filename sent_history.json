@@ -1343,7 +1343,9 @@
     "2128663976989081662",
     "2128646865981944088",
     "2128653093068042563",
-    "2128670372413493736"
+    "2128670372413493736",
+    "2128651007030956082",
+    "2128651709136379959"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3205,11 +3207,12 @@
     "55fd978983540160",
     "c219729699a548cd",
     "9571679390709c5d",
-    "a522124d09d02560"
+    "a522124d09d02560",
+    "e0990b878641b1fc",
+    "c30cc2e7cddcf481",
+    "6ec5d76b5037e548"
   ],
   "recent_titles": [
-    "I’ve been meeting triage all day and missed the request to include SpaceX",
-    "Thank you, @JordanJacobs10 and @radicalvcfund's whole team for the amazing partnership! We could not have gotten to this point without all your collective amazing help. 🙏",
     "CEO of Cloudflare. The rumored big cryptoanalysis AI breakthrough seems to be a real thing. Crazy times.",
     "No parking changes in this build, so that will likely come this weekend or soon after.",
     "The Tesla Model Y was the #1 best-selling car in November across all powertrains (gas, hybrid and electric) in these countries: • Australia • France • Ireland • Netherlands • Norway",
@@ -3357,6 +3360,8 @@
     "Introducing the best work song I’ve been listening to lately. 100% my personal taste.",
     "Haha soon, I see people finding features hidden in the software 😉",
     "Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-to-many relationships between tables It starts with \"uvx --pre datasette sightings.db --create --root\" - no install needed http",
-    "BREAKING: US corporate profits after tax as a % of GDP rose +0.3 percentage points in Q3 2025, to a record 12.2%. This ratio has surged +3.1 percentage points since the 2020 pandemic."
+    "BREAKING: US corporate profits after tax as a % of GDP rose +0.3 percentage points in Q3 2025, to a record 12.2%. This ratio has surged +3.1 percentage points since the 2020 pandemic.",
+    "Definitely NOT The case for smaller or local models - I only just about trust Opus 5.5 and Fable 5.2 not to fall for attacks",
+    "He published that before the \"joint statement\" by those 8 huge companies came out, I've been hoping he might post an update based on the (thin) new information we got from that"
   ]
 }
