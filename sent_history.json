@@ -1331,7 +1331,9 @@
     "2128640290038669466",
     "2128607048820502679",
     "2128648895085555964",
-    "2128626345533948243"
+    "2128626345533948243",
+    "2128536743968473448",
+    "2128655272940101676"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3175,11 +3177,13 @@
     "b5168d1ad5a44fff",
     "b0cf4b6cc1126aa4",
     "2029932093c3984c",
-    "f20d9f3954cca3e3"
+    "f20d9f3954cca3e3",
+    "cb8aa7a88c97089f",
+    "029023c0b159875f",
+    "9893ade22c05e265",
+    "427c621cdb3b5c4a"
   ],
   "recent_titles": [
-    "Tesla just registered another 117 Cybercabs for its Robotaxi fleet, bringing the total number registered to date to 1,224, according to the Texas DMV.",
-    "Good to see the industry coming together to drive this important transition to post-quantum crypto!",
     "A $3.1B AI chip loan backed by $NVDA for Indonesian 🇮🇩 AI Infra company Zankore has stalled, with lead banks still unable to complete syndication after missing their end-of-October target.",
     "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography: We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in t",
     "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle are jointly urging organizations to upgrade their encryption using NIST’s post-quantum cryptography standards “as soon as possible,” following NSA warnings over advances in AI an",
@@ -3327,6 +3331,8 @@
     "Financial institutions are scrambling for liquidity: Primary dealers offered the US Treasury a record $75.8 billion in 10Y notes and 20Y bonds for buyback on Wednesday.",
     "You mean you've had people impersonating you, or that you've had emails from this address?",
     "This #IDPD, we’re celebrating disability communities around the world. We have always believed in making technology for everyone, and that’s why accessibility is built into everything we do.",
-    "This video with @Kantrowitz is from March 2025. Dario's piece that mentions the \"country of a geniuses in a data center\" is from October 2024. Never mind geniuses, where is the robot that can clean my house?"
+    "This video with @Kantrowitz is from March 2025. Dario's piece that mentions the \"country of a geniuses in a data center\" is from October 2024. Never mind geniuses, where is the robot that can clean my house?",
+    "It improves on MAI-Transcribe 2 across the board: 2x faster, 65 languages with auto-detection and code switching, 66% fewer diarization errors, word-level timestamps, and clean or verbatim transcripts.",
+    "BREAKING: The Strategic Petroleum Reserve (SPR) fell -3.0 million barrels last week, to 270.5 million barrels, its 2nd-lowest on record in data going back to August 1982."
   ]
 }
