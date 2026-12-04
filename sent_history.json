@@ -1422,7 +1422,16 @@
     "2128729737656992009",
     "2128740662032179318",
     "2128746614563258680",
-    "2128753697047859488"
+    "2128753697047859488",
+    "2128517221513326933",
+    "2128517543023571214",
+    "2128517997191135393",
+    "2128527009261465922",
+    "2128539457683132831",
+    "2128577231622480334",
+    "2128579458374185433",
+    "2128600065333670134",
+    "2128694263995322698"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3407,17 +3416,18 @@
     "901a29c67665dff8",
     "48a2a844fc50b05c",
     "3c05e45d677407ae",
-    "2e99bff015cb9d47"
+    "2e99bff015cb9d47",
+    "8cad9c26406aa801",
+    "406744251df9ef45",
+    "7dc0be61f14d3b28",
+    "c18659629a2874ea",
+    "f42d025fd3956621",
+    "376cdffed0c0aae5",
+    "700fa820869ddaf8",
+    "ed8568c7a3c7c599",
+    "4e5863084314c096"
   ],
   "recent_titles": [
-    "Like I did here, I'm going to map every hyperscaler and neocloud (coreweave, nebius, iren) against our CIO/CTO/CSO surveys and the challenges they have and which clouds offer the most complete solutions needed for enterprises to to scale AI and create a",
-    "You can build with Ergo on Perplexity’s Orchestrator API. Ergo is America’s best open weights model with a 1M token context window and pretty good for coding.",
-    "The best transcription model in the world just got even better!",
-    "MedGemma 2 is now available on Hugging Face, LiteRT-LM, Ollama, and Google Cloud Gemini platform. Read more:",
-    "MedGemma 2 is our most advanced open model for healthcare, built on Gemma 4.",
-    "BREAKING: US Commerce Secretary Howard Lutnick confirms he will attend a public hearing on December 17th. “See you on the 17th means I will be at the public hearing on the 17th. I WILL see you then,” he says.",
-    "Say hello to AMD Ryzen AI Halo. 👋 Big local AI capability, packed into a full x86 PC.",
-    "Minimax M4 looks great",
     "Jensen was worried about this",
     "MAI-Transcribe 2.5 from @MicrosoftAI is live on OpenRouter Microsoft AI's newest speech-to-text model transcribes an hour of audio in 6 seconds, with keyword biasing for up to 10,000 terms for product names, jargon and proper nouns.",
     "🚨 MUSE LAUNCH ALERT 🚨 bom dia brasil, muse is live!! 🇧🇷 keep it away from the caipirinhas 🍸",
@@ -3559,6 +3569,14 @@
     "Our tracking shows OpenAI’s weekly ARR growth slowed by 92%, from 3.2% a week during Aug 27–Sep 24 to 0.24% a week during Oct 2–Nov 25",
     "JAPAN'S KIOXIA PLANS UP TO ¥2.2 TRILLION SHARE BUYBACK",
     "Remind me in 10 years",
-    "Ahahahaha Hahahahah Hahahahaha Hahahaha"
+    "Ahahahaha Hahahahah Hahahahaha Hahahaha",
+    "NEW Power On Podcast: I sit down with Meta CTO @boztank Chief Design Officer Alan Dye, in Dye's first podcast interview since leaving Apple. We talk about Muse, Charm, Apple's AI struggles and Meta's hardware plans.",
+    "Alan Dye, in his first podcast interview since leaving Apple, tells me how Mark Zuckerberg recruited him over dinner, why he made the leap after nearly 20 years, his thoughts on the Vision Pro and of course gives his response to Liquid Glass critics.",
+    "NEW: Meta is considering a phone-like device and is putting shelved products, including a smartwatch, back on the calendar. Asked about a larger rectangular device with a screen, CTO Andrew Bosworth said, \"I'd consider it.\"",
+    "NEW: Meta-Apple ties are \"thawing day by day,\" Meta CTO Boz says, calling it \"a bit of a one-sided rivalry\" and Apple's AI transition \"a humbling period.\" In his first comments since leaving Apple, Alan Dye discusses why he left and Liquid Glass.",
+    "I've finally been stumped in Apple trivia. @HeySamantha reminds me that Apple once sold a $29 Apple Pencil Case (and it even came in Product Red). Who knew?",
+    "That one I remember - and still have somewhere",
+    "The new Power On Podcast episode with Alan Dye and Boz from Meta is now live on YouTube. Enjoy!",
+    "In other words, every single app has been updated for the Duo other than @LinkedIn"
   ]
 }
