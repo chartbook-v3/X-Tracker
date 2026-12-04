@@ -1418,7 +1418,8 @@
     "2128681422991040986",
     "2128681426409456115",
     "2128682941895319958",
-    "2128692140079562979"
+    "2128692140079562979",
+    "2128729737656992009"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3398,10 +3399,10 @@
     "5bd71a2a9ef8579e",
     "5cf0d20abf3f1db2",
     "7451443ed1ffc62e",
-    "c04b1717e6383507"
+    "c04b1717e6383507",
+    "4cfd855a3dbab887"
   ],
   "recent_titles": [
-    "What can quadrillions of tokens tell us about AI in 2026? Find out next week.",
     "Tesla is considering adapting AI chips designed primarily for its Optimus humanoid robot and data centers for use in cars. But the chips’ higher power consumption could reduce vehicles’ driving range.",
     "I know there's a lot going on. But this is also really important. People need to wrap their heads around this risk.",
     "We have only had real AI agents for a year or so. Moltbook and Gas Town both happened in 2026.",
@@ -3550,6 +3551,7 @@
     "Inkling 2 Mini (@thinkymachines) and Qwen3.8 27B (@Alibaba_Qwen) achieve the same Artificial Analysis Intelligence Index score.",
     "We ran our local inference benchmark, AA-AgentPerf-Local, on a DGX Spark to compare Inkling 2 Mini and three precisions of Qwen3.8 27B (official BF16 and FP8, and NVFP4).",
     "Qwen4 35B A3B costs $0.55 per Intelligence Index task, about the same as Inkling 2 Mini ($0.59) and Qwen3.8-Flash-Next ($0.57), and ~6x less than Qwen3.8 27B ($3.53)",
-    "Posted earlier: Via @TheEconomist: Reflection on first meeting Warren Buffett, and on the “what” and the “how” behind his incredible six-decade success. #warrenbuffett"
+    "Posted earlier: Via @TheEconomist: Reflection on first meeting Warren Buffett, and on the “what” and the “how” behind his incredible six-decade success. #warrenbuffett",
+    "Our tracking shows OpenAI’s weekly ARR growth slowed by 92%, from 3.2% a week during Aug 27–Sep 24 to 0.24% a week during Oct 2–Nov 25"
   ]
 }
