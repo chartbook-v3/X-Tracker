@@ -1444,7 +1444,10 @@
     "2128798065846817220",
     "2128800442318799015",
     "2128830129464078800",
-    "2128844686378827875"
+    "2128844686378827875",
+    "2128547395864789377",
+    "2128844980341084671",
+    "2128703828820443219"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3460,12 +3463,14 @@
     "9a918dba59fef649",
     "e38b0e17e9094807",
     "349cea30298faaf3",
-    "20bea26fbbc705c1"
+    "20bea26fbbc705c1",
+    "a67ca3367aab6497",
+    "94712b8fb7184c94",
+    "9c43d080dd144ada",
+    "5df99f23e6f34011",
+    "c1af8da83689c4d2"
   ],
   "recent_titles": [
-    "Too early for AWS to be talking about their honeypot solutions to fool threats? JK sort of lol. This technical keynote from AWS at re:Invent is excellent.",
-    "SETEC ASTRONOMY (No, I don't have any private cryptography knowledge I am alluding to, and this is mostly a joke. Mostly)",
-    "In just 4 months, @mercor doubled its inference volume on OpenRouter for the same spend. Today, Mercor runs 90%+ of its tokens on open-weight models and pays ~80% less per token, with security gaurdrails enforced on every request.",
     "look at that little thang you know you want one",
     "Asset managers are betting on a surge in market volatility: Net Volatlity Index, $VIX, futures positioning among asset managers is up to +$50 million, its highest level since the 2022 bear market.",
     "BREAKING: Tesla, $TSLA, and SpaceX, $SPCX, are “rushing” to agree to deal terms for a merger before Christmas, per CNBC. If completed, this would mark the largest merger in history, creating a combined company valued at over $3.5 trillion.",
@@ -3612,6 +3617,9 @@
     "Just ask Grok",
     "\"A third round of mediation between Micron and a union in Taoyuan, Taiwan, ended without agreement on December 4, and the union now plans an open-ended hunger strike starting December 7.\" $MU",
     "Welcome to US Jobs Friday.",
-    "BREAKING: The US economy unexpectedly loses -6,000 jobs in November, well below expectations of +92,000. The unemployment rate fell to 4.0%, below expectations of 4.1%. October's job number was also revised down by -21,000 jobs."
+    "BREAKING: The US economy unexpectedly loses -6,000 jobs in November, well below expectations of +92,000. The unemployment rate fell to 4.0%, below expectations of 4.1%. October's job number was also revised down by -21,000 jobs.",
+    "Amazon Ergo looks like a great model, even better in all these metrics when it runs on Tranium/Sr3. Model evolution is trending very clearly to keep letting people do more for less $.",
+    "The U.S. economy lost 6,000 jobs on net in November, and employment in September and October combined was 78,000 lower than previously reported. The unemployment rate edged down to 4.0% (unrounded to 4.028% from 4.141%), the lowest since Jan.",
+    "SMOOVE OFF"
   ]
 }
