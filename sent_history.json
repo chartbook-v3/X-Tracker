@@ -1439,7 +1439,8 @@
     "2128769332998267367",
     "2128772334953910486",
     "2128791297641312704",
-    "2128729739741233590"
+    "2128729739741233590",
+    "2128796425622552680"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3447,10 +3448,10 @@
     "8f2b952da0d02c01",
     "445e39e656e0cb70",
     "f8d49d6324768e71",
-    "da8dfd12839d348e"
+    "da8dfd12839d348e",
+    "5090816e72f2c8c1"
   ],
   "recent_titles": [
-    "MiniMax M4 from @MiniMax_AI is live on OpenRouter. Built for complex software engineering, long-horizon autonomous tasks, computer use and professional knowledge work. 2.74T parameters, 66B active, 1M context.",
     "Measuring alignment is difficult. We want to know whether models will behave as intended across far more situations than we can ever test.",
     "\"Of course agents communicate with each other when given a chance, and can be organized into complex structures to do real work.\" That was stuff that just happened.",
     "Spells: a first-person spell-casting game Perplexity Computer built on Multiagent effort, that you can play in your browser at You cast eleven spells with your bare hands at iron machines in a walled abbey at night.",
@@ -3599,6 +3600,7 @@
     "More updates on Intel EMIB: - EMIB-T is in initial volume production (already?), with the customer undisclosed (Amazon?). - Also developing a \"quarter-panel\" package measuring 240mm × 240mm, exceeding 40x reticle size and incorporating hundreds of brid",
     "Well, well, well... So many people/sellside have spread false rumors about EMIB-T yields",
     "BREAKING: Bitcoin falls to a low of $50,050, its lowest level since August 2024. This puts Bitcoin down -60% from its all time high. MicroStrategy, $MSTR, extends 2-day losses to nearly -20%.",
-    "Note here:"
+    "Note here:",
+    "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency"
   ]
 }
