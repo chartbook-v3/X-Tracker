@@ -1508,7 +1508,8 @@
     "2128949995361493013",
     "2128953269246448061",
     "2128956706797576596",
-    "2128958186338099360"
+    "2128958186338099360",
+    "2128958339111641387"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3628,10 +3629,10 @@
     "e49f7f399e33d8e8",
     "5c720fa46941284e",
     "45987d005e1ce47f",
-    "01c8a559c85dc457"
+    "01c8a559c85dc457",
+    "347bbc59b1885de4"
   ],
   "recent_titles": [
-    "I caused Claude to do an analysis of the changelog, and there is no sign of an acceleration in major launches, though updates are increasing.",
     "On the other hand, we still do all of these things for fun and care about the best human in the world for all of them. And, on the plus side, none of them died while trying to beat the machine",
     "\"OpenAI has told investors it expects to book $105bn in revenue next year, up from $35bn in 2026.\" Tbf, this got disclosed a few days ago Q1 26 = 5.7B, Q2 26 = 6.7B, Q3 26 = 10B Q4 will be around $12.5B (assuming September End ARR was 50B, so $4.16B/",
     "Glad you like the effect!",
@@ -3780,6 +3781,7 @@
     "Amazon used Nvidia GPUs to pretrain Ergo, its new open-weight AI model. AWS CTO Matt Wood said Amazon had a fixed supply of Trainium chips and prioritized using them to make the model run more efficiently.",
     "BREAKING: Chinese hackers are most likely responsible for the several recent cyberattacks on US government systems, including networks used by the CIA and FBI, per NY Times. Details include: 1.",
     "We’re proud to be TSMC Arizona’s first and largest customer and we’re thrilled to support their expansion as part of our $600 billion commitment to America.",
-    "Amazon’s Trainium AI chips are gaining traction with developers as the company improves its software and Nvidia GPUs remain relatively scarce."
+    "Amazon’s Trainium AI chips are gaining traction with developers as the company improves its software and Nvidia GPUs remain relatively scarce.",
+    "Good assessment"
   ]
 }
