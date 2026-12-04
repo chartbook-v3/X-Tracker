@@ -1345,7 +1345,8 @@
     "2128653093068042563",
     "2128670372413493736",
     "2128651007030956082",
-    "2128651709136379959"
+    "2128651709136379959",
+    "2128673975689412611"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3210,10 +3211,11 @@
     "a522124d09d02560",
     "e0990b878641b1fc",
     "c30cc2e7cddcf481",
-    "6ec5d76b5037e548"
+    "6ec5d76b5037e548",
+    "816782340be11c0e",
+    "024a3e742b66a380"
   ],
   "recent_titles": [
-    "CEO of Cloudflare. The rumored big cryptoanalysis AI breakthrough seems to be a real thing. Crazy times.",
     "No parking changes in this build, so that will likely come this weekend or soon after.",
     "The Tesla Model Y was the #1 best-selling car in November across all powertrains (gas, hybrid and electric) in these countries: • Australia • France • Ireland • Netherlands • Norway",
     "The AI cyber situation has been more orderly than the nightmare scenarios. Anthropic making a big deal of Mythos galvanized government action. Cyber work with closed models seems to have mitigated risk.",
@@ -3362,6 +3364,7 @@
     "Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-to-many relationships between tables It starts with \"uvx --pre datasette sightings.db --create --root\" - no install needed http",
     "BREAKING: US corporate profits after tax as a % of GDP rose +0.3 percentage points in Q3 2025, to a record 12.2%. This ratio has surged +3.1 percentage points since the 2020 pandemic.",
     "Definitely NOT The case for smaller or local models - I only just about trust Opus 5.5 and Fable 5.2 not to fall for attacks",
-    "He published that before the \"joint statement\" by those 8 huge companies came out, I've been hoping he might post an update based on the (thin) new information we got from that"
+    "He published that before the \"joint statement\" by those 8 huge companies came out, I've been hoping he might post an update based on the (thin) new information we got from that",
+    "Marion Tinsley, checkers \"Psyho\" Dębiak, heuristic programming. Lee Sedol, Go Ruslan Ponomariov, chess All are what I would call “John Henrys,” the last human to beat the best AI at a particular task."
   ]
 }
