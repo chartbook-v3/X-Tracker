@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-X-Tracker - 글로벌 빅테크·AI·반도체·매크로·네오클라우드 주요 인사 및 공식 계정 69곳 X(트위터) 24시간 실시간 추적 봇
+X-Tracker - 글로벌 빅테크·AI·반도체·매크로·네오클라우드 주요 인사 및 공식 계정 68곳 X(트위터) 24시간 실시간 추적 봇
 - 출력 대상: 텔레그램 채널 (@chartbookx)
 - 핵심 개선 사항:
   1) 고빈도 핵심 인물(일론 머스크 등) 단독 쿼리 + 나머지 소그룹 36개 분할 (저빈도 CEO·공식 그룹은 24h 윈도우 적용)
@@ -78,13 +78,12 @@ HEADERS = {
 
 # X 주요 인사 및 공식 계정 핸들 매핑 (한글 이름(현재직책))
 X_VIP_PROFILES = {
-    # 1. 반도체 · 하드웨어 · 빅테크 애널리스트 (8개)
+    # 1. 반도체 · 하드웨어 · 빅테크 애널리스트 (7개)
     "zephyr_z9": "X ｜ 제피르(시트리니 리서치 AI·반도체 분석가)",
     "mingchikuo": "X ｜ 밍치궈(TF인터내셔널 증권 분석가)",
     "divestech": "X ｜ 댄 아이브스(요크빌 아이브스 공동대표)",
     "benbajarin": "X ｜ 벤 바자린(크리에이티브 스트래티지스 CEO)",
     "patrickmoorhead": "X ｜ 패트릭 무어헤드(무어인사이츠 대표)",
-    "iancutress": "X ｜ 이안 커트리스(모어댄무어 대표·테크테크포테이토)",
     "markgurman": "X ｜ 마크 거먼(블룸버그 글로벌 테크 에디터)",
     "jukan05": "X ｜ 주칸(반도체 공급망 분석가)",
     # 2. 거시경제(매크로) · 월가 시장 전략가 (8명)
@@ -249,7 +248,7 @@ X_QUERY_GROUPS = [
     # 반도체·하드웨어 애널리스트 소그룹 (when:1d)
     ("X-Semi1", ["mingchikuo", "divestech"]),
     ("X-Semi2", ["benbajarin", "patrickmoorhead"]),
-    ("X-Semi3", ["iancutress", "markgurman"]),
+    ("X-Semi3", ["markgurman"]),
     # 매크로 전략가 소그룹 (when:1d)
     ("X-Macro1", ["NickTimiraos", "elerianm", "Schuldensuehner"]),
     ("X-Macro2", ["charliebilello"]),
