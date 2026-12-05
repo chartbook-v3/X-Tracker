@@ -1593,7 +1593,8 @@
     "2129238004443009475",
     "2129250006544810041",
     "2129256484471267602",
-    "2129263701010317638"
+    "2129263701010317638",
+    "2129265016436334731"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3840,10 +3841,10 @@
     "f7ec372cce441885",
     "ddca96eefeb99a6f",
     "7924d7e8bf1cbf65",
-    "827b5d8a2269c245"
+    "827b5d8a2269c245",
+    "0b256db9720887b2"
   ],
   "recent_titles": [
-    "More updates on Intel EMIB: - EMIB-T is in initial volume production (already?), with the customer undisclosed (Amazon?). - Also developing a \"quarter-panel\" package measuring 240mm × 240mm, exceeding 40x reticle size and incorporating hundreds of brid",
     "Well, well, well... So many people/sellside have spread false rumors about EMIB-T yields",
     "BREAKING: Bitcoin falls to a low of $50,050, its lowest level since August 2024. This puts Bitcoin down -60% from its all time high. MicroStrategy, $MSTR, extends 2-day losses to nearly -20%.",
     "Note here:",
@@ -3992,6 +3993,7 @@
     "SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking. Prices are decreasing for small blocks of GPUs below ~5000 and where network speed is not very important.",
     "Hands on with Apple’s new RED products",
     "BREAKING: ETH falls below $1,300 for the first time since January 2023, now down -55% in 2 months.",
-    "Wonderful to spend time with our great teams at Apple Scottsdale Fashion Square!"
+    "Wonderful to spend time with our great teams at Apple Scottsdale Fashion Square!",
+    "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
   ]
 }
