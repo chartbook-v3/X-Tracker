@@ -1555,7 +1555,8 @@
     "2128973830400233791",
     "2129036032079269990",
     "2129039046647415044",
-    "2129037300768362636"
+    "2129037300768362636",
+    "2129044588325183870"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3744,10 +3745,11 @@
     "f58594a3a74dc913",
     "13e66fedefe31a39",
     "ef3c2b328ac25de7",
-    "b81a64cd7c38240a"
+    "b81a64cd7c38240a",
+    "c56f87aef7b38ca7",
+    "a5b8b848d73cdeeb"
   ],
   "recent_titles": [
-    "Check out FLUX 3.1 Image for yourself on the Artificial Analysis Image Leaderboards: AA-Image-T2I v2.1: AA-Image-Editing v2.1: Or vote in the Image Arena:",
     "AI models have personality twins too.",
     "Among models with similar intelligence, some of the furthest apart include GPT-6 Sol and Claude Opus 5 (50 points apart), ERNIE 5.5 Flash Preview and MiMo-V2.6-Flash (47), GPT-6.1 Terra and Gemini 4 Argon (47) and Tencent Hy4 and Inkling 2 Small (47)",
     "Build your own personality ranking and explore more detailed results on the AA-PersonalityBench page. Explore the results: Methodology:",
@@ -3896,6 +3898,7 @@
     "Launch pricing per image at 1K: $0.0075 fast, $0.015 quality, with input images included. 25% off from December 17 to 31, then $0.015 and $0.03. See more:",
     "FLUX 3.1 Image from @bfl_ai is live on OpenRouter, and 50% off until December 17 Blazing fast text-to-image, plus editing and composing from up to 10 reference images, 1K to 4K.",
     "Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using WebAssembly and Pyodide It even supports plugins!",
-    "I bought a Muse Charm and it feels like the first device that gets the new mode of working with AI, despite the rough edges of both Muse & the device. The insistence on anthropomorphism sometimes bothers me, however."
+    "I bought a Muse Charm and it feels like the first device that gets the new mode of working with AI, despite the rough edges of both Muse & the device. The insistence on anthropomorphism sometimes bothers me, however.",
+    "The prevailing narrative is now: 1. Nvidia is an accounting fraud and \"the next Enron\" 2. Crypto is going to zero because AI will render it useless 3."
   ]
 }
