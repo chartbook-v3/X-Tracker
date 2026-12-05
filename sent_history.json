@@ -1557,7 +1557,9 @@
     "2129039046647415044",
     "2129037300768362636",
     "2129044588325183870",
-    "2129040464829698437"
+    "2129040464829698437",
+    "2129040608648204730",
+    "2129054886444621999"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3749,11 +3751,12 @@
     "b81a64cd7c38240a",
     "c56f87aef7b38ca7",
     "a5b8b848d73cdeeb",
-    "b7a0ba9c9f05af58"
+    "b7a0ba9c9f05af58",
+    "b78bab878e541cce",
+    "647c4e26bad422a3",
+    "cfd65e3471e7aa09"
   ],
   "recent_titles": [
-    "Among models with similar intelligence, some of the furthest apart include GPT-6 Sol and Claude Opus 5 (50 points apart), ERNIE 5.5 Flash Preview and MiMo-V2.6-Flash (47), GPT-6.1 Terra and Gemini 4 Argon (47) and Tencent Hy4 and Inkling 2 Small (47)",
-    "Build your own personality ranking and explore more detailed results on the AA-PersonalityBench page. Explore the results: Methodology:",
     "Are models lefties or righties? We tested humanoids on AA-Robotics-Sim v0.1 to find out.",
     "See more on Artificial Analysis:",
     "The 89 new prompts are harder, and spread the models further apart. Each instruction asks for one clear edit, written the way people in that use case actually prompt, and grounded in what is really in the clip.",
@@ -3901,6 +3904,8 @@
     "Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using WebAssembly and Pyodide It even supports plugins!",
     "I bought a Muse Charm and it feels like the first device that gets the new mode of working with AI, despite the rough edges of both Muse & the device. The insistence on anthropomorphism sometimes bothers me, however.",
     "The prevailing narrative is now: 1. Nvidia is an accounting fraud and \"the next Enron\" 2. Crypto is going to zero because AI will render it useless 3.",
-    "Here's an example from the video which loads the 2019 Squirrel Census in Datasette and displays it on a map using the datasette-maplibre plugin"
+    "Here's an example from the video which loads the 2019 Squirrel Census in Datasette and displays it on a map using the datasette-maplibre plugin",
+    "A small portable device that just does things for you, but won’t let you doom scroll, feels like a potentially useful future.",
+    "Testing Starship deorbit burn"
   ]
 }
