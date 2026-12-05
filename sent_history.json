@@ -1575,7 +1575,8 @@
     "2129099499910140160",
     "2129106064746356990",
     "2129125624283533502",
-    "2129065923449610249"
+    "2129065923449610249",
+    "2129144635033530659"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3793,10 +3794,10 @@
     "628819cb46e78264",
     "87f2ab7ce2a95ad0",
     "860c1366f2fcd675",
-    "b3fd832c695d9a6b"
+    "b3fd832c695d9a6b",
+    "bcb2ecd059ffc187"
   ],
   "recent_titles": [
-    "Qwen4 35B A3B costs $0.55 per Intelligence Index task, about the same as Inkling 2 Mini ($0.59) and Qwen3.8-Flash-Next ($0.57), and ~6x less than Qwen3.8 27B ($3.53)",
     "Posted earlier: Via @TheEconomist: Reflection on first meeting Warren Buffett, and on the “what” and the “how” behind his incredible six-decade success. #warrenbuffett",
     "Our tracking shows OpenAI’s weekly ARR growth slowed by 92%, from 3.2% a week during Aug 27–Sep 24 to 0.24% a week during Oct 2–Nov 25",
     "JAPAN'S KIOXIA PLANS UP TO ¥2.2 TRILLION SHARE BUYBACK",
@@ -3945,6 +3946,7 @@
     "dot helping you show up on time",
     "Good critique",
     "Yet another level of Nvidia-related uncertainty: Add to chip and geopolitical fluidity, as well as export and circular funding uncertainties, the news of failed internal controls and past financials in doubt at a company at the centre of AI. #economy #markets #ai #te",
-    "They are fetched from PyPI by the browser"
+    "They are fetched from PyPI by the browser",
+    "No saving at all, it's entirely in-memory"
   ]
 }
