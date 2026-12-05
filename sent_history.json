@@ -1541,7 +1541,9 @@
     "2129008347261112768",
     "2129010486175748460",
     "2129007711018762646",
-    "2129021230015779040"
+    "2129021230015779040",
+    "2129019335100477683",
+    "2129020812846125450"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3709,11 +3711,12 @@
     "f3287a2851bfa509",
     "2513d26d2b15b293",
     "44795880626978a6",
-    "86c31dcf05badf9e"
+    "86c31dcf05badf9e",
+    "f436adde049953d9",
+    "1fc27aac12a0b0cd",
+    "2e15cc57d93901e0"
   ],
   "recent_titles": [
-    "Full Intelligence Index evaluations breakdown",
-    "Announcing Tokedex: Artificial Analysis' open-source router and token management gateway Tokedex packages what we've learned from benchmarking every model and inference provider. It's open source so your data stays your data.",
     "More on Tokedex: Git clone and try it out today:",
     "Salesforce just released SOV-Omni-1-Mini: the only open weights Speech to Speech model on 𝜏-Voice 2.0, resolving 44.9% of agentic customer service calls ➤ 𝜏-Voice 2.0: #12, ahead of GPT-Realtime-2.1 High (35.8%) and Gemini 3.8 Live (35.6%) ➤ By do",
     "On Big Bench Audio, spoken reasoning questions, SOV-Omni-1-Mini scores 97.0% (#12). Among open weights models, only Ming-3.0-audio-flash scores higher (99.8%); the next, Raon SpeechChat, scores 57.5%.",
@@ -3861,6 +3864,8 @@
     "Of course. I could see what could be done in the labs 4 years ago.",
     "The entire history of computer science and AI has been one of computers becoming superhuman at an increasingly large number of tasks. Nothing new there.",
     "More importantly, 17 years of learning how the world works.",
-    "Reminds me of my favorite scene from the Wolf of Wall Street. All time classic."
+    "Reminds me of my favorite scene from the Wolf of Wall Street. All time classic.",
+    "BREAKING: The Crypto Fear & Greed Index falls to 2, Extreme Fear, its lowest level on record.",
+    "Large Antigravity release for the weekend. We’ve closed the gap between local agents and remote agents. Remote agents now have browser use, scheduled actions, /swarm, and much more!"
   ]
 }
