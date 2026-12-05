@@ -1573,7 +1573,8 @@
     "2129072740615266595",
     "2128989970258092230",
     "2129099499910140160",
-    "2129106064746356990"
+    "2129106064746356990",
+    "2129125624283533502"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3788,10 +3789,11 @@
     "3262b9501fff0a07",
     "d966c84e3b148626",
     "37de2d41adb490ea",
-    "628819cb46e78264"
+    "628819cb46e78264",
+    "87f2ab7ce2a95ad0",
+    "860c1366f2fcd675"
   ],
   "recent_titles": [
-    "Inkling 2 Mini (@thinkymachines) and Qwen3.8 27B (@Alibaba_Qwen) achieve the same Artificial Analysis Intelligence Index score.",
     "We ran our local inference benchmark, AA-AgentPerf-Local, on a DGX Spark to compare Inkling 2 Mini and three precisions of Qwen3.8 27B (official BF16 and FP8, and NVFP4).",
     "Qwen4 35B A3B costs $0.55 per Intelligence Index task, about the same as Inkling 2 Mini ($0.59) and Qwen3.8-Flash-Next ($0.57), and ~6x less than Qwen3.8 27B ($3.53)",
     "Posted earlier: Via @TheEconomist: Reflection on first meeting Warren Buffett, and on the “what” and the “how” behind his incredible six-decade success. #warrenbuffett",
@@ -3940,6 +3942,7 @@
     "Improving the Neon cache hit rate is the biggest obstacle to higher usage for us",
     "Fundamentally disagree. This is a race between American labs hitting RSI vs. Huawei hitting brute force coherent cluster parity via power inefficient optical scale up.",
     "dot helping you show up on time",
-    "Good critique"
+    "Good critique",
+    "Yet another level of Nvidia-related uncertainty: Add to chip and geopolitical fluidity, as well as export and circular funding uncertainties, the news of failed internal controls and past financials in doubt at a company at the centre of AI. #economy #markets #ai #te"
   ]
 }
