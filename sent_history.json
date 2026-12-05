@@ -1550,7 +1550,8 @@
     "2129026226580795480",
     "2129024445419544921",
     "2129023077044670466",
-    "2129028018085810201"
+    "2129028018085810201",
+    "2128973842202959910"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3731,10 +3732,11 @@
     "1ca26fec20aea9ab",
     "4f0586d5ebf2a25d",
     "e2b96ed992d7b46e",
-    "97865ef17e42756a"
+    "97865ef17e42756a",
+    "87165d5f5adff5a6",
+    "b80b4f433d726d8f"
   ],
   "recent_titles": [
-    "MAI-Transcribe-2.5 is the fastest of the most accurate Speech to Text APIs we measure It transcribes audio 426 times faster than real time, ahead of MAI-Transcribe-2 (352x). No other API we benchmark for speed is both more accurate and faster.",
     "Black Forest Labs has launched FLUX 3.1 Image, jumping 14 places on both AA-Image-T2I v2.1 (#7) and AA-Image-Editing v2.1 (#8) while cutting price by up to 69% FLUX 3.1 Image launches in two modes: FLUX 3.1 Image Quality ($30 per 1k images) and FL",
     "FLUX 3.1 Image Quality ranks #5 on Lighting and Material in Text to Image and #5 on Object-Level Edit in Image Editing.",
     "In Image Editing, FLUX 3.1 Image Quality reaches #3 for Productivity & Knowledge Work (behind only GPT Image 2.6 Flare and Sunburst) and #5 for Retail & Ecommerce and UIUX Design Use cases reflect the real-world tasks people turn to image models for.",
@@ -3883,6 +3885,7 @@
     "This crypto situation is unlike anything we have seen before. Crypto is seeing swings of hundreds of billions of dollars in market cap because of random headlines people are reading on the internet.",
     "Gates is just not a good guy in any way, shape or form",
     "🥷 New stealth model: stealth/tinsel-alpha A small model for high-volume coding and tool-use tasks. - Free to use - 1M token context - Built for focused code edits, tool calls, and pulling key details from documents Try it on a task you run often and tell us how it w",
-    "Grok Build can help assess and improve your security and it costs peanuts"
+    "Grok Build can help assess and improve your security and it costs peanuts",
+    "Launch pricing per image at 1K: $0.0075 fast, $0.015 quality, with input images included. 25% off from December 17 to 31, then $0.015 and $0.03. See more:"
   ]
 }
