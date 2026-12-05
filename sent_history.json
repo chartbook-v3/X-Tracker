@@ -1559,7 +1559,9 @@
     "2129044588325183870",
     "2129040464829698437",
     "2129040608648204730",
-    "2129054886444621999"
+    "2129054886444621999",
+    "2129050298069172524",
+    "2129062045111013451"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3754,11 +3756,12 @@
     "b7a0ba9c9f05af58",
     "b78bab878e541cce",
     "647c4e26bad422a3",
-    "cfd65e3471e7aa09"
+    "cfd65e3471e7aa09",
+    "6f21d3cde053b6dc",
+    "269c7e550641f1fb",
+    "eb791bb8818cafff"
   ],
   "recent_titles": [
-    "Are models lefties or righties? We tested humanoids on AA-Robotics-Sim v0.1 to find out.",
-    "See more on Artificial Analysis:",
     "The 89 new prompts are harder, and spread the models further apart. Each instruction asks for one clear edit, written the way people in that use case actually prompt, and grounded in what is really in the clip.",
     "Pika H3 Flex, Gemini Omni Flash 1.2 and Wan 3.0 sit on the quality vs price Pareto frontier of AA-Video-Editing v1.2.",
     "By capability, four different models lead the five groups, and Wan 3.0 is the only model in the top 3 of all five. ➤ Object Editing: Wan 3.0 leads, followed by Gemini Omni Flash 1.2 and Gemini Omni Flash 1.1 ➤ Visual Effects Editing: Gemini Omni Flash 1.2 leads,",
@@ -3906,6 +3909,8 @@
     "The prevailing narrative is now: 1. Nvidia is an accounting fraud and \"the next Enron\" 2. Crypto is going to zero because AI will render it useless 3.",
     "Here's an example from the video which loads the 2019 Squirrel Census in Datasette and displays it on a map using the datasette-maplibre plugin",
     "A small portable device that just does things for you, but won’t let you doom scroll, feels like a potentially useful future.",
-    "Testing Starship deorbit burn"
+    "Testing Starship deorbit burn",
+    "The future of human Fields Medals?",
+    "Reading Nomura’s space data center report and came across a really interesting detail: SpaceX never makes prepayments to its supply chain. And if a component has a lead time of 12 to 14+ months? They immediately move to build it internally."
   ]
 }
