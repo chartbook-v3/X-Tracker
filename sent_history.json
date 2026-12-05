@@ -1571,7 +1571,8 @@
     "2129070955897172136",
     "2129070805577535757",
     "2129072740615266595",
-    "2128989970258092230"
+    "2128989970258092230",
+    "2129099499910140160"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3784,10 +3785,10 @@
     "0861b6c75ae330b7",
     "6d292a45a203a9d3",
     "3262b9501fff0a07",
-    "d966c84e3b148626"
+    "d966c84e3b148626",
+    "37de2d41adb490ea"
   ],
   "recent_titles": [
-    "Total Cost per Task combines search cost and model inference cost. Octen Search (premier, dynamic) costs about $0.037 per task: about $0.030 for search (8.0 searches at $3.75 per 1k) and about $0.007 for the model.",
     "➤ Leaderboard: ➤ Methodology: ➤ Stirrup, our open-source agent harness used for all Search API rows: Search API providers can contact us to be included in the benchmark:",
     "Inkling 2 Mini (@thinkymachines) and Qwen3.8 27B (@Alibaba_Qwen) achieve the same Artificial Analysis Intelligence Index score.",
     "We ran our local inference benchmark, AA-AgentPerf-Local, on a DGX Spark to compare Inkling 2 Mini and three precisions of Qwen3.8 27B (official BF16 and FP8, and NVFP4).",
@@ -3936,6 +3937,7 @@
     "Hot take: OAI needs to abandon free users and focus on enterprise customers if it wants to survive.",
     "MS: \"Our checks suggest CXMT entered HBM3e mass production in November, at ~40% yields.\" As I said a month ago, CXMT will slowly climb the yield curve and reach 50%-70% yield by Q2 2027",
     "Improving the Neon cache hit rate is the biggest obstacle to higher usage for us",
-    "Fundamentally disagree. This is a race between American labs hitting RSI vs. Huawei hitting brute force coherent cluster parity via power inefficient optical scale up."
+    "Fundamentally disagree. This is a race between American labs hitting RSI vs. Huawei hitting brute force coherent cluster parity via power inefficient optical scale up.",
+    "dot helping you show up on time"
   ]
 }
