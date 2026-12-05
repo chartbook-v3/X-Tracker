@@ -1595,7 +1595,8 @@
     "2129256484471267602",
     "2129263701010317638",
     "2129265016436334731",
-    "2129226970374234555"
+    "2129226970374234555",
+    "2129268121307414610"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3845,10 +3846,11 @@
     "827b5d8a2269c245",
     "0b256db9720887b2",
     "ea1aebdf38d9b531",
-    "0e5ef8ffd4853928"
+    "0e5ef8ffd4853928",
+    "63ebc481f9ca41f5",
+    "c66fb716609188dc"
   ],
   "recent_titles": [
-    "BREAKING: Bitcoin falls to a low of $50,050, its lowest level since August 2024. This puts Bitcoin down -60% from its all time high. MicroStrategy, $MSTR, extends 2-day losses to nearly -20%.",
     "Note here:",
     "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency",
     "Just ask Grok",
@@ -3997,6 +3999,7 @@
     "BREAKING: ETH falls below $1,300 for the first time since January 2023, now down -55% in 2 months.",
     "Wonderful to spend time with our great teams at Apple Scottsdale Fashion Square!",
     "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-    "AI constitutes an amazing progress in the dissemination of human knowledge, and creation of knowledge and artifacts in (so far) limited domains like mathematics and coding."
+    "AI constitutes an amazing progress in the dissemination of human knowledge, and creation of knowledge and artifacts in (so far) limited domains like mathematics and coding.",
+    "OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but I found out they actually go to GPT-4.1 mini/4o. Heads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5."
   ]
 }
