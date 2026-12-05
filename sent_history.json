@@ -1597,7 +1597,8 @@
     "2129265016436334731",
     "2129226970374234555",
     "2129268121307414610",
-    "2129272339019780468"
+    "2129272339019780468",
+    "2129231159032754363"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3851,10 +3852,10 @@
     "63ebc481f9ca41f5",
     "c66fb716609188dc",
     "df476097625f14d8",
-    "077732a9011f75d3"
+    "077732a9011f75d3",
+    "0035ea82dc535b38"
   ],
   "recent_titles": [
-    "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency",
     "Just ask Grok",
     "\"A third round of mediation between Micron and a union in Taoyuan, Taiwan, ended without agreement on December 4, and the union now plans an open-ended hunger strike starting December 7.\" $MU",
     "Welcome to US Jobs Friday.",
@@ -4003,6 +4004,7 @@
     "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
     "AI constitutes an amazing progress in the dissemination of human knowledge, and creation of knowledge and artifacts in (so far) limited domains like mathematics and coding.",
     "OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but I found out they actually go to GPT-4.1 mini/4o. Heads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5.",
-    "The gap between US and Canada’s productivity is unprecedented: Canadian business sector labor productivity fell -0.6% in Q3 2026, following a +1.2% increase in the prior quarter."
+    "The gap between US and Canada’s productivity is unprecedented: Canadian business sector labor productivity fell -0.6% in Q3 2026, following a +1.2% increase in the prior quarter.",
+    "Exactly. Same for coding (which is very much like mathematics)."
   ]
 }
