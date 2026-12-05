@@ -1636,7 +1636,9 @@
     "2129351925426716863",
     "2129336665495789861",
     "2129353006064062904",
-    "2129357983100645770"
+    "2129357983100645770",
+    "2129339308972671090",
+    "2129350984346526148"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3950,11 +3952,13 @@
     "f7d87803dd0a92a9",
     "b5343bfb528725e8",
     "98b1013ac57e0fe8",
-    "968b478e815eee6b"
+    "968b478e815eee6b",
+    "acda316883986e50",
+    "939eab98342392df",
+    "a0dd11abd35e6a89",
+    "1ffd9478d3edc553"
   ],
   "recent_titles": [
-    "If you use stochastic auto-regressive prediction as a way to generate many hypotheses, and then evaluate the various hypotheses and output the best one, the overall process: 1. is no-longer auto-regressive (the argument in this slide only applies to the auto-r",
-    "Trying to explain why we may want to reset our expectations from hockey stick growth to longer/slower sustained build out around AI. Whole note is free, sharing supporting data from or CIO/CTO surveys to add more context.",
     "Pretty wow: I asked Fable 5.2 \"I want an epic that takes humanity through all of deep time, from our origins to the end of the universe, with entropy as a theme. Include feats of cosmic engineering, everything should draw from academic papers.",
     "BREAKING: Bitcoin falls below $50,000 for the first time since August 2024. Bitcoin’s market cap officially falls below $1 trillion.",
     "I suggest running them with CSP injected into a meta HTML tag so you don't have to check for external requests at all since they're automatically blocked",
@@ -4102,6 +4106,8 @@
     "I have questions if the $250 Noord iPhone Duo Keyboard + Trackpad case that has gone viral on Instagram is real. 1) iOS has no trackpad support. 2) email address on website bounces.",
     "Technology can be used for good things and bad things. The best protections against bad uses of technology is the strength of our democratic institutions.",
     "Their website is happy to take $250 from excited Apple fans but I would be extremely skeptical until we learn more. There have been concerns on Reddit it’s just AI.",
-    "I think that’s a bit too naive, Gavin… China is already set to introduce domestically developed GPUs comparable to the H200 next year, and it will also achieve a degree of self-sufficiency in HBM."
+    "I think that’s a bit too naive, Gavin… China is already set to introduce domestically developed GPUs comparable to the H200 next year, and it will also achieve a degree of self-sufficiency in HBM.",
+    "Wikipedia has been \"better than humans at domain of knowledge\" for years. Not sure what you mean.",
+    "Perplexity Orchestrator API has served 8.59 trillion tokens across 75.8M requests in the 18 days since launch."
   ]
 }
