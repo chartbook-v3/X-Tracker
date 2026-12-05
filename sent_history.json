@@ -1589,7 +1589,8 @@
     "2129217593877696993",
     "2129214295841915363",
     "2129245725938643287",
-    "2129248977014988852"
+    "2129248977014988852",
+    "2129238004443009475"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3831,10 +3832,11 @@
     "0783a8f00d71e8f2",
     "a8f1ee29487e022c",
     "8182e103514e2a5b",
-    "81b8d9fe4b3574a7"
+    "81b8d9fe4b3574a7",
+    "90aea292ba6d11a5",
+    "f7ec372cce441885"
   ],
   "recent_titles": [
-    "If we’re in a simulation, quantum computing won’t be better than conventional computing. That is arguably one of the best tests.",
     "SEOK-HEE LEE(@seokhee4)VP OF INTEL FOUNDRY: \"INTEL IS THE ONLY COMPANY IN THE INDUSTRY TO BEGIN MASS PRODUCTION OF 9X RETICLE-SIZE PACKAGES.\" \"EMIB SUBSTRATE YIELD IS ALSO AHEAD OF YEAR-END TARGETS, AND T",
     "Below are excerpts from this week's Economist on the evolution of China’s “juggernaut” economy: its domestic transformations, global spillovers, and outlook.",
     "Per the @CNBC headline below, India's central bank hiked rates by more than the consensus forecast: The 50 bps increase in policy rates follows the RBI Governor's warning that \"inflationary pressures are becoming more entrenched and broad-based.\" #eco",
@@ -3983,6 +3985,7 @@
     "Congratulations 👏, You guys just won today's top spots on my list \"stupid and ignorant shit anonymous cowards say about Yann\"",
     "That's what I'm saying.",
     "We gave ourselves one hour to explore NVIDIA GTC in D.C. Here’s how that went. 🤖☕",
-    "Great interview"
+    "Great interview",
+    "SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking. Prices are decreasing for small blocks of GPUs below ~5000 and where network speed is not very important."
   ]
 }
