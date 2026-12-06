@@ -1755,7 +1755,9 @@
     "2129710296076026308",
     "2129711927203098814",
     "2129714197646938337",
-    "2129708850857295989"
+    "2129708850857295989",
+    "2129555046144610714",
+    "2129718744012218491"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4244,11 +4246,12 @@
     "a47f633ee7c89fc3",
     "4680f4995ddcd73d",
     "4c3ad654efa24dad",
-    "5200408d350edc87"
+    "5200408d350edc87",
+    "2dced611fad2327e",
+    "3300c2fd26f7c993",
+    "ec9cf007e220db09"
   ],
   "recent_titles": [
-    "You're right about one thing: Physical AI will make progress in 2027. But 1. it won't be LLM based. 2.",
-    "Can they put their nihilism aside and hide it while they train to become virologists? Can they convince other brilliant virologists to join their cult?",
     "Try 𝕏 Money. It is secure and awesome.",
     "Very much appreciate this from Anthropic!",
     "To be clear, it only matters if you have GB300s that are actually online right now, not at some point in the future, and you have good software and physical security",
@@ -4396,6 +4399,8 @@
     "Training spend is going to accelerate given these loss curves even if the cost of the final pretraining run asymptotes to zero. The expense is not in the final run, it’s in all of the experimentation and ablation to get there.",
     "Astra for embeddings",
     "Taiwanese media, citing Nomura’s industry checks, report that TSMC is in talks with customers about a second round of price increases for 2027. The new prices are expected to take effect around midyear.",
-    "Taiwanese media report that Google has asked TSMC to develop an EMIB-T-like solution due to yield issues with EMIB-T on ultra-large substrates. The solution is expected to debut sometime between 2028 and 2029."
+    "Taiwanese media report that Google has asked TSMC to develop an EMIB-T-like solution due to yield issues with EMIB-T on ultra-large substrates. The solution is expected to debut sometime between 2028 and 2029.",
+    "Jensen Huang’s right-hand man oversaw customers including Alice Huang and has ties to another customer embroiled in chip smuggling accusations.",
+    "This is why rental prices for large, coherent GPU clusters with excellent networking are so valuable! The prices we are being offered are eye-wateringly high. Feels almost wrong."
   ]
 }
