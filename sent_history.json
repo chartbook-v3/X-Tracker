@@ -1654,7 +1654,8 @@
     "2129343099604516929",
     "2129388955527516195",
     "2129341161164689808",
-    "2129389588741542077"
+    "2129389588741542077",
+    "2129402605357150270"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3999,10 +4000,11 @@
     "204dccb442cdf5e1",
     "63e5cbbf4f018a07",
     "cb937c08a47fc028",
-    "97447ebe2f86cc00"
+    "97447ebe2f86cc00",
+    "f093b4288490acd9",
+    "36587e3d268511f7"
   ],
   "recent_titles": [
-    "Sentiment update: The newest narrative is now that Nvidia, $NVDA, is the next Enron and the entire AI Revolution is built on an accounting illusion.",
     "Some AI developers are reselling GPU capacity they rented but no longer need.",
     "new guide: getting started with the Gemini Decisions API why use it: - calibrated yes/no, choice, and rubric scores (up to 1,000 per call) - fast (50-100 ms) compute, low cost ($0.10/1M input, $0 output) - multimodal: text, images, audio, video, PDFs",
     "DoNotPay CEO Joshua Browder has raised a $100 million venture fund, for those who have dropped out of or skipped attending college, he told The Information exclusively.",
@@ -4151,6 +4153,7 @@
     "A knife is admittedly more useful than anything. That doesn't make it intelligent. It's a tool, like Claude.",
     "Great Bay Area sunset!",
     "The limited amount of intelligence in the world is the main obstacle to the progress of human welfare.",
-    "Numbers here are too low, average cache hit rate on AGY was closer to 86% on launch. Lots of work happening so we improve cache hit rate across the board on API, not just AGY."
+    "Numbers here are too low, average cache hit rate on AGY was closer to 86% on launch. Lots of work happening so we improve cache hit rate across the board on API, not just AGY.",
+    "Google & Meta show the advantage of having your own frontier models It gives capability, but also seems to make the organization more willing to experiment with radical change using their AI Muse undermines scrolling, Gemini undermines search."
   ]
 }
