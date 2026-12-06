@@ -1708,7 +1708,10 @@
     "2129586100456788154",
     "2129598606306943254",
     "2129468261159039420",
-    "2129608261187916284"
+    "2129608261187916284",
+    "2129594791713284284",
+    "2129597620486017299",
+    "2129598146678505669"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4132,11 +4135,12 @@
     "2804fa6473bae209",
     "f2f753e2315188df",
     "c1e8cb0f3f05d642",
-    "b2fe382f0fce4a3f"
+    "b2fe382f0fce4a3f",
+    "1ab6ed921926335f",
+    "1c1e567edab246c7",
+    "319beb723361f7f1"
   ],
   "recent_titles": [
-    "Here's an example from the video which loads the 2019 Squirrel Census in Datasette and displays it on a map using the datasette-maplibre plugin",
-    "A small portable device that just does things for you, but won’t let you doom scroll, feels like a potentially useful future.",
     "Testing Starship deorbit burn",
     "The future of human Fields Medals?",
     "Reading Nomura’s space data center report and came across a really interesting detail: SpaceX never makes prepayments to its supply chain. And if a component has a lead time of 12 to 14+ months? They immediately move to build it internally.",
@@ -4284,6 +4288,8 @@
     "Nvidia, $NVDA, crypto, and the Fed will be in the spotlight this week. We just published our weekly outlook for premium members. Since 2020, our calls are up over +516%.",
     "Okay, you are looking for a janitor. Submit the janitor candidates to janitor tests. Most humans can pass the tests.",
     "Dispute between CXMT and SiCarrier (grok translated that as Naura for some reason) has been reported rest are wrong",
-    "Ahead of this week’s widely expected rate increase, the Fed gets an all caps message from President Trump, who says there is “no real inflation” and that prices are falling"
+    "Ahead of this week’s widely expected rate increase, the Fed gets an all caps message from President Trump, who says there is “no real inflation” and that prices are falling",
+    "Governments can choose to 1. Outlaw open models 2. Ignore open models 3.",
+    "The idea is to replace TechWoven and FineWoven with something that feels more like leather and remains durable over time."
   ]
 }
