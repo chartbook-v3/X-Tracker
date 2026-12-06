@@ -1643,7 +1643,9 @@
     "2129341194731991139",
     "2129340287189418026",
     "2129342812994805905",
-    "2129367277577662902"
+    "2129367277577662902",
+    "2129341783100547154",
+    "2129324167896109408"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3970,11 +3972,13 @@
     "3727fde2ff3515dd",
     "eb316375d55d1404",
     "7187a207f7ff30cf",
-    "f4f4ae604a85228a"
+    "f4f4ae604a85228a",
+    "66fab013fc3c1789",
+    "e9dfc88bfea05fe5",
+    "decb2b7ef50c9c24",
+    "2f212db3cbd82fab"
   ],
   "recent_titles": [
-    "🇺🇸 @LisaSu onsite at TSMC Arizona!",
-    "Total Returns over the last...",
     "BREAKING: President Trump releases a statement after his former advisor, John Bolton, is sentenced to 6 months in prison.",
     "\"Most of the Claude models we released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs\" Well, he is clearly not talking about the big teacher models here",
     "One day, there will be Cybertruck V2 made using SI and Optimus that can be highly customized per owner. Doesn’t get cooler than that.",
@@ -4122,6 +4126,8 @@
     "It’s nice to have friends 🙂",
     "Give me one example where you think I was wrong. I'll tell you how you totally misunderstood what I said.",
     "Computers have been able to compute integrals symbolically better than humans for decades. Did that make them super-intelligent? Computers have been better than all humans at chess for 30 years, and at go for 10 years.",
-    "Today's Datasette Advent calendar entry covers Datasette Agent!"
+    "Today's Datasette Advent calendar entry covers Datasette Agent!",
+    "As a species we will not be in competition with AI systems. AI is not a species. It's a tool, perhaps smarter than us at accomplishing some tasks, but a tool nevertheless.",
+    "Prioritizing mobile app which we want to ship soon. But yeah, let’s DM, we can fix the obviously terrible things."
   ]
 }
