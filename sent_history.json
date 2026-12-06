@@ -1732,7 +1732,8 @@
     "2129622204123898017",
     "2129644438808866853",
     "2129645989044932717",
-    "2129639749929652274"
+    "2129639749929652274",
+    "2129649385898164362"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4186,10 +4187,11 @@
     "3b25c9fef7618aed",
     "a2f34fd3bf3910ff",
     "9c06159f3ca7981b",
-    "2890a3c443175ea0"
+    "2890a3c443175ea0",
+    "995d1c8f89485656",
+    "a31bc4b79562cd98"
   ],
   "recent_titles": [
-    "BREAKING: Bitcoin falls below $41,000 for the first time since January 2024. Bitcoin has now erased half of its value over the last 30 days.",
     "dot is intelligence working constantly on your behalf",
     "We will continue to amplify the truth and dispel fake narratives for the sake of better, more fair markets. Follow us @KobeissiLetter for real time analysis as this develops.",
     "YouTube is exploring opening its advertising ecosystem to outside firms such as Yahoo and The Trade Desk as it faces slowing growth.",
@@ -4338,6 +4340,7 @@
     "I wouldn't do that. I worry it would damage something.",
     "Our approach to post-quantum cryptography: Our website and our API use hybrid X25519MLKEM768 key exchange when your TLS 1.3 client offers it, with classical fallback. BYOK keys and other stored secrets already use 256-bit symmetric encryption.",
     "I guess I ended this scam. You are welcome. I hope everyone impacted gets their money back.",
-    "Neon model inside Perplexity harness is a really good combination."
+    "Neon model inside Perplexity harness is a really good combination.",
+    "Retail investor risk appetite is through the roof: Average daily options premium paid by retail investors on the Citadel platform surged +$1.7 billion in November, to $6.2 billion, its 2nd-highest monthly reading on record."
   ]
 }
