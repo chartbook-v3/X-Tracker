@@ -1655,7 +1655,9 @@
     "2129388955527516195",
     "2129341161164689808",
     "2129389588741542077",
-    "2129402605357150270"
+    "2129402605357150270",
+    "2129310136896491890",
+    "2129406862936387642"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4002,11 +4004,12 @@
     "cb937c08a47fc028",
     "97447ebe2f86cc00",
     "f093b4288490acd9",
-    "36587e3d268511f7"
+    "36587e3d268511f7",
+    "715597b6504874eb",
+    "ff1ea86df81973df",
+    "98102c473a38a6e0"
   ],
   "recent_titles": [
-    "Some AI developers are reselling GPU capacity they rented but no longer need.",
-    "new guide: getting started with the Gemini Decisions API why use it: - calibrated yes/no, choice, and rubric scores (up to 1,000 per call) - fast (50-100 ms) compute, low cost ($0.10/1M input, $0 output) - multimodal: text, images, audio, video, PDFs",
     "DoNotPay CEO Joshua Browder has raised a $100 million venture fund, for those who have dropped out of or skipped attending college, he told The Information exclusively.",
     "Amazon used Nvidia GPUs to pretrain Ergo, its new open-weight AI model. AWS CTO Matt Wood said Amazon had a fixed supply of Trainium chips and prioritized using them to make the model run more efficiently.",
     "BREAKING: Chinese hackers are most likely responsible for the several recent cyberattacks on US government systems, including networks used by the CIA and FBI, per NY Times. Details include: 1.",
@@ -4154,6 +4157,8 @@
     "Great Bay Area sunset!",
     "The limited amount of intelligence in the world is the main obstacle to the progress of human welfare.",
     "Numbers here are too low, average cache hit rate on AGY was closer to 86% on launch. Lots of work happening so we improve cache hit rate across the board on API, not just AGY.",
-    "Google & Meta show the advantage of having your own frontier models It gives capability, but also seems to make the organization more willing to experiment with radical change using their AI Muse undermines scrolling, Gemini undermines search."
+    "Google & Meta show the advantage of having your own frontier models It gives capability, but also seems to make the organization more willing to experiment with radical change using their AI Muse undermines scrolling, Gemini undermines search.",
+    "Yes if you hit this url URL (?ref=main to get the latest development version and &root=1 to sign in as root to get the CSV import feature)",
+    "WELP Looks like China won't allow SK Hynix and Samsung to use Xtracking"
   ]
 }
