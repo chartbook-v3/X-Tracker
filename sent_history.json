@@ -1658,7 +1658,8 @@
     "2129402605357150270",
     "2129310136896491890",
     "2129406862936387642",
-    "2129403927212999161"
+    "2129403927212999161",
+    "2129415167314370846"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4009,10 +4010,11 @@
     "715597b6504874eb",
     "ff1ea86df81973df",
     "98102c473a38a6e0",
-    "2ac75cbfc6be002e"
+    "2ac75cbfc6be002e",
+    "30da369907bed659",
+    "b8e304bbf7a00736"
   ],
   "recent_titles": [
-    "Amazon used Nvidia GPUs to pretrain Ergo, its new open-weight AI model. AWS CTO Matt Wood said Amazon had a fixed supply of Trainium chips and prioritized using them to make the model run more efficiently.",
     "BREAKING: Chinese hackers are most likely responsible for the several recent cyberattacks on US government systems, including networks used by the CIA and FBI, per NY Times. Details include: 1.",
     "We’re proud to be TSMC Arizona’s first and largest customer and we’re thrilled to support their expansion as part of our $600 billion commitment to America.",
     "Amazon’s Trainium AI chips are gaining traction with developers as the company improves its software and Nvidia GPUs remain relatively scarce.",
@@ -4161,6 +4163,7 @@
     "Google & Meta show the advantage of having your own frontier models It gives capability, but also seems to make the organization more willing to experiment with radical change using their AI Muse undermines scrolling, Gemini undermines search.",
     "Yes if you hit this url URL (?ref=main to get the latest development version and &root=1 to sign in as root to get the CSV import feature)",
     "WELP Looks like China won't allow SK Hynix and Samsung to use Xtracking",
-    "While expected teammate roles like Chief of Staff, Personal/Executive Assistant are well adopted, we’re seeing really fast growth in legal, compliance, accounting, ads and marketing. Several improvements coming soon next week."
+    "While expected teammate roles like Chief of Staff, Personal/Executive Assistant are well adopted, we’re seeing really fast growth in legal, compliance, accounting, ads and marketing. Several improvements coming soon next week.",
+    "Frustrating thing about Google is that they have a mix of models everywhere in their products, all in different harnesses, mostly unidentified Also means people don't get to see the frontier because they encounter some bit of Gemini 3 Flash or old Gemini Live e"
   ]
 }
