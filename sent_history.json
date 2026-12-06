@@ -1702,7 +1702,8 @@
     "2129595993960149107",
     "2129595924842516579",
     "2129598190550933819",
-    "2129601515660935339"
+    "2129601515660935339",
+    "2129518190053253313"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4116,10 +4117,10 @@
     "6c14b8482855203f",
     "1d3497beb8b48298",
     "a95f2961f4078f87",
-    "cade91892100346b"
+    "cade91892100346b",
+    "6272089d89963aa3"
   ],
   "recent_titles": [
-    "Grok Build can help assess and improve your security and it costs peanuts",
     "Launch pricing per image at 1K: $0.0075 fast, $0.015 quality, with input images included. 25% off from December 17 to 31, then $0.015 and $0.03. See more:",
     "FLUX 3.1 Image from @bfl_ai is live on OpenRouter, and 50% off until December 17 Blazing fast text-to-image, plus editing and composing from up to 10 reference images, 1K to 4K.",
     "Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using WebAssembly and Pyodide It even supports plugins!",
@@ -4268,6 +4269,7 @@
     "NEW: Apple has held internal discussions about building an App Store for AI agents. In one scenario, downloading an iPhone app would also automatically install its associated agent — much like iMessage extensions today.",
     "NEW Power On: Many think Apple needs to kill the iPhone for something new in the AI era. That's wrong. The hardware is great.",
     "BREAKING: President Trump says the US is not facing inflation, it is experiencing \"deflation.\" Trump says the house market is \"dead\" because of the Fed, \"with other industries to follow.\" \"The Fed must act quickly, time is of the essence,\" Trump says.",
-    "BREAKING: US Attorney General Todd Blanche says the Department of Justice has \"no evidence\" that Nvidia, $NVDA, or Jensen Huang committed any crimes."
+    "BREAKING: US Attorney General Todd Blanche says the Department of Justice has \"no evidence\" that Nvidia, $NVDA, or Jensen Huang committed any crimes.",
+    "Both HBM & logic die yield (400mm2, 950DT die) is around 40%"
   ]
 }
