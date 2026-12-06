@@ -1740,7 +1740,9 @@
     "2129665448660853147",
     "2129659642527813646",
     "2129671417801441444",
-    "2129657450269917561"
+    "2129657450269917561",
+    "2129660789472768391",
+    "2129529457778028678"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4207,11 +4209,11 @@
     "49634a8629699c77",
     "dd535e5d5448c3cb",
     "2b3b8c467ee7e678",
-    "63b57632d83492d5"
+    "63b57632d83492d5",
+    "4c90d1f3d9ca1bee",
+    "539c08c0d117f6ea"
   ],
   "recent_titles": [
-    "That's what I'm saying.",
-    "We gave ourselves one hour to explore NVIDIA GTC in D.C. Here’s how that went. 🤖☕",
     "Great interview",
     "SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking. Prices are decreasing for small blocks of GPUs below ~5000 and where network speed is not very important.",
     "Hands on with Apple’s new RED products",
@@ -4359,6 +4361,8 @@
     "Legora's in trouble like Stripe was in 2013 when I was talking about them.",
     "The Kobeissi Letter for the week of December 7th has been published and may be viewed through the link below: The Chart of the Week for the week of December 7th has been published.",
     "Small but highly requested feature - you can now go to settings and enable visualizing context window usage and quota in Antigravity!",
-    "You are making my point. The question is what exactly does this pretraining consist of? I bet it's not next discrete token prediction."
+    "You are making my point. The question is what exactly does this pretraining consist of? I bet it's not next discrete token prediction.",
+    "In voice mode in agy? We have a speak voice speed that you already know haha",
+    "A high school kid asked me what \"motivated me to become an entrepreneur.\" I told him it was simply that I needed to make money, and starting a startup seemed a more efficient way to do it than to get a job working for someone else."
   ]
 }
