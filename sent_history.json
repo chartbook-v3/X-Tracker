@@ -1653,7 +1653,8 @@
     "2129338671593636282",
     "2129343099604516929",
     "2129388955527516195",
-    "2129341161164689808"
+    "2129341161164689808",
+    "2129389588741542077"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -3996,10 +3997,11 @@
     "427ba65007011e68",
     "0d020c419abd5f0f",
     "204dccb442cdf5e1",
-    "63e5cbbf4f018a07"
+    "63e5cbbf4f018a07",
+    "cb937c08a47fc028",
+    "97447ebe2f86cc00"
   ],
   "recent_titles": [
-    "Blender usage on Perplexity is growing. Here’s one example of reconstructing the International Space Station to photorealistic accuracy.",
     "Sentiment update: The newest narrative is now that Nvidia, $NVDA, is the next Enron and the entire AI Revolution is built on an accounting illusion.",
     "Some AI developers are reselling GPU capacity they rented but no longer need.",
     "new guide: getting started with the Gemini Decisions API why use it: - calibrated yes/no, choice, and rubric scores (up to 1,000 per call) - fast (50-100 ms) compute, low cost ($0.10/1M input, $0 output) - multimodal: text, images, audio, video, PDFs",
@@ -4148,6 +4150,7 @@
     "Ask it to clean your house or fix your leaky bathroom. Or just ask it to cook dinner.",
     "A knife is admittedly more useful than anything. That doesn't make it intelligent. It's a tool, like Claude.",
     "Great Bay Area sunset!",
-    "The limited amount of intelligence in the world is the main obstacle to the progress of human welfare."
+    "The limited amount of intelligence in the world is the main obstacle to the progress of human welfare.",
+    "Numbers here are too low, average cache hit rate on AGY was closer to 86% on launch. Lots of work happening so we improve cache hit rate across the board on API, not just AGY."
   ]
 }
