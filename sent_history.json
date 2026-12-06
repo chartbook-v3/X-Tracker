@@ -1751,7 +1751,9 @@
     "2129697003789779187",
     "2129704773683388520",
     "2129706654359036267",
-    "2129706140749427020"
+    "2129706140749427020",
+    "2129710296076026308",
+    "2129711927203098814"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4234,11 +4236,12 @@
     "fca39ffd70799fdf",
     "be9c8eb31f936213",
     "b9be295ab98edc11",
-    "8b9b3929f73eeff9"
+    "8b9b3929f73eeff9",
+    "6676066798a83822",
+    "b6699cf80a60b2db",
+    "a47f633ee7c89fc3"
   ],
   "recent_titles": [
-    "Exactly. Same for coding (which is very much like mathematics).",
-    "There were two seperate discoveries, the lattice one that seemed overhyped & \"weaknesses in some of the cryptography that protects the internet\" that caused the US government announcement.",
     "Depends of your definition of SI. If it is: \"SI happens when computers become better than humans at a few tasks\" Then, SI happened in the 1940s. We've just been adding more tasks to the list since then.",
     "Did a walkthrough of SpaceX Colossus 1 & 2 last night and then our Duke powerplant & Colossus 2 again this morning. They look amazing!",
     "You're right about one thing: Physical AI will make progress in 2027. But 1. it won't be LLM based. 2.",
@@ -4386,6 +4389,8 @@
     "Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Datasette that can run queries against your data",
     "275X is a big number",
     "Be sure to claim your child’s account! Hoping to be able to distribute the first SpaceX shares within a week or so. Then another SpaceX share from me personally as soon as my lockup expires in June next year.",
-    "In response to a number of requests, I’ve updated my estimate of the cost of the Iran war to the typical American family. As of December 1, 2026, the price tag comes to $2,340."
+    "In response to a number of requests, I’ve updated my estimate of the cost of the Iran war to the typical American family. As of December 1, 2026, the price tag comes to $2,340.",
+    "Training spend is going to accelerate given these loss curves even if the cost of the final pretraining run asymptotes to zero. The expense is not in the final run, it’s in all of the experimentation and ablation to get there.",
+    "Astra for embeddings"
   ]
 }
