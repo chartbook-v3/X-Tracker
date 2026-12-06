@@ -1722,7 +1722,10 @@
     "2129621453725204729",
     "2129617910088044580",
     "2129573055416750534",
-    "2129628585657094295"
+    "2129628585657094295",
+    "2129631383119098202",
+    "2129628658524652016",
+    "2129635362821505069"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4163,12 +4166,14 @@
     "7b1902211b177660",
     "ea1fb03c627c10a2",
     "794f3ace7eaf8de9",
-    "9a0a0bbc1721cde2"
+    "9a0a0bbc1721cde2",
+    "5e0366bef7669b59",
+    "368ab6e1e8ac0d92",
+    "b2529a65b62dcec1",
+    "e3461568c14f572a",
+    "bae3feb425cd2899"
   ],
   "recent_titles": [
-    "Improving the Neon cache hit rate is the biggest obstacle to higher usage for us",
-    "Fundamentally disagree. This is a race between American labs hitting RSI vs. Huawei hitting brute force coherent cluster parity via power inefficient optical scale up.",
-    "dot helping you show up on time",
     "Good critique",
     "Yet another level of Nvidia-related uncertainty: Add to chip and geopolitical fluidity, as well as export and circular funding uncertainties, the news of failed internal controls and past financials in doubt at a company at the centre of AI. #economy #markets #ai #te",
     "They are fetched from PyPI by the browser",
@@ -4315,6 +4320,9 @@
     "Out walking this afternoon I felt like a location scout for The Hound of the Baskervilles.",
     "They will do far better financially by farming a fleet of cars",
     "It will be one of my must-stop places when in SF Congrats @gauravahuja !",
-    "YouTube will stop paying royalties for 100% AI-generated work. Interesting development to protect human incomes. I wonder where else this should be applied?"
+    "YouTube will stop paying royalties for 100% AI-generated work. Interesting development to protect human incomes. I wonder where else this should be applied?",
+    "When people say this, it reminds me of the scene in Spinal Tap when a US radio station plays one of their old songs and asks \"Where are they now?\" when they are in town at that moment to play a concert.",
+    "Regurgitating a written script is the easy part. LLMs can do that after training on tons of examples of such human-produced scripts. The hard part is to actually execute the actions, particularly in unfamiliar environments.",
+    "BREAKING: Short interest in the S&P 500 ETF, $SPY, is down to ~0.5% of its outstanding shares, its lowest since January 2018. This figure has dropped -3.5 percentage points since March."
   ]
 }
