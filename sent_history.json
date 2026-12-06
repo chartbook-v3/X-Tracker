@@ -1728,7 +1728,8 @@
     "2129635362821505069",
     "2129624499804921957",
     "2129636554201022496",
-    "2129639297162621152"
+    "2129639297162621152",
+    "2129622204123898017"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4177,10 +4178,10 @@
     "bae3feb425cd2899",
     "623e481ed2eb3919",
     "d254e94b2ec4d761",
-    "a5102b3152854280"
+    "a5102b3152854280",
+    "d5f1c361c26340b2"
   ],
   "recent_titles": [
-    "They are fetched from PyPI by the browser",
     "No saving at all, it's entirely in-memory",
     "BREAKING: Bitcoin falls another -$2,500 in 60 minutes and drops below $42,000, its lowest level since February 2024. ETH is now trading near $1,300 and at its lowest level since January 2023.",
     "Latest fake news in crypto: Reports circulated this morning claiming that Bitcoin wallets belonging to Satoshi Nakamoto had moved 50 BTC for the first time in 17 years.",
@@ -4329,6 +4330,7 @@
     "Regurgitating a written script is the easy part. LLMs can do that after training on tons of examples of such human-produced scripts. The hard part is to actually execute the actions, particularly in unfamiliar environments.",
     "BREAKING: Short interest in the S&P 500 ETF, $SPY, is down to ~0.5% of its outstanding shares, its lowest since January 2018. This figure has dropped -3.5 percentage points since March.",
     "German sounds funny. It's not just because it's not my native language. There's something phonetically comical about it.",
-    "Pershing Square liked Legora so much that they invested in their latest round. There's probably no better heuristic for predicting which startup will win than being an actual user of the product."
+    "Pershing Square liked Legora so much that they invested in their latest round. There's probably no better heuristic for predicting which startup will win than being an actual user of the product.",
+    "I wouldn't do that. I worry it would damage something."
   ]
 }
