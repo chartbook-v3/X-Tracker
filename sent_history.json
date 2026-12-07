@@ -1783,7 +1783,8 @@
     "2129702152037920902",
     "2129784742241337647",
     "2129706150035886252",
-    "2129780604824854696"
+    "2129780604824854696",
+    "2129702711956578534"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4316,10 +4317,10 @@
     "27fe5a2d84a0c552",
     "df14e2644aed0e67",
     "29bc1468619b6014",
-    "6219b1213505ce57"
+    "6219b1213505ce57",
+    "dce979fe955344c3"
   ],
   "recent_titles": [
-    "Our old export control policy which was supported by the Biden administration, the Trump administration and Jensen guaranteed America would win AI vs. China. The new, stricter policy is deeply risky for American national security and irresponsible.",
     "It is not too late. We can go back to the old GPU export control policy, take advantage of divisions within China, slow Huawei down and win *forever* especially with Jensen back on team America. We were literally about to unfold a sophon over China.",
     "I will be enjoying my reset too!!!!",
     "the reception to the muse charm has been spectacular!! obviously this is a first device and there’s a lot to improve, but really excited to see everyone liking it!",
@@ -4468,6 +4469,7 @@
     "They can have write access through stored queries - I didn't include that in the demo. but you can create a write query and then add it to an allow-list for the app",
     "Market breadth is broadening: The S&P 500 is up +5.6% since November 20th, with all 11 sectors posting gains and 8 outperforming the broader index.",
     "They can via stores queries - so you set up a write query and then grant the app the ability to call it",
-    "My feed is filled with people talking about software factories. I have no clue what that is. Let's all just build great things 🙂"
+    "My feed is filled with people talking about software factories. I have no clue what that is. Let's all just build great things 🙂",
+    "There's a concept in Datasette of a \"trusted query\" which can be used to allow app users to run queries they wouldn't normally be able to"
   ]
 }
