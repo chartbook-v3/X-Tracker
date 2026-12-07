@@ -1935,7 +1935,8 @@
     "2130063333436891139",
     "2130061663785402705",
     "2130083424421765457",
-    "2130087013688787040"
+    "2130087013688787040",
+    "2130087209663668604"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4697,10 +4698,11 @@
     "1e2776746d1cf1ce",
     "12e445b58fe9d3a3",
     "bfff705bff2330a1",
-    "13205fe5e277991f"
+    "13205fe5e277991f",
+    "364c58552ab5be5a",
+    "3584300f9f84ba15"
   ],
   "recent_titles": [
-    "Yes, but the empirical method is just a part of science.",
     "In the video I demo copy-and-paste prompts which will work fine with a local LLM - yesterday's video showed Datasette Agent which also works with a local LLM, I've been trying it with llama-server and Qwen 4 recently",
     "They can have write access through stored queries - I didn't include that in the demo. but you can create a write query and then add it to an allow-list for the app",
     "Market breadth is broadening: The S&P 500 is up +5.6% since November 20th, with all 11 sectors posting gains and 8 outperforming the broader index.",
@@ -4849,6 +4851,7 @@
     "Hey look, they're posting slop on IG now.",
     "Email hiding is an option in the most recent release across all apps and there has been an env var to hide it for CLI for some time. Let’s fix these other issues @shengzheyao",
     "Back in October, when I had dinner with some DeepMind employees, they told me how incredible Gemini 4 was. At the time, I thought they were just hyping it up. Now that I’ve actually used it, I get it.",
-    "BREAKING: Defense Secretary Pete Hegseth is preparing to halt “all support” to Ukraine and withdraw thousands of troops from Europe if the US government enters a shutdown, per WSJ."
+    "BREAKING: Defense Secretary Pete Hegseth is preparing to halt “all support” to Ukraine and withdraw thousands of troops from Europe if the US government enters a shutdown, per WSJ.",
+    "Anyone else see what OpenAI’s CFO said? I don’t think this has made its way onto X yet lol. “Laws of scaling have stayed remarkably intact."
   ]
 }
