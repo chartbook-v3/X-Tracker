@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-X-Tracker - 글로벌 빅테크·AI·반도체·매크로·네오클라우드 주요 인사 및 공식 계정 69곳 X(트위터) 24시간 실시간 추적 봇
+X-Tracker - 글로벌 빅테크·AI·반도체·매크로·네오클라우드 주요 인사 및 공식 계정 68곳 X(트위터) 24시간 실시간 추적 봇
 - 출력 대상: 텔레그램 채널 (@chartbookx)
 - 핵심 개선 사항:
   1) 고빈도 핵심 인물(일론 머스크 등) 단독 쿼리 + 나머지 소그룹 37개 분할 (저빈도 CEO·공식 그룹은 24h 윈도우 적용)
@@ -103,7 +103,6 @@ X_VIP_PROFILES = {
     "andrewyng": "X ｜ 앤드류 응(딥러닝AI 창립자·스탠퍼드 겸임교수)",
     "ylecun": "X ｜ 얀 르쿤(AMI 랩스 이사회 의장·NYU 교수)",
     "drjimfan": "X ｜ 짐 판(엔비디아 선임연구원·GEAR 공동리드)",
-    "emollick": "X ｜ 에단 몰릭(와튼스쿨 경영학 부교수)",
     "rowancheung": "X ｜ 로완 청(더 런다운 AI 창립자·CEO)",
     "simonw": "X ｜ 사이먼 윌리슨(데이터세트 창작자·오픈소스 개발자)",
     "_akhaliq": "X ｜ 아크(허깅페이스 연구원·AI 논문 큐레이터)",
@@ -258,7 +257,7 @@ X_QUERY_GROUPS = [
     ("X-Macro-TickerPlus", ["tickerplus"]),
     # AI 연구자·빌더 소그룹 (when:1d)
     ("X-AI-Res1", ["AndrewYNg", "ylecun", "DrJimFan"]),
-    ("X-AI-Res2", ["emollick", "rowancheung"]),
+    ("X-AI-Res2", ["rowancheung"]),
     ("X-AI-Res3", ["simonw", "_akhaliq"]),
     ("X-AI-Res4", ["JeffDean", "ilyasut"]),
     ("X-AI-Res5", ["_mohansolo"]),
