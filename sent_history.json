@@ -1799,7 +1799,9 @@
     "2129808890456105123",
     "2129809812921962563",
     "2129808902245994712",
-    "2129799032973476244"
+    "2129799032973476244",
+    "2129781322608677233",
+    "2129813875638100084"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4350,10 +4352,10 @@
     "a281cd13d7d4ced4",
     "d8704db113e6f95f",
     "a4169254757c4ec4",
-    "880fb14eb2bffded"
+    "880fb14eb2bffded",
+    "ebe478090cd59116"
   ],
   "recent_titles": [
-    "Today's Datasette Advent calendar entry covers Datasette Agent!",
     "As a species we will not be in competition with AI systems. AI is not a species. It's a tool, perhaps smarter than us at accomplishing some tasks, but a tool nevertheless.",
     "Prioritizing mobile app which we want to ship soon. But yeah, let’s DM, we can fix the obviously terrible things.",
     "Yep I’m trying to get that across without accusing",
@@ -4502,6 +4504,7 @@
     "The biggest jump in cyberattacks happened after V4.1 Flash 4.1 1017 was released",
     "Strong open-source models are really good for lab ARR Hackers and amateurs will use strong abliterated open source to conduct more and more sophisticated attacks on enterprises A few more major incidents like the LG hack, and enterprises will go into cra",
     "FT: “It is the single most important chart in global markets, one line that affects everything from European budget battles to the sustainability of Silicon Valley’s AI credit binge.",
-    "ByteDance is focused on unleashing radioactive video slop on the world"
+    "ByteDance is focused on unleashing radioactive video slop on the world",
+    "Not a great error message even if it's related to network, we should fix."
   ]
 }
