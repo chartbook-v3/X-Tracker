@@ -1780,7 +1780,8 @@
     "2129768283725558034",
     "2129774190131614093",
     "2129701896051097702",
-    "2129702152037920902"
+    "2129702152037920902",
+    "2129784742241337647"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4308,10 +4309,11 @@
     "fe2d71d2e2217388",
     "438a9f5ddda38246",
     "b0ac78110c3f3346",
-    "762e4d534a3c8823"
+    "762e4d534a3c8823",
+    "cbf91486287ca830",
+    "27fe5a2d84a0c552"
   ],
   "recent_titles": [
-    "Antigravity is growing quickly, just hit 5 million weekly active users 🚀 Resetting Gemini quota for everyone! Once again, thank you all for being users and keep the feedback coming, lots more to come!",
     "With that philosophy, textbooks on physics, chemistry, and biology are national security risks.",
     "Japanese retail demand for government bonds is skyrocketing: Retail investors purchased +¥2.0 trillion in Japanese government bonds (JGBs) in November, their largest monthly purchase since 2006.",
     "Our old export control policy which was supported by the Biden administration, the Trump administration and Jensen guaranteed America would win AI vs. China. The new, stricter policy is deeply risky for American national security and irresponsible.",
@@ -4460,6 +4462,7 @@
     "Vannevar Bush, 1945: \"It is a far cry from the abacus to the modern keyboard accounting machine. It will be an equal step to the arithmetical machine of the future. But even this new machine will not take the scientist where he needs to go.",
     "Yes, but the empirical method is just a part of science.",
     "In the video I demo copy-and-paste prompts which will work fine with a local LLM - yesterday's video showed Datasette Agent which also works with a local LLM, I've been trying it with llama-server and Qwen 4 recently",
-    "They can have write access through stored queries - I didn't include that in the demo. but you can create a write query and then add it to an allow-list for the app"
+    "They can have write access through stored queries - I didn't include that in the demo. but you can create a write query and then add it to an allow-list for the app",
+    "Market breadth is broadening: The S&P 500 is up +5.6% since November 20th, with all 11 sectors posting gains and 8 outperforming the broader index."
   ]
 }
