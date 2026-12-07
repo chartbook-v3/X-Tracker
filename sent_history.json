@@ -1760,7 +1760,8 @@
     "2129718744012218491",
     "2129723277668933726",
     "2129726677806899244",
-    "2129713386946773207"
+    "2129713386946773207",
+    "2129472792865493503"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4258,10 +4259,11 @@
     "1f67708885646e30",
     "5e58986996376697",
     "fde755073dd8f233",
-    "8526994e93b03742"
+    "8526994e93b03742",
+    "2ae43f17f18980bc",
+    "e6168c5992453f57"
   ],
   "recent_titles": [
-    "This is an interesting phenomenon:",
     "Demand for AI-related skills among US employers is skyrocketing. The proportion of job postings on Indeed containing AI-related terms is up to a record 7.8%.",
     "Super Heavy",
     "Absolutely",
@@ -4410,6 +4412,7 @@
     "This is why rental prices for large, coherent GPU clusters with excellent networking are so valuable! The prices we are being offered are eye-wateringly high. Feels almost wrong.",
     "BREAKING: President Trump says the US government is “ready, willing, and able to help New York City get rid of crime.” “If Mayor Mamdani would call, we will act, immediately,” Trump says.",
     "“Nvidia has been a good corporate citizen.” Todd Blanche, Attorney General",
-    "Yes. So many companies are looking for 1024+ GPU clusters, happy to pay premiums to November prices and not finding anything."
+    "Yes. So many companies are looking for 1024+ GPU clusters, happy to pay premiums to November prices and not finding anything.",
+    "It is worth noting that what the AIs are doing is not the way humans do math, and we don't know whether upping the unit of discovery in math (proofs) results in better or worse outcomes in the long run for mathematics, or even how to best add AI to what used to"
   ]
 }
