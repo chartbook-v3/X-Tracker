@@ -1782,7 +1782,8 @@
     "2129701896051097702",
     "2129702152037920902",
     "2129784742241337647",
-    "2129706150035886252"
+    "2129706150035886252",
+    "2129780604824854696"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4313,10 +4314,11 @@
     "762e4d534a3c8823",
     "cbf91486287ca830",
     "27fe5a2d84a0c552",
-    "df14e2644aed0e67"
+    "df14e2644aed0e67",
+    "29bc1468619b6014",
+    "6219b1213505ce57"
   ],
   "recent_titles": [
-    "Japanese retail demand for government bonds is skyrocketing: Retail investors purchased +¥2.0 trillion in Japanese government bonds (JGBs) in November, their largest monthly purchase since 2006.",
     "Our old export control policy which was supported by the Biden administration, the Trump administration and Jensen guaranteed America would win AI vs. China. The new, stricter policy is deeply risky for American national security and irresponsible.",
     "It is not too late. We can go back to the old GPU export control policy, take advantage of divisions within China, slow Huawei down and win *forever* especially with Jensen back on team America. We were literally about to unfold a sophon over China.",
     "I will be enjoying my reset too!!!!",
@@ -4465,6 +4467,7 @@
     "In the video I demo copy-and-paste prompts which will work fine with a local LLM - yesterday's video showed Datasette Agent which also works with a local LLM, I've been trying it with llama-server and Qwen 4 recently",
     "They can have write access through stored queries - I didn't include that in the demo. but you can create a write query and then add it to an allow-list for the app",
     "Market breadth is broadening: The S&P 500 is up +5.6% since November 20th, with all 11 sectors posting gains and 8 outperforming the broader index.",
-    "They can via stores queries - so you set up a write query and then grant the app the ability to call it"
+    "They can via stores queries - so you set up a write query and then grant the app the ability to call it",
+    "My feed is filled with people talking about software factories. I have no clue what that is. Let's all just build great things 🙂"
   ]
 }
