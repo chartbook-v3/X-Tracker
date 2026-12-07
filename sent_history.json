@@ -1778,7 +1778,8 @@
     "2129765370508489124",
     "2129770235028971841",
     "2129768283725558034",
-    "2129774190131614093"
+    "2129774190131614093",
+    "2129701896051097702"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4304,10 +4305,10 @@
     "bb70ef12371dc620",
     "2c4097b5a3913e70",
     "fe2d71d2e2217388",
-    "438a9f5ddda38246"
+    "438a9f5ddda38246",
+    "b0ac78110c3f3346"
   ],
   "recent_titles": [
-    "Yes. These A800s were legally sold into China under the Biden admins export control rules. Sixteen A800s is an irrelevant amount of compute at 0.001% of an American frontier cluster.",
     "Increasingly looks like Huawei may catch Nvidia in AI hardware before American labs hit true RSI, in which case China will win AI.",
     "Antigravity is growing quickly, just hit 5 million weekly active users 🚀 Resetting Gemini quota for everyone! Once again, thank you all for being users and keep the feedback coming, lots more to come!",
     "With that philosophy, textbooks on physics, chemistry, and biology are national security risks.",
@@ -4456,6 +4457,7 @@
     "One of the biggest issues in companies is thinking forward in time about AI. Capabilities are increasing and costs dropping.",
     "Not just how we do research, but what is the goal of scientific progress.",
     "Vannevar Bush, 1945: \"It is a far cry from the abacus to the modern keyboard accounting machine. It will be an equal step to the arithmetical machine of the future. But even this new machine will not take the scientist where he needs to go.",
-    "Yes, but the empirical method is just a part of science."
+    "Yes, but the empirical method is just a part of science.",
+    "In the video I demo copy-and-paste prompts which will work fine with a local LLM - yesterday's video showed Datasette Agent which also works with a local LLM, I've been trying it with llama-server and Qwen 4 recently"
   ]
 }
