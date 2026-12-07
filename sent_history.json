@@ -1802,7 +1802,11 @@
     "2129799032973476244",
     "2129781322608677233",
     "2129813875638100084",
-    "2129814914227449934"
+    "2129814914227449934",
+    "2129829955240624258",
+    "2129812176093520298",
+    "2129822979412631622",
+    "2129826323757502938"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4356,13 +4360,16 @@
     "880fb14eb2bffded",
     "ebe478090cd59116",
     "559efbd1cf9d686b",
-    "e22ca3619733d839"
+    "e22ca3619733d839",
+    "b05ceaf33596e0cb",
+    "db79d15219f7e84a",
+    "c54bf3878a9788f3",
+    "2440d5e9585acb9f",
+    "a3b5a5e142b332cd",
+    "09c551385acab0a7",
+    "a59bcf7f907181ff"
   ],
   "recent_titles": [
-    "Prioritizing mobile app which we want to ship soon. But yeah, let’s DM, we can fix the obviously terrible things.",
-    "Yep I’m trying to get that across without accusing",
-    "Your statement applies to every single technology ever invented.",
-    "A different approach. Obviously. I've worked on, written about, and talked about a different approach for years.",
     "This is only one scenario. There is a case above this and below. Next year going to be a choose your own adventure thesis of the three plausible scenarios.",
     "Ask it to clean your house or fix your leaky bathroom. Or just ask it to cook dinner.",
     "A knife is admittedly more useful than anything. That doesn't make it intelligent. It's a tool, like Claude.",
@@ -4508,6 +4515,10 @@
     "FT: “It is the single most important chart in global markets, one line that affects everything from European budget battles to the sustainability of Silicon Valley’s AI credit binge.",
     "ByteDance is focused on unleashing radioactive video slop on the world",
     "Not a great error message even if it's related to network, we should fix.",
-    "US consumer spending is struggling to outpace inflation: US retail sales rose +0.2% MoM in October, down from +0.8% increase in September."
+    "US consumer spending is struggling to outpace inflation: US retail sales rose +0.2% MoM in October, down from +0.8% increase in September.",
+    "Korean media reports that Samsung has effectively shelved its plans to enter the SiC and GaN power semiconductor markets.",
+    "Yes, the performance of coding agents is amazing. But coding (like mathematics) is a particularly favorable domain: 0.",
+    "Automatic fine-tuning in simulation. But not everything can be simulated accurately enough.",
+    "Who you followed until I blocked you"
   ]
 }
