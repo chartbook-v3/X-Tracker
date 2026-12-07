@@ -1807,7 +1807,10 @@
     "2129812176093520298",
     "2129822979412631622",
     "2129826323757502938",
-    "2129825376364892368"
+    "2129825376364892368",
+    "2129825391909228711",
+    "2129825943778717938",
+    "2129826412575990047"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4370,12 +4373,13 @@
     "09c551385acab0a7",
     "a59bcf7f907181ff",
     "f3c7b61c7194d031",
-    "0afa274be37ac7ea"
+    "0afa274be37ac7ea",
+    "432d249b785b042f",
+    "65f0929092feadf3",
+    "46db58889ffc2f03",
+    "882aaff63d4fee62"
   ],
   "recent_titles": [
-    "Ask it to clean your house or fix your leaky bathroom. Or just ask it to cook dinner.",
-    "A knife is admittedly more useful than anything. That doesn't make it intelligent. It's a tool, like Claude.",
-    "Great Bay Area sunset!",
     "The limited amount of intelligence in the world is the main obstacle to the progress of human welfare.",
     "Numbers here are too low, average cache hit rate on AGY was closer to 86% on launch. Lots of work happening so we improve cache hit rate across the board on API, not just AGY.",
     "Google & Meta show the advantage of having your own frontier models It gives capability, but also seems to make the organization more willing to experiment with radical change using their AI Muse undermines scrolling, Gemini undermines search.",
@@ -4522,6 +4526,9 @@
     "Yes, the performance of coding agents is amazing. But coding (like mathematics) is a particularly favorable domain: 0.",
     "Automatic fine-tuning in simulation. But not everything can be simulated accurately enough.",
     "Who you followed until I blocked you",
-    "That's a very common misunderstanding that I explained countless times. An auto-regressive token predictor produces one token after another and terminates the string with an token. Once the token is produced, there is no going back."
+    "That's a very common misunderstanding that I explained countless times. An auto-regressive token predictor produces one token after another and terminates the string with an token. Once the token is produced, there is no going back.",
+    "My deep thanks to the \"Gstaad\" Guy for a fun, comprehensive, and, for me, unusually personal conversation on his podcast. #gstaadguy #itsallfamily",
+    "You win today's spot on \"stupid and ignorant shit people say about Yann\" 👏",
+    "Well done!"
   ]
 }
