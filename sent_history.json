@@ -1810,7 +1810,8 @@
     "2129825376364892368",
     "2129825391909228711",
     "2129825943778717938",
-    "2129826412575990047"
+    "2129826412575990047",
+    "2129822564210155790"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4377,10 +4378,11 @@
     "432d249b785b042f",
     "65f0929092feadf3",
     "46db58889ffc2f03",
-    "882aaff63d4fee62"
+    "882aaff63d4fee62",
+    "3eb551f62bc17076",
+    "03dfca8e4088dcb5"
   ],
   "recent_titles": [
-    "The limited amount of intelligence in the world is the main obstacle to the progress of human welfare.",
     "Numbers here are too low, average cache hit rate on AGY was closer to 86% on launch. Lots of work happening so we improve cache hit rate across the board on API, not just AGY.",
     "Google & Meta show the advantage of having your own frontier models It gives capability, but also seems to make the organization more willing to experiment with radical change using their AI Muse undermines scrolling, Gemini undermines search.",
     "Yes if you hit this url URL (?ref=main to get the latest development version and &root=1 to sign in as root to get the CSV import feature)",
@@ -4529,6 +4531,7 @@
     "That's a very common misunderstanding that I explained countless times. An auto-regressive token predictor produces one token after another and terminates the string with an token. Once the token is produced, there is no going back.",
     "My deep thanks to the \"Gstaad\" Guy for a fun, comprehensive, and, for me, unusually personal conversation on his podcast. #gstaadguy #itsallfamily",
     "You win today's spot on \"stupid and ignorant shit people say about Yann\" 👏",
-    "Well done!"
+    "Well done!",
+    "You misunderstood. I was pointing out that LLMs do not understand the physical world. They still don't."
   ]
 }
