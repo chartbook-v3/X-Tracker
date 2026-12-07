@@ -1883,7 +1883,9 @@
     "2129968666150158424",
     "2129969319630995669",
     "2129977737691443454",
-    "2129977447986663483"
+    "2129977447986663483",
+    "2129984226762056089",
+    "2129984789730177421"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4568,11 +4570,11 @@
     "71cdbfd3444ef935",
     "f7b2b11d6c730a63",
     "ec4d34fa5e7e0af6",
-    "9e1596d55c52507d"
+    "9e1596d55c52507d",
+    "b76aafb9315dc566",
+    "2081222a3d9fd18d"
   ],
   "recent_titles": [
-    "German sounds funny. It's not just because it's not my native language. There's something phonetically comical about it.",
-    "Pershing Square liked Legora so much that they invested in their latest round. There's probably no better heuristic for predicting which startup will win than being an actual user of the product.",
     "I wouldn't do that. I worry it would damage something.",
     "Our approach to post-quantum cryptography: Our website and our API use hybrid X25519MLKEM768 key exchange when your TLS 1.3 client offers it, with classical fallback. BYOK keys and other stored secrets already use 256-bit symmetric encryption.",
     "I guess I ended this scam. You are welcome. I hope everyone impacted gets their money back.",
@@ -4720,6 +4722,8 @@
     "Google’s Gemini 4 models are winning business customers.",
     "Wall Street analysts can't agree on Anthropic's finances: estimates for its free cash flow next year range from positive $35 billion to a deficit of $73 billion.",
     "BREAKING: Global equity funds attracted +$17.1 billion in inflows in the week ending December 2nd, following the previous week's -$22.8 billion outflow.",
-    "here are 7 things Googlers built with Gemini 4 Neon from a zero-asset Mont Blanc ski sim and Alan Turing's 1936 study in 3D to real-time computer vision inside Google Sheets build with Neon in AI Studio:"
+    "here are 7 things Googlers built with Gemini 4 Neon from a zero-asset Mont Blanc ski sim and Alan Turing's 1936 study in 3D to real-time computer vision inside Google Sheets build with Neon in AI Studio:",
+    "9th flight of this rocket",
+    "We live in a bureaucracy, not a democracy"
   ]
 }
