@@ -1933,7 +1933,8 @@
     "2130061566800503126",
     "2130057259812290867",
     "2130063333436891139",
-    "2130061663785402705"
+    "2130061663785402705",
+    "2130083424421765457"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4691,10 +4692,11 @@
     "938cca0a41145ba0",
     "63f6ce6376d056a6",
     "34a4bf1608c4edac",
-    "f1ea9f75dc1dd72f"
+    "f1ea9f75dc1dd72f",
+    "1e2776746d1cf1ce",
+    "12e445b58fe9d3a3"
   ],
   "recent_titles": [
-    "Not just how we do research, but what is the goal of scientific progress.",
     "Vannevar Bush, 1945: \"It is a far cry from the abacus to the modern keyboard accounting machine. It will be an equal step to the arithmetical machine of the future. But even this new machine will not take the scientist where he needs to go.",
     "Yes, but the empirical method is just a part of science.",
     "In the video I demo copy-and-paste prompts which will work fine with a local LLM - yesterday's video showed Datasette Agent which also works with a local LLM, I've been trying it with llama-server and Qwen 4 recently",
@@ -4843,6 +4845,7 @@
     "We have set three operational targets we are working toward: 1. Mean time to triage under 5 minutes. An agent picks up a finding within a minute and reaches an evidence-backed decision and next step, or escalates explicitly when evidence is missing.",
     "Here's a video demo of my cohere-transcript-ui web app that can run files, microphone recordings or do live transcription with the new Cohere text-to-speech models",
     "Hey look, they're posting slop on IG now.",
-    "Email hiding is an option in the most recent release across all apps and there has been an env var to hide it for CLI for some time. Let’s fix these other issues @shengzheyao"
+    "Email hiding is an option in the most recent release across all apps and there has been an env var to hide it for CLI for some time. Let’s fix these other issues @shengzheyao",
+    "Back in October, when I had dinner with some DeepMind employees, they told me how incredible Gemini 4 was. At the time, I thought they were just hyping it up. Now that I’ve actually used it, I get it."
   ]
 }
