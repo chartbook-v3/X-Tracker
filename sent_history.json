@@ -1930,7 +1930,8 @@
     "2130062595403190286",
     "2130067349143191600",
     "2130067420320559382",
-    "2130061566800503126"
+    "2130061566800503126",
+    "2130057259812290867"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4684,10 +4685,10 @@
     "a681bdc4d120adb0",
     "b45b57087c4d422f",
     "d34ab6de5873fb63",
-    "aa0c2f301b6716d9"
+    "aa0c2f301b6716d9",
+    "938cca0a41145ba0"
   ],
   "recent_titles": [
-    "I’m not sure anything could have stopped it",
     "We will need to reconstruct the nature of science. Much of its institutional and intellectual structure was built around the strengths & limitations of human intelligence.",
     "One of the biggest issues in companies is thinking forward in time about AI. Capabilities are increasing and costs dropping.",
     "Not just how we do research, but what is the goal of scientific progress.",
@@ -4836,6 +4837,7 @@
     "Haha nice when others find slash commands useful rather than us telling people to use them!",
     "Yes, every day you don’t swarm is a day lost",
     "SpaceX “doesn’t need” Tesla, according to @GerberKawasaki. “I much prefer the set of assets that SpaceX owns and the cash flow that it's generating.",
-    "We have set three operational targets we are working toward: 1. Mean time to triage under 5 minutes. An agent picks up a finding within a minute and reaches an evidence-backed decision and next step, or escalates explicitly when evidence is missing."
+    "We have set three operational targets we are working toward: 1. Mean time to triage under 5 minutes. An agent picks up a finding within a minute and reaches an evidence-backed decision and next step, or escalates explicitly when evidence is missing.",
+    "Here's a video demo of my cohere-transcript-ui web app that can run files, microphone recordings or do live transcription with the new Cohere text-to-speech models"
   ]
 }
