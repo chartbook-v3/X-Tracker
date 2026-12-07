@@ -1881,7 +1881,8 @@
     "2129959710019526757",
     "2129962678571377011",
     "2129968666150158424",
-    "2129969319630995669"
+    "2129969319630995669",
+    "2129977737691443454"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4562,10 +4563,11 @@
     "8e33b25e49aa6fab",
     "015d4a6c138e6648",
     "d7d067a5ff2da035",
-    "fad902c33cee7ff8"
+    "fad902c33cee7ff8",
+    "71cdbfd3444ef935",
+    "f7b2b11d6c730a63"
   ],
   "recent_titles": [
-    "Regurgitating a written script is the easy part. LLMs can do that after training on tons of examples of such human-produced scripts. The hard part is to actually execute the actions, particularly in unfamiliar environments.",
     "BREAKING: Short interest in the S&P 500 ETF, $SPY, is down to ~0.5% of its outstanding shares, its lowest since January 2018. This figure has dropped -3.5 percentage points since March.",
     "German sounds funny. It's not just because it's not my native language. There's something phonetically comical about it.",
     "Pershing Square liked Legora so much that they invested in their latest round. There's probably no better heuristic for predicting which startup will win than being an actual user of the product.",
@@ -4714,6 +4716,7 @@
     "Grok Bot is great",
     "BREAKING: The largest Bitcoin ETF, $IBIT, recorded -$1.6 billion in outflows last week, its largest weekly withdrawal since its inception in January 2024. This also marks its 5th consecutive weekly outflow, totaling -$6.5 billion.",
     "Google’s Gemini 4 models are winning business customers.",
-    "Wall Street analysts can't agree on Anthropic's finances: estimates for its free cash flow next year range from positive $35 billion to a deficit of $73 billion."
+    "Wall Street analysts can't agree on Anthropic's finances: estimates for its free cash flow next year range from positive $35 billion to a deficit of $73 billion.",
+    "BREAKING: Global equity funds attracted +$17.1 billion in inflows in the week ending December 2nd, following the previous week's -$22.8 billion outflow."
   ]
 }
