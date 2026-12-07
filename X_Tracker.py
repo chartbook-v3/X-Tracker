@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """
-X-Tracker - 글로벌 빅테크·AI·반도체·매크로·네오클라우드 주요 인사 및 공식 계정 68곳 X(트위터) 24시간 실시간 추적 봇
+X-Tracker - 글로벌 빅테크·AI·반도체·매크로·네오클라우드 주요 인사 및 공식 계정 69곳 X(트위터) 24시간 실시간 추적 봇
 - 출력 대상: 텔레그램 채널 (@chartbookx)
 - 핵심 개선 사항:
-  1) 고빈도 핵심 인물(일론 머스크 등) 단독 쿼리 + 나머지 소그룹 37개 분할 (저빈도 CEO·공식 그룹은 24h 윈도우 적용)
+  1) 고빈도 핵심 인물(일론 머스크 등) 단독 쿼리 + 나머지 소그룹 36개 분할 (저빈도 CEO·공식 그룹은 24h 윈도우 적용)
   2) 키워드 필터 전면 폐지(누락 방지) + 최소 위생 필터만 유지 (빈 리포스트 껍데기·초단문·짧은 답글·스포츠/연예 노이즈만 차단)
   3) X Article(장문 아티클) 블록 추출 지원 + URL 단독 입력 번역 환각 차단 가드레일
   4) X Snowflake 64비트 Status ID 기반 100% 정확한 UTC 발행시각 및 원작성자 핸들 검증
@@ -78,24 +78,23 @@ HEADERS = {
 
 # X 주요 인사 및 공식 계정 핸들 매핑 (한글 이름(현재직책))
 X_VIP_PROFILES = {
-    # 1. 반도체 · 하드웨어 · 빅테크 애널리스트 (7개)
+    # 1. 반도체 · 하드웨어 · 빅테크 애널리스트 (8개)
     "zephyr_z9": "X ｜ 제피르(시트리니 리서치 AI·반도체 분석가)",
     "mingchikuo": "X ｜ 밍치궈(TF인터내셔널 증권 분석가)",
     "divestech": "X ｜ 댄 아이브스(요크빌 아이브스 공동대표)",
     "benbajarin": "X ｜ 벤 바자린(크리에이티브 스트래티지스 CEO)",
     "patrickmoorhead": "X ｜ 패트릭 무어헤드(무어인사이츠 대표)",
+    "iancutress": "X ｜ 이안 커트리스(모어댄무어 대표·테크테크포테이토)",
     "markgurman": "X ｜ 마크 거먼(블룸버그 글로벌 테크 에디터)",
     "jukan05": "X ｜ 주칸(반도체 공급망 분석가)",
-    # 2. 거시경제(매크로) · 월가 시장 전략가 (8명)
+    # 2. 거시경제(매크로) · 월가 시장 전략가 (7명)
     "nicktimiraos": "X ｜ 닉 티미라오스(월스트리트저널 수석경제기자)",
     "elerianm": "X ｜ 모하메드 엘-에리언(알리안츠 수석경제고문·와튼스쿨 교수)",
     "schuldensuehner": "X ｜ 홀거 츠셰피츠(디 벨트 선임경제에디터)",
     "charliebilello": "X ｜ 찰리 빌렐로(크리에이티브플래닝 수석시장전략가)",
     "kobeissiletter": "X ｜ 코베이시 레터(애덤 코베이시 편집장)",
-    "wallstengine": "X ｜ 월스트리트 엔진(미국 증시·실적·매크로 속보)",
     "gavinsbaker": "X ｜ 개빈 베이커(아트레이디스 경영총괄 CIO)",
     "markzandi": "X ｜ 마크 잔디(무디스 애널리틱스 수석 이코노미스트)",
-    "tickerplus": "X ｜ 티커트렌드(대체데이터·AI 매출 분석)",
     # 3. AI 연구자 · 빌더 · 뉴스 큐레이터 (11명)
     "karpathy": "X ｜ 안드레이 카파시(앤트로픽 사전학습 연구원)",
     "jeffdean": "X ｜ 제프 딘(디스커버리 루프 공동창립자·CEO)",
@@ -103,6 +102,7 @@ X_VIP_PROFILES = {
     "andrewyng": "X ｜ 앤드류 응(딥러닝AI 창립자·스탠퍼드 겸임교수)",
     "ylecun": "X ｜ 얀 르쿤(AMI 랩스 이사회 의장·NYU 교수)",
     "drjimfan": "X ｜ 짐 판(엔비디아 선임연구원·GEAR 공동리드)",
+    "emollick": "X ｜ 에단 몰릭(와튼스쿨 경영학 부교수)",
     "rowancheung": "X ｜ 로완 청(더 런다운 AI 창립자·CEO)",
     "simonw": "X ｜ 사이먼 윌리슨(데이터세트 창작자·오픈소스 개발자)",
     "_akhaliq": "X ｜ 아크(허깅페이스 연구원·AI 논문 큐레이터)",
@@ -136,7 +136,7 @@ X_VIP_PROFILES = {
     "aravsrinivas": "X ｜ 아라빈드 스리니바스(퍼플렉시티 공동창립자·CEO)",
     "alexandr_wang": "X ｜ 알렉산드르 왕(메타 CAIO·MSL 수장)",
     "clementdelangue": "X ｜ 클레망 들랑그(허깅페이스 공동창립자·CEO)",
-    # 6. 핵심 빅테크 · 반도체 · AI · 테크 미디어 공식 계정 (10개)
+    # 6. 핵심 빅테크 · 반도체 · AI · 테크 미디어 공식 계정 (11개)
     "googleaistudio": "X ｜ 구글 AI 스튜디오(공식 채널)",
     "nvidianewsroom": "X ｜ 엔비디아 뉴스룸(공식 보도 채널)",
     "nvidia": "X ｜ 엔비디아(글로벌 공식 계정)",
@@ -147,6 +147,7 @@ X_VIP_PROFILES = {
     "amd": "X ｜ AMD(글로벌 공식 계정)",
     "intel": "X ｜ 인텔(글로벌 공식 계정)",
     "theinformation": "X ｜ 디 인포메이션(글로벌 테크 전문지)",
+    "trendforce": "X ｜ 트렌드포스(반도체·테크 시장조사업체)",
     # 7. 네오클라우드 (CRWV · NBIS · IREN) C급 임원진 계정 (5개)
     "branninmcbee": "X ｜ 브래닌 맥비(코어위브 공동창립자·CDO)",
     "romanchernin": "X ｜ 로만 체르닌(네비우스 공동창립자·CBO)",
@@ -180,7 +181,7 @@ VIP_SHORT_ALLOW_HANDLES = {
     "nvidianewsroom",
 }
 
-# Google News 색인 지연(1~12시간) 방어용 24시간(1d) 윈도우 적용 그룹 (고빈도 4개 그룹만 2h 유지)
+# Google News 색인 지연(1~12시간) 방어용 24시간(1d) 윈도우 적용 그룹 (고빈도 3개 그룹만 2h 유지)
 LOW_FREQ_MAX_AGE_MINUTES = 1440
 LOW_FREQ_GROUPS = {
     "X-Semi-Zephyr",
@@ -198,6 +199,7 @@ LOW_FREQ_GROUPS = {
     "X-Official-GoogleAI",
     "X-Official-OpenRouter",
     "X-Media-TheInfo",
+    "X-Media-TrendForce",
     "X-Neocloud-Exec1",
     "X-Neocloud-Exec2",
     "X-Semi1",
@@ -206,7 +208,6 @@ LOW_FREQ_GROUPS = {
     "X-Macro1",
     "X-Macro2",
     "X-Macro3",
-    "X-Macro-TickerPlus",
     "X-AI-Res1",
     "X-AI-Res2",
     "X-AI-Res3",
@@ -218,13 +219,12 @@ LOW_FREQ_GROUPS = {
     "X-Policy-Sacks",
 }
 
-# 고빈도 4개 그룹(when:2h) + 저/중빈도 및 색인 지연 방어 33개 그룹(when:1d) = 총 37개 정밀 분할 쿼리
+# 고빈도 3개 그룹(when:2h) + 저/중빈도 및 색인 지연 방어 33개 그룹(when:1d) = 총 36개 정밀 분할 쿼리
 X_QUERY_GROUPS = [
     # 고빈도 실시간 VIP 단독 쿼리 (when:2h)
     ("X-ElonMusk", ["elonmusk"]),
     ("X-Kobeissi", ["KobeissiLetter"]),
     ("X-Semi-Jukan", ["jukan05"]),
-    ("X-WallStEngine", ["wallstengine"]),
     # 반도체 특종 분석가 단독 쿼리 (when:1d)
     ("X-Semi-Zephyr", ["zephyr_z9"]),
     # AI · 빅테크 · 반도체 CEO (when:1d)
@@ -243,21 +243,21 @@ X_QUERY_GROUPS = [
     ("X-Official-GoogleAI", ["GoogleAIStudio"]),
     ("X-Official-OpenRouter", ["OpenRouter"]),
     ("X-Media-TheInfo", ["theinformation"]),
+    ("X-Media-TrendForce", ["trendforce"]),
     # 네오클라우드 (CRWV · NBIS · IREN) C급 임원진 (when:1d, 2그룹 통합)
     ("X-Neocloud-Exec1", ["branninmcbee", "danroberts0101"]),
     ("X-Neocloud-Exec2", ["romanchernin", "marcboroditsky", "sjkirschner"]),
     # 반도체·하드웨어 애널리스트 소그룹 (when:1d)
     ("X-Semi1", ["mingchikuo", "divestech"]),
     ("X-Semi2", ["benbajarin", "patrickmoorhead"]),
-    ("X-Semi3", ["markgurman"]),
+    ("X-Semi3", ["iancutress", "markgurman"]),
     # 매크로 전략가 소그룹 (when:1d)
     ("X-Macro1", ["NickTimiraos", "elerianm", "Schuldensuehner"]),
     ("X-Macro2", ["charliebilello"]),
     ("X-Macro3", ["Markzandi"]),
-    ("X-Macro-TickerPlus", ["tickerplus"]),
     # AI 연구자·빌더 소그룹 (when:1d)
     ("X-AI-Res1", ["AndrewYNg", "ylecun", "DrJimFan"]),
-    ("X-AI-Res2", ["rowancheung"]),
+    ("X-AI-Res2", ["emollick", "rowancheung"]),
     ("X-AI-Res3", ["simonw", "_akhaliq"]),
     ("X-AI-Res4", ["JeffDean", "ilyasut"]),
     ("X-AI-Res5", ["_mohansolo"]),
