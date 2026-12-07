@@ -1886,7 +1886,8 @@
     "2129977447986663483",
     "2129984226762056089",
     "2129984789730177421",
-    "2129989597614510302"
+    "2129989597614510302",
+    "2129991279492673638"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4575,10 +4576,11 @@
     "b76aafb9315dc566",
     "2081222a3d9fd18d",
     "9e6e105b4ab029e8",
-    "4e3306d520c589ac"
+    "4e3306d520c589ac",
+    "dc926ef08c5c250a",
+    "cecbedc548684200"
   ],
   "recent_titles": [
-    "Our approach to post-quantum cryptography: Our website and our API use hybrid X25519MLKEM768 key exchange when your TLS 1.3 client offers it, with classical fallback. BYOK keys and other stored secrets already use 256-bit symmetric encryption.",
     "I guess I ended this scam. You are welcome. I hope everyone impacted gets their money back.",
     "Neon model inside Perplexity harness is a really good combination.",
     "Retail investor risk appetite is through the roof: Average daily options premium paid by retail investors on the Citadel platform surged +$1.7 billion in November, to $6.2 billion, its 2nd-highest monthly reading on record.",
@@ -4727,6 +4729,7 @@
     "here are 7 things Googlers built with Gemini 4 Neon from a zero-asset Mont Blanc ski sim and Alan Turing's 1936 study in 3D to real-time computer vision inside Google Sheets build with Neon in AI Studio:",
     "9th flight of this rocket",
     "We live in a bureaucracy, not a democracy",
-    "22 questions with the person behind the 🤗. We caught up with @huggingface co-founder and CEO @ClementDelangue to talk AI, open models, and life outside of work."
+    "22 questions with the person behind the 🤗. We caught up with @huggingface co-founder and CEO @ClementDelangue to talk AI, open models, and life outside of work.",
+    "BREAKING: Nvidia, $NVDA, has hired executive recruitment firm Russell Reynolds Associates to search for its first-ever Chief Compliance Officer, per Bloomberg. The new executive will report directly to both Jensen Huang and Nvidia’s board."
   ]
 }
