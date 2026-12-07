@@ -1879,7 +1879,9 @@
     "2129908807195115724",
     "2129919065393168782",
     "2129959710019526757",
-    "2129962678571377011"
+    "2129962678571377011",
+    "2129968666150158424",
+    "2129969319630995669"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4556,11 +4558,13 @@
     "d9d2fd0dfcba8b28",
     "665dd3f56fafe752",
     "468cbf791c05137d",
-    "8e6dcdc32ddd95f3"
+    "8e6dcdc32ddd95f3",
+    "8e33b25e49aa6fab",
+    "015d4a6c138e6648",
+    "d7d067a5ff2da035",
+    "fad902c33cee7ff8"
   ],
   "recent_titles": [
-    "YouTube will stop paying royalties for 100% AI-generated work. Interesting development to protect human incomes. I wonder where else this should be applied?",
-    "When people say this, it reminds me of the scene in Spinal Tap when a US radio station plays one of their old songs and asks \"Where are they now?\" when they are in town at that moment to play a concert.",
     "Regurgitating a written script is the easy part. LLMs can do that after training on tons of examples of such human-produced scripts. The hard part is to actually execute the actions, particularly in unfamiliar environments.",
     "BREAKING: Short interest in the S&P 500 ETF, $SPY, is down to ~0.5% of its outstanding shares, its lowest since January 2018. This figure has dropped -3.5 percentage points since March.",
     "German sounds funny. It's not just because it's not my native language. There's something phonetically comical about it.",
@@ -4708,6 +4712,8 @@
     "This week’s radar sees the most changes since the series began, with lead times shortening across four of the seven components tracked.",
     "Hey gemini, that's an Asrock bios",
     "Grok Bot is great",
-    "BREAKING: The largest Bitcoin ETF, $IBIT, recorded -$1.6 billion in outflows last week, its largest weekly withdrawal since its inception in January 2024. This also marks its 5th consecutive weekly outflow, totaling -$6.5 billion."
+    "BREAKING: The largest Bitcoin ETF, $IBIT, recorded -$1.6 billion in outflows last week, its largest weekly withdrawal since its inception in January 2024. This also marks its 5th consecutive weekly outflow, totaling -$6.5 billion.",
+    "Google’s Gemini 4 models are winning business customers.",
+    "Wall Street analysts can't agree on Anthropic's finances: estimates for its free cash flow next year range from positive $35 billion to a deficit of $73 billion."
   ]
 }
