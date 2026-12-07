@@ -1806,7 +1806,8 @@
     "2129829955240624258",
     "2129812176093520298",
     "2129822979412631622",
-    "2129826323757502938"
+    "2129826323757502938",
+    "2129825376364892368"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4367,10 +4368,11 @@
     "2440d5e9585acb9f",
     "a3b5a5e142b332cd",
     "09c551385acab0a7",
-    "a59bcf7f907181ff"
+    "a59bcf7f907181ff",
+    "f3c7b61c7194d031",
+    "0afa274be37ac7ea"
   ],
   "recent_titles": [
-    "This is only one scenario. There is a case above this and below. Next year going to be a choose your own adventure thesis of the three plausible scenarios.",
     "Ask it to clean your house or fix your leaky bathroom. Or just ask it to cook dinner.",
     "A knife is admittedly more useful than anything. That doesn't make it intelligent. It's a tool, like Claude.",
     "Great Bay Area sunset!",
@@ -4519,6 +4521,7 @@
     "Korean media reports that Samsung has effectively shelved its plans to enter the SiC and GaN power semiconductor markets.",
     "Yes, the performance of coding agents is amazing. But coding (like mathematics) is a particularly favorable domain: 0.",
     "Automatic fine-tuning in simulation. But not everything can be simulated accurately enough.",
-    "Who you followed until I blocked you"
+    "Who you followed until I blocked you",
+    "That's a very common misunderstanding that I explained countless times. An auto-regressive token predictor produces one token after another and terminates the string with an token. Once the token is produced, there is no going back."
   ]
 }
