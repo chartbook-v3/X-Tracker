@@ -1955,7 +1955,8 @@
     "2130127582846685638",
     "2130113354186563923",
     "2130107378624504318",
-    "2130114071387369931"
+    "2130114071387369931",
+    "2130136492358201712"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4745,10 +4746,11 @@
     "437144a5255573f5",
     "6663a06a4cb8d7fe",
     "c32ee6943e23d222",
-    "c66bc52ca26e08f0"
+    "c66bc52ca26e08f0",
+    "704d1f037985ac3b",
+    "6af2150a1d715e2d"
   ],
   "recent_titles": [
-    "Not a great error message even if it's related to network, we should fix.",
     "US consumer spending is struggling to outpace inflation: US retail sales rose +0.2% MoM in October, down from +0.8% increase in September.",
     "Korean media reports that Samsung has effectively shelved its plans to enter the SiC and GaN power semiconductor markets.",
     "Yes, the performance of coding agents is amazing. But coding (like mathematics) is a particularly favorable domain: 0.",
@@ -4897,6 +4899,7 @@
     "BREAKING: Nvidia, $NVDA, expects to publish its delayed 10-Q filing on Wednesday, per Semafor. Nvidia’s finance team is reportedly \"rushing\" to complete the filing and currently expects to finalize it on Wednesday.",
     "LOOPMAXXING \"Loop, by sharing the same weights, has built-in regularization that can significantly reduce overfitting. With enough data repetition, it can even outperform direct parameter expansion.",
     "I have been asking various AIs to make a shader (a procedurally generated program using math) of a drowned neogothic city as a benchmark for years.",
-    "I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and deeper integration with Datasette"
+    "I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and deeper integration with Datasette",
+    "In a lot of ways, this is the same challenge we're seeing everywhere."
   ]
 }
