@@ -1941,7 +1941,8 @@
     "2130061558688653511",
     "2130100684318290370",
     "2130100895849574465",
-    "2130099608147906596"
+    "2130099608147906596",
+    "2130102665246117990"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4710,10 +4711,10 @@
     "8b3aba0721a9bb23",
     "5b74332c0a47c830",
     "f3f0c95281cf5f43",
-    "db6ddb2598a6e780"
+    "db6ddb2598a6e780",
+    "cbae8dfdf5aad73f"
   ],
   "recent_titles": [
-    "There's a concept in Datasette of a \"trusted query\" which can be used to allow app users to run queries they wouldn't normally be able to",
     "Will be a jolly Christmas!",
     "Yes, @adhidesign is on it",
     "Lots more for us to do but thanks for trying it out 🙂",
@@ -4862,6 +4863,7 @@
     "At Perplexity, agents now handle nearly all of our day-to-day security operations: alert triage, PR security review, bug bounty validation, continuous penetration testing, and preparing patches, with human approval enforced for consequential actions.",
     "Starship launches from Cape Canaveral for the first time next month",
     "They’re hiding shady activities",
-    "This number will keep going up in 2027"
+    "This number will keep going up in 2027",
+    "Amid mounting memory bottlenecks, #SRAM opens up a more flexible path to scaling AI inference."
   ]
 }
