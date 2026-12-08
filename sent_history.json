@@ -2007,7 +2007,9 @@
     "2130337279923122195",
     "2130337565706420430",
     "2130337790332457430",
-    "2130340919744270817"
+    "2130340919744270817",
+    "2130302120595181945",
+    "2130332216169537717"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4878,10 +4880,11 @@
     "6a61bd1cb3598a5b",
     "ae5e69797b834f80",
     "28dd836a6248d91c",
-    "c30b30ed96f5341b"
+    "c30b30ed96f5341b",
+    "649adbcc22127636",
+    "113be9220199a139"
   ],
   "recent_titles": [
-    "COREWEAVE $CRWV FILES A MIXED SHELF REGISTRATION, LETTING IT SELL STOCK OR DEBT LATER",
     "Jeff Bezos and Facebook co-founder Eduardo Saverin are buying into Liverpool FC. Their consortium has been cleared to acquire a 38% stake for a reported $2.6 billion, with an option to take control within 12 months.",
     "THE NEW YORK TIMES WILL BUY LETTERBOXD, THE SOCIAL NETWORK FOR FILM FANS, FOR $330 MILLION IN CASH. $NYT ALSO ANNOUNCED A $500M SHARE BUYBACK",
     "Michael Saylor’s Strategy bought just 500 Bitcoin for $24.1M last week, while spending $292.7M buying back its preferred stock It now holds 853,000 $BTC at an average cost of $75,409 With Bitcoin near $46,900, $MSTR is DOWN 38% on its BTC holdings, a",
@@ -5030,6 +5033,7 @@
     "Here are the results of the same poll I did within days of the correction low back in November 2022 (Bitcoin was trading at around $15k at the time and needed to get back to $69k to hit a new all-time high).",
     "🚨New paper from our Lab: After six months of work studying scaffolding to allow AI to make games, AIs got good enough that our work wasn't needed. We are releasing the tools & learning.",
     "amazing efficient models like muse ember 1.1 enable us to scale muse to more of the world 🌎",
-    "BREAKING: Nvidia stock, $NVDA, extends losses to fall below $129/share, nearly erasing all of its gains since Jensen Huang returned as CEO. If Nvidia closes lower today, the stock will have closed in the red in 22 of the last 30 trading sessions."
+    "BREAKING: Nvidia stock, $NVDA, extends losses to fall below $129/share, nearly erasing all of its gains since Jensen Huang returned as CEO. If Nvidia closes lower today, the stock will have closed in the red in 22 of the last 30 trading sessions.",
+    "2/ we have a huge jump in a efficiency: a more efficient architecture means long context scales much better (256K tokens of context now costs about what 48K did on muse ember 1.0, per generated token) so we're passing it on: compared to muse ember 1.0, 3"
   ]
 }
