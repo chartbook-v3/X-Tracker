@@ -1958,7 +1958,8 @@
     "2130114071387369931",
     "2130136492358201712",
     "2130122440768733588",
-    "2130064779649913055"
+    "2130064779649913055",
+    "2130064463353319486"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4752,10 +4753,11 @@
     "704d1f037985ac3b",
     "6af2150a1d715e2d",
     "c9676c48d5279334",
-    "50aacb63f39ae918"
+    "50aacb63f39ae918",
+    "44f2ec5ef45df3ee",
+    "235f1e6de79c7149"
   ],
   "recent_titles": [
-    "Yes, the performance of coding agents is amazing. But coding (like mathematics) is a particularly favorable domain: 0.",
     "Automatic fine-tuning in simulation. But not everything can be simulated accurately enough.",
     "Who you followed until I blocked you",
     "That's a very common misunderstanding that I explained countless times. An auto-regressive token predictor produces one token after another and terminates the string with an token. Once the token is produced, there is no going back.",
@@ -4904,6 +4906,7 @@
     "I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and deeper integration with Datasette",
     "In a lot of ways, this is the same challenge we're seeing everywhere.",
     "That Elon guy is really difficult to deal with 😂",
-    "I tried it in my own bad Spanish and it correctly spat out \"¿en español?\" quite happily in the middle of an otherwise English transcript"
+    "I tried it in my own bad Spanish and it correctly spat out \"¿en español?\" quite happily in the middle of an otherwise English transcript",
+    "Urgh, speech-to-text, not text-to-speech (I make that mistake all the time)"
   ]
 }
