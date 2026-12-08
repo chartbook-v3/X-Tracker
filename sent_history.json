@@ -1938,7 +1938,8 @@
     "2130087013688787040",
     "2130087209663668604",
     "2130078402610966626",
-    "2130061558688653511"
+    "2130061558688653511",
+    "2130100684318290370"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4704,10 +4705,10 @@
     "364c58552ab5be5a",
     "3584300f9f84ba15",
     "960e5544ec9014f7",
-    "8b3aba0721a9bb23"
+    "8b3aba0721a9bb23",
+    "5b74332c0a47c830"
   ],
   "recent_titles": [
-    "Market breadth is broadening: The S&P 500 is up +5.6% since November 20th, with all 11 sectors posting gains and 8 outperforming the broader index.",
     "They can via stores queries - so you set up a write query and then grant the app the ability to call it",
     "My feed is filled with people talking about software factories. I have no clue what that is. Let's all just build great things 🙂",
     "There's a concept in Datasette of a \"trusted query\" which can be used to allow app users to run queries they wouldn't normally be able to",
@@ -4856,6 +4857,7 @@
     "BREAKING: Defense Secretary Pete Hegseth is preparing to halt “all support” to Ukraine and withdraw thousands of troops from Europe if the US government enters a shutdown, per WSJ.",
     "Anyone else see what OpenAI’s CFO said? I don’t think this has made its way onto X yet lol. “Laws of scaling have stayed remarkably intact.",
     "Have you updated the version. Cross conversation messaging and wake up should work.",
-    "At Perplexity, agents now handle nearly all of our day-to-day security operations: alert triage, PR security review, bug bounty validation, continuous penetration testing, and preparing patches, with human approval enforced for consequential actions."
+    "At Perplexity, agents now handle nearly all of our day-to-day security operations: alert triage, PR security review, bug bounty validation, continuous penetration testing, and preparing patches, with human approval enforced for consequential actions.",
+    "Starship launches from Cape Canaveral for the first time next month"
   ]
 }
