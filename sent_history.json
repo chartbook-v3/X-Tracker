@@ -1980,7 +1980,8 @@
     "2130272807917347021",
     "2130279958220075469",
     "2130285870905225452",
-    "2130286437509582898"
+    "2130286437509582898",
+    "2130293869975670836"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4806,10 +4807,11 @@
     "c84545e1c4d96f8a",
     "bafeb62b08443376",
     "29a07177c0f0bddf",
-    "26da6564c84b8f86"
+    "26da6564c84b8f86",
+    "c8dd6891cf5c0443",
+    "4b6068e6edecd23b"
   ],
   "recent_titles": [
-    "Good thing I absolutely never made that claim. Perhaps you should learn to read.",
     "Any everyday task people (and animal) accomplish in the real world: cleaning your house, cooking dinner, fixing a leaky toilet... Plus, things like medicine and biology for which our understanding is largely phenomenological.",
     "You could have dispensed with the gratuitous insults. Try to understand this:",
     "I never worked on LLMs. I cheered for the LLM work being done at FAIR, but never made technical, or even managerial, contributions to LLMs (I was an IC, not a manager since 2018). My interest was in getting AI to understand the real world.",
@@ -4958,6 +4960,7 @@
     "The Fed is expected to raise rates Wednesday.",
     "Anyone had any luck getting 192 GB Gorgon Halo in the @AMD_UK? Only vendors I've seen ship from China, so add 20% import plus fee to the price you see",
     "Investors are piling into cybersecurity stocks at a record pace: US cybersecurity ETFs have attracted +$5.0 billion in inflows since June 2026, after effectively flat flows in the first 5 months of the year.",
-    "#AMD may be far less exposed than #NVIDIA. China and Hong Kong made up 22% of its 2025 revenue, but much of that is PCs, gaming, and servers, not AI GPUs."
+    "#AMD may be far less exposed than #NVIDIA. China and Hong Kong made up 22% of its 2025 revenue, but much of that is PCs, gaming, and servers, not AI GPUs.",
+    "AI researchers know how to train models, but they still have a limited understanding of how those models develop certain behaviors."
   ]
 }
