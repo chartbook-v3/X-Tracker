@@ -1959,7 +1959,8 @@
     "2130136492358201712",
     "2130122440768733588",
     "2130064779649913055",
-    "2130064463353319486"
+    "2130064463353319486",
+    "2130154867347902779"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4755,10 +4756,11 @@
     "c9676c48d5279334",
     "50aacb63f39ae918",
     "44f2ec5ef45df3ee",
-    "235f1e6de79c7149"
+    "235f1e6de79c7149",
+    "8a7470016a5cccea",
+    "c65b344bfb0176fa"
   ],
   "recent_titles": [
-    "Automatic fine-tuning in simulation. But not everything can be simulated accurately enough.",
     "Who you followed until I blocked you",
     "That's a very common misunderstanding that I explained countless times. An auto-regressive token predictor produces one token after another and terminates the string with an token. Once the token is produced, there is no going back.",
     "My deep thanks to the \"Gstaad\" Guy for a fun, comprehensive, and, for me, unusually personal conversation on his podcast. #gstaadguy #itsallfamily",
@@ -4907,6 +4909,7 @@
     "In a lot of ways, this is the same challenge we're seeing everywhere.",
     "That Elon guy is really difficult to deal with 😂",
     "I tried it in my own bad Spanish and it correctly spat out \"¿en español?\" quite happily in the middle of an otherwise English transcript",
-    "Urgh, speech-to-text, not text-to-speech (I make that mistake all the time)"
+    "Urgh, speech-to-text, not text-to-speech (I make that mistake all the time)",
+    "Auto-parts suppliers that rely on semiconductors are watching their stockpiles shrink as rapid data-center expansion for the artificial-intelligence boom triggers a generational shortage of memory chips."
   ]
 }
