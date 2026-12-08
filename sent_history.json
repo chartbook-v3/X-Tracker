@@ -1995,7 +1995,9 @@
     "2130324053189669085",
     "2130329900636602497",
     "2130331586524819547",
-    "2130332001689292905"
+    "2130332001689292905",
+    "2130331728547828037",
+    "2130332213539639763"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4846,11 +4848,13 @@
     "91973042a7e30fc2",
     "b77a82cfcc497f18",
     "d5a03f4a74f2e81d",
-    "49a74019a2683709"
+    "49a74019a2683709",
+    "408f5ddfd707cfe6",
+    "3368f2edd21c231d",
+    "b12a8c56cfe8e15f",
+    "bfa57874fa8938de"
   ],
   "recent_titles": [
-    "BLOOMBERG INTELLIGENCE HAS CUT ITS 2027-2030 NEOCLOUD CAPEX FORECAST BY 40%, TO $754.8 BILLION FROM $1.27 TRILLION IT ALSO TRIMMED ITS CAPEX FORECASTS FOR MICROSOFT BY 11% & AMAZON BY 2%",
-    "Elon Musk: “We’re in the singularity.” AI has already been undergoing a form of recursive self-improvement, with those cycles getting shorter.",
     "OpenAI CEO Sam Altman on data center constraints: “I think the world has built a lot ...",
     "THE US 🇺🇸 WANTS 10,000 FEDERALLY LICENSED ROCKET LAUNCHES A YEAR BY 2035 That's about 46x the 217 commercial launches the US flew in 2025.",
     "Six months in, Kevin Warsh is caught between the Fed he wants and the Fed he has. He wants a Fed that makes better decisions because it says less and doesn't tie its hands.",
@@ -4998,6 +5002,8 @@
     "OpenAI is giving millions of dollars' worth of credits to early cybersecurity testers, betting their feedback will help its models handle complex tasks such as hunting for hidden attackers.",
     "From the WSJ article on US stock market volatility: “When the markets are volatile, there are trading strategies that can make them even choppier, traders say.",
     "Muse Ember 1.1 is now available and is pushing the Pareto frontier. Free for the next week on the Meta Model API.",
-    "I met with Obama in 2015 to request that there be a safety regulatory agency for AI, just like there is for all matters that affect public safety"
+    "I met with Obama in 2015 to request that there be a safety regulatory agency for AI, just like there is for all matters that affect public safety",
+    "As power becomes AI's scarcest resource, OpenAI, Anthropic and other AI leaders are relying more on custom chips to get more output per watt and reduce their dependence on Nvidia.",
+    "1/ muse ember 1.1 is here 🔥 just a month after muse ember 1.0, our smallest model got smarter at agents, coding and multimodal tasks, and it costs about half as much per task"
   ]
 }
