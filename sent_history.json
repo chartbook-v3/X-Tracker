@@ -1957,7 +1957,8 @@
     "2130107378624504318",
     "2130114071387369931",
     "2130136492358201712",
-    "2130122440768733588"
+    "2130122440768733588",
+    "2130064779649913055"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4750,10 +4751,10 @@
     "c66bc52ca26e08f0",
     "704d1f037985ac3b",
     "6af2150a1d715e2d",
-    "c9676c48d5279334"
+    "c9676c48d5279334",
+    "50aacb63f39ae918"
   ],
   "recent_titles": [
-    "Korean media reports that Samsung has effectively shelved its plans to enter the SiC and GaN power semiconductor markets.",
     "Yes, the performance of coding agents is amazing. But coding (like mathematics) is a particularly favorable domain: 0.",
     "Automatic fine-tuning in simulation. But not everything can be simulated accurately enough.",
     "Who you followed until I blocked you",
@@ -4902,6 +4903,7 @@
     "I have been asking various AIs to make a shader (a procedurally generated program using math) of a drowned neogothic city as a benchmark for years.",
     "I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and deeper integration with Datasette",
     "In a lot of ways, this is the same challenge we're seeing everywhere.",
-    "That Elon guy is really difficult to deal with 😂"
+    "That Elon guy is really difficult to deal with 😂",
+    "I tried it in my own bad Spanish and it correctly spat out \"¿en español?\" quite happily in the middle of an otherwise English transcript"
   ]
 }
