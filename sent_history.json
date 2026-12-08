@@ -1945,7 +1945,9 @@
     "2130102665246117990",
     "2130102457023738039",
     "2130103906990800934",
-    "2130096982199083183"
+    "2130096982199083183",
+    "2130078134372557147",
+    "2130110790514749931"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4719,11 +4721,11 @@
     "9e7ac37b545ef8d2",
     "ac3db98cce044094",
     "83a7ac0e0420a47e",
-    "237a3733251f0ede"
+    "237a3733251f0ede",
+    "f87a216af4fdc8dc",
+    "ccedb9ca268cfee3"
   ],
   "recent_titles": [
-    "Yes, we will. Will do a deep dive on the gaps soon and blitz",
-    "Feels too much like some weird enterprise sales term for execs and not people building things.",
     "China’s factory activity is contracting: China’s Manufacturing PMI Index hit 49.4 in November, marking its 2nd consecutive monthly contraction.",
     "Reportedly, not only LG Energy Solution but also LG Electronics has had its operations paralyzed by a cyberattack.",
     "\"Cyberattack on South Korean battery giant LGES halts all factories\" BRUH",
@@ -4871,6 +4873,8 @@
     "Amid mounting memory bottlenecks, #SRAM opens up a more flexible path to scaling AI inference.",
     "Is US job growth set to materially improve? S&P 500 12-month earnings are expected to grow +38% YoY, near their highest annual growth on record. This is surpassed only by the ~42% growth recorded during the recovery following the 2020 pandemic.",
     "This day, four years ago, Perplexity was launched. 🎂",
-    "More competition for Nvidia"
+    "More competition for Nvidia",
+    "Remote control from app is coming imminently. You can do it through web for now.",
+    "Controlling a robot arm just by thinking"
   ]
 }
