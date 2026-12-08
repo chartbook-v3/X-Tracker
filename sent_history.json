@@ -2009,7 +2009,8 @@
     "2130337790332457430",
     "2130340919744270817",
     "2130302120595181945",
-    "2130332216169537717"
+    "2130332216169537717",
+    "2130340696439783771"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4882,10 +4883,11 @@
     "28dd836a6248d91c",
     "c30b30ed96f5341b",
     "649adbcc22127636",
-    "113be9220199a139"
+    "113be9220199a139",
+    "af29f1d14f75d25d",
+    "666d41b3b0d633eb"
   ],
   "recent_titles": [
-    "Jeff Bezos and Facebook co-founder Eduardo Saverin are buying into Liverpool FC. Their consortium has been cleared to acquire a 38% stake for a reported $2.6 billion, with an option to take control within 12 months.",
     "THE NEW YORK TIMES WILL BUY LETTERBOXD, THE SOCIAL NETWORK FOR FILM FANS, FOR $330 MILLION IN CASH. $NYT ALSO ANNOUNCED A $500M SHARE BUYBACK",
     "Michael Saylor’s Strategy bought just 500 Bitcoin for $24.1M last week, while spending $292.7M buying back its preferred stock It now holds 853,000 $BTC at an average cost of $75,409 With Bitcoin near $46,900, $MSTR is DOWN 38% on its BTC holdings, a",
     "COREWEAVE $CRWV IS OFFERING $3 BILLION OF STOCK & WARRANTS AT $60 A UNIT, A 25% PREMIUM TO FRIDAY'S CLOSE THE 50 MILLION UNITS ARE MADE UP OF 7 MILLION SHARES & 43 MILLION PRE-FUNDED WARRANTS EACH UNIT CO",
@@ -5034,6 +5036,7 @@
     "🚨New paper from our Lab: After six months of work studying scaffolding to allow AI to make games, AIs got good enough that our work wasn't needed. We are releasing the tools & learning.",
     "amazing efficient models like muse ember 1.1 enable us to scale muse to more of the world 🌎",
     "BREAKING: Nvidia stock, $NVDA, extends losses to fall below $129/share, nearly erasing all of its gains since Jensen Huang returned as CEO. If Nvidia closes lower today, the stock will have closed in the red in 22 of the last 30 trading sessions.",
-    "2/ we have a huge jump in a efficiency: a more efficient architecture means long context scales much better (256K tokens of context now costs about what 48K did on muse ember 1.0, per generated token) so we're passing it on: compared to muse ember 1.0, 3"
+    "2/ we have a huge jump in a efficiency: a more efficient architecture means long context scales much better (256K tokens of context now costs about what 48K did on muse ember 1.0, per generated token) so we're passing it on: compared to muse ember 1.0, 3",
+    "🚨 MUSE CONNECTOR ALERT 🚨 @grubhub and @DoorDash are now available in Muse. everything you need right at your door. there is nothing muse cant do!!"
   ]
 }
