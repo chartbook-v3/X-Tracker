@@ -1947,7 +1947,8 @@
     "2130103906990800934",
     "2130096982199083183",
     "2130078134372557147",
-    "2130110790514749931"
+    "2130110790514749931",
+    "2130113753891094576"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4723,10 +4724,11 @@
     "83a7ac0e0420a47e",
     "237a3733251f0ede",
     "f87a216af4fdc8dc",
-    "ccedb9ca268cfee3"
+    "ccedb9ca268cfee3",
+    "51f3ab08604518ca",
+    "b66de0ae4275e85e"
   ],
   "recent_titles": [
-    "China’s factory activity is contracting: China’s Manufacturing PMI Index hit 49.4 in November, marking its 2nd consecutive monthly contraction.",
     "Reportedly, not only LG Energy Solution but also LG Electronics has had its operations paralyzed by a cyberattack.",
     "\"Cyberattack on South Korean battery giant LGES halts all factories\" BRUH",
     "ARTEX + DeepSeek V4.1 Flash (with some Claude assistance) is an unbeatable combo",
@@ -4875,6 +4877,7 @@
     "This day, four years ago, Perplexity was launched. 🎂",
     "More competition for Nvidia",
     "Remote control from app is coming imminently. You can do it through web for now.",
-    "Controlling a robot arm just by thinking"
+    "Controlling a robot arm just by thinking",
+    "Lots of alpha in the post \"On long trajectories, especially certain agent tasks, the RL algorithm itself brought little benefit. What really mattered was the quality of the trajectories themselves."
   ]
 }
