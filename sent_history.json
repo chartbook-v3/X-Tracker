@@ -1937,7 +1937,8 @@
     "2130083424421765457",
     "2130087013688787040",
     "2130087209663668604",
-    "2130078402610966626"
+    "2130078402610966626",
+    "2130061558688653511"
   ],
   "title_hashes": [
     "ed2a5476377a8550",
@@ -4702,10 +4703,10 @@
     "13205fe5e277991f",
     "364c58552ab5be5a",
     "3584300f9f84ba15",
-    "960e5544ec9014f7"
+    "960e5544ec9014f7",
+    "8b3aba0721a9bb23"
   ],
   "recent_titles": [
-    "They can have write access through stored queries - I didn't include that in the demo. but you can create a write query and then add it to an allow-list for the app",
     "Market breadth is broadening: The S&P 500 is up +5.6% since November 20th, with all 11 sectors posting gains and 8 outperforming the broader index.",
     "They can via stores queries - so you set up a write query and then grant the app the ability to call it",
     "My feed is filled with people talking about software factories. I have no clue what that is. Let's all just build great things 🙂",
@@ -4854,6 +4855,7 @@
     "Back in October, when I had dinner with some DeepMind employees, they told me how incredible Gemini 4 was. At the time, I thought they were just hyping it up. Now that I’ve actually used it, I get it.",
     "BREAKING: Defense Secretary Pete Hegseth is preparing to halt “all support” to Ukraine and withdraw thousands of troops from Europe if the US government enters a shutdown, per WSJ.",
     "Anyone else see what OpenAI’s CFO said? I don’t think this has made its way onto X yet lol. “Laws of scaling have stayed remarkably intact.",
-    "Have you updated the version. Cross conversation messaging and wake up should work."
+    "Have you updated the version. Cross conversation messaging and wake up should work.",
+    "At Perplexity, agents now handle nearly all of our day-to-day security operations: alert triage, PR security review, bug bounty validation, continuous penetration testing, and preparing patches, with human approval enforced for consequential actions."
   ]
 }
