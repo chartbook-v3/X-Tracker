@@ -2111,11 +2111,10 @@
     "2130535437525512518",
     "2130527897697849640",
     "2130545319922569471",
-    "2130541977913761969"
+    "2130541977913761969",
+    "2130555882090221683"
   ],
   "title_hashes": [
-    "801b369dad910718",
-    "a1b753473f6835ba",
     "8e161e270ae57f1d",
     "278ab22192466543",
     "c04a3423eacb69d3",
@@ -5113,10 +5112,11 @@
     "6a6e519c162e5243",
     "366ff32860c1cb69",
     "4d8ca56f2e2d36a5",
-    "614ff86989ad5db1"
+    "614ff86989ad5db1",
+    "052a9139ab1d543e",
+    "57e27834d66eac93"
   ],
   "recent_titles": [
-    "I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and deeper integration with Datasette",
     "In a lot of ways, this is the same challenge we're seeing everywhere.",
     "That Elon guy is really difficult to deal with 😂",
     "I tried it in my own bad Spanish and it correctly spat out \"¿en español?\" quite happily in the middle of an otherwise English transcript",
@@ -5265,6 +5265,7 @@
     "【512Gb TLC NAND Wafer Spot Prices Tumble 20.46% Amid Inventory Sell-Offs】 The spot market has recently seen a sharp price collapse.",
     "【DRAM Spot Price Declines Accelerate as DDR5 Softens; Mainstream DDR4 Down 1.85%】 As 2026 draws to a close, DRAM buyers are gradually beginning their year-end inventory checks.",
     "use muse ember 1.1 to see 2000 tok / sec fast guy ⚡️",
-    "I am just glad I didn't have to be on the calls, where it pretended to be a human named Hailey."
+    "I am just glad I didn't have to be on the calls, where it pretended to be a human named Hailey.",
+    "Spot prices are taking a hard hit due to Chinese CSPs cutting orders and YMTC cutting prices By my estimates, SanDisk NBM contracts have a price floor of $0.26/GB Spot prices are currently at $0.16/GB"
   ]
 }
