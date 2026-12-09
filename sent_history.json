@@ -2192,11 +2192,11 @@
     "2130712905083679121",
     "2130376623744840141",
     "2130712408322896268",
-    "2130718761158357054"
+    "2130718761158357054",
+    "2130708477068685560",
+    "2130701953533673808"
   ],
   "title_hashes": [
-    "6c8ea108d91e1cbc",
-    "adf65c2aa7c1fee8",
     "112947f27826832c",
     "fa82598d7482ef1c",
     "b19b9fbb3801c9f0",
@@ -5194,10 +5194,11 @@
     "5a8f280b049436cd",
     "fefe0bdb50d6b89e",
     "10e573e2310f8425",
-    "3a82a445355354f2"
+    "3a82a445355354f2",
+    "29355c2ca0b31a6a",
+    "63d5c0f579dd0fe0"
   ],
   "recent_titles": [
-    "I feel your pain 🤗 I do change a few slides from one talk to the next as we get more results, like V-JEPA, SIGReg, H-JEPA, SVReg,.... But the main message hasn't changed in 4 years, so the motivation slides haven't changed much.",
     "nano banana 3 is our best and most precise image model yet pick out any object in an image and edit it while the rest of the scene stays intact it also brings transparent backgrounds, more consistent characters, and edits that hold up over many turns",
     "Excited to see @theworldlabs team share the research behind Atlas. Model weights will be open-sourced soon, opening new possibilities for spatial intelligence!",
     "At the peak of every mania, the crowd acts as if there will never be another panic. At the bottom of every panic, the crowd acts as if there will never be another mania. Bitcoin is the ultimate embodiment of fear and greed in markets.",
@@ -5346,6 +5347,7 @@
     "RL fine-tuning of LLMs is also very sample-inefficient. Which is why AI companies now spend more time and money of post-training than on pre-training.",
     "Just like you add people to shared documents or channels in existing SaaS apps, you can create and add Perplexity Teammates with precise roles and instructions and have the work be orchestrated across them with continuously updating documents",
     "What does a workspace in an agentic future look like where multiple people and AIs can work together asynchronously? We asked ourselves that question and built the solution for ourselves: Multiplayer Teammates.",
-    "helping Mazda rethink automotive design with Astra, with intriguing results — e.g. 12.8% lower local pressure deficit than the production panel"
+    "helping Mazda rethink automotive design with Astra, with intriguing results — e.g. 12.8% lower local pressure deficit than the production panel",
+    "$SNPS earnings note up on CS Atlas for subs/clients. All these notes tie into our forecast stack to help directionally see the market and the vendors within each area. We have a full agentic EDA model this one ties into."
   ]
 }
