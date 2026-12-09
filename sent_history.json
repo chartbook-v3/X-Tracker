@@ -2152,11 +2152,10 @@
     "2130641540749947300",
     "2130663845320446163",
     "2130665348483665927",
-    "2130668383368818898"
+    "2130668383368818898",
+    "2130676355394322647"
   ],
   "title_hashes": [
-    "740dce22615bdb5a",
-    "6b63f2d78c722b61",
     "c4e9cadafbb4d5be",
     "9739fafd49c68aaf",
     "70c6f47f3a0d6783",
@@ -5154,10 +5153,11 @@
     "adbae18853b2fab7",
     "bb812a0710e6b141",
     "e02c4179dd0bc85a",
-    "04ff92c695eabe34"
+    "04ff92c695eabe34",
+    "fbbb17ede9a2f6f8",
+    "a379234d0f50afaf"
   ],
   "recent_titles": [
-    "As power becomes AI's scarcest resource, OpenAI, Anthropic and other AI leaders are relying more on custom chips to get more output per watt and reduce their dependence on Nvidia.",
     "1/ muse ember 1.1 is here 🔥 just a month after muse ember 1.0, our smallest model got smarter at agents, coding and multimodal tasks, and it costs about half as much per task",
     "🗳️ Results are in If you want to know what the rest of the tech industry is thinking, download The Information’s Polls app and vote on 5 tech questions every day.",
     "The Tesla Christmas Special software release is a lot of fun",
@@ -5306,6 +5306,7 @@
     "I tell would-be founders they should do at least two years of college. It's such a uniquely valuable experience, and not one you can go back and get later.",
     "Value stocks (+24%) are now outperforming Growth stocks (-8%) by over 31 percentage points in 2026. If that holds, it would be a record spread, even wider than what occurred in 2000 when the Dot-Com Bubble burst.",
     "It's usually a mistake to avoid using new technology. But it's not a mistake to avoid letting AI do your writing for you. That case is different.",
-    "Ten days left to submit your talk proposals for PyCon US 2027 - the conference is in Long Beach, California from May 12th to 16th, call for proposals deadline is 19th December"
+    "Ten days left to submit your talk proposals for PyCon US 2027 - the conference is in Long Beach, California from May 12th to 16th, call for proposals deadline is 19th December",
+    "A major milestone for our @GoogleQuantumAI team: announcing our first commercial on-premises quantum computing agreement, with @MIT."
   ]
 }
