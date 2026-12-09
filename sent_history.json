@@ -2187,11 +2187,10 @@
     "2130709069719625895",
     "2130709587989069968",
     "2130711882398843279",
-    "2130698934578463156"
+    "2130698934578463156",
+    "2130684090542166128"
   ],
   "title_hashes": [
-    "d35f3e91e92a9ed4",
-    "3cdb9c15147c4084",
     "f998e3cd046ba678",
     "ac2e01bb9d3cb99b",
     "4a30df801d562795",
@@ -5189,10 +5188,11 @@
     "530b7459c113c487",
     "5f85e68204c4c505",
     "82a3e8ac44c2347c",
-    "2890c8aa0da73c1c"
+    "2890c8aa0da73c1c",
+    "e7f2a6de401815a9",
+    "52570b695e3dbeeb"
   ],
   "recent_titles": [
-    "SVG and multilayer images will be crazy for games and customizations for sure",
     "AI will soon be able to do most of what we can do at a computer. It still won't feel a thing about it. AI capability and consciousness have nothing to do with each other.",
     "Google's new Gemini 4 models are winning over businesses, putting the company back in contention with Anthropic and OpenAI just months after some observers had counted it out.",
     "Until now the challenge with image generation hasn't been creating something new, it's been changing one small thing without losing the things you liked.",
@@ -5341,6 +5341,7 @@
     "Could this be the Fed's last dot plot?",
     "As opposed to everything else about AI. I think the X AI crowd may be underestimating the popularity of Muse outside the bubble.",
     "AI-driven molecular design. Open science. New possibilities for discovery.",
-    "We started with the panel between the grille and hood. In about 24 hours, Astra tested dozens of shapes in simulation and found one that helped air flow more smoothly over the nose. Then Mazda simulated the whole car."
+    "We started with the panel between the grille and hood. In about 24 hours, Astra tested dozens of shapes in simulation and found one that helped air flow more smoothly over the nose. Then Mazda simulated the whole car.",
+    "RL fine-tuning of LLMs is also very sample-inefficient. Which is why AI companies now spend more time and money of post-training than on pre-training."
   ]
 }
