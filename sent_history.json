@@ -2202,13 +2202,11 @@
     "2130726049822712066",
     "2130731750359810356",
     "2130727930124812610",
-    "2130739295627706543"
+    "2130739295627706543",
+    "2130739263675523121",
+    "2130740020189282698"
   ],
   "title_hashes": [
-    "47816c9e2f1c3b64",
-    "ef3a9c7041400da6",
-    "faa7ac36a33a48b1",
-    "3c2b248133c77e14",
     "e70f387f97915a86",
     "8b57bc64c5f57cb5",
     "a3a1ba27e313b692",
@@ -5204,11 +5202,13 @@
     "e0542f952076fbce",
     "8b640e56a3365003",
     "37c143770ff69225",
-    "2ed3e039950904ed"
+    "2ed3e039950904ed",
+    "c01be6783f27a6c2",
+    "f77a52e27c403b64",
+    "f25bb3f83bb971b5",
+    "8ae32af0393fb548"
   ],
   "recent_titles": [
-    "The Security Teammates broadly split their responsibilities across: Find: The Security Triage Analyst investigates alerts across SIEM, EDR, and cloud logs and builds timelines; the Bug Bounty Triage Engineer checks incoming reports against scope, duplicates",
-    "Gemini 4 Neon was the top model for coding on OpenRouter during the week of Nov 23.",
     "that’s the quadrant you wanna be in muse ember 1.1!",
     "I don’t know what’s going on in Denmark but huge debut for muse in Europe! 🇪🇺",
     "The Information | TITV | December 08, 2026",
@@ -5356,6 +5356,8 @@
     "FLUX 3.1 Video from @bfl_ai is now on OpenRouter, 50% off until December 23. Mix up to 8 image, video and audio references in one request: here, a character sheet and a dance clip become a breakdancing knight.",
     "AWS previewed a product called Greenlight, a tool designed to stop AI agents from breaking company rules during long-running tasks.",
     "It's a small sample but JPM analysts use an NLP model to score the share of the Fed chair's press conference remarks that are \"highly relevant\" to the conduct of monetary policy.",
-    "BREAKING: The Federal Reserve officially raises interest rates by 25 basis points, their second rate hike of 2026. This comes despite several public and private statements from President Trump calling for a \"giant\" rate cut today."
+    "BREAKING: The Federal Reserve officially raises interest rates by 25 basis points, their second rate hike of 2026. This comes despite several public and private statements from President Trump calling for a \"giant\" rate cut today.",
+    "The Fed raised rates by a quarter point in a 12-0 decision. The dots were on the hawkish side of expectations: Most officials penciled in 2 or 3 additional hikes in 2027.",
+    "SUMMARY OF FED DECISION (12/9/2026): 1. Fed hikes rates by 25 basis points in second hike of 2026 2. Fed is projecting 2 more 25 basis point rate hikes in 2027 3."
   ]
 }
