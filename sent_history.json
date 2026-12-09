@@ -2178,10 +2178,10 @@
     "2130702929594343617",
     "2130698938101682525",
     "2130699277148274812",
-    "2130704471000834083"
+    "2130704471000834083",
+    "2130705554733682972"
   ],
   "title_hashes": [
-    "4f8e47aa6e796f3a",
     "7c902c81ffcb5edd",
     "d47d8165027958fb",
     "3a3232c1b8f3e178",
@@ -5180,10 +5180,10 @@
     "017a20b18536449c",
     "a8e870a91e350905",
     "60ce9c421f406465",
-    "098441a44b1c8901"
+    "098441a44b1c8901",
+    "4711882fc1bfbcaf"
   ],
   "recent_titles": [
-    "The alternative to fighting the last war is losing it twice.",
     "2) The surge in tokens was primarily due to true agentic work, which began around December of last year, becoming a daily reality.",
     "4) As agents devoured more tokens, cached prompt tokens are now the vast majority of total tokens used. The inference layer responded by rapidly improving cache hit rates which contributed to the decline in cost per token.",
     "3/ it's great as a subagent for high volume tasks. free for the first week on the meta model API. huge effort from the team on a fast turnaround for a little holiday stocking stuffer 🎄 more here →",
@@ -5332,6 +5332,7 @@
     "muse ember 1.1 is the best teeny model on the Pareto curve!",
     "Once the agents could generate designs that quickly, running the simulations became the slow part. Could Astra learn from past simulations to predict how changes to a car’s shape would affect airflow?",
     "“I gave Muse Ember 1.1 a quick try, and this model is seriously impressive—almost unbelievably so”",
-    "new guide: promptable visual perception with @NanoBanana 3 why use it: - 2D segmentation, depth, and 3D normals in one model - prompt in plain English for relighting, 3D assets, and agents - beats prior best zero-shot on all 6 segmentation benchmarks htt"
+    "new guide: promptable visual perception with @NanoBanana 3 why use it: - 2D segmentation, depth, and 3D normals in one model - prompt in plain English for relighting, 3D assets, and agents - beats prior best zero-shot on all 6 segmentation benchmarks htt",
+    "Neuralink documentary by Ashlee Vance"
   ]
 }
