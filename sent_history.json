@@ -2188,10 +2188,10 @@
     "2130709587989069968",
     "2130711882398843279",
     "2130698934578463156",
-    "2130684090542166128"
+    "2130684090542166128",
+    "2130712905083679121"
   ],
   "title_hashes": [
-    "f998e3cd046ba678",
     "ac2e01bb9d3cb99b",
     "4a30df801d562795",
     "d2c208b85bb49324",
@@ -5190,10 +5190,10 @@
     "82a3e8ac44c2347c",
     "2890c8aa0da73c1c",
     "e7f2a6de401815a9",
-    "52570b695e3dbeeb"
+    "52570b695e3dbeeb",
+    "5a8f280b049436cd"
   ],
   "recent_titles": [
-    "AI will soon be able to do most of what we can do at a computer. It still won't feel a thing about it. AI capability and consciousness have nothing to do with each other.",
     "Google's new Gemini 4 models are winning over businesses, putting the company back in contention with Anthropic and OpenAI just months after some observers had counted it out.",
     "Until now the challenge with image generation hasn't been creating something new, it's been changing one small thing without losing the things you liked.",
     "I feel your pain 🤗 I do change a few slides from one talk to the next as we get more results, like V-JEPA, SIGReg, H-JEPA, SVReg,.... But the main message hasn't changed in 4 years, so the motivation slides haven't changed much.",
@@ -5342,6 +5342,7 @@
     "As opposed to everything else about AI. I think the X AI crowd may be underestimating the popularity of Muse outside the bubble.",
     "AI-driven molecular design. Open science. New possibilities for discovery.",
     "We started with the panel between the grille and hood. In about 24 hours, Astra tested dozens of shapes in simulation and found one that helped air flow more smoothly over the nose. Then Mazda simulated the whole car.",
-    "RL fine-tuning of LLMs is also very sample-inefficient. Which is why AI companies now spend more time and money of post-training than on pre-training."
+    "RL fine-tuning of LLMs is also very sample-inefficient. Which is why AI companies now spend more time and money of post-training than on pre-training.",
+    "Just like you add people to shared documents or channels in existing SaaS apps, you can create and add Perplexity Teammates with precise roles and instructions and have the work be orchestrated across them with continuously updating documents"
   ]
 }
