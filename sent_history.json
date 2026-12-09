@@ -2220,11 +2220,10 @@
     "2130756643486826517",
     "2130754434061722105",
     "2130751148999024904",
-    "2130761948425760773"
+    "2130761948425760773",
+    "2130766746701250838"
   ],
   "title_hashes": [
-    "2f3cb2fb9b65ad67",
-    "2d1a209e687149b1",
     "05863417766eee88",
     "fb9c3d5c8371c5f7",
     "13a46639787a29ce",
@@ -5222,10 +5221,11 @@
     "86707857024ee4ce",
     "08ed8cfd2fea5fef",
     "7957a4c2a8316a24",
-    "ec7ca0e6f6f54842"
+    "ec7ca0e6f6f54842",
+    "0f025e2a2299527c",
+    "3fea606d8de68b3c"
   ],
   "recent_titles": [
-    "ClickHouse Security now runs inside Perplexity's agents.",
     "Tomorrow's News Today... BREAKING: THE FED HIKES INTEREST RATES FOR THE SECOND TIME THIS YEAR. 25 BPS MOVE UP TO 4.00-4.25%.",
     "It's what you call your company if you thought Polaris was a good name but someone else already has the copyright. Polaris is a TERRIBLE NAME that almost all tech companies consider for a product / plan / project / brand at some point or another.",
     "Exclusive: Salesforce's AI \"tax\" on tools like Claude and ChatGPT is stalling deals and pushing customers toward workarounds, even after the company backed off its original plan. Full story:",
@@ -5374,6 +5374,7 @@
     "Q: Are you going to continue answering questions at news conferences? Warsh: \"I expect there to be changes in communications in 2027. It won't be done without advanced notice.\"",
     "OpenAI wants to close its $20 billion round by year-end, while Anduril could begin a new raise in the first quarter. Our funding watch list tracks six deals still in play and what could hold them up.",
     "Warsh: \"Independent does not mean isolated.\" \"We've acted independently from the first day through today.\"",
-    "Tether says the reserves it holds above what it owes USDT holders have shrunk from $8 billion at the end of September to “above $6 billion” after the crypto selloff. The company says its $171 billion stablecoin remains fully backed."
+    "Tether says the reserves it holds above what it owes USDT holders have shrunk from $8 billion at the end of September to “above $6 billion” after the crypto selloff. The company says its $171 billion stablecoin remains fully backed.",
+    "While the Fed delivered the widely expected 25 bps hike, the framing was more hawkish than the consensus expectation."
   ]
 }
