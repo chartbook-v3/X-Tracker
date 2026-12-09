@@ -2246,15 +2246,13 @@
     "2130797063868965307",
     "2130795931956101543",
     "2130800000095429059",
-    "2130682836076171467"
+    "2130682836076171467",
+    "2130799656179585395",
+    "2130799778141179967",
+    "2130779600837910970",
+    "2130788910829568278"
   ],
   "title_hashes": [
-    "b9b80c3ea31342ac",
-    "cc1ea68ec8244eb9",
-    "dfff43562b7ba238",
-    "9927675473642f19",
-    "8766a5ba0553966d",
-    "b127c603d8edf571",
     "edc1315eb1448ffa",
     "0ba847784e3e7f3a",
     "8a41b57abd9a1a42",
@@ -5248,13 +5246,15 @@
     "25c0b9425e92dec8",
     "327635e1c2e92aec",
     "19b46ec9c3c69e27",
-    "0ced8f60c9da2341"
+    "0ced8f60c9da2341",
+    "8c284ae34a750b5f",
+    "e9d9dbc770591d26",
+    "1d320a6179f94e26",
+    "0c24278f96cb0e2b",
+    "a26076ba1bc2033c",
+    "8dbc084f72e645c1"
   ],
   "recent_titles": [
-    "we really like pushing the pareto curve 🙃 if you use any of the models in the purple box, you should probably give muse ember 1.1 🔥 a try!",
-    "Today's advent calendar video is an introduction to the Datasette 1.0 alpha json API, including creating restricted access API tokens for inserting and updating data",
-    "“If it is assumed that price growth will slow, then inflation will be lower.”",
-    "Only would matter to the rates market if what's priced reflects some type of term premium rather than policy expectation, no?",
     "Tomorrow the Fed will hike rates again. And when they do, there will be many pundits complaining that this is a \"policy mistake,\" ignoring the actual mistakes that got us to this point (overly easy money and unending fiscal irresponsibility).",
     "And for those asking \"but what about the stock market?\"... a) the Fed doesn't have a stock market mandate, they have a price stability mandate. b) the stock market has historically done better after rate hikes than rate cuts.",
     "We hope you find the full report useful. You can read it now (or point your agent at the link so it can digest the data for you).",
@@ -5400,6 +5400,10 @@
     "Your ultra subscription can now be used with other major harnesses for the next month!",
     "OpenAI is giving away millions in AI credits to some early cybersecurity testers.",
     "BREAKING: Market expectations of Jensen Huang resigning or being removed as CEO of Nvidia, $NVDA, by the end of 2027 fall to 41%. After the company filed its delayed 10-Q statement, market expectations dropped by -15 percentage points.",
-    "Global Central Bank Update: -Canada hiked rates for the 2nd time this year, 25 bps move up to 2.75%."
+    "Global Central Bank Update: -Canada hiked rates for the 2nd time this year, 25 bps move up to 2.75%.",
+    "Do people not drink water out of hoses now?",
+    "Salesforce’s Claude \"tax\" is already stalling deals and frustrating customers.",
+    "Funnily enough, if you give your LLM this post, it won’t do it anymore",
+    "The new puppy loves to be close to us. On our feet, if possible. The new puppy's favorite activity is play fighting with our other dog."
   ]
 }
