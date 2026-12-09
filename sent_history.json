@@ -2097,11 +2097,11 @@
     "2130388469025559009",
     "2130486239854047346",
     "2130453325938413992",
-    "2130392807202545894"
+    "2130392807202545894",
+    "2130497685920546990",
+    "2130511868372328866"
   ],
   "title_hashes": [
-    "e4e1401c1088bde2",
-    "10d3c987b71d189c",
     "abe82860d19cce5f",
     "8533217f6aac99c6",
     "0bfabdeb01966c32",
@@ -5099,10 +5099,11 @@
     "87d4f81bc526d405",
     "e2ef75f236cf0229",
     "131ecd40ebed9ab0",
-    "3dcd3f9679281b3e"
+    "3dcd3f9679281b3e",
+    "dc8724a1f643a199",
+    "39be8f6b21b6f9c9"
   ],
   "recent_titles": [
-    "Amid mounting memory bottlenecks, #SRAM opens up a more flexible path to scaling AI inference.",
     "Is US job growth set to materially improve? S&P 500 12-month earnings are expected to grow +38% YoY, near their highest annual growth on record. This is surpassed only by the ~42% growth recorded during the recovery following the 2020 pandemic.",
     "This day, four years ago, Perplexity was launched. 🎂",
     "More competition for Nvidia",
@@ -5251,6 +5252,7 @@
     "we really like pushing the pareto curve 🙃 if you use any of the models in the purple box, you should probably give muse ember 1.1 🔥 a try!",
     "Today's advent calendar video is an introduction to the Datasette 1.0 alpha json API, including creating restricted access API tokens for inserting and updating data",
     "“If it is assumed that price growth will slow, then inflation will be lower.”",
-    "Only would matter to the rates market if what's priced reflects some type of term premium rather than policy expectation, no?"
+    "Only would matter to the rates market if what's priced reflects some type of term premium rather than policy expectation, no?",
+    "Tomorrow the Fed will hike rates again. And when they do, there will be many pundits complaining that this is a \"policy mistake,\" ignoring the actual mistakes that got us to this point (overly easy money and unending fiscal irresponsibility)."
   ]
 }
