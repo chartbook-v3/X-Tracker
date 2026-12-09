@@ -2252,11 +2252,11 @@
     "2130779600837910970",
     "2130788910829568278",
     "2130784593569567168",
-    "2130678958387777617"
+    "2130678958387777617",
+    "2130800978324578457",
+    "2130803382738706516"
   ],
   "title_hashes": [
-    "b298ec7775ce1440",
-    "20f3bd807954e011",
     "e5cb56dd3ba6b5c5",
     "69d1fc40eb9f639e",
     "0ef03eb716f43bec",
@@ -5254,10 +5254,11 @@
     "8dbc084f72e645c1",
     "dd3e054c144303e3",
     "32d6ab16d497ddd9",
-    "0ba847784e3e7f3a"
+    "0ba847784e3e7f3a",
+    "d1801c22ae48ea99",
+    "0778fa6274009da4"
   ],
   "recent_titles": [
-    "We hope you find the full report useful. You can read it now (or point your agent at the link so it can digest the data for you).",
     "glad y’all are enjoying muse ember 1.1!",
     "How NVIDIA uses Perplexity’s agents as a digital teammate for the Enterprise: deep research, competitive analysis, dashboards, marketing, comms, field research, pricing, and many more use cases.",
     "More investigations, additional tech export restrictions, tighter AI funding conditions, questions over the scale of future investments, etc.: My thoughts on how to assess the Nvidia story's implications for the global economy and markets: #",
@@ -5406,6 +5407,7 @@
     "Funnily enough, if you give your LLM this post, it won’t do it anymore",
     "The new puppy loves to be close to us. On our feet, if possible. The new puppy's favorite activity is play fighting with our other dog.",
     "Backlash over rising electricity bills and data center power demand helped get a long-stalled permitting bill through Congress. The new law could make it easier to build the power lines and plants that AI data centers need.",
-    "LOOPMAXXING"
+    "LOOPMAXXING",
+    "America’s industrial comeback starts with the skills we never lost. From a revived auto plant in Louisiana to new factories across the country, meet the people and partners building America’s computing future."
   ]
 }
