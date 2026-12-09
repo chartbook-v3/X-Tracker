@@ -2173,12 +2173,11 @@
     "2130698932653363576",
     "2130687989885878733",
     "2130701510799753517",
-    "2130701607792742742"
+    "2130701607792742742",
+    "2130701557104582872",
+    "2130702929594343617"
   ],
   "title_hashes": [
-    "ea3328f66e1d83e9",
-    "11005d26553e23c6",
-    "299ff83df34b29ec",
     "4d0ae36c61ac134a",
     "c94d700c5217cb20",
     "8fc2612c8df0c69b",
@@ -5175,11 +5174,12 @@
     "41f1e55b92099f7c",
     "afb0482c4f7b3632",
     "9b8710f67e4203e9",
-    "4058bc3c3133d95d"
+    "4058bc3c3133d95d",
+    "0d2d010c5241f114",
+    "cf85619dda13a33d",
+    "d4274a41d35906ed"
   ],
   "recent_titles": [
-    "What will 1 Bitcoin be worth in 1 year? $BTC",
-    "The article in the tweet to which you are posting this comment quotes both Robin making his argument and then other people who answer the question you pose.",
     "The June and September SEP’s surprised to the hawkish side of the sell-side/Fed watcher estimates (not outrageously so but still quite notably: ie, in June, the thinking was that at most there would be six 2026 hikers, and there were instead nine; in Sept, the q",
     "The following Fed previews have one hike in the median '27 SEP as their base case: Goldman, Morgan Stanley, Barclays, TD, UBS, RBC, Oxford Economics, Piper Sandler.",
     "Those data points could also be read to suggest tighter policy is working as intended and not delivering on what's priced would risk a reversal of said improvements.",
@@ -5327,6 +5327,8 @@
     "We're sharing our research with @Mazda_PR on how AI agents can help engineers explore a wide range of car designs and pursue performance gains that were previously out of reach.",
     "For people who said that I claimed to never be wrong, here are a few examples where I was wrong: 1. until about 2005, I though unsupervised (or self-supervised) learning was too ill-defined to be useful.",
     "President Trump’s private appeal to Fed governors to lower interest rates and ease debt financing burdens is \"a sign of his powerlessness\" over the Fed, says Krishna Guha of Evercore ISI",
-    "Safety starts long before an autonomous vehicle reaches the road, and continues throughout its life. We’re working with industry leaders to bring together robust computing, testing and validation, independent assessment, and a strong safety culture."
+    "Safety starts long before an autonomous vehicle reaches the road, and continues throughout its life. We’re working with industry leaders to bring together robust computing, testing and validation, independent assessment, and a strong safety culture.",
+    "California lawmakers want to slow the development of the next generation of AI models by capping the share of computing power leading AI companies can devote to research and development.",
+    "muse ember 1.1 is the best teeny model on the Pareto curve!"
   ]
 }
