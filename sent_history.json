@@ -2189,11 +2189,11 @@
     "2130711882398843279",
     "2130698934578463156",
     "2130684090542166128",
-    "2130712905083679121"
+    "2130712905083679121",
+    "2130376623744840141",
+    "2130712408322896268"
   ],
   "title_hashes": [
-    "ac2e01bb9d3cb99b",
-    "4a30df801d562795",
     "d2c208b85bb49324",
     "6c8ea108d91e1cbc",
     "adf65c2aa7c1fee8",
@@ -5191,10 +5191,11 @@
     "2890c8aa0da73c1c",
     "e7f2a6de401815a9",
     "52570b695e3dbeeb",
-    "5a8f280b049436cd"
+    "5a8f280b049436cd",
+    "fefe0bdb50d6b89e",
+    "10e573e2310f8425"
   ],
   "recent_titles": [
-    "Google's new Gemini 4 models are winning over businesses, putting the company back in contention with Anthropic and OpenAI just months after some observers had counted it out.",
     "Until now the challenge with image generation hasn't been creating something new, it's been changing one small thing without losing the things you liked.",
     "I feel your pain 🤗 I do change a few slides from one talk to the next as we get more results, like V-JEPA, SIGReg, H-JEPA, SVReg,.... But the main message hasn't changed in 4 years, so the motivation slides haven't changed much.",
     "nano banana 3 is our best and most precise image model yet pick out any object in an image and edit it while the rest of the scene stays intact it also brings transparent backgrounds, more consistent characters, and edits that hold up over many turns",
@@ -5343,6 +5344,7 @@
     "AI-driven molecular design. Open science. New possibilities for discovery.",
     "We started with the panel between the grille and hood. In about 24 hours, Astra tested dozens of shapes in simulation and found one that helped air flow more smoothly over the nose. Then Mazda simulated the whole car.",
     "RL fine-tuning of LLMs is also very sample-inefficient. Which is why AI companies now spend more time and money of post-training than on pre-training.",
-    "Just like you add people to shared documents or channels in existing SaaS apps, you can create and add Perplexity Teammates with precise roles and instructions and have the work be orchestrated across them with continuously updating documents"
+    "Just like you add people to shared documents or channels in existing SaaS apps, you can create and add Perplexity Teammates with precise roles and instructions and have the work be orchestrated across them with continuously updating documents",
+    "What does a workspace in an agentic future look like where multiple people and AIs can work together asynchronously? We asked ourselves that question and built the solution for ourselves: Multiplayer Teammates."
   ]
 }
