@@ -2160,12 +2160,11 @@
     "2130679853070635509",
     "2130682474196049937",
     "2130680574704542110",
-    "2130690424771649700"
+    "2130690424771649700",
+    "2130680811259342891",
+    "2130689282457092476"
   ],
   "title_hashes": [
-    "d623cc7376f77723",
-    "4160e0b31e22e87f",
-    "7b701fe89c22045d",
     "52b62d8095a133c6",
     "9a771c54c6775ee5",
     "09271c409ca10bb0",
@@ -5162,11 +5161,12 @@
     "30f8d0a1de2e4012",
     "6f00217b89e039a8",
     "480cc836b5dd6925",
-    "7ac0eab54c940d5e"
+    "7ac0eab54c940d5e",
+    "13d9e3026a603a91",
+    "9751d6128607a8e9",
+    "75616ef571751f4c"
   ],
   "recent_titles": [
-    "Here are the results of the same poll I did within days of the correction low back in November 2022 (Bitcoin was trading at around $15k at the time and needed to get back to $69k to hit a new all-time high).",
-    "🚨New paper from our Lab: After six months of work studying scaffolding to allow AI to make games, AIs got good enough that our work wasn't needed. We are releasing the tools & learning.",
     "amazing efficient models like muse ember 1.1 enable us to scale muse to more of the world 🌎",
     "BREAKING: Nvidia stock, $NVDA, extends losses to fall below $129/share, nearly erasing all of its gains since Jensen Huang returned as CEO. If Nvidia closes lower today, the stock will have closed in the red in 22 of the last 30 trading sessions.",
     "2/ we have a huge jump in a efficiency: a more efficient architecture means long context scales much better (256K tokens of context now costs about what 48K did on muse ember 1.0, per generated token) so we're passing it on: compared to muse ember 1.0, 3",
@@ -5314,6 +5314,8 @@
     "AI doesn’t need to be able to do a job to reduce hiring for that job. Reconstructing assessment of humans is going to be critical for mitigating negative impacts on hiring. Paper:",
     "As i've said before this is a dog chases tail situation. Chinese companies put shell companies all over the world and use those to access US CSPs. Very very hard to track and quantify, if not impossible.",
     "From trade curbs to a full-chain blockade: if enacted, the MATCH and AI OVERWATCH Acts would ban all immersion DUV sales to China and shut its U.S. cloud backdoor, squeezing #ASML, TEL as AI chip orders tilt to Taiwan.💡More analysis from #TrendForc",
-    "The Fed is expected to raise rates today. Three things I'm watching: • Since a quarter point seems a done deal, watch how many officials pencil in multiple increases in 2027. The median gets the attention, but the breadth matters. • Any dissents?"
+    "The Fed is expected to raise rates today. Three things I'm watching: • Since a quarter point seems a done deal, watch how many officials pencil in multiple increases in 2027. The median gets the attention, but the breadth matters. • Any dissents?",
+    "We knew this from talks with big enterprise in early May/June. Which was one of the things that led us to being early detailing the impact of agentic on security/cyber security. Hence our first report on it in June.",
+    "A big miss in US housing data as sales drop to their lowest level since 2010 (WSJ charts below), highlighting yet again an unbalanced policy mix: • November existing home sales fell 6.2% from October, worse than the -4% consensus forecast."
   ]
 }
