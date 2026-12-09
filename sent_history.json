@@ -2180,12 +2180,11 @@
     "2130699277148274812",
     "2130704471000834083",
     "2130705554733682972",
-    "2130707563381694577"
+    "2130707563381694577",
+    "2130702096882442463",
+    "2130709071317626897"
   ],
   "title_hashes": [
-    "d47d8165027958fb",
-    "3a3232c1b8f3e178",
-    "9eab17ea0fcefc7e",
     "8c0b7bfbfdd421f7",
     "d3c7e2222bba247e",
     "4d08e1913ed7bf0a",
@@ -5182,11 +5181,12 @@
     "60ce9c421f406465",
     "098441a44b1c8901",
     "4711882fc1bfbcaf",
-    "bee8c415345a5a4d"
+    "bee8c415345a5a4d",
+    "e49c2e0ee65a3d79",
+    "460d7348b70eef60",
+    "f52eafb9b9d7bb32"
   ],
   "recent_titles": [
-    "4) As agents devoured more tokens, cached prompt tokens are now the vast majority of total tokens used. The inference layer responded by rapidly improving cache hit rates which contributed to the decline in cost per token.",
-    "3/ it's great as a subagent for high volume tasks. free for the first week on the meta model API. huge effort from the team on a fast turnaround for a little holiday stocking stuffer 🎄 more here →",
     "4/ get building with muse code: curl -fsSL | bash",
     "The round trip is complete. After gaining as much as 168% following its launch in January 2024, the iShares Bitcoin ETF ($IBIT) is now down 2% since inception.",
     "Academic paper here:",
@@ -5334,6 +5334,8 @@
     "“I gave Muse Ember 1.1 a quick try, and this model is seriously impressive—almost unbelievably so”",
     "new guide: promptable visual perception with @NanoBanana 3 why use it: - 2D segmentation, depth, and 3D normals in one model - prompt in plain English for relighting, 3D assets, and agents - beats prior best zero-shot on all 6 segmentation benchmarks htt",
     "Neuralink documentary by Ashlee Vance",
-    "Excited for the interest in Gemini agent for business - we start rolling it out globally today!"
+    "Excited for the interest in Gemini agent for business - we start rolling it out globally today!",
+    "a pretty fun and thoughtful review of muse charm!",
+    "On today's Fed interest rate decision: Since the Fed began raising rates in 2022, we have seen a significant slowdown in many of the most interest rate sensitive sectors of the US economy."
   ]
 }
