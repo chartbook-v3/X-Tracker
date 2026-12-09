@@ -2254,11 +2254,10 @@
     "2130784593569567168",
     "2130678958387777617",
     "2130800978324578457",
-    "2130803382738706516"
+    "2130803382738706516",
+    "2130807669728686251"
   ],
   "title_hashes": [
-    "e5cb56dd3ba6b5c5",
-    "69d1fc40eb9f639e",
     "0ef03eb716f43bec",
     "a58a60bcb1695c1c",
     "f6604ee15c6852ad",
@@ -5256,10 +5255,11 @@
     "32d6ab16d497ddd9",
     "0ba847784e3e7f3a",
     "d1801c22ae48ea99",
-    "0778fa6274009da4"
+    "0778fa6274009da4",
+    "1f61df7bfdae6b5f",
+    "6a71c00ec3c3dc13"
   ],
   "recent_titles": [
-    "glad y’all are enjoying muse ember 1.1!",
     "How NVIDIA uses Perplexity’s agents as a digital teammate for the Enterprise: deep research, competitive analysis, dashboards, marketing, comms, field research, pricing, and many more use cases.",
     "More investigations, additional tech export restrictions, tighter AI funding conditions, questions over the scale of future investments, etc.: My thoughts on how to assess the Nvidia story's implications for the global economy and markets: #",
     "Basically Mythos then ;)",
@@ -5408,6 +5408,7 @@
     "The new puppy loves to be close to us. On our feet, if possible. The new puppy's favorite activity is play fighting with our other dog.",
     "Backlash over rising electricity bills and data center power demand helped get a long-stalled permitting bill through Congress. The new law could make it easier to build the power lines and plants that AI data centers need.",
     "LOOPMAXXING",
-    "America’s industrial comeback starts with the skills we never lost. From a revived auto plant in Louisiana to new factories across the country, meet the people and partners building America’s computing future."
+    "America’s industrial comeback starts with the skills we never lost. From a revived auto plant in Louisiana to new factories across the country, meet the people and partners building America’s computing future.",
+    "One thing I am excited to see with the internal rollout of Multiplayer Teammates is that token consumption and effective agent hours per employee scale superlinearly with the number of teammates."
   ]
 }
