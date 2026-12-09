@@ -2108,13 +2108,11 @@
     "2130541595330240912",
     "2130537169387495495",
     "2130541491747746035",
-    "2130535437525512518"
+    "2130535437525512518",
+    "2130527897697849640",
+    "2130545319922569471"
   ],
   "title_hashes": [
-    "00b459baab11ff1d",
-    "d2f30aa1acc99432",
-    "86c122bf74ac6523",
-    "df50530a8cb2df37",
     "8152f78f84fa7631",
     "801b369dad910718",
     "a1b753473f6835ba",
@@ -5110,11 +5108,13 @@
     "0ba69fa7d0ec6d41",
     "663b1c1ee5fa24cc",
     "60549daa2938fb34",
-    "e6153a9eeb565628"
+    "e6153a9eeb565628",
+    "75d45fe253fc1217",
+    "6a6e519c162e5243",
+    "366ff32860c1cb69",
+    "4d8ca56f2e2d36a5"
   ],
   "recent_titles": [
-    "BREAKING: Nvidia, $NVDA, expects to publish its delayed 10-Q filing on Wednesday, per Semafor. Nvidia’s finance team is reportedly \"rushing\" to complete the filing and currently expects to finalize it on Wednesday.",
-    "LOOPMAXXING \"Loop, by sharing the same weights, has built-in regularization that can significantly reduce overfitting. With enough data repetition, it can even outperform direct parameter expansion.",
     "I have been asking various AIs to make a shader (a procedurally generated program using math) of a drowned neogothic city as a benchmark for years.",
     "I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and deeper integration with Datasette",
     "In a lot of ways, this is the same challenge we're seeing everywhere.",
@@ -5262,6 +5262,8 @@
     "Basically Mythos then ;)",
     "Korean media reports that LG Innotek has begun supplying FC-BGA substrates for PCs to Intel.",
     "My Muse Charm worked with multiple support agents at Meta and made a series of calls to Verizon in order to fix itself, and in the end, neither Verizon nor Meta could help so it returned itself to Meta and ordered a new Charm for me Very \"Supertoys Last All Su",
-    "【512Gb TLC NAND Wafer Spot Prices Tumble 20.46% Amid Inventory Sell-Offs】 The spot market has recently seen a sharp price collapse."
+    "【512Gb TLC NAND Wafer Spot Prices Tumble 20.46% Amid Inventory Sell-Offs】 The spot market has recently seen a sharp price collapse.",
+    "【DRAM Spot Price Declines Accelerate as DDR5 Softens; Mainstream DDR4 Down 1.85%】 As 2026 draws to a close, DRAM buyers are gradually beginning their year-end inventory checks.",
+    "use muse ember 1.1 to see 2000 tok / sec fast guy ⚡️"
   ]
 }
