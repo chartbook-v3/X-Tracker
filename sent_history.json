@@ -2175,11 +2175,10 @@
     "2130701510799753517",
     "2130701607792742742",
     "2130701557104582872",
-    "2130702929594343617"
+    "2130702929594343617",
+    "2130698938101682525"
   ],
   "title_hashes": [
-    "4d0ae36c61ac134a",
-    "c94d700c5217cb20",
     "8fc2612c8df0c69b",
     "47c8e662906c48e3",
     "fda6be9f936c07fa",
@@ -5177,10 +5176,11 @@
     "4058bc3c3133d95d",
     "0d2d010c5241f114",
     "cf85619dda13a33d",
-    "d4274a41d35906ed"
+    "d4274a41d35906ed",
+    "e819702869d97d38",
+    "017a20b18536449c"
   ],
   "recent_titles": [
-    "The June and September SEP’s surprised to the hawkish side of the sell-side/Fed watcher estimates (not outrageously so but still quite notably: ie, in June, the thinking was that at most there would be six 2026 hikers, and there were instead nine; in Sept, the q",
     "The following Fed previews have one hike in the median '27 SEP as their base case: Goldman, Morgan Stanley, Barclays, TD, UBS, RBC, Oxford Economics, Piper Sandler.",
     "Those data points could also be read to suggest tighter policy is working as intended and not delivering on what's priced would risk a reversal of said improvements.",
     "The alternative to fighting the last war is losing it twice.",
@@ -5329,6 +5329,7 @@
     "President Trump’s private appeal to Fed governors to lower interest rates and ease debt financing burdens is \"a sign of his powerlessness\" over the Fed, says Krishna Guha of Evercore ISI",
     "Safety starts long before an autonomous vehicle reaches the road, and continues throughout its life. We’re working with industry leaders to bring together robust computing, testing and validation, independent assessment, and a strong safety culture.",
     "California lawmakers want to slow the development of the next generation of AI models by capping the share of computing power leading AI companies can devote to research and development.",
-    "muse ember 1.1 is the best teeny model on the Pareto curve!"
+    "muse ember 1.1 is the best teeny model on the Pareto curve!",
+    "Once the agents could generate designs that quickly, running the simulations became the slow part. Could Astra learn from past simulations to predict how changes to a car’s shape would affect airflow?"
   ]
 }
