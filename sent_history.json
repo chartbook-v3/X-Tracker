@@ -2231,11 +2231,10 @@
     "2130767688813392227",
     "2130771795573936182",
     "2130768751650054626",
-    "2130775618522644515"
+    "2130775618522644515",
+    "2130779281928208540"
   ],
   "title_hashes": [
-    "7aeba995f3bf0846",
-    "cddffc5c08887e31",
     "8bd4979666d66183",
     "fbff652750a35c0e",
     "df91e3835788796c",
@@ -5233,10 +5232,11 @@
     "3f26033648f50c5b",
     "2b4cab8c3e906d74",
     "ca5abebce1ef1d35",
-    "845ee840f3e35257"
+    "845ee840f3e35257",
+    "537d11e4e4d6a943",
+    "fb02019d1a5402d3"
   ],
   "recent_titles": [
-    "User messages by an large are tiny. The number of messages per compaction is directly proportional to the complexity of the messages. If you ask for harder tasks, expect a compaction there if it takes many hours.",
     "Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discovered using Codex and our Daybreak models, with OpenAI coordinating the response.",
     "Google’s latest Gemini models are turning heads.",
     "Google’s Gemini 4 Neon is attracting enterprise customers with its speed, coding capabilities and lower costs.",
@@ -5385,6 +5385,7 @@
     "Yeah, this is coming soon, only web for now.",
     "BREAKING: Adobe stock, $ADBE, falls over -8% after reporting weaker than expected revenue guidance.",
     "The Python Software Foundation's annual fundraiser page has a fun snake avatar builder this year, I made myself as a karaoke snake!",
-    "BREAKING: President Trump releases a statement after the Fed hikes interest rates despite his calls for a rate cut. Trump says the Fed is \"doing everything possible to kill the greatest economy in the history of America.\""
+    "BREAKING: President Trump releases a statement after the Fed hikes interest rates despite his calls for a rate cut. Trump says the Fed is \"doing everything possible to kill the greatest economy in the history of America.\"",
+    "BREAKING: The alert that Nvidia's, $NVDA, 10-Q statement has been filed with the US SEC has been \"withdrawn,\" per Reuters. Reuters now says that Nvidia has NOT filed its 10-Q yet."
   ]
 }
