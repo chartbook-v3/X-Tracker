@@ -2170,11 +2170,10 @@
     "2130633583236726886",
     "2130698666084327721",
     "2130691139577508131",
-    "2130698932653363576"
+    "2130698932653363576",
+    "2130687989885878733"
   ],
   "title_hashes": [
-    "e5f849e68f3d95cd",
-    "163020c3e4fe8328",
     "e33e89bad71e14eb",
     "244fc8e09c9fc6a2",
     "86aa02faad1c286b",
@@ -5172,10 +5171,11 @@
     "7051e36e64a51f9c",
     "3ac2d49b41d06f91",
     "0eeca4787c96e4b3",
-    "bdc1e547898b801e"
+    "bdc1e547898b801e",
+    "d78d860228009988",
+    "41f1e55b92099f7c"
   ],
   "recent_titles": [
-    "Nano banana 3 is rolling out to all plans of Antigravity with a nice easter egg 🍌 Enjoy generating some great images and designs, truly a step function improvement!",
     "introducing Nano Banana 3 🍌 our most precise image model yet, in AI Studio & the Gemini API: - layers, masks & transparency - hex color & font guidance - SVG API parameter - native 1K/2K, upscaling to 8K same price as Nano Banana 2.1, from $0.034/1K htt",
     "Big picture: the committee has been wrong in one direction all year and the doves' case asks officials to make the same bet again.",
     "What will 1 Bitcoin be worth in 1 year? $BTC",
@@ -5324,6 +5324,7 @@
     "US export controls on China have shifted from compute thresholds to manufacturing, pushing advanced-node orders back home.",
     "The US housing market is essentially frozen. Existing home sales have fallen to 3.49 million annually, the lowest level since 2010.",
     "Model-based planning (Adjoint state method) goes back to the late 1950/early 1960s, MPC (which includes updating the model online) to the 1970s. This predates modern formulations of RL by at least a decade.",
-    "We're sharing our research with @Mazda_PR on how AI agents can help engineers explore a wide range of car designs and pursue performance gains that were previously out of reach."
+    "We're sharing our research with @Mazda_PR on how AI agents can help engineers explore a wide range of car designs and pursue performance gains that were previously out of reach.",
+    "For people who said that I claimed to never be wrong, here are a few examples where I was wrong: 1. until about 2005, I though unsupervised (or self-supervised) learning was too ill-defined to be useful."
   ]
 }
