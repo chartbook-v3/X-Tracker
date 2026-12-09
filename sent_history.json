@@ -2143,11 +2143,10 @@
     "2130631437644693931",
     "2130632182464938229",
     "2130647325496230242",
-    "2130653462664708415"
+    "2130653462664708415",
+    "2130655108656447993"
   ],
   "title_hashes": [
-    "8b2dab8179f61312",
-    "d5efb746b1bbfc39",
     "1e8d94860570258b",
     "4e67efb1ef9c47e0",
     "e7d2a4ba342950a6",
@@ -5145,10 +5144,11 @@
     "5a1b6d8d7dd65840",
     "e390b584210fc889",
     "3ab3b63a9720314d",
-    "bd9e41bc69487ed9"
+    "bd9e41bc69487ed9",
+    "11e3a31b53c1fd66",
+    "41cd111d5259ed4e"
   ],
   "recent_titles": [
-    "US Home Prices fell 1% over the last year, the biggest YoY decline since 2023.",
     "The \"stealth\" bear market is intensifying: Consumer Staples, $XLP, have outperformed Tech, $XLK, by +35.1 percentage points over the last 2 months, the 3rd-largest 2-month rolling outperformance on record.",
     "What they call \"test-time compute\" which I've called \"inference by search and optimization\" (a feature of \"energy-based models\" which I've been advocating for over 20 years) is one of the things I've been advocating for.",
     "buongiorno, italia 🇮🇹 in case you missed it, muse is now available in italy ✨",
@@ -5297,6 +5297,7 @@
     "In 2016, many people still believed you could train robot with RL. My talk attempted to make them face reality: RL is way too sample inefficient. The main point of the talk was that most of the learning needs to be self-supervised.",
     "Yes. Distances to goals cannot be distances in state space. They can be asymmetrical: it's harder to climb up a hill than to climb down.",
     "When I read things like this, I feel like John D. Rockefeller on drinking. \"Boys, do you know why I never became a drunkard?",
-    "It's a big day: Today, at 2 PM ET, the Fed is set to announce its final interest rate decision of 2026, followed by Fed Chair Warsh's press conference at 2:30 PM ET."
+    "It's a big day: Today, at 2 PM ET, the Fed is set to announce its final interest rate decision of 2026, followed by Fed Chair Warsh's press conference at 2:30 PM ET.",
+    "The intense, widespread interest in Nvidia’s 10-Q filing, due later today, goes beyond the company's standing with investors and its ability to raise new financing."
   ]
 }
