@@ -2171,12 +2171,11 @@
     "2130698666084327721",
     "2130691139577508131",
     "2130698932653363576",
-    "2130687989885878733"
+    "2130687989885878733",
+    "2130701510799753517",
+    "2130701607792742742"
   ],
   "title_hashes": [
-    "e33e89bad71e14eb",
-    "244fc8e09c9fc6a2",
-    "86aa02faad1c286b",
     "ea3328f66e1d83e9",
     "11005d26553e23c6",
     "299ff83df34b29ec",
@@ -5173,11 +5172,12 @@
     "0eeca4787c96e4b3",
     "bdc1e547898b801e",
     "d78d860228009988",
-    "41f1e55b92099f7c"
+    "41f1e55b92099f7c",
+    "afb0482c4f7b3632",
+    "9b8710f67e4203e9",
+    "4058bc3c3133d95d"
   ],
   "recent_titles": [
-    "introducing Nano Banana 3 🍌 our most precise image model yet, in AI Studio & the Gemini API: - layers, masks & transparency - hex color & font guidance - SVG API parameter - native 1K/2K, upscaling to 8K same price as Nano Banana 2.1, from $0.034/1K htt",
-    "Big picture: the committee has been wrong in one direction all year and the doves' case asks officials to make the same bet again.",
     "What will 1 Bitcoin be worth in 1 year? $BTC",
     "The article in the tweet to which you are posting this comment quotes both Robin making his argument and then other people who answer the question you pose.",
     "The June and September SEP’s surprised to the hawkish side of the sell-side/Fed watcher estimates (not outrageously so but still quite notably: ie, in June, the thinking was that at most there would be six 2026 hikers, and there were instead nine; in Sept, the q",
@@ -5325,6 +5325,8 @@
     "The US housing market is essentially frozen. Existing home sales have fallen to 3.49 million annually, the lowest level since 2010.",
     "Model-based planning (Adjoint state method) goes back to the late 1950/early 1960s, MPC (which includes updating the model online) to the 1970s. This predates modern formulations of RL by at least a decade.",
     "We're sharing our research with @Mazda_PR on how AI agents can help engineers explore a wide range of car designs and pursue performance gains that were previously out of reach.",
-    "For people who said that I claimed to never be wrong, here are a few examples where I was wrong: 1. until about 2005, I though unsupervised (or self-supervised) learning was too ill-defined to be useful."
+    "For people who said that I claimed to never be wrong, here are a few examples where I was wrong: 1. until about 2005, I though unsupervised (or self-supervised) learning was too ill-defined to be useful.",
+    "President Trump’s private appeal to Fed governors to lower interest rates and ease debt financing burdens is \"a sign of his powerlessness\" over the Fed, says Krishna Guha of Evercore ISI",
+    "Safety starts long before an autonomous vehicle reaches the road, and continues throughout its life. We’re working with industry leaders to bring together robust computing, testing and validation, independent assessment, and a strong safety culture."
   ]
 }
