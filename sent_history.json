@@ -2211,11 +2211,10 @@
     "2130724177195708876",
     "2130747801521033299",
     "2130732477883056439",
-    "2130747170253050108"
+    "2130747170253050108",
+    "2130749875096559685"
   ],
   "title_hashes": [
-    "533636a13276a8fc",
-    "1821016d54e6fbb8",
     "aaf601b0f4c82dcc",
     "cf61881d7a21a0bc",
     "f15d8634ba7e27ef",
@@ -5213,10 +5212,11 @@
     "71028c44222aefbc",
     "db7f2271caa71a90",
     "32754d75ce14979d",
-    "28854c7e3fe2a9ab"
+    "28854c7e3fe2a9ab",
+    "081f4e68dc39824c",
+    "622d2bf67e301883"
   ],
   "recent_titles": [
-    "Our modeling has next year 12-15% off.",
     "Always enjoy speaking with my friend @ilianabouzali from @MgnStnlyDerivs Homer, Josh Waitzkin, AI Bear Cases, Kindness and Ibn Khaldun.",
     "Amazon plans to use AI to rewrite most of its software over the next year or two as a shortage of memory and processors squeezes the industry.",
     "Here's @cohere Transcribe 2 Nano quantized down to ~265MB running live transcription directly in the browser, and it even worked in Mobile Safari on my iPhone!",
@@ -5365,6 +5365,7 @@
     "The Information | TITV | December 09, 2026",
     "Warsh: We will continue to have the dot plot \"until we’ve determined a different practice, something I anticipate in the new year.\"",
     "Supports my contention that it was o3 that should have been called GPT-5.",
-    "I need this to be really good."
+    "I need this to be really good.",
+    "BREAKING: Fed Chair Warsh says inflation is “the most unfair burden for Americans” and asserts that the Fed will “do something about it.” This seems to be behind the Fed’s projection for 2 more rate hikes in 2027."
   ]
 }
