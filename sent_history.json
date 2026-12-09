@@ -2167,15 +2167,12 @@
     "2130691615077323126",
     "2130694711728116152",
     "2130694776249049209",
-    "2130633583236726886"
+    "2130633583236726886",
+    "2130698666084327721",
+    "2130691139577508131",
+    "2130698932653363576"
   ],
   "title_hashes": [
-    "9d0c2f279195c3cf",
-    "e24cf315f3c06d38",
-    "9d26c013ce6416f4",
-    "a7ce5b069545d533",
-    "04370b9166c83c16",
-    "d0290d02d35d8ca2",
     "e5f849e68f3d95cd",
     "163020c3e4fe8328",
     "e33e89bad71e14eb",
@@ -5169,12 +5166,15 @@
     "86ac1ba81a473a2a",
     "2dd94c20861965d7",
     "917cb9e11a481421",
-    "302c8dcfb6472165"
+    "302c8dcfb6472165",
+    "bc01578ae78e09a6",
+    "705bb673806328b5",
+    "7051e36e64a51f9c",
+    "3ac2d49b41d06f91",
+    "0eeca4787c96e4b3",
+    "bdc1e547898b801e"
   ],
   "recent_titles": [
-    "RVTURNS",
-    "Congratulations to Kimi Antonelli, @GeorgeRussell63, and the entire @MercedesAMGF1 team on an amazing season 🏆🏆 Together, we're driven to advance.",
-    "AI chip shipments are set to rise over 50% YoY in 2027, with liquid cooling penetration topping 60%.",
     "Nano banana 3 is rolling out to all plans of Antigravity with a nice easter egg 🍌 Enjoy generating some great images and designs, truly a step function improvement!",
     "introducing Nano Banana 3 🍌 our most precise image model yet, in AI Studio & the Gemini API: - layers, masks & transparency - hex color & font guidance - SVG API parameter - native 1K/2K, upscaling to 8K same price as Nano Banana 2.1, from $0.034/1K htt",
     "Big picture: the committee has been wrong in one direction all year and the doves' case asks officials to make the same bet again.",
@@ -5321,6 +5321,9 @@
     "BREAKING: Bitcoin rises above $50,000 and officially reclaims the $1 trillion market cap threshold. ETH is back above $1,500.",
     "BREAKING: Nvidia's finance team has been \"working through the night\" and is on track to file its 10-Q by today's 5:30 PM ET deadline, per Semafor. Nvidia's stock, $NVDA, is now up +3% on the day in anticipation of the 10-Q filing.",
     "Consistent with the notion that we are in the midst of a correlated hiking moment among central banks in advanced countries, both the Bank of Canada and the Reserve Bank of New Zealand hiked interest rates by 25 basis points today.",
-    "US export controls on China have shifted from compute thresholds to manufacturing, pushing advanced-node orders back home."
+    "US export controls on China have shifted from compute thresholds to manufacturing, pushing advanced-node orders back home.",
+    "The US housing market is essentially frozen. Existing home sales have fallen to 3.49 million annually, the lowest level since 2010.",
+    "Model-based planning (Adjoint state method) goes back to the late 1950/early 1960s, MPC (which includes updating the model online) to the 1970s. This predates modern formulations of RL by at least a decade.",
+    "We're sharing our research with @Mazda_PR on how AI agents can help engineers explore a wide range of car designs and pursue performance gains that were previously out of reach."
   ]
 }
