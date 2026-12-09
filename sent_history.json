@@ -2102,12 +2102,11 @@
     "2130511868372328866",
     "2130520212826902777",
     "2130331922496991450",
-    "2130527056828280880"
+    "2130527056828280880",
+    "2130342095361913134",
+    "2130353336759005678"
   ],
   "title_hashes": [
-    "5158c877658ae89e",
-    "1c616ae3c85592ee",
-    "84baad0eafce87c9",
     "1d78129f712069ba",
     "7deff58e7f662525",
     "d333c5e546e6c1a1",
@@ -5104,11 +5103,12 @@
     "75aa70858e2c7c2b",
     "59bfbed9a900a05d",
     "76cdc22466c3ec77",
-    "46cfdc66fba3ade3"
+    "46cfdc66fba3ade3",
+    "5e7b19e0e51b62d2",
+    "bf6fb426f740b1b9",
+    "b8c3b997d524d434"
   ],
   "recent_titles": [
-    "Remote control from app is coming imminently. You can do it through web for now.",
-    "Controlling a robot arm just by thinking",
     "Lots of alpha in the post \"On long trajectories, especially certain agent tasks, the RL algorithm itself brought little benefit. What really mattered was the quality of the trajectories themselves.",
     "Thermals will be worse Looks like they are betting heavily on the utility of Heat Path Block (HPB)",
     "I'm really impressed by your work! @demishassabis",
@@ -5256,6 +5256,8 @@
     "Tomorrow the Fed will hike rates again. And when they do, there will be many pundits complaining that this is a \"policy mistake,\" ignoring the actual mistakes that got us to this point (overly easy money and unending fiscal irresponsibility).",
     "And for those asking \"but what about the stock market?\"... a) the Fed doesn't have a stock market mandate, they have a price stability mandate. b) the stock market has historically done better after rate hikes than rate cuts.",
     "We hope you find the full report useful. You can read it now (or point your agent at the link so it can digest the data for you).",
-    "glad y’all are enjoying muse ember 1.1!"
+    "glad y’all are enjoying muse ember 1.1!",
+    "How NVIDIA uses Perplexity’s agents as a digital teammate for the Enterprise: deep research, competitive analysis, dashboards, marketing, comms, field research, pricing, and many more use cases.",
+    "More investigations, additional tech export restrictions, tighter AI funding conditions, questions over the scale of future investments, etc.: My thoughts on how to assess the Nvidia story's implications for the global economy and markets: #"
   ]
 }
