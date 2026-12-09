@@ -2115,11 +2115,10 @@
     "2130555882090221683",
     "2130563446672691381",
     "2130500846253384164",
-    "2130577611084427696"
+    "2130577611084427696",
+    "2130588761155391873"
   ],
   "title_hashes": [
-    "71d5d323db9ea8b5",
-    "8578363d05e21b2c",
     "f7f1b92b7fe2c697",
     "50ddecc1620c0039",
     "291c621eb958cc37",
@@ -5117,10 +5116,11 @@
     "1f441baa39e25cb2",
     "c7346607ed30955a",
     "ad5a19bb39dcebf6",
-    "d361fb0f2abcf993"
+    "d361fb0f2abcf993",
+    "2bc7350f215d5eb5",
+    "ea0d1b2675fef02f"
   ],
   "recent_titles": [
-    "Urgh, speech-to-text, not text-to-speech (I make that mistake all the time)",
     "Auto-parts suppliers that rely on semiconductors are watching their stockpiles shrink as rapid data-center expansion for the artificial-intelligence boom triggers a generational shortage of memory chips.",
     "This is my GTA 6.",
     "Btw, SAMR applied similar provisions to approve the Broadcom-VMware (2022) and Broadcom-Brocade (2017) deals",
@@ -5269,6 +5269,7 @@
     "Spot prices are taking a hard hit due to Chinese CSPs cutting orders and YMTC cutting prices By my estimates, SanDisk NBM contracts have a price floor of $0.26/GB Spot prices are currently at $0.16/GB",
     "That's not how it works But, they will drop promising new drug candidates for treating major diseases",
     "Look forward to seeing what they build!",
-    "Yes! Learning what amount to a value function helps a lot. But it requires to train on non-random trajectories and is somewhat specific to a task (or class of tasks)."
+    "Yes! Learning what amount to a value function helps a lot. But it requires to train on non-random trajectories and is somewhat specific to a task (or class of tasks).",
+    "Thoughts after reading Intel's WF comments Intel expects the PC market to ease in 2H27 (does Intel also see memory prices coming down a bit in 2H27?) Saying there's an opportunity at hyperscalers to replace Arm-based chips with ASICs shows that x86 still"
   ]
 }
