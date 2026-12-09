@@ -2224,16 +2224,14 @@
     "2130766746701250838",
     "2130768606988505530",
     "2130769873542205743",
-    "2130770392864162255"
+    "2130770392864162255",
+    "2130411423297675572",
+    "2130698936377823380",
+    "2130764603239870561",
+    "2130767688813392227",
+    "2130771795573936182"
   ],
   "title_hashes": [
-    "cb8f5939b4455930",
-    "def2961b219e109f",
-    "2f3a80b9c79f0412",
-    "1b578591af1fbbec",
-    "360f927715363fc6",
-    "0bba8d3eecd2d48c",
-    "2ee1f97849d33f7f",
     "272a2470bd8b5bf1",
     "a76637b62ea99acd",
     "f3604413091f6cc5",
@@ -5226,14 +5224,16 @@
     "fb1a065e1bc61ea0",
     "bf5fafe3d76547ed",
     "67764b5f4d09fbd1",
-    "bb5eb92c73561da8"
+    "bb5eb92c73561da8",
+    "6d77be706ee43b49",
+    "00b8a8673b14c773",
+    "1188e0c86ac12948",
+    "c9750971aa20dce4",
+    "3bb7c01a1f6be31d",
+    "02181e5c5180e44c",
+    "72997a4da68c1c19"
   ],
   "recent_titles": [
-    "This market segment could quadruple in dollar value by 2030.",
-    "US nonfarm business productivity grew 4.9% annualized in Q3, well ahead of expectations. One qtr, so not a trend yet. But encouraging, and maybe an early sign AI is showing up in the numbers.",
-    "Salesforce softened its plan to charge customers for using Claude and other outside AI tools with its apps after customers pushed back on paying both providers. Read more details:",
-    "ember 1.1 is the best small model out there 🔥 check it out and let us know what you think!",
-    "Thanks, Scott, for having me on your show. #economy #markets @cnbc @CNBCClosingBell",
     "Agent generated tokens 10x greater than human generated on Open Router. 2027 will probably be a further 100x on top.",
     "SoftBank quietly acquired the U.S. entity of data center startup SkyVault AI, which worked on the Stargate project for OpenAI.",
     "User messages by an large are tiny. The number of messages per compaction is directly proportional to the complexity of the messages. If you ask for harder tasks, expect a compaction there if it takes many hours.",
@@ -5378,6 +5378,11 @@
     "While the Fed delivered the widely expected 25 bps hike, the framing was more hawkish than the consensus expectation.",
     "BREAKING: The S&P 500 surges nearly +100 points from its low of the day in 30 minutes and erases all post-Fed losses. Nvidia’s, $NVDA, 10-Q is due by 5:30 PM ET.",
     "We’ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions.",
-    "BREAKING: The S&P 500 officially erases all intraday losses and closes slightly higher."
+    "BREAKING: The S&P 500 officially erases all intraday losses and closes slightly higher.",
+    "Not pre-empting anything, but people will ask very quickly who David's replacement is, and what it means for the GPU business, specifically gaming. The design teams would do well with a strong architect at the helm.",
+    "We gave four teams of four AI agents, each powered by an internal OpenAI model, the same goal: reduce drag across the whole Mazda CX-5.",
+    "A potentially serious & subtle failure mode of current models doing research discovered by @danshapiro: \"search smuggling\" where the AI includes its beliefs about its answer in the search it is conducting, returning biased answers that support its point.",
+    "Yeah, this is coming soon, only web for now.",
+    "BREAKING: Adobe stock, $ADBE, falls over -8% after reporting weaker than expected revenue guidance."
   ]
 }
