@@ -2094,10 +2094,10 @@
     "2130439361196122206",
     "2130474828654096417",
     "2130475583180353870",
-    "2130388469025559009"
+    "2130388469025559009",
+    "2130486239854047346"
   ],
   "title_hashes": [
-    "43073a82e3c2dda6",
     "8fc50d2afd3bc8c2",
     "c3e43c1a4f6b7f74",
     "e4e1401c1088bde2",
@@ -5096,10 +5096,10 @@
     "31dd42b08a6bd9cc",
     "638f50976e203698",
     "c4363d559f6718f0",
-    "87d4f81bc526d405"
+    "87d4f81bc526d405",
+    "e2ef75f236cf0229"
   ],
   "recent_titles": [
-    "Starship launches from Cape Canaveral for the first time next month",
     "They’re hiding shady activities",
     "This number will keep going up in 2027",
     "Amid mounting memory bottlenecks, #SRAM opens up a more flexible path to scaling AI inference.",
@@ -5248,6 +5248,7 @@
     "Yes! Congrats @NousResearch team! 🦾",
     "Global Central Bank Update: -India hiked rates for the 2nd time this year, 50 bps move up to 6.00%. -New Zealand hiked rates for the 3rd time this year, 25 bps move up to 3.00%.",
     "Haha, happy to take the heat and improve quickly 🙂",
-    "we really like pushing the pareto curve 🙃 if you use any of the models in the purple box, you should probably give muse ember 1.1 🔥 a try!"
+    "we really like pushing the pareto curve 🙃 if you use any of the models in the purple box, you should probably give muse ember 1.1 🔥 a try!",
+    "Today's advent calendar video is an introduction to the Datasette 1.0 alpha json API, including creating restricted access API tokens for inserting and updating data"
   ]
 }
