@@ -2139,11 +2139,10 @@
     "2130639527366611153",
     "2130641206497476860",
     "2130638527134134781",
-    "2130646764474560966"
+    "2130646764474560966",
+    "2130631437644693931"
   ],
   "title_hashes": [
-    "f092a288a3db89af",
-    "85f2f82ef83cdf0e",
     "e4cf838fe597e17a",
     "6f22b4d4147714f7",
     "80a9eb4f9f70ff20",
@@ -5141,10 +5140,11 @@
     "4dd34798ddf73676",
     "6be379fd06fc8adc",
     "af810af9fd7e826b",
-    "da5031bd505ae3d9"
+    "da5031bd505ae3d9",
+    "f777af722022fa62",
+    "035bd117418948fb"
   ],
   "recent_titles": [
-    "The IWC cal 431 is only 15 mm x 12 mm. It was made for use in ladies' watches but it's a serious piece of engineering. 64 years later, this one is accurate to 4 seconds/day (dial up).",
     "Tariffs were pitched as the fix for America’s trade deficit. Instead… Last 22 Months: –$2.35 trillion deficit in Goods. 22 Months Prior: –$2.09 trillion deficit in Goods.",
     "BREAKING: China’s central bank officially acquired +20 tonnes of gold in November, surpassing Italy and France to become the world’s 3rd-largest gold holder, behind only the US and Germany.",
     "Data center developers are leaning on short-term bank loans as new project bond issuance stalls.",
@@ -5293,6 +5293,7 @@
     "I should have known this because I just bought a 4217 at auction. (In my defense it's been at the watchmaker's being serviced the whole time since.)",
     "#Rapidus is tapping #NVIDIA to accelerate its chipmaking ambitions.",
     "College is a uniquely valuable experience for the intellectually ambitious, and you need at least two years to really have the experience.",
-    "Some have called today’s Federal Reserve meeting “boring\" as markets have been pricing in a 90–100% chance of a 25 bps rate hike for weeks."
+    "Some have called today’s Federal Reserve meeting “boring\" as markets have been pricing in a 90–100% chance of a 25 bps rate hike for weeks.",
+    "In 2016, many people still believed you could train robot with RL. My talk attempted to make them face reality: RL is way too sample inefficient. The main point of the talk was that most of the learning needs to be self-supervised."
   ]
 }
