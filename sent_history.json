@@ -2140,11 +2140,10 @@
     "2130641206497476860",
     "2130638527134134781",
     "2130646764474560966",
-    "2130631437644693931"
+    "2130631437644693931",
+    "2130632182464938229"
   ],
   "title_hashes": [
-    "e4cf838fe597e17a",
-    "6f22b4d4147714f7",
     "80a9eb4f9f70ff20",
     "71065bcdf95720ef",
     "ddc63f3f9c108fec",
@@ -5142,10 +5141,11 @@
     "af810af9fd7e826b",
     "da5031bd505ae3d9",
     "f777af722022fa62",
-    "035bd117418948fb"
+    "035bd117418948fb",
+    "10bd9eb2bcec1ee3",
+    "a14cbf269094b009"
   ],
   "recent_titles": [
-    "Tariffs were pitched as the fix for America’s trade deficit. Instead… Last 22 Months: –$2.35 trillion deficit in Goods. 22 Months Prior: –$2.09 trillion deficit in Goods.",
     "BREAKING: China’s central bank officially acquired +20 tonnes of gold in November, surpassing Italy and France to become the world’s 3rd-largest gold holder, behind only the US and Germany.",
     "Data center developers are leaning on short-term bank loans as new project bond issuance stalls.",
     "US Home Prices fell 1% over the last year, the biggest YoY decline since 2023.",
@@ -5294,6 +5294,7 @@
     "#Rapidus is tapping #NVIDIA to accelerate its chipmaking ambitions.",
     "College is a uniquely valuable experience for the intellectually ambitious, and you need at least two years to really have the experience.",
     "Some have called today’s Federal Reserve meeting “boring\" as markets have been pricing in a 90–100% chance of a 25 bps rate hike for weeks.",
-    "In 2016, many people still believed you could train robot with RL. My talk attempted to make them face reality: RL is way too sample inefficient. The main point of the talk was that most of the learning needs to be self-supervised."
+    "In 2016, many people still believed you could train robot with RL. My talk attempted to make them face reality: RL is way too sample inefficient. The main point of the talk was that most of the learning needs to be self-supervised.",
+    "Yes. Distances to goals cannot be distances in state space. They can be asymmetrical: it's harder to climb up a hill than to climb down."
   ]
 }
