@@ -2201,11 +2201,10 @@
     "2130724407366787492",
     "2130726049822712066",
     "2130731750359810356",
-    "2130727930124812610"
+    "2130727930124812610",
+    "2130739295627706543"
   ],
   "title_hashes": [
-    "69016571557543e5",
-    "cd46e4bd94f50d7b",
     "47816c9e2f1c3b64",
     "ef3a9c7041400da6",
     "faa7ac36a33a48b1",
@@ -5203,10 +5202,11 @@
     "ec916bcbfd0a40a4",
     "e8d62d306675df8d",
     "e0542f952076fbce",
-    "8b640e56a3365003"
+    "8b640e56a3365003",
+    "37c143770ff69225",
+    "2ed3e039950904ed"
   ],
   "recent_titles": [
-    "Today we are launching Perplexity for Security: six pre-built Security Teammates and native connectors to the tools security teams already run.",
     "The Security Teammates broadly split their responsibilities across: Find: The Security Triage Analyst investigates alerts across SIEM, EDR, and cloud logs and builds timelines; the Bug Bounty Triage Engineer checks incoming reports against scope, duplicates",
     "Gemini 4 Neon was the top model for coding on OpenRouter during the week of Nov 23.",
     "that’s the quadrant you wanna be in muse ember 1.1!",
@@ -5355,6 +5355,7 @@
     "BREAKING: Speculative long positioning in Bitcoin futures as a % of open interest is up to 12%, near its highest on record. This includes hedge funds, asset managers, and other institutional investors that trade based on expected market movements.",
     "FLUX 3.1 Video from @bfl_ai is now on OpenRouter, 50% off until December 23. Mix up to 8 image, video and audio references in one request: here, a character sheet and a dance clip become a breakdancing knight.",
     "AWS previewed a product called Greenlight, a tool designed to stop AI agents from breaking company rules during long-running tasks.",
-    "It's a small sample but JPM analysts use an NLP model to score the share of the Fed chair's press conference remarks that are \"highly relevant\" to the conduct of monetary policy."
+    "It's a small sample but JPM analysts use an NLP model to score the share of the Fed chair's press conference remarks that are \"highly relevant\" to the conduct of monetary policy.",
+    "BREAKING: The Federal Reserve officially raises interest rates by 25 basis points, their second rate hike of 2026. This comes despite several public and private statements from President Trump calling for a \"giant\" rate cut today."
   ]
 }
