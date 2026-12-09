@@ -2101,10 +2101,10 @@
     "2130497685920546990",
     "2130511868372328866",
     "2130520212826902777",
-    "2130331922496991450"
+    "2130331922496991450",
+    "2130527056828280880"
   ],
   "title_hashes": [
-    "e559443332b4a322",
     "5158c877658ae89e",
     "1c616ae3c85592ee",
     "84baad0eafce87c9",
@@ -5103,10 +5103,10 @@
     "39be8f6b21b6f9c9",
     "75aa70858e2c7c2b",
     "59bfbed9a900a05d",
-    "76cdc22466c3ec77"
+    "76cdc22466c3ec77",
+    "46cfdc66fba3ade3"
   ],
   "recent_titles": [
-    "More competition for Nvidia",
     "Remote control from app is coming imminently. You can do it through web for now.",
     "Controlling a robot arm just by thinking",
     "Lots of alpha in the post \"On long trajectories, especially certain agent tasks, the RL algorithm itself brought little benefit. What really mattered was the quality of the trajectories themselves.",
@@ -5255,6 +5255,7 @@
     "Only would matter to the rates market if what's priced reflects some type of term premium rather than policy expectation, no?",
     "Tomorrow the Fed will hike rates again. And when they do, there will be many pundits complaining that this is a \"policy mistake,\" ignoring the actual mistakes that got us to this point (overly easy money and unending fiscal irresponsibility).",
     "And for those asking \"but what about the stock market?\"... a) the Fed doesn't have a stock market mandate, they have a price stability mandate. b) the stock market has historically done better after rate hikes than rate cuts.",
-    "We hope you find the full report useful. You can read it now (or point your agent at the link so it can digest the data for you)."
+    "We hope you find the full report useful. You can read it now (or point your agent at the link so it can digest the data for you).",
+    "glad y’all are enjoying muse ember 1.1!"
   ]
 }
