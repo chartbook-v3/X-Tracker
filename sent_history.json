@@ -2144,11 +2144,10 @@
     "2130632182464938229",
     "2130647325496230242",
     "2130653462664708415",
-    "2130655108656447993"
+    "2130655108656447993",
+    "2130656280125587581"
   ],
   "title_hashes": [
-    "1e8d94860570258b",
-    "4e67efb1ef9c47e0",
     "e7d2a4ba342950a6",
     "30ebdda4cc52ad20",
     "19197ef56480e460",
@@ -5146,10 +5145,11 @@
     "3ab3b63a9720314d",
     "bd9e41bc69487ed9",
     "11e3a31b53c1fd66",
-    "41cd111d5259ed4e"
+    "41cd111d5259ed4e",
+    "0f53736296b921c7",
+    "5b2a6df9cb5af3af"
   ],
   "recent_titles": [
-    "The \"stealth\" bear market is intensifying: Consumer Staples, $XLP, have outperformed Tech, $XLK, by +35.1 percentage points over the last 2 months, the 3rd-largest 2-month rolling outperformance on record.",
     "What they call \"test-time compute\" which I've called \"inference by search and optimization\" (a feature of \"energy-based models\" which I've been advocating for over 20 years) is one of the things I've been advocating for.",
     "buongiorno, italia 🇮🇹 in case you missed it, muse is now available in italy ✨",
     "Pending home sales in the US have moved down to their lowest level since April 2020, a month where much of US economy was shut down. The housing market is essentially frozen.",
@@ -5298,6 +5298,7 @@
     "Yes. Distances to goals cannot be distances in state space. They can be asymmetrical: it's harder to climb up a hill than to climb down.",
     "When I read things like this, I feel like John D. Rockefeller on drinking. \"Boys, do you know why I never became a drunkard?",
     "It's a big day: Today, at 2 PM ET, the Fed is set to announce its final interest rate decision of 2026, followed by Fed Chair Warsh's press conference at 2:30 PM ET.",
-    "The intense, widespread interest in Nvidia’s 10-Q filing, due later today, goes beyond the company's standing with investors and its ability to raise new financing."
+    "The intense, widespread interest in Nvidia’s 10-Q filing, due later today, goes beyond the company's standing with investors and its ability to raise new financing.",
+    "Nvidia is facing growing competition as tech companies invest in custom AI chips and build out their own computing infrastructure. “For compute agreements for this year, 2026 and beyond, Nvidia captured 28% of those deals."
   ]
 }
