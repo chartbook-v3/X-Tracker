@@ -2104,12 +2104,11 @@
     "2130331922496991450",
     "2130527056828280880",
     "2130342095361913134",
-    "2130353336759005678"
+    "2130353336759005678",
+    "2130541595330240912",
+    "2130537169387495495"
   ],
   "title_hashes": [
-    "1d78129f712069ba",
-    "7deff58e7f662525",
-    "d333c5e546e6c1a1",
     "4f68967207896941",
     "e6d7df2064cca850",
     "a3902b8a9aaa0544",
@@ -5106,11 +5105,12 @@
     "46cfdc66fba3ade3",
     "5e7b19e0e51b62d2",
     "bf6fb426f740b1b9",
-    "b8c3b997d524d434"
+    "b8c3b997d524d434",
+    "dcc78caf975b645b",
+    "b7f46f53fff21941",
+    "f581b34b88024024"
   ],
   "recent_titles": [
-    "Lots of alpha in the post \"On long trajectories, especially certain agent tasks, the RL algorithm itself brought little benefit. What really mattered was the quality of the trajectories themselves.",
-    "Thermals will be worse Looks like they are betting heavily on the utility of Heat Path Block (HPB)",
     "I'm really impressed by your work! @demishassabis",
     "\"Will sell into the ecosystem because if the ecosystem becomes more efficient it benefits OAI\" So, OAI will sell their chips externally as well",
     "BREAKING: Nvidia, $NVDA, expects to publish its delayed 10-Q filing on Wednesday, per Semafor. Nvidia’s finance team is reportedly \"rushing\" to complete the filing and currently expects to finalize it on Wednesday.",
@@ -5258,6 +5258,8 @@
     "We hope you find the full report useful. You can read it now (or point your agent at the link so it can digest the data for you).",
     "glad y’all are enjoying muse ember 1.1!",
     "How NVIDIA uses Perplexity’s agents as a digital teammate for the Enterprise: deep research, competitive analysis, dashboards, marketing, comms, field research, pricing, and many more use cases.",
-    "More investigations, additional tech export restrictions, tighter AI funding conditions, questions over the scale of future investments, etc.: My thoughts on how to assess the Nvidia story's implications for the global economy and markets: #"
+    "More investigations, additional tech export restrictions, tighter AI funding conditions, questions over the scale of future investments, etc.: My thoughts on how to assess the Nvidia story's implications for the global economy and markets: #",
+    "Basically Mythos then ;)",
+    "Korean media reports that LG Innotek has begun supplying FC-BGA substrates for PCs to Intel."
   ]
 }
