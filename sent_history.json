@@ -2141,11 +2141,10 @@
     "2130638527134134781",
     "2130646764474560966",
     "2130631437644693931",
-    "2130632182464938229"
+    "2130632182464938229",
+    "2130647325496230242"
   ],
   "title_hashes": [
-    "80a9eb4f9f70ff20",
-    "71065bcdf95720ef",
     "ddc63f3f9c108fec",
     "1d435254db7aeb50",
     "8b2dab8179f61312",
@@ -5143,10 +5142,11 @@
     "f777af722022fa62",
     "035bd117418948fb",
     "10bd9eb2bcec1ee3",
-    "a14cbf269094b009"
+    "a14cbf269094b009",
+    "5a1b6d8d7dd65840",
+    "e390b584210fc889"
   ],
   "recent_titles": [
-    "BREAKING: China’s central bank officially acquired +20 tonnes of gold in November, surpassing Italy and France to become the world’s 3rd-largest gold holder, behind only the US and Germany.",
     "Data center developers are leaning on short-term bank loans as new project bond issuance stalls.",
     "US Home Prices fell 1% over the last year, the biggest YoY decline since 2023.",
     "The \"stealth\" bear market is intensifying: Consumer Staples, $XLP, have outperformed Tech, $XLK, by +35.1 percentage points over the last 2 months, the 3rd-largest 2-month rolling outperformance on record.",
@@ -5295,6 +5295,7 @@
     "College is a uniquely valuable experience for the intellectually ambitious, and you need at least two years to really have the experience.",
     "Some have called today’s Federal Reserve meeting “boring\" as markets have been pricing in a 90–100% chance of a 25 bps rate hike for weeks.",
     "In 2016, many people still believed you could train robot with RL. My talk attempted to make them face reality: RL is way too sample inefficient. The main point of the talk was that most of the learning needs to be self-supervised.",
-    "Yes. Distances to goals cannot be distances in state space. They can be asymmetrical: it's harder to climb up a hill than to climb down."
+    "Yes. Distances to goals cannot be distances in state space. They can be asymmetrical: it's harder to climb up a hill than to climb down.",
+    "When I read things like this, I feel like John D. Rockefeller on drinking. \"Boys, do you know why I never became a drunkard?"
   ]
 }
