@@ -2255,11 +2255,10 @@
     "2130678958387777617",
     "2130800978324578457",
     "2130803382738706516",
-    "2130807669728686251"
+    "2130807669728686251",
+    "2130777626004615260"
   ],
   "title_hashes": [
-    "0ef03eb716f43bec",
-    "a58a60bcb1695c1c",
     "f6604ee15c6852ad",
     "45c92cb91bee87d3",
     "0674849b86d852f3",
@@ -5257,10 +5256,11 @@
     "d1801c22ae48ea99",
     "0778fa6274009da4",
     "1f61df7bfdae6b5f",
-    "6a71c00ec3c3dc13"
+    "6a71c00ec3c3dc13",
+    "69a60a8f34dc156e",
+    "c9acdeebaa7d9dd2"
   ],
   "recent_titles": [
-    "How NVIDIA uses Perplexity’s agents as a digital teammate for the Enterprise: deep research, competitive analysis, dashboards, marketing, comms, field research, pricing, and many more use cases.",
     "More investigations, additional tech export restrictions, tighter AI funding conditions, questions over the scale of future investments, etc.: My thoughts on how to assess the Nvidia story's implications for the global economy and markets: #",
     "Basically Mythos then ;)",
     "Korean media reports that LG Innotek has begun supplying FC-BGA substrates for PCs to Intel.",
@@ -5409,6 +5409,7 @@
     "Backlash over rising electricity bills and data center power demand helped get a long-stalled permitting bill through Congress. The new law could make it easier to build the power lines and plants that AI data centers need.",
     "LOOPMAXXING",
     "America’s industrial comeback starts with the skills we never lost. From a revived auto plant in Louisiana to new factories across the country, meet the people and partners building America’s computing future.",
-    "One thing I am excited to see with the internal rollout of Multiplayer Teammates is that token consumption and effective agent hours per employee scale superlinearly with the number of teammates."
+    "One thing I am excited to see with the internal rollout of Multiplayer Teammates is that token consumption and effective agent hours per employee scale superlinearly with the number of teammates.",
+    "The upper 10% is higher by an order of magnitude. Direct water use also appears lower per query than a couple years ago, but water measurement has a lot of complications. Signs of real efficiency gains."
   ]
 }
