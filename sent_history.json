@@ -2305,11 +2305,10 @@
     "2131012147777765619",
     "2131016503009194285",
     "2131017351818616961",
-    "2131019519267123374"
+    "2131019519267123374",
+    "2131019907525410872"
   ],
   "title_hashes": [
-    "9ae980f04a8cd539",
-    "b7a3a21a70d69e63",
     "8df986ebf66d3b8b",
     "473c481be4402882",
     "e268df1e76dadd8c",
@@ -5307,10 +5306,11 @@
     "9fa90684a35ae3a2",
     "13c7e232a07d3486",
     "2769175aa60631da",
-    "0a07aa23d6fc360b"
+    "0a07aa23d6fc360b",
+    "d4834bb2999cf502",
+    "268134e18e3ab101"
   ],
   "recent_titles": [
-    "It's usually a mistake to avoid using new technology. But it's not a mistake to avoid letting AI do your writing for you. That case is different.",
     "Ten days left to submit your talk proposals for PyCon US 2027 - the conference is in Long Beach, California from May 12th to 16th, call for proposals deadline is 19th December",
     "A major milestone for our @GoogleQuantumAI team: announcing our first commercial on-premises quantum computing agreement, with @MIT.",
     "Unboxing big AI possibilities in one compact PC. Take a look at AMD Ryzen AI Halo. 👀",
@@ -5459,6 +5459,7 @@
     "Huge thanks to Andrew and Becky for the interesting conversation on Squawk Box—and it was wonderful to have a stimulating conversation with Steve right before that. #economy #markets @BeckyQuick @andrewrsorkin @steveliesman @CNBC @SquawkC",
     "Korean media report on the 20th anniversary iPhone: - Apple is expected to launch four iPhone Pro and Pro Max models next year, with two variants of each. - Both the Pro and Pro Max will come in two versions, one featuring next generation display technolog",
     "BREAKING: Anthropic, $ANT, Co-Founder and CEO Dario Amodei has been named TIME’s 2026 Person of the Year.",
-    "BREAKING: November CPI inflation comes in at 3.7%, matching its highest level since May 2026. Core CPI inflation rises to 2.9%, its highest level since May 2026. CPI, PPI, and PCE inflation all continue to stand well above the Fed's 2% target."
+    "BREAKING: November CPI inflation comes in at 3.7%, matching its highest level since May 2026. Core CPI inflation rises to 2.9%, its highest level since May 2026. CPI, PPI, and PCE inflation all continue to stand well above the Fed's 2% target.",
+    "Price changes over last year (November CPI report) Fuel Oil: +51.9% Gasoline: +22.2% Transportation: +4.3% Food away from home: +3.9% Apparel: +3.8% Shelter: +3.7% Overall CPI: +3.7% Electricity: +3.7% Gas Utilities: +3.5% Food at home: +3.1% Medic"
   ]
 }
