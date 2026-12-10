@@ -2259,11 +2259,10 @@
     "2130777626004615260",
     "2130815894372733230",
     "2130807279465177312",
-    "2130814799915143207"
+    "2130814799915143207",
+    "2130822295241298042"
   ],
   "title_hashes": [
-    "78ff2fdc3c66f0ad",
-    "12ae0965e066a338",
     "5f975abc551e13cd",
     "54a5df1ee8b38ac3",
     "c88ed19f02f5ff82",
@@ -5261,10 +5260,11 @@
     "9b8bdc8901c061d1",
     "cbf7081179e78e72",
     "c0f44567691b3645",
-    "6a3c4a673460acf5"
+    "6a3c4a673460acf5",
+    "40dad96ef7667764",
+    "e1c057e312107030"
   ],
   "recent_titles": [
-    "My Muse Charm worked with multiple support agents at Meta and made a series of calls to Verizon in order to fix itself, and in the end, neither Verizon nor Meta could help so it returned itself to Meta and ordered a new Charm for me Very \"Supertoys Last All Su",
     "【512Gb TLC NAND Wafer Spot Prices Tumble 20.46% Amid Inventory Sell-Offs】 The spot market has recently seen a sharp price collapse.",
     "【DRAM Spot Price Declines Accelerate as DDR5 Softens; Mainstream DDR4 Down 1.85%】 As 2026 draws to a close, DRAM buyers are gradually beginning their year-end inventory checks.",
     "use muse ember 1.1 to see 2000 tok / sec fast guy ⚡️",
@@ -5413,6 +5413,7 @@
     "The upper 10% is higher by an order of magnitude. Direct water use also appears lower per query than a couple years ago, but water measurement has a lot of complications. Signs of real efficiency gains.",
     "US options trading volume is skyrocketing: Average daily options trading volume is up to 71.5 million contracts so far in 2026, the highest level on record in data going back to 1973.",
     "Could cheaper Chinese open-weight models like DeepSeek undercut OpenAI’s cybersecurity ambitions?",
-    "We asked if OpenAI and Anthropic should disclose if they find weaknesses in elliptic curve cryptography. Here's how the industry voted."
+    "We asked if OpenAI and Anthropic should disclose if they find weaknesses in elliptic curve cryptography. Here's how the industry voted.",
+    "Grace Hopper helped lay the foundation for modern programming. She developed tools that made it easier for people to write instructions computers could follow. We named our Grace CPU and Hopper GPU architecture in her honor."
   ]
 }
