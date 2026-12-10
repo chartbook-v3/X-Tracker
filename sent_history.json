@@ -2384,13 +2384,13 @@
     "2131131899011608665",
     "2131132708818710630",
     "2131045138034024738",
-    "2131131371724959961"
+    "2131131371724959961",
+    "2131139418173968753",
+    "2131128927016133094",
+    "2131133349737680998",
+    "2131135170728046840"
   ],
   "title_hashes": [
-    "53e1f18e53e16461",
-    "f24fb5f139871ce9",
-    "a92d514691cad900",
-    "5a1b2fb7648dffc0",
     "256927fc2128109d",
     "fa6c7766afa13042",
     "30ac91536c9fdbba",
@@ -5386,12 +5386,13 @@
     "80bf3a73b7118a88",
     "81ad9fcf73e8ee18",
     "d192591971ab4159",
-    "623bf23c458f85fb"
+    "623bf23c458f85fb",
+    "1dc0bc6cdd116404",
+    "e6134b99743c27e0",
+    "ea5a13c44b7551d8",
+    "3dd291f72f485646"
   ],
   "recent_titles": [
-    "The Python Software Foundation's annual fundraiser page has a fun snake avatar builder this year, I made myself as a karaoke snake!",
-    "BREAKING: President Trump releases a statement after the Fed hikes interest rates despite his calls for a rate cut. Trump says the Fed is \"doing everything possible to kill the greatest economy in the history of America.\"",
-    "BREAKING: The alert that Nvidia's, $NVDA, 10-Q statement has been filed with the US SEC has been \"withdrawn,\" per Reuters. Reuters now says that Nvidia has NOT filed its 10-Q yet.",
     "Important to remember: even if they hike rates 2 more times in 2027 that still wouldn't reverse the unnecessary and unwarranted easing that occurred in 2024-2025 (175 bps in cuts).",
     "BREAKING: Nvidia, $NVDA, officially files its 10-Q statement with the US Securities and Exchange Commission (SEC).",
     "New data from OpenAI looking at energy & water use for a sample of actual queries.",
@@ -5538,6 +5539,9 @@
     "Microsoft CEO Satya Nadella has personally invested in Runlayer, a startup whose software for overseeing AI agents competes with Microsoft's own Agent 365.",
     "BREAKING: The Dow Jones Industrial Average closes down nearly -1,600 points as US stocks erase -$2 trillion in market cap today.",
     "I would suggest current and likely-future members of Project Tapestry: EU, India, UAE, Vietnam, Japan, Korea, Switzerland, Bhutan, and seversl others. Paging @pentagoniac.",
-    "Yowza. Nano banana 3 in a single shot: \"a stunning poster for hamlet, made completely out of the text in act 3 scene 1\" at 4000x6000 resolution."
+    "Yowza. Nano banana 3 in a single shot: \"a stunning poster for hamlet, made completely out of the text in act 3 scene 1\" at 4000x6000 resolution.",
+    "The chain-of-though for the Gemini 3 models was always kind of grim, but the Gemini 4 models just seem to be so happy when things are going well.",
+    "Also did this one, and this is an image model!",
+    "The Interest Expense on US Public Debt hit $1.4 trillion over the last 12 months, another record high. If it continues to increase at the current pace it will soon be the largest line item in the Federal budget, surpassing Social Security."
   ]
 }
