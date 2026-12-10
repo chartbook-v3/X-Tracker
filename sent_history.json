@@ -2368,13 +2368,11 @@
     "2131119894938923190",
     "2131116796245573991",
     "2131121625382715497",
-    "2131109546584330332"
+    "2131109546584330332",
+    "2131116446688153966",
+    "2131117039586562182"
   ],
   "title_hashes": [
-    "20655765f13d3bb6",
-    "a9faccf709edf569",
-    "22c2f87df3c897c6",
-    "c3a08af2193bbe3b",
     "ee349103c082721f",
     "103bb2c695dc7a89",
     "5b9f39fd684e538b",
@@ -5370,11 +5368,13 @@
     "29e67f1b168b8f11",
     "93a897800ad4a31c",
     "44e4eab339dd4109",
-    "14d5238e8a4465e8"
+    "14d5238e8a4465e8",
+    "3639597bf405e63d",
+    "df5fea3b71ea6927",
+    "72050855656671de",
+    "14876925b3de6568"
   ],
   "recent_titles": [
-    "Warsh: I have a \"very good\" relationship with the president and did not get one of the emails that \"my fellow governors\" received. \"I heard about it from them.\"",
-    "BREAKING: The S&P 500 pares losses after Fed Chair Warsh says inflation has not worsened since he became Fed Chairman. Warsh also says forward-looking inflation measures have \"moved in the right direction.\"",
     "SUMMARY OF FED CHAIR WARSH'S PRESS CONFERENCE: 1. Inflation is \"too high\" and \"we are going to do something about it\" 2. Tighter monetary polish should \"temper\" investor risk-taking 3.",
     "Q: Are you going to continue answering questions at news conferences? Warsh: \"I expect there to be changes in communications in 2027. It won't be done without advanced notice.\"",
     "OpenAI wants to close its $20 billion round by year-end, while Anduril could begin a new raise in the first quarter. Our funding watch list tracks six deals still in play and what could hold them up.",
@@ -5522,6 +5522,8 @@
     "Thinking on this more $nvda should just use this situation as a way to justify being/operating a neocloud in SE Asia.",
     "Amazon is using AI to rewrite software from Java to Rust as a memory chip shortage forces it to make better use of existing hardware.",
     "BREAKING: Natural gas prices surge over +10% on the day, now trading above $4.00 for the first time since February 2nd.",
-    "We pair the browser with Code Mode, making it practical for models to use relevant primitives: navigation, tabs, forms, dropdowns, file uploads, downloads, JS eval, and raw Chrome DevTools."
+    "We pair the browser with Code Mode, making it practical for models to use relevant primitives: navigation, tabs, forms, dropdowns, file uploads, downloads, JS eval, and raw Chrome DevTools.",
+    "The personal agents like Dot and Duet are a sign of what is coming to organizations The pieces are the same: smart model + context + computer use = AIs that spontaneously engage in actions on your behalf As models get better, they will work with more com",
+    "Dot, Duet, Muse, and Grokbot can all connect to large amounts of mostly unstructured data (emails, primarily, but also lots of other stuff) and figure out what to do to solve problems with surprising levels of accuracy and little additional instruction."
   ]
 }
