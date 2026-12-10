@@ -2323,11 +2323,10 @@
     "2131048825255039080",
     "2131050582475784193",
     "2131060088731304216",
-    "2131060153994678631"
+    "2131060153994678631",
+    "2131061050833309802"
   ],
   "title_hashes": [
-    "3ee90898e43a559d",
-    "efa836e7e98d50ca",
     "513a5e081be90ab5",
     "2c603a60789a6a79",
     "526412fc2c304650",
@@ -5325,10 +5324,11 @@
     "adb16ebfc4439f7a",
     "9c5461db04205cbc",
     "535e13a1e1aa50fa",
-    "cb9be3b0e08eed6f"
+    "cb9be3b0e08eed6f",
+    "a20c265c0072fa27",
+    "b29cad6bcc573d9f"
   ],
   "recent_titles": [
-    "Model-based planning (Adjoint state method) goes back to the late 1950/early 1960s, MPC (which includes updating the model online) to the 1970s. This predates modern formulations of RL by at least a decade.",
     "We're sharing our research with @Mazda_PR on how AI agents can help engineers explore a wide range of car designs and pursue performance gains that were previously out of reach.",
     "For people who said that I claimed to never be wrong, here are a few examples where I was wrong: 1. until about 2005, I though unsupervised (or self-supervised) learning was too ill-defined to be useful.",
     "President Trump’s private appeal to Fed governors to lower interest rates and ease debt financing burdens is \"a sign of his powerlessness\" over the Fed, says Krishna Guha of Evercore ISI",
@@ -5477,6 +5477,7 @@
     "Tether's capital cushion is shrinking after bitcoin fell 40% since the end of September, when the stablecoin issuer held $8.4 billion of the cryptocurrency in its reserves.",
     "Every major expansion of state power is sold as a response to an emergency. The crisis is often exaggerated. The new powers are rarely temporary.",
     "The CPI report mattered less than what the Fed showed yesterday: 17 of 18 officials see either two or three more rate increases, and one monthly inflation reading won't change this math.",
-    "Diagnosing equipment failures in the field can take hours, even when the actual repair only takes minutes."
+    "Diagnosing equipment failures in the field can take hours, even when the actual repair only takes minutes.",
+    "The Fed's board is voting this morning on the Basel 3 bank capital rules. While dissents on banking rules are common, this one is attracting 3 dissents, including from Vice Chair Philip Jefferson, which is unusual. It will pass on a 4-3 vote."
   ]
 }
