@@ -2290,11 +2290,11 @@
     "2130930987576213995",
     "2130936776105828399",
     "2130840885923565868",
-    "2130942529243926816"
+    "2130942529243926816",
+    "2130956191945965614",
+    "2130959696656031982"
   ],
   "title_hashes": [
-    "414c2a8643b0e495",
-    "8ec717747d8a1e68",
     "0369240720aacf2a",
     "9f0edf73b7ef2bab",
     "eccff9fa3ec5676e",
@@ -5292,11 +5292,11 @@
     "c3a8976e0747a124",
     "839256e06468e724",
     "d7e25ba5bb127ce9",
-    "969a1ac48e45fd9c"
+    "969a1ac48e45fd9c",
+    "310e3652d0b85f52",
+    "d56dd6b138eca10a"
   ],
   "recent_titles": [
-    "#Rapidus is tapping #NVIDIA to accelerate its chipmaking ambitions.",
-    "College is a uniquely valuable experience for the intellectually ambitious, and you need at least two years to really have the experience.",
     "Some have called today’s Federal Reserve meeting “boring\" as markets have been pricing in a 90–100% chance of a 25 bps rate hike for weeks.",
     "In 2016, many people still believed you could train robot with RL. My talk attempted to make them face reality: RL is way too sample inefficient. The main point of the talk was that most of the learning needs to be self-supervised.",
     "Yes. Distances to goals cannot be distances in state space. They can be asymmetrical: it's harder to climb up a hill than to climb down.",
@@ -5444,6 +5444,8 @@
     "I met a legend today! Had such a great time. @aleabitoreddit",
     "Compliment sandwich 😂",
     "Datasette needs hardly anything, Qwen 4 35B-A3B seems to be using just under 50GB while running a prompt",
-    "If even Meta, who has Niagara Falls levels of free cash flow from advertising, has trouble raising debt, there is little hope for those companies who are neither investment grade nor have other major sources of income"
+    "If even Meta, who has Niagara Falls levels of free cash flow from advertising, has trouble raising debt, there is little hope for those companies who are neither investment grade nor have other major sources of income",
+    "Not many men made it to the next generation",
+    "Tesla FSD allows you to arrive at your destination with no driver fatigue. It’s a big deal."
   ]
 }
