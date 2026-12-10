@@ -2292,10 +2292,10 @@
     "2130840885923565868",
     "2130942529243926816",
     "2130956191945965614",
-    "2130959696656031982"
+    "2130959696656031982",
+    "2130960295254450378"
   ],
   "title_hashes": [
-    "0369240720aacf2a",
     "9f0edf73b7ef2bab",
     "eccff9fa3ec5676e",
     "0f231728c26f0710",
@@ -5294,10 +5294,10 @@
     "d7e25ba5bb127ce9",
     "969a1ac48e45fd9c",
     "310e3652d0b85f52",
-    "d56dd6b138eca10a"
+    "d56dd6b138eca10a",
+    "4fad71c4442e0fb0"
   ],
   "recent_titles": [
-    "Some have called today’s Federal Reserve meeting “boring\" as markets have been pricing in a 90–100% chance of a 25 bps rate hike for weeks.",
     "In 2016, many people still believed you could train robot with RL. My talk attempted to make them face reality: RL is way too sample inefficient. The main point of the talk was that most of the learning needs to be self-supervised.",
     "Yes. Distances to goals cannot be distances in state space. They can be asymmetrical: it's harder to climb up a hill than to climb down.",
     "When I read things like this, I feel like John D. Rockefeller on drinking. \"Boys, do you know why I never became a drunkard?",
@@ -5446,6 +5446,7 @@
     "Datasette needs hardly anything, Qwen 4 35B-A3B seems to be using just under 50GB while running a prompt",
     "If even Meta, who has Niagara Falls levels of free cash flow from advertising, has trouble raising debt, there is little hope for those companies who are neither investment grade nor have other major sources of income",
     "Not many men made it to the next generation",
-    "Tesla FSD allows you to arrive at your destination with no driver fatigue. It’s a big deal."
+    "Tesla FSD allows you to arrive at your destination with no driver fatigue. It’s a big deal.",
+    "We put a lot of effort into ensuring Robotaxi does not run over your pets"
   ]
 }
