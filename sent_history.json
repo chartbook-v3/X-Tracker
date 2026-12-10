@@ -2268,10 +2268,10 @@
     "2130713258982281375",
     "2130834282784636951",
     "2130836493660758432",
-    "2130831125681693005"
+    "2130831125681693005",
+    "2130485113775673428"
   ],
   "title_hashes": [
-    "ccfda7d7feee8aad",
     "f92690d4e1c74cf6",
     "c853e69906bc0a4b",
     "cbb478383dd2bf73",
@@ -5270,10 +5270,10 @@
     "cfed2708b16d73c3",
     "7f769bd3ab08ef24",
     "4042eb817031c6a5",
-    "7ea86db1f1618fee"
+    "7ea86db1f1618fee",
+    "a3d571a5b0e8236c"
   ],
   "recent_titles": [
-    "Yes! Learning what amount to a value function helps a lot. But it requires to train on non-random trajectories and is somewhat specific to a task (or class of tasks).",
     "Thoughts after reading Intel's WF comments Intel expects the PC market to ease in 2H27 (does Intel also see memory prices coming down a bit in 2H27?) Saying there's an opportunity at hyperscalers to replace Arm-based chips with ASICs shows that x86 still",
     "Correct. 175 bps of cuts in 2024-25 and none of it was warranted. Inflation never got back to 2% and now we've been running at 4% inflation for 6+ years.",
     "Perhaps, but that doesn't mean you shouldn't hike, just means you may have to hike rates higher than before. Look at what Volcker did to break the back of inflation.",
@@ -5422,6 +5422,7 @@
     "Lawyers love using Perplexity",
     "Available today to all Max subscribers and Enterprise Pro and Max (with Teammates enabled, needs an admin to enable Teammates on settings) on the Web. Mobile and native apps coming very soon.",
     "BREAKING: US revolving credit, which includes credit cards, fell -$2.9 billion in October, to $1.36 trillion, but remains at its 2nd-highest level on record.",
-    "Qwen 3.5 4B and Qwen 4 35B-A3B can both be used as local models to power Datasette Agent - both handle SQL well, and the larger 35B can even build custom JS dashboards Video also introduces the new datasette-llama-server plugin for running local mo"
+    "Qwen 3.5 4B and Qwen 4 35B-A3B can both be used as local models to power Datasette Agent - both handle SQL well, and the larger 35B can even build custom JS dashboards Video also introduces the new datasette-llama-server plugin for running local mo",
+    "This market could also be ~$10b in 2030 so lots to go around :)"
   ]
 }
