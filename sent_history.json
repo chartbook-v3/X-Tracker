@@ -2321,11 +2321,10 @@
     "2131050298311335989",
     "2131047469517521056",
     "2131048825255039080",
-    "2131050582475784193"
+    "2131050582475784193",
+    "2131060088731304216"
   ],
   "title_hashes": [
-    "b094d0ea29f0c4b2",
-    "0287b065df1ed930",
     "e22b5ae26ae3077d",
     "3fcaa63f781daba8",
     "3ee90898e43a559d",
@@ -5323,10 +5322,11 @@
     "b42aef7a17b09755",
     "f450b858cb1a5334",
     "0c80431e9639e758",
-    "50d8928d10db6959"
+    "50d8928d10db6959",
+    "adb16ebfc4439f7a",
+    "9c5461db04205cbc"
   ],
   "recent_titles": [
-    "US export controls on China have shifted from compute thresholds to manufacturing, pushing advanced-node orders back home.",
     "The US housing market is essentially frozen. Existing home sales have fallen to 3.49 million annually, the lowest level since 2010.",
     "Model-based planning (Adjoint state method) goes back to the late 1950/early 1960s, MPC (which includes updating the model online) to the 1970s. This predates modern formulations of RL by at least a decade.",
     "We're sharing our research with @Mazda_PR on how AI agents can help engineers explore a wide range of car designs and pursue performance gains that were previously out of reach.",
@@ -5475,6 +5475,7 @@
     "BREAKING: The Dow Jones Industrial Average extends losses to over -1,000 points on the day after the Fed hikes rates and market volatility jumps.",
     "Price Increases over last 7 years...",
     "Tether's capital cushion is shrinking after bitcoin fell 40% since the end of September, when the stablecoin issuer held $8.4 billion of the cryptocurrency in its reserves.",
-    "Every major expansion of state power is sold as a response to an emergency. The crisis is often exaggerated. The new powers are rarely temporary."
+    "Every major expansion of state power is sold as a response to an emergency. The crisis is often exaggerated. The new powers are rarely temporary.",
+    "The CPI report mattered less than what the Fed showed yesterday: 17 of 18 officials see either two or three more rate increases, and one monthly inflation reading won't change this math."
   ]
 }
