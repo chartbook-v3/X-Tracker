@@ -2360,13 +2360,11 @@
     "2131104738418553079",
     "2131108929140662321",
     "2131110500176113741",
-    "2131113601746522382"
+    "2131113601746522382",
+    "2131109544562680080",
+    "2131115045010751578"
   ],
   "title_hashes": [
-    "8383ea9e5a011261",
-    "0a996d5cf760580c",
-    "6f65fbcf7b2a4d1b",
-    "dec4b6fdae6fdf0d",
     "70dcc54c615ebf7f",
     "4f7017c488bb2b0c",
     "7a1dd24ce27855a8",
@@ -5362,11 +5360,13 @@
     "75c46a1bc61dd4d7",
     "de820372c01ccfe3",
     "cb9dbf8fcf68c6c5",
-    "e017c05607413d3e"
+    "e017c05607413d3e",
+    "60a77fb7888a7ee1",
+    "2fc0361b8b5eb854",
+    "0f8bbbd60718f0db",
+    "3cbec73bf8309cb9"
   ],
   "recent_titles": [
-    "No surprise in the FOMC decision/projections. 25 bps hike to 4.00-4.25%. 12-0 unanimous vote.",
-    "BREAKING: The US Dollar Index surges to its highest level since March 2025 after the Fed signals 2 more rate hikes in 2027.",
     "The Information | TITV | December 09, 2026",
     "Warsh: We will continue to have the dot plot \"until we’ve determined a different practice, something I anticipate in the new year.\"",
     "Supports my contention that it was o3 that should have been called GPT-5.",
@@ -5514,6 +5514,8 @@
     "BREAKING: US House Democrats introduce legislation to raise the federal minimum wage from $7.25 to $25 per hour. This would mark a +245% increase in the federal minimum wage, which has remained unchanged since 2009.",
     "BREAKING: President Trump accuses the Fed of erasing $2.3 trillion worth of market cap by raising interest rates.",
     "set up your dot!",
-    "This, from the Financial Times, is noteworthy. #economy #markets #tect @ft"
+    "This, from the Financial Times, is noteworthy. #economy #markets #tect @ft",
+    "We built a custom headless browser on top of Chromium and added it as a tool to the Perplexity Agent API.",
+    "Interesting implications here. Will NVIDIA take back then the ODM designs and then deliver them themselves? And then are the renting them?"
   ]
 }
