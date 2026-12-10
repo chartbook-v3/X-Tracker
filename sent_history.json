@@ -2391,11 +2391,10 @@
     "2131135170728046840",
     "2131138717473739119",
     "2131134902900818332",
-    "2131109548694098001"
+    "2131109548694098001",
+    "2131152356314116474"
   ],
   "title_hashes": [
-    "b9f9b23b6d524e22",
-    "154eb7d0573258d3",
     "725ce146d716b55b",
     "8678114c4f104a98",
     "15b9d49fb192ed23",
@@ -5393,10 +5392,11 @@
     "d9f2adc09865c2f6",
     "4514453c56aacab6",
     "e974b728f7483c11",
-    "c4b16ef75216f710"
+    "c4b16ef75216f710",
+    "abf24180f534e088",
+    "61ef5d67239b950f"
   ],
   "recent_titles": [
-    "🚨 MUSE LAUNCH ALERT 🚨 Kia ora, Aotearoa 🇳🇿 Muse is out in New Zealand!",
     "SUMMARY OF NVIDIA'S, $NVDA, 10-Q FILING: 1. Nvidia confirms material weaknesses did NOT result in misstatements of previously issued financial statements 2. Nvidia says the US government had \"no evidence\" that Jensen Huang violated any laws 3.",
     "You can't make this up: At 4:40 PM ET, Nvidia, $NVDA, published its widely anticipated, delayed 10-Q filing.",
     "BREAKING: Nvidia, $NVDA, announces that CEO Jensen Huang's annual salary will be reduced to $1 through the end of FY2028 and that he has forfeited ~$189 million in unvested equity awards.",
@@ -5545,6 +5545,7 @@
     "The Interest Expense on US Public Debt hit $1.4 trillion over the last 12 months, another record high. If it continues to increase at the current pace it will soon be the largest line item in the Federal budget, surpassing Social Security.",
     "Also, this is the same infrastructure that powers Perplexity Computer and teammates. Secure, fungible, and reliable browser sandboxes in the cloud.",
     "Tariffs went up and companies raised prices. Then $131 billion in tariffs were refunded to companies. But consumers didn't get any refund and many of those companies raised prices even more.",
-    "On BU Bench V2.1 (200 live web tasks), we ran each model twice on the same Chromium build and sandbox, once with its provider's own browser tools and once with ours, and saw higher performance inside our harness + tool combination for the same mode"
+    "On BU Bench V2.1 (200 live web tasks), we ran each model twice on the same Chromium build and sandbox, once with its provider's own browser tools and once with ours, and saw higher performance inside our harness + tool combination for the same mode",
+    "The S&P 500 fell 2.9% today, the 3rd largest decline of the year (largest was on Nov 5 & 2nd largest was on Nov 20). While painful, days like today are the primary reason why you earn a higher return from equities than bonds/cash in the long run."
   ]
 }
