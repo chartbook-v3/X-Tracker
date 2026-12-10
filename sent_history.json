@@ -2373,11 +2373,10 @@
     "2131117039586562182",
     "2131123601495544264",
     "2131051467813359659",
-    "2131126423024984096"
+    "2131126423024984096",
+    "2131126319518011442"
   ],
   "title_hashes": [
-    "41f691bd17e2812b",
-    "f7bb0956337030bf",
     "ebe79d3abed24fe3",
     "edb245390f958f59",
     "eecfa68c41a2e292",
@@ -5375,10 +5374,11 @@
     "3513ed092364364c",
     "78c75e2ef00766bc",
     "7fb6d6c37c192370",
-    "94346dff96691949"
+    "94346dff96691949",
+    "c06d47e4202f4db6",
+    "2e136e0423c64067"
   ],
   "recent_titles": [
-    "Warsh: \"Independent does not mean isolated.\" \"We've acted independently from the first day through today.\"",
     "Tether says the reserves it holds above what it owes USDT holders have shrunk from $8 billion at the end of September to “above $6 billion” after the crypto selloff. The company says its $171 billion stablecoin remains fully backed.",
     "While the Fed delivered the widely expected 25 bps hike, the framing was more hawkish than the consensus expectation.",
     "BREAKING: The S&P 500 surges nearly +100 points from its low of the day in 30 minutes and erases all post-Fed losses. Nvidia’s, $NVDA, 10-Q is due by 5:30 PM ET.",
@@ -5527,6 +5527,7 @@
     "Dot, Duet, Muse, and Grokbot can all connect to large amounts of mostly unstructured data (emails, primarily, but also lots of other stuff) and figure out what to do to solve problems with surprising levels of accuracy and little additional instruction.",
     "BREAKING: Gadi Eisenkot officially becomes Israel's next Prime Minister, ending Benjamin Netanyahu’s cumulative 19 years in office.",
     "The June, September, and December meetings have all been viewed as hawkish relative to expectations, and the SEP has been a big reason for that.",
-    "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually weeks."
+    "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually weeks.",
+    "Significant proposal from Nvidia. Would completely change their business model outside of America and should materially reduce the number of GPUs smuggled into China."
   ]
 }
