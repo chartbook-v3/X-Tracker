@@ -2378,16 +2378,13 @@
     "2131075548105646139",
     "2131128095469937132",
     "2131119251033657528",
-    "2131119132095693298"
+    "2131119132095693298",
+    "2131128419987710446",
+    "2131126322890236007",
+    "2131131899011608665",
+    "2131132708818710630"
   ],
   "title_hashes": [
-    "0d7ac820ea9ed49e",
-    "cbf866f0223787d7",
-    "b1c691f968541f2e",
-    "e4887fa317b4b4fe",
-    "495171d364d0f845",
-    "9a5042fcbb27ae15",
-    "175536edabd18d27",
     "7546ca561ca5f882",
     "d24a3db0cf6c6f22",
     "43892bd150007be1",
@@ -5380,13 +5377,16 @@
     "9d82df05b28b38af",
     "699c869fb08687a6",
     "9ceeec6c6d3776f9",
-    "e9da32609ec85614"
+    "e9da32609ec85614",
+    "37af708dff02c6a6",
+    "56448f3d843de7b5",
+    "53bafd78202d8f9c",
+    "6bd8ccff9f50b427",
+    "5242bc14b902d298",
+    "f292a3fbbce7c80d",
+    "dbebbba1b7389b5b"
   ],
   "recent_titles": [
-    "BREAKING: The S&P 500 officially erases all intraday losses and closes slightly higher.",
-    "Not pre-empting anything, but people will ask very quickly who David's replacement is, and what it means for the GPU business, specifically gaming. The design teams would do well with a strong architect at the helm.",
-    "We gave four teams of four AI agents, each powered by an internal OpenAI model, the same goal: reduce drag across the whole Mazda CX-5.",
-    "A potentially serious & subtle failure mode of current models doing research discovered by @danshapiro: \"search smuggling\" where the AI includes its beliefs about its answer in the search it is conducting, returning biased answers that support its point.",
     "Yeah, this is coming soon, only web for now.",
     "BREAKING: Adobe stock, $ADBE, falls over -8% after reporting weaker than expected revenue guidance.",
     "The Python Software Foundation's annual fundraiser page has a fun snake avatar builder this year, I made myself as a karaoke snake!",
@@ -5532,6 +5532,10 @@
     "Love all these projects - thank you for sharing! Well done 🙌",
     "OpenAI's aggressive discounting briefly helped it overtake Anthropic in spending among some business customers in September.",
     "thoughtful review of muse ember 1.1 🔥",
-    "true cinema, made with muse ember 1.1 🔥"
+    "true cinema, made with muse ember 1.1 🔥",
+    "You will see improvements on all of these. What tighter integrations on workspace would you like the most?",
+    "But given that a GPU is 2x more valuable than cocaine per lb, we have spent $1 trillion on the “war on drugs,” we literally kill drug smugglers and drugs still come into the country, it is unreasonable to expect a single private company to be able to stop *all* smu",
+    "Microsoft CEO Satya Nadella has personally invested in Runlayer, a startup whose software for overseeing AI agents competes with Microsoft's own Agent 365.",
+    "BREAKING: The Dow Jones Industrial Average closes down nearly -1,600 points as US stocks erase -$2 trillion in market cap today."
   ]
 }
