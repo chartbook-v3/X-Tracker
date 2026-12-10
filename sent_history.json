@@ -2279,10 +2279,10 @@
     "2130645538341372298",
     "2130698940093956400",
     "2130864550853644370",
-    "2130865087305146407"
+    "2130865087305146407",
+    "2130877182260162776"
   ],
   "title_hashes": [
-    "8fb87417a03e988d",
     "a6fc6b822cd8a408",
     "0472bd118a94a4b9",
     "808acddf15d34403",
@@ -5281,10 +5281,10 @@
     "6e11dd2b64a65282",
     "16ef6efe9566006a",
     "88d42207f4206664",
-    "4608a495c1d09dca"
+    "4608a495c1d09dca",
+    "4977b9e260ef9108"
   ],
   "recent_titles": [
-    "RSI works for certain things and not others. Not clear it can come up brand new concepts, beyond what can be obtained by search through sequences of tokens.",
     "I give a *lot* of talks. Like, almost one per week (if you count fireside chats).",
     "I really don't need any pity. You may think I'm behind. But that's because I'm ahead.",
     "More like 23 years. I had an autonomous RC truck drive itself using a ConvNet trained by imitation learning back in 2003 This prompted DARPA to start a whole program on ML for off-road vehicles called LAGR.",
@@ -5433,6 +5433,7 @@
     "The fundraising one I give most is He's just not that into you.",
     "Our work with Mazda offers a glimpse into how AI could transform physical engineering.",
     "Accelerating R&D will be the next big revenue driver for labs Labs will be directly deploying their FDEs to work with customers",
-    "Watch this space"
+    "Watch this space",
+    "#NVIDIA’s belated 10-Q sheds fresh light on its China business, from H200 sales to what’s next for its AI chips in the market."
   ]
 }
