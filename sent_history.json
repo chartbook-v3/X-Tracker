@@ -2271,11 +2271,10 @@
     "2130831125681693005",
     "2130485113775673428",
     "2130848668886745219",
-    "2130694418692784386"
+    "2130694418692784386",
+    "2130857497300746386"
   ],
   "title_hashes": [
-    "f54c06fa4c9f5683",
-    "67fa83e5b95078d4",
     "4d81a4007c46168a",
     "c308105426e14f62",
     "88d926411cc7b0ac",
@@ -5273,10 +5272,11 @@
     "2bfc1143bc705648",
     "cb0d786ca716b574",
     "fd0250fbf69ac12f",
-    "dac189d2d2c82f41"
+    "dac189d2d2c82f41",
+    "2f01909295f6d4c9",
+    "b9dc075c2b364bfb"
   ],
   "recent_titles": [
-    "Perhaps, but that doesn't mean you shouldn't hike, just means you may have to hike rates higher than before. Look at what Volcker did to break the back of inflation.",
     "🩵 my very first \"whoa this is crazy\" moment with chatgpt was when it found a song from my childhood i could only remember some approximate lyrics and the beat from",
     "Exactly. If the Fed's mandate were to inflate financial assets until they become bubbles, they should listen to the president and cut rates to 0%. But as long as their mandate is price stability, they need to hike interest rates.",
     "When people ask for advice, the more obvious the answer is, the more likely it's something they don't want to hear. Eat less and exercise more. He's just not that into you.",
@@ -5425,6 +5425,7 @@
     "Qwen 3.5 4B and Qwen 4 35B-A3B can both be used as local models to power Datasette Agent - both handle SQL well, and the larger 35B can even build custom JS dashboards Video also introduces the new datasette-llama-server plugin for running local mo",
     "This market could also be ~$10b in 2030 so lots to go around :)",
     "Some thoughts on AVGO earnings... Before talking about Broadcom, what we need to recognize is that it rivals Nvidia for the best tech in the industry, and on top of that, its biggest customer is Anthropic, the only profitable AI company right now.",
-    "As NAND Flash manufacturers prioritize AI, global retail SSD shipments fell 19% YoY in 2025."
+    "As NAND Flash manufacturers prioritize AI, global retail SSD shipments fell 19% YoY in 2025.",
+    "The Fed's challenge for 2027: Do too little, and inflation stays stuck above target. Do too much, and a boom built on borrowing and stock gains could crack."
   ]
 }
