@@ -2375,12 +2375,11 @@
     "2131051467813359659",
     "2131126423024984096",
     "2131126319518011442",
-    "2131075548105646139"
+    "2131075548105646139",
+    "2131128095469937132",
+    "2131119251033657528"
   ],
   "title_hashes": [
-    "edb245390f958f59",
-    "eecfa68c41a2e292",
-    "82790d2b780c38b8",
     "1fd6478f7e3e761a",
     "0d7ac820ea9ed49e",
     "cbf866f0223787d7",
@@ -5377,11 +5376,12 @@
     "94346dff96691949",
     "c06d47e4202f4db6",
     "2e136e0423c64067",
-    "8804346b250e3fd4"
+    "8804346b250e3fd4",
+    "9d82df05b28b38af",
+    "699c869fb08687a6",
+    "9ceeec6c6d3776f9"
   ],
   "recent_titles": [
-    "While the Fed delivered the widely expected 25 bps hike, the framing was more hawkish than the consensus expectation.",
-    "BREAKING: The S&P 500 surges nearly +100 points from its low of the day in 30 minutes and erases all post-Fed losses. Nvidia’s, $NVDA, 10-Q is due by 5:30 PM ET.",
     "We’ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions.",
     "BREAKING: The S&P 500 officially erases all intraday losses and closes slightly higher.",
     "Not pre-empting anything, but people will ask very quickly who David's replacement is, and what it means for the GPU business, specifically gaming. The design teams would do well with a strong architect at the helm.",
@@ -5529,6 +5529,8 @@
     "The June, September, and December meetings have all been viewed as hawkish relative to expectations, and the SEP has been a big reason for that.",
     "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually weeks.",
     "Significant proposal from Nvidia. Would completely change their business model outside of America and should materially reduce the number of GPUs smuggled into China.",
-    "Love all these projects - thank you for sharing! Well done 🙌"
+    "Love all these projects - thank you for sharing! Well done 🙌",
+    "OpenAI's aggressive discounting briefly helped it overtake Anthropic in spending among some business customers in September.",
+    "thoughtful review of muse ember 1.1 🔥"
   ]
 }
