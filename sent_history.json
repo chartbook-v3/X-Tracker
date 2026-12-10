@@ -2394,10 +2394,11 @@
     "2131109548694098001",
     "2131152356314116474",
     "2131150775308996761",
-    "2131156536311366076"
+    "2131156536311366076",
+    "2131156732319563921",
+    "2131156569400451407"
   ],
   "title_hashes": [
-    "24de9e6a05cb12cc",
     "116da269dbe12868",
     "442e6bac84ad646d",
     "73a0bc826629877e",
@@ -5396,10 +5397,10 @@
     "77ae736e4fa6a416",
     "ba3b86446344945f",
     "0531b4ea0024d178",
-    "b173fadbb3a3af4c"
+    "b173fadbb3a3af4c",
+    "d659c3406433b35e"
   ],
   "recent_titles": [
-    "BREAKING: Nvidia, $NVDA, announces that CEO Jensen Huang's annual salary will be reduced to $1 through the end of FY2028 and that he has forfeited ~$189 million in unvested equity awards.",
     "your Google AI Ultra plan, where you code (30-day pilot) - @opencode, @openclaw, @AmpCode, @pidotdev, @NousResearch Hermes, @stencil_labs omp, @vercel fx - Gemini 4 Neon, Carbon, Hydrogen, 3.5 Flash-Lite - separate monthly limits, other limits u",
     "Stocks Higher, Government Bond Yields Lower.",
     "BREAKING: Nvidia, $NVDA, awards CFO Colette Kress $20.25 million in compensation for serving as interim CEO during the 11 days Jensen Huang was out of the company.",
@@ -5548,6 +5549,7 @@
     "On BU Bench V2.1 (200 live web tasks), we ran each model twice on the same Chromium build and sandbox, once with its provider's own browser tools and once with ours, and saw higher performance inside our harness + tool combination for the same mode",
     "The S&P 500 fell 2.9% today, the 3rd largest decline of the year (largest was on Nov 5 & 2nd largest was on Nov 20). While painful, days like today are the primary reason why you earn a higher return from equities than bonds/cash in the long run.",
     "Will AI agents replace humans as Salesforce’s primary users? “Do you see a human consuming a UI layer in two to three years? Probably not.",
-    "BREAKING: Nvidia, $NVDA, CEO Jensen Huang's full statement to the US House Intelligence Committee has been released. Key takeaways from the statement: 1. Huang apologizes for his affair and acknowledges \"poor judgment\" regarding security 2."
+    "BREAKING: Nvidia, $NVDA, CEO Jensen Huang's full statement to the US House Intelligence Committee has been released. Key takeaways from the statement: 1. Huang apologizes for his affair and acknowledges \"poor judgment\" regarding security 2.",
+    "Impressive. When I was in grad school and saw AlphaFold happen, I was told that cryo-EM-to-3D mapping was the next big problem to crack, and it would take a few years. Now a frontier model can do it in a few hours."
   ]
 }
