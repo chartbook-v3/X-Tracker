@@ -2479,11 +2479,10 @@
     "2131447309376589941",
     "2131446747503477029",
     "2131448634575376877",
-    "2131449589182140924"
+    "2131449589182140924",
+    "2131430073182134451"
   ],
   "title_hashes": [
-    "4a99faba30c5b6b2",
-    "ff56798fa2ffe366",
     "9790e224272555fc",
     "2028dd2c1c0c290d",
     "c6601933a6cb6a29",
@@ -5481,10 +5480,11 @@
     "c4900f761a5e78ba",
     "ba9ba716b4930ae3",
     "5600d20de2767709",
-    "d318b100477c1312"
+    "d318b100477c1312",
+    "37658162decfd34e",
+    "53f8653eb506bbb8"
   ],
   "recent_titles": [
-    "Every major expansion of state power is sold as a response to an emergency. The crisis is often exaggerated. The new powers are rarely temporary.",
     "The CPI report mattered less than what the Fed showed yesterday: 17 of 18 officials see either two or three more rate increases, and one monthly inflation reading won't change this math.",
     "Diagnosing equipment failures in the field can take hours, even when the actual repair only takes minutes.",
     "The Fed's board is voting this morning on the Basel 3 bank capital rules. While dissents on banking rules are common, this one is attracting 3 dissents, including from Vice Chair Philip Jefferson, which is unusual. It will pass on a 4-3 vote.",
@@ -5633,6 +5633,7 @@
     "an intelligence in your pocket which is there to help you with anything, big or small",
     "My first @GlobalSemi awards dinner last night, many thanks to @efinixinc and @beach66 for the invite. Congrats to the award winners, inc @AMD, @AsteraLabs, @AxeleraAI, @latticesemi, @credosemi, @SiTimeCorp!",
     "1/ we're sharing PSIVal, a new benchmark for personal AI agents. we want people to be able to hand off work and get time back. to make that possible, an agent needs strong memory, adaptivity, and discretion.",
-    "denmark finally got onboard"
+    "denmark finally got onboard",
+    "For inter-disciplinary tasks like building a landing page, chaining multiple models can do a much better job than asking any single model to do the whole thing on its own."
   ]
 }
