@@ -2457,11 +2457,10 @@
     "2131404155193295007",
     "2131405118146822410",
     "2131399883479556482",
-    "2131411653769974205"
+    "2131411653769974205",
+    "2131411242665288038"
   ],
   "title_hashes": [
-    "38c54656ed65b884",
-    "709730327339fecb",
     "125b0804e50ad199",
     "510ba06ace16a9f1",
     "35a2ae98f8f8641c",
@@ -5459,10 +5458,11 @@
     "2f291dd799580154",
     "2ec9f63a3849693d",
     "d5021ee32f885099",
-    "968fe0bb7b280f6e"
+    "968fe0bb7b280f6e",
+    "16cf052daf129a64",
+    "ea528289d07d2d5d"
   ],
   "recent_titles": [
-    "I found the same issues with my 25,000 agent swarm. I eventually had to send in an AI agent management consulting group to straighten it out.",
     "No. My experience working with Mark and others in the Meta leadership was great. My personal interests and the strategic direction of the company diverged.",
     "Huge thanks to Andrew and Becky for the interesting conversation on Squawk Box—and it was wonderful to have a stimulating conversation with Steve right before that. #economy #markets @BeckyQuick @andrewrsorkin @steveliesman @CNBC @SquawkC",
     "Korean media report on the 20th anniversary iPhone: - Apple is expected to launch four iPhone Pro and Pro Max models next year, with two variants of each. - Both the Pro and Pro Max will come in two versions, one featuring next generation display technolog",
@@ -5611,6 +5611,7 @@
     "It's not that strange. These forms of leisure are optimized for addictiveness, and obviously people will tend to regret things they do out of mere addiction.",
     "Better alignment, better at training Model 7 is Anthropic's first looping model, while OAI has been using loopers since Astra 6, and they still couldn't beat Claude Astra 6.3 will beat the latest public Claude models, but Anthropic will also launch much better mode",
     "Let the technology do the talking. 🎬 Watch computer graphics and simulation powered by NVIDIA CUDA-X bring science and engineering to life. As seen at #NVIDIAGTC in Washington, D.C.",
-    "Open-source is profoundly American. Freedom of speech and freedom of religion are foundational to our country. Every American is free to choose their own values rather than having them mandated by the state or a handful of institutions."
+    "Open-source is profoundly American. Freedom of speech and freedom of religion are foundational to our country. Every American is free to choose their own values rather than having them mandated by the state or a handful of institutions.",
+    "U.S. businesses are turning to open-source AI models they can download and customize. We found that many developers are still in the early stages of figuring out how to prevent misuse once those models are released."
   ]
 }
