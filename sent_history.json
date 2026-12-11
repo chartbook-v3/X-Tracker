@@ -2444,12 +2444,11 @@
     "2131344479818768767",
     "2131353145125011530",
     "2131365975714865369",
-    "2131382069544763416"
+    "2131382069544763416",
+    "2131382848913379555",
+    "2131383814614057158"
   ],
   "title_hashes": [
-    "ab8466283103c52b",
-    "85fa55af8f96b3cb",
-    "5f4518a30b4fdbb2",
     "3e5f5f4ef2e51c7d",
     "8a08f783275216b8",
     "a9ba2fcabf199a57",
@@ -5446,11 +5445,12 @@
     "778b595a6e8da8c8",
     "90bfec3d706352fa",
     "39c0d3a3a8d8b446",
-    "a9232f828721ef35"
+    "a9232f828721ef35",
+    "46983680851357e6",
+    "20917d16e43b0bab",
+    "ba213d3dd6b41c4a"
   ],
   "recent_titles": [
-    "Datasette needs hardly anything, Qwen 4 35B-A3B seems to be using just under 50GB while running a prompt",
-    "If even Meta, who has Niagara Falls levels of free cash flow from advertising, has trouble raising debt, there is little hope for those companies who are neither investment grade nor have other major sources of income",
     "Not many men made it to the next generation",
     "Tesla FSD allows you to arrive at your destination with no driver fatigue. It’s a big deal.",
     "We put a lot of effort into ensuring Robotaxi does not run over your pets",
@@ -5598,6 +5598,8 @@
     "BREAKING: US oil prices fall below $77/barrel for the first time since August 7th.",
     "The UK’s monthly GDP numbers are out: After growing by 0.2% in September, the economy was flat in October.",
     "#Kingston and #Lenovo are named in a new U.S. ITC patent probe covering DDR5, SSDs, and downstream products. Could global memory, PC, and server supply chains face new import risks? 💡More: 🔗",
-    "THOUSANDS OF INTERNAL DOCUMENTS LEAKED FROM SAMSUNG ELECTRONICS’ CLOUD-BASED WORK SYSTEM IN A CYBERATTACK."
+    "THOUSANDS OF INTERNAL DOCUMENTS LEAKED FROM SAMSUNG ELECTRONICS’ CLOUD-BASED WORK SYSTEM IN A CYBERATTACK.",
+    "US home sellers are now estimated to outnumber homebuyers by over 650k (73%), the largest gap on record with data going back to 2013.",
+    "Cybersecurity has become one of the hottest topics among investors: The number of stories mentioning \"Cyberattack\" on Bloomberg has surpassed 14,000 over the last month, an all-time high. This figure has more than tripled over the last several weeks."
   ]
 }
