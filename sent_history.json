@@ -2465,11 +2465,10 @@
     "2131416110457389448",
     "2131411975577964566",
     "2131420499502592452",
-    "2131419229203181736"
+    "2131419229203181736",
+    "2131422565897797821"
   ],
   "title_hashes": [
-    "0b5c3bb9f5c29fe0",
-    "ddff15615ca27390",
     "ce30f349972cac5a",
     "64056f526ea0611a",
     "76ee66a19d3efb4e",
@@ -5467,10 +5466,11 @@
     "90bc5050f11281fe",
     "979116e5037e033d",
     "54942ab93bd5f94e",
-    "ebe271097bd2087f"
+    "ebe271097bd2087f",
+    "ca81e4492b8fcee0",
+    "2adc982d79345d90"
   ],
   "recent_titles": [
-    "69. As in 69 consecutive months with US inflation above the Fed's 2% target. 50 bps is not enough.",
     "BREAKING: Hedge fund exposure to global AI stocks, as a % of their total global exposure, is down to ~20%, its lowest since August 2025.",
     "71% of dollars spent so far in December went to a model less than 3 months old. Models over 6 months old saw a paltry 11% of spend. And 28 models have launched on OpenRouter in the last 9 days.",
     "People in tech love debating their p(doom). They hardly ever discuss p(Orwell). Hysteria about the former makes the latter much more likely.",
@@ -5619,6 +5619,7 @@
     "Grok Build",
     "Open-source is essential to keeping Americans safe from cyber terrorists.",
     "One of the best games ever",
-    "The U.S. NSA’s CNSA 2.0 push accelerates quantum-safe networking."
+    "The U.S. NSA’s CNSA 2.0 push accelerates quantum-safe networking.",
+    "Exclusive: When Anthropic considers buying a startup, it asks the target's staff about their views on AI safety and whether they're more motivated by money than by Anthropic's mission."
   ]
 }
