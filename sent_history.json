@@ -2527,11 +2527,10 @@
     "2131501385678225431",
     "2131505202037395868",
     "2131512698559250778",
-    "2131513815774703702"
+    "2131513815774703702",
+    "2131508844010295767"
   ],
   "title_hashes": [
-    "4f2b351a127fcf84",
-    "f4ac423d7fa0ecf7",
     "ba46a15e1adc1d16",
     "693a23cef3f50f03",
     "e32b8537c756a96a",
@@ -5529,10 +5528,11 @@
     "1195d64317e1c0b7",
     "2c6901fdba247a35",
     "e49f392e9ec083f1",
-    "ed45ff3f042ff9f9"
+    "ed45ff3f042ff9f9",
+    "81715f339ab0c4fd",
+    "d7992bc43356c7a8"
   ],
   "recent_titles": [
-    "Dot, Duet, Muse, and Grokbot can all connect to large amounts of mostly unstructured data (emails, primarily, but also lots of other stuff) and figure out what to do to solve problems with surprising levels of accuracy and little additional instruction.",
     "BREAKING: Gadi Eisenkot officially becomes Israel's next Prime Minister, ending Benjamin Netanyahu’s cumulative 19 years in office.",
     "The June, September, and December meetings have all been viewed as hawkish relative to expectations, and the SEP has been a big reason for that.",
     "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually weeks.",
@@ -5681,6 +5681,7 @@
     "Absolutely breathtaking. 6.3 Astra looks incredible",
     "Nvidia’s past efforts to build recurring revenue didn’t stick. Renting out its chips could be different.",
     "Business Insider: OpenAI is targeting an IPO in the first half of 2027.",
-    "Ahead of launch, AMD engineers tested @OpenAI’s GPT-6.3. “GPT-6.3 handled demanding hardware tasks quickly and asked useful questions when it needed more context."
+    "Ahead of launch, AMD engineers tested @OpenAI’s GPT-6.3. “GPT-6.3 handled demanding hardware tasks quickly and asked useful questions when it needed more context.",
+    "An excellent eye by van Dyck."
   ]
 }
