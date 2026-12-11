@@ -2510,12 +2510,11 @@
     "2131479599213351401",
     "2131471744556802165",
     "2131478217202823298",
-    "2131482624455745896"
+    "2131482624455745896",
+    "2131483196550181097",
+    "2131483851398828504"
   ],
   "title_hashes": [
-    "6392994e3eee148c",
-    "fe45942781e6a918",
-    "99228ab17005bd2e",
     "2496863229aff28e",
     "10c6b91a75f509f6",
     "725395664a94c73d",
@@ -5512,11 +5511,12 @@
     "f6ffe2b1f46dbcdb",
     "cb9de07c7b12791c",
     "f8dfd3ec5e2a4b6b",
-    "979068166773ebf7"
+    "979068166773ebf7",
+    "10714d749061b4cb",
+    "098eeeae9e80cfb7",
+    "9de71fcae6d36619"
   ],
   "recent_titles": [
-    "With today’s 2.7% selloff, the NASDAQ is back to almost flat for the year, underperforming the Dow and S&P. (Bloomberg data below.) #economy #markets #stocks #investors #investing",
-    "BREAKING: Nvidia, $NVDA, extends losses to nearly -6% on the day and erases all gains since Jensen Huang was reinstated as CEO. The stock is now down -49% from its October 6th record high.",
     "Salesforce, Delta Air Lines and Datadog are testing AWS Greenlight as Amazon bets that stricter controls will persuade big companies to use AI agents for more of their work. Read more:",
     "Meet your dot in ChatGPT— it can help you with just about anything.",
     "BREAKING: US House Democrats introduce legislation to raise the federal minimum wage from $7.25 to $25 per hour. This would mark a +245% increase in the federal minimum wage, which has remained unchanged since 2009.",
@@ -5664,6 +5664,8 @@
     "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users. In the API, gpt-6.3-astra is our fastest frontier model to date, with the same standard pricing as GPT-6.2 Astra.",
     "I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant.",
     "For the first time, GPT-6.3 Astra can perceive motion and sound directly. It can connect a shift in someone’s tone or a sound off-camera to what’s happening on screen.",
-    "Agents will use 1000X more tokens than humans within 2 to 3 years"
+    "Agents will use 1000X more tokens than humans within 2 to 3 years",
+    "The US economy is seeing historic growth amid the AI boom. US nominal GDP has surged +$13.1 trillion since the 2020 pandemic, to a record $33.1 trillion.",
+    "Impressive multimodal and computer use capabilities."
   ]
 }
