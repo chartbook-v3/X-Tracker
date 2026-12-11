@@ -2513,11 +2513,10 @@
     "2131482624455745896",
     "2131483196550181097",
     "2131483851398828504",
-    "2131486852402036839"
+    "2131486852402036839",
+    "2131486890784162210"
   ],
   "title_hashes": [
-    "725395664a94c73d",
-    "1dac68f1aa35b848",
     "77b727a5816114f1",
     "9eefe6fb456452b0",
     "58bc14623cb8f395",
@@ -5515,10 +5514,11 @@
     "098eeeae9e80cfb7",
     "9de71fcae6d36619",
     "78d901127b3c545d",
-    "cdc1af692641dc43"
+    "cdc1af692641dc43",
+    "52336bf9c0985e35",
+    "8cf37afa7fc47e51"
   ],
   "recent_titles": [
-    "Meet your dot in ChatGPT— it can help you with just about anything.",
     "BREAKING: US House Democrats introduce legislation to raise the federal minimum wage from $7.25 to $25 per hour. This would mark a +245% increase in the federal minimum wage, which has remained unchanged since 2009.",
     "BREAKING: President Trump accuses the Fed of erasing $2.3 trillion worth of market cap by raising interest rates.",
     "set up your dot!",
@@ -5667,6 +5667,7 @@
     "Agents will use 1000X more tokens than humans within 2 to 3 years",
     "The US economy is seeing historic growth amid the AI boom. US nominal GDP has surged +$13.1 trillion since the 2020 pandemic, to a record $33.1 trillion.",
     "Impressive multimodal and computer use capabilities.",
-    "\"I read it, and deleted it.\" —Fed governor Chris Waller on the email from Trump about rate cuts delivered via Natalie Harp"
+    "\"I read it, and deleted it.\" —Fed governor Chris Waller on the email from Trump about rate cuts delivered via Natalie Harp",
+    "BREAKING: President Trump calls for the permanent adoption of Daylight Saving Time in the US, ending the practice of changing clocks twice a year. \"Lock the clock,\" Trump says."
   ]
 }
