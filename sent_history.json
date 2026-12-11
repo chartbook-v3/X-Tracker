@@ -2409,11 +2409,10 @@
     "2130855293320090008",
     "2131184759741235417",
     "2131183438539743330",
-    "2131174526633599465"
+    "2131174526633599465",
+    "2131197093096145396"
   ],
   "title_hashes": [
-    "dc10825a3f8f5807",
-    "4f46bd2963614219",
     "d349cd43c0b4819f",
     "0616e812782fe42e",
     "22e9dfda4a741518",
@@ -5411,10 +5410,11 @@
     "589030e3c1075d5e",
     "09280361fb7d63fc",
     "9066d251c965d6f9",
-    "8dca183edcb47e00"
+    "8dca183edcb47e00",
+    "25a6f08c9a60d873",
+    "d52f0982bfb87d92"
   ],
   "recent_titles": [
-    "LOOPMAXXING",
     "America’s industrial comeback starts with the skills we never lost. From a revived auto plant in Louisiana to new factories across the country, meet the people and partners building America’s computing future.",
     "One thing I am excited to see with the internal rollout of Multiplayer Teammates is that token consumption and effective agent hours per employee scale superlinearly with the number of teammates.",
     "The upper 10% is higher by an order of magnitude. Direct water use also appears lower per query than a couple years ago, but water measurement has a lot of complications. Signs of real efficiency gains.",
@@ -5563,6 +5563,7 @@
     "The Nvidia scandal may be reshaping who holds influence over AI policy in the White House. “The White House actually asked for this provision to be added, which we reported a few weeks ago.",
     "Global Central Bank Update: -Hong Kong hiked rates for the 2nd time this year, 25 bps move up to 4.50%. -Saudi Arabia hiked rates for the 2nd time this year, 25 bps move up to 4.75%.",
     "#Micron’s Dec. 17 earnings could set the tone for the 2027 memory market. Will pricing momentum hold as supply and demand dynamics shift?",
-    "sqlite-utils supports database migrations, so you can create a sequence of migrations and then replay them against different databases - here's a video demo showing the CLI commands for recording and then executing migrations against SQLite"
+    "sqlite-utils supports database migrations, so you can create a sequence of migrations and then replay them against different databases - here's a video demo showing the CLI commands for recording and then executing migrations against SQLite",
+    "Investors beware: Over the last 5 weeks, something appears to have changed in the way headlines are being framed by the media."
   ]
 }
