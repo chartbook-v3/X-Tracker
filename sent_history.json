@@ -2492,11 +2492,10 @@
     "2131456947669069896",
     "2131455197612265654",
     "2131458015413023098",
-    "2131466959531442389"
+    "2131466959531442389",
+    "2131468209140162784"
   ],
   "title_hashes": [
-    "633922e8a25e2889",
-    "f9343d3268180b9a",
     "9c3def22717f931f",
     "90f8fb63b0ad678b",
     "67cc88cc2d9e6ea8",
@@ -5494,10 +5493,11 @@
     "6b4439c5f6796e11",
     "a9c91ea7bfee5ba8",
     "0e8c850e20b70e98",
-    "eb7b258b1290fba3"
+    "eb7b258b1290fba3",
+    "839252e4135eaf63",
+    "4bd4da48fed1903f"
   ],
   "recent_titles": [
-    "Today we’re launching AI for Progress, a public library of AI work with concrete, measured outcomes in fields like medicine, education and energy. Every entry is reviewed against a public rubric, with no paid placement.",
     "Getting lawyers to use AI is one thing. Making it a lasting part of how they work is another.",
     "introducing two new models in the Gemini Audio family: Gemini Transcribe Live 1: live audio as it happens (voice agents & noisy phone calls, 88 languages) Gemini Transcribe 1: recorded files up to 8 hours (word-level timestamps, 93 languages) try them via t",
     "the Brain & AI team at MSL has been cooking 🍳 we're announcing Brain Perception Decoder we are able to faithfully reconstruct what people see based purely off of MRI scans while watching this is a true breakthrough. we are entering a golden age of neuros",
@@ -5646,6 +5646,7 @@
     "7-day average spend for Google models on OpenRouter has surged in recent weeks. Model releases including Carbon, Hydrogen, and especially Neon have made a big impact. Neon now sees 35% of all spend for Google models across the platform.",
     "Richmond Fed President Tom Barkin warns of a possible inflation setback in Q1 after businesses are being overwhelmed by cost pressures.",
     "New video is up: 📈The Week in Charts - breaking down the most important charts and themes in markets...",
-    "GPT-6.3 Astra can build things end to end that no model could before. Including this video. It sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way."
+    "GPT-6.3 Astra can build things end to end that no model could before. Including this video. It sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.",
+    "BREAKING: Deloitte, one of the world's Big Four accounting firms, has been hacked, with attackers gaining access to US employee payroll records and personal information, per Bloomberg."
   ]
 }
