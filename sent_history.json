@@ -2489,15 +2489,12 @@
     "2131438777344163925",
     "2131455876569420038",
     "2131453506611785922",
-    "2131456947669069896"
+    "2131456947669069896",
+    "2131455197612265654",
+    "2131458015413023098",
+    "2131466959531442389"
   ],
   "title_hashes": [
-    "bc929622b8519822",
-    "f12077a8049cb669",
-    "a8ee3ae6ba715629",
-    "673bdedac508b8c4",
-    "387a34911924d12c",
-    "20ac05df1ccb3e54",
     "633922e8a25e2889",
     "f9343d3268180b9a",
     "9c3def22717f931f",
@@ -5491,12 +5488,15 @@
     "bf011c33784c62ba",
     "e970b19c66e6b2e0",
     "1288356d1899ece3",
-    "1945ddce7e35b1ad"
+    "1945ddce7e35b1ad",
+    "1102e58bfc936a77",
+    "6f0e1a97763bebeb",
+    "6b4439c5f6796e11",
+    "a9c91ea7bfee5ba8",
+    "0e8c850e20b70e98",
+    "eb7b258b1290fba3"
   ],
   "recent_titles": [
-    "Congress is moving to stop Chinese companies from renting advanced AI chips in U.S. data centers through a provision in the annual defense bill. One cloud executive warns the change could cause \"significant disruption\" for some U.S. cloud providers.",
-    "BREAKING: US pending home sales fell -14% year-over-year in November, marking the biggest decline since May 2023. This means US pending home sales fell by -1,385 units, to 300,860 units, their lowest since April 2020.",
-    "Correct take",
     "Today we’re launching AI for Progress, a public library of AI work with concrete, measured outcomes in fields like medicine, education and energy. Every entry is reviewed against a public rubric, with no paid placement.",
     "Getting lawyers to use AI is one thing. Making it a lasting part of how they work is another.",
     "introducing two new models in the Gemini Audio family: Gemini Transcribe Live 1: live audio as it happens (voice agents & noisy phone calls, 88 languages) Gemini Transcribe 1: recorded files up to 8 hours (word-level timestamps, 93 languages) try them via t",
@@ -5643,6 +5643,9 @@
     "Multi agent on Perplexity is insane",
     "Still some value to it, but much less",
     "Note what I wrote here, and shared with our enterprise survey data, as understanding cohort diffusion is essential for where we are with AI enterprise adoption right now.",
-    "7-day average spend for Google models on OpenRouter has surged in recent weeks. Model releases including Carbon, Hydrogen, and especially Neon have made a big impact. Neon now sees 35% of all spend for Google models across the platform."
+    "7-day average spend for Google models on OpenRouter has surged in recent weeks. Model releases including Carbon, Hydrogen, and especially Neon have made a big impact. Neon now sees 35% of all spend for Google models across the platform.",
+    "Richmond Fed President Tom Barkin warns of a possible inflation setback in Q1 after businesses are being overwhelmed by cost pressures.",
+    "New video is up: 📈The Week in Charts - breaking down the most important charts and themes in markets...",
+    "GPT-6.3 Astra can build things end to end that no model could before. Including this video. It sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way."
   ]
 }
