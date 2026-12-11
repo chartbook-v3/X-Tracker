@@ -2507,14 +2507,12 @@
     "2131480477508977085",
     "2131479048404742555",
     "2131479151567843480",
-    "2131479599213351401"
+    "2131479599213351401",
+    "2131471744556802165",
+    "2131478217202823298",
+    "2131482624455745896"
   ],
   "title_hashes": [
-    "7b5b8a3ecf16303d",
-    "a589908083011bb1",
-    "8d7f7fb4c9a4d801",
-    "f52fb148b2fb5581",
-    "3082eb71b96ffe1c",
     "6392994e3eee148c",
     "fe45942781e6a918",
     "99228ab17005bd2e",
@@ -5509,12 +5507,14 @@
     "22ee39277089575e",
     "3b59581722e1ad04",
     "48bf4fc5dc00058a",
-    "0ac7e1953590d811"
+    "0ac7e1953590d811",
+    "1395ff75e5bb006e",
+    "f6ffe2b1f46dbcdb",
+    "cb9de07c7b12791c",
+    "f8dfd3ec5e2a4b6b",
+    "979068166773ebf7"
   ],
   "recent_titles": [
-    "If compute is a national security issue and the goal is to beat China, why are most Democrats and some Republicans trying to impose a moratorium on the build-out of datacenters in the U.S.?",
-    "The PE ratios of memory makers suggest that will happen, but the market is often wrong",
-    "AI and robotics are gaining momentum. Global venture capital funding for robotics and physical AI companies hit a record $50.4 billion in the first 9 months of 2026.",
     "With today’s 2.7% selloff, the NASDAQ is back to almost flat for the year, underperforming the Dow and S&P. (Bloomberg data below.) #economy #markets #stocks #investors #investing",
     "BREAKING: Nvidia, $NVDA, extends losses to nearly -6% on the day and erases all gains since Jensen Huang was reinstated as CEO. The stock is now down -49% from its October 6th record high.",
     "Salesforce, Delta Air Lines and Datadog are testing AWS Greenlight as Amazon bets that stricter controls will persuade big companies to use AI agents for more of their work. Read more:",
@@ -5661,6 +5661,9 @@
     "we've been listening to the feedback, we will always work hard to iterate and improve:",
     "Better-looking Sites. Better-working apps. GPT-6.3 Astra launches with improved frontend capability, resulting in more beautiful layouts, spacing, and typography.",
     "With Persistent mode, GPT-6.3 Astra can spend more time, even over a day, on one request. That extra time allows it to explore more ambitious approaches and improve its work through repeated experimentation.",
-    "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users. In the API, gpt-6.3-astra is our fastest frontier model to date, with the same standard pricing as GPT-6.2 Astra."
+    "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users. In the API, gpt-6.3-astra is our fastest frontier model to date, with the same standard pricing as GPT-6.2 Astra.",
+    "I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant.",
+    "For the first time, GPT-6.3 Astra can perceive motion and sound directly. It can connect a shift in someone’s tone or a sound off-camera to what’s happening on screen.",
+    "Agents will use 1000X more tokens than humans within 2 to 3 years"
   ]
 }
