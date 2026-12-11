@@ -2518,11 +2518,10 @@
     "2131488405003358672",
     "2131489918757323000",
     "2131494613324120068",
-    "2131497072415199668"
+    "2131497072415199668",
+    "2131501809835360302"
   ],
   "title_hashes": [
-    "3862df38d8ae62de",
-    "32ee09305e9e84e1",
     "f30071f3f0d0b262",
     "636bba73de6d921c",
     "3eb7a04791e2c264",
@@ -5520,10 +5519,11 @@
     "1ff53e9b010d9ae4",
     "a645544a18055d6d",
     "07b913c83cdb8069",
-    "4960355d1dce063e"
+    "4960355d1dce063e",
+    "7807dd91dfb13e78",
+    "587c64a94842f6f9"
   ],
   "recent_titles": [
-    "We built a custom headless browser on top of Chromium and added it as a tool to the Perplexity Agent API.",
     "Interesting implications here. Will NVIDIA take back then the ODM designs and then deliver them themselves? And then are the renting them?",
     "muse ember 1.1 is a new frontier for Browser Use",
     "The Information | TITV | December 10, 2026",
@@ -5672,6 +5672,7 @@
     "Still seemingly flying too much under the radar screen: the sharp flattening of the US yield curve. 2s-10s is now just 13 bps. (Bloomberg chart below.) #economy #markets #bonds",
     "NY Fed says that $10 billion in \"reserve management purchases\" will resume this month. This follows firmer money-market pressures around November month end.",
     "Gates pays them off for positive press",
-    "If SpaceX only achieved 80% growth, that would be a disappointment"
+    "If SpaceX only achieved 80% growth, that would be a disappointment",
+    "As open-source AI models from Meta, Nvidia and Chinese labs grow more capable, safety practices are lagging so badly that one Harvard expert says \"the bar is currently on the ground.\" Read more:"
   ]
 }
