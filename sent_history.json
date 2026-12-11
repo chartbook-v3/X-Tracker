@@ -2526,11 +2526,10 @@
     "2131448953476448734",
     "2131501385678225431",
     "2131505202037395868",
-    "2131512698559250778"
+    "2131512698559250778",
+    "2131513815774703702"
   ],
   "title_hashes": [
-    "807ec3c2f8e29e90",
-    "fc78610c6d82faf1",
     "4f2b351a127fcf84",
     "f4ac423d7fa0ecf7",
     "ba46a15e1adc1d16",
@@ -5528,10 +5527,11 @@
     "0c0fc6beeefcdb2c",
     "0b46588e162a1f8a",
     "1195d64317e1c0b7",
-    "2c6901fdba247a35"
+    "2c6901fdba247a35",
+    "e49f392e9ec083f1",
+    "ed45ff3f042ff9f9"
   ],
   "recent_titles": [
-    "The personal agents like Dot and Duet are a sign of what is coming to organizations The pieces are the same: smart model + context + computer use = AIs that spontaneously engage in actions on your behalf As models get better, they will work with more com",
     "Dot, Duet, Muse, and Grokbot can all connect to large amounts of mostly unstructured data (emails, primarily, but also lots of other stuff) and figure out what to do to solve problems with surprising levels of accuracy and little additional instruction.",
     "BREAKING: Gadi Eisenkot officially becomes Israel's next Prime Minister, ending Benjamin Netanyahu’s cumulative 19 years in office.",
     "The June, September, and December meetings have all been viewed as hawkish relative to expectations, and the SEP has been a big reason for that.",
@@ -5680,6 +5680,7 @@
     "The Information | TITV | December 11, 2026",
     "Absolutely breathtaking. 6.3 Astra looks incredible",
     "Nvidia’s past efforts to build recurring revenue didn’t stick. Renting out its chips could be different.",
-    "Business Insider: OpenAI is targeting an IPO in the first half of 2027."
+    "Business Insider: OpenAI is targeting an IPO in the first half of 2027.",
+    "Ahead of launch, AMD engineers tested @OpenAI’s GPT-6.3. “GPT-6.3 handled demanding hardware tasks quickly and asked useful questions when it needed more context."
   ]
 }
