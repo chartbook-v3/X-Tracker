@@ -2520,11 +2520,10 @@
     "2131494613324120068",
     "2131497072415199668",
     "2131501809835360302",
-    "2131502816380502387"
+    "2131502816380502387",
+    "2131503175723032586"
   ],
   "title_hashes": [
-    "3eb7a04791e2c264",
-    "7eda316e1742852f",
     "8b9aca609f7c3871",
     "f6dff4a912ce378e",
     "8b2d5ea4efcc67f3",
@@ -5522,10 +5521,11 @@
     "7807dd91dfb13e78",
     "587c64a94842f6f9",
     "d91f6d8710b12bab",
-    "f691e724f3318a9f"
+    "f691e724f3318a9f",
+    "9c198c3774bc6908",
+    "82941e78ca0f0c49"
   ],
   "recent_titles": [
-    "muse ember 1.1 is a new frontier for Browser Use",
     "The Information | TITV | December 10, 2026",
     "Thinking on this more $nvda should just use this situation as a way to justify being/operating a neocloud in SE Asia.",
     "Amazon is using AI to rewrite software from Java to Rust as a memory chip shortage forces it to make better use of existing hardware.",
@@ -5674,6 +5674,7 @@
     "Gates pays them off for positive press",
     "If SpaceX only achieved 80% growth, that would be a disappointment",
     "As open-source AI models from Meta, Nvidia and Chinese labs grow more capable, safety practices are lagging so badly that one Harvard expert says \"the bar is currently on the ground.\" Read more:",
-    "A Fed staff note out today finds energy shocks pass through to core inflation far more when the economy is hot. After 18 months, pass-through is nearly 3x larger with 4% inflation than with 2%."
+    "A Fed staff note out today finds energy shocks pass through to core inflation far more when the economy is hot. After 18 months, pass-through is nearly 3x larger with 4% inflation than with 2%.",
+    "Paper: Higher diesel and jet fuel prices take about 18 months to fully reach core inflation. They've added ~0.4 pp to core PCE so far, and could add ~0.85% to the core price level by end-2027 if fuel prices stay put."
   ]
 }
