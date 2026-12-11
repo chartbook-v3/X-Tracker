@@ -2411,10 +2411,10 @@
     "2131183438539743330",
     "2131174526633599465",
     "2131197093096145396",
-    "2131200608795508976"
+    "2131200608795508976",
+    "2131194480535417124"
   ],
   "title_hashes": [
-    "0616e812782fe42e",
     "22e9dfda4a741518",
     "6376d99fbc2553ae",
     "e8eb9afed61a3651",
@@ -5413,10 +5413,10 @@
     "8dca183edcb47e00",
     "25a6f08c9a60d873",
     "d52f0982bfb87d92",
-    "e5465eb433beddfb"
+    "e5465eb433beddfb",
+    "4f855a35fa0c7df8"
   ],
   "recent_titles": [
-    "One thing I am excited to see with the internal rollout of Multiplayer Teammates is that token consumption and effective agent hours per employee scale superlinearly with the number of teammates.",
     "The upper 10% is higher by an order of magnitude. Direct water use also appears lower per query than a couple years ago, but water measurement has a lot of complications. Signs of real efficiency gains.",
     "US options trading volume is skyrocketing: Average daily options trading volume is up to 71.5 million contracts so far in 2026, the highest level on record in data going back to 1973.",
     "Could cheaper Chinese open-weight models like DeepSeek undercut OpenAI’s cybersecurity ambitions?",
@@ -5565,6 +5565,7 @@
     "#Micron’s Dec. 17 earnings could set the tone for the 2027 memory market. Will pricing momentum hold as supply and demand dynamics shift?",
     "sqlite-utils supports database migrations, so you can create a sequence of migrations and then replay them against different databases - here's a video demo showing the CLI commands for recording and then executing migrations against SQLite",
     "Investors beware: Over the last 5 weeks, something appears to have changed in the way headlines are being framed by the media.",
-    "Anthropic is also loopmaxxing now"
+    "Anthropic is also loopmaxxing now",
+    "The most absurd number in CPI? According to the US Government, the cost of health insurance has declined 33% over the last 4 years..."
   ]
 }
