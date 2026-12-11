@@ -2504,15 +2504,12 @@
     "2131472661062496624",
     "2131476130180010003",
     "2131476060667801840",
-    "2131480477508977085"
+    "2131480477508977085",
+    "2131479048404742555",
+    "2131479151567843480",
+    "2131479599213351401"
   ],
   "title_hashes": [
-    "f15c44936cc98e21",
-    "745dda368334edb1",
-    "553e8745f5e45dba",
-    "b435b990c607ae19",
-    "7dafecac63b64baf",
-    "ba6f5ae7d0e7740c",
     "7b5b8a3ecf16303d",
     "a589908083011bb1",
     "8d7f7fb4c9a4d801",
@@ -5506,12 +5503,15 @@
     "e4a8306ebdce6be6",
     "a6a664771f022240",
     "b442a8c17fc11b21",
-    "50e17535098289a9"
+    "50e17535098289a9",
+    "b2d353824f1a2118",
+    "9e3be6962491d50d",
+    "22ee39277089575e",
+    "3b59581722e1ad04",
+    "48bf4fc5dc00058a",
+    "0ac7e1953590d811"
   ],
   "recent_titles": [
-    "At some point, expanding autonomous vehicles in some form as fast as possible has to become a public health issue.",
-    "Just so it's clear we can well articulate, with data, research, and our forecast stack, the argument that peak compute/accelerator shipments happen sooner than the me market expects.",
-    "Decision Models are very good for practical AI deployment",
     "If compute is a national security issue and the goal is to beat China, why are most Democrats and some Republicans trying to impose a moratorium on the build-out of datacenters in the U.S.?",
     "The PE ratios of memory makers suggest that will happen, but the market is often wrong",
     "AI and robotics are gaining momentum. Global venture capital funding for robotics and physical AI companies hit a record $50.4 billion in the first 9 months of 2026.",
@@ -5658,6 +5658,9 @@
     "With another week of appreciation—the seventh straight—the US dollar index (DXY) is back at its March 2025 level. #economy #markets #dollar #fx #currency",
     "openai launched 11 years ago today. lots of progress towards our mission but so much more ahead of us.",
     "There are little interiors & even skywhales, all conceived of entirely by the AI & done in code. I had to stop the AI from using image generators and stick with code (it likes to use tools as a shortcut) but the results are pretty neat.",
-    "we've been listening to the feedback, we will always work hard to iterate and improve:"
+    "we've been listening to the feedback, we will always work hard to iterate and improve:",
+    "Better-looking Sites. Better-working apps. GPT-6.3 Astra launches with improved frontend capability, resulting in more beautiful layouts, spacing, and typography.",
+    "With Persistent mode, GPT-6.3 Astra can spend more time, even over a day, on one request. That extra time allows it to explore more ambitious approaches and improve its work through repeated experimentation.",
+    "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users. In the API, gpt-6.3-astra is our fastest frontier model to date, with the same standard pricing as GPT-6.2 Astra."
   ]
 }
