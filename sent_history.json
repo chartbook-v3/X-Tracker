@@ -2494,17 +2494,13 @@
     "2131458015413023098",
     "2131466959531442389",
     "2131468209140162784",
-    "2131468234570531090"
+    "2131468234570531090",
+    "2131372102913540349",
+    "2131470192236515461",
+    "2131468787677598086",
+    "2131470545187221862"
   ],
   "title_hashes": [
-    "90f8fb63b0ad678b",
-    "67cc88cc2d9e6ea8",
-    "c6b83b61d7f05a87",
-    "9c5db3fe5f0d61ec",
-    "6891b5490c8f6a95",
-    "c8b5b83adbcbea9e",
-    "dee5d63fc0505916",
-    "40ca17d795a476e1",
     "b5e10bfb5c671f88",
     "ade458ff0599cd38",
     "da54bfb1f248a4d5",
@@ -5496,13 +5492,17 @@
     "eb7b258b1290fba3",
     "839252e4135eaf63",
     "4bd4da48fed1903f",
-    "c23efdc35bda7ad5"
+    "c23efdc35bda7ad5",
+    "104dc767ebf8faf0",
+    "f0da8b6f85116692",
+    "36d03bbe57e59357",
+    "4065154616bf80ad",
+    "9e26f93715ec271a",
+    "61129d0b3d022a81",
+    "c3e4e877b325e55a",
+    "04e205431a08a365"
   ],
   "recent_titles": [
-    "introducing two new models in the Gemini Audio family: Gemini Transcribe Live 1: live audio as it happens (voice agents & noisy phone calls, 88 languages) Gemini Transcribe 1: recorded files up to 8 hours (word-level timestamps, 93 languages) try them via t",
-    "the Brain & AI team at MSL has been cooking 🍳 we're announcing Brain Perception Decoder we are able to faithfully reconstruct what people see based purely off of MRI scans while watching this is a true breakthrough. we are entering a golden age of neuros",
-    "🚨 MUSE LAUNCH ALERT 🚨 muse keeps getting better for your business. today we announced new connectors for the tools you already use and more ways you can help your business grow.",
-    "🚨 MUSE LAUNCH ALERT 🚨 the world tour continues… muse is now live across the gulf countries – bahrain, kuwait, oman, qatar, saudi arabia, and the UAE. say hello!",
     "Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: two speech-to-text models built for real-time voice agents and long-form audio.",
     "Rolling out starting today for everyone in the @GeminiApp + on @YouTube (for auto-captions, including Shorts). Also available in @GoogleAIStudio, the Gemini API and Gemini for business. Coming soon to Chrome + @Antigravity.",
     "🚨 MUSE LAUNCH ALERT 🚨 helloooooo hong kong, muse is live!!",
@@ -5648,6 +5648,10 @@
     "New video is up: 📈The Week in Charts - breaking down the most important charts and themes in markets...",
     "GPT-6.3 Astra can build things end to end that no model could before. Including this video. It sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.",
     "BREAKING: Deloitte, one of the world's Big Four accounting firms, has been hacked, with attackers gaining access to US employee payroll records and personal information, per Bloomberg.",
-    "Introducing GPT-6.3 Astra — an end-to-end collaborator at the frontier of creation."
+    "Introducing GPT-6.3 Astra — an end-to-end collaborator at the frontier of creation.",
+    "\"I am never happier than among my books and flowers. And I love cooking... It’s quite a joke among my friends.",
+    "GPT-6.3 Astra is here! Please forgive us for the last model. We are so back.",
+    "GPT-6.3 Astra from @OpenAI is live on OpenRouter, with standard and fast modes served 25% faster than GPT-6.2 Astra.",
+    "Everything comes together to let you build things end to end in a way we have never seen before. Give it something hard! To help with that, we are 3x'ing subscription limits compared to GPT-6.2, and it's quite token efficient."
   ]
 }
