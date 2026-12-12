@@ -2547,10 +2547,10 @@
     "2131547103805469059",
     "2131552947448274952",
     "2131507496208748773",
-    "2131554401815089555"
+    "2131554401815089555",
+    "2131562604263014586"
   ],
   "title_hashes": [
-    "443564eef9700054",
     "2acf184ea16ef4d7",
     "14de035651030024",
     "84e1be81f43238f2",
@@ -5549,10 +5549,10 @@
     "03201705cfed9996",
     "c748687ad370694f",
     "a46bb04ddfea024a",
-    "ea0ee7be7fa103ad"
+    "ea0ee7be7fa103ad",
+    "a836ddaa3e12d7ef"
   ],
   "recent_titles": [
-    "On BU Bench V2.1 (200 live web tasks), we ran each model twice on the same Chromium build and sandbox, once with its provider's own browser tools and once with ours, and saw higher performance inside our harness + tool combination for the same mode",
     "The S&P 500 fell 2.9% today, the 3rd largest decline of the year (largest was on Nov 5 & 2nd largest was on Nov 20). While painful, days like today are the primary reason why you earn a higher return from equities than bonds/cash in the long run.",
     "Will AI agents replace humans as Salesforce’s primary users? “Do you see a human consuming a UI layer in two to three years? Probably not.",
     "BREAKING: Nvidia, $NVDA, CEO Jensen Huang's full statement to the US House Intelligence Committee has been released. Key takeaways from the statement: 1. Huang apologizes for his affair and acknowledges \"poor judgment\" regarding security 2.",
@@ -5701,6 +5701,7 @@
     "Two wins for AMD at last night’s @GlobalSemi Awards 👏 Proud to be named Most Respected Public Semiconductor Company and Analyst Favorite Semiconductor Company. Thanks to our teams, customers and partners. Congrats to all the honorees!",
     "BREAKING: Restoration Hardware stock, $RH, closed the day down -23% after its CEO warned that the US housing market downturn has “intensified” in recent months. The stock is now down -91% from its record high.",
     "which researcher i think will do the best dj set",
-    "Perplexity is really good at physical engineering tasks, such as building 3D models of F1 cars."
+    "Perplexity is really good at physical engineering tasks, such as building 3D models of F1 cars.",
+    "It's December 11th... do we think we'll end the year with Gemini 4 Neon, Claude Fable 5.2, and OpenAI GPT-6.3 Astra, or do any of the top three labs have one more model release in store for us?"
   ]
 }
