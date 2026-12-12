@@ -2619,11 +2619,10 @@
     "2131816697417924914",
     "2131817049139638447",
     "2131826459144565136",
-    "2131827759982989677"
+    "2131827759982989677",
+    "2131478545449046096"
   ],
   "title_hashes": [
-    "51cf1af0a7a3fbe9",
-    "e31e58289ec1c9c3",
     "5ae693f3542a2086",
     "0230b80217b02864",
     "1be9c77cf7e91659",
@@ -5621,10 +5620,11 @@
     "d8da668d396934f2",
     "66021bd3eb82e2ef",
     "edb8cdfb6b1eedc1",
-    "3da960fbd9f688d3"
+    "3da960fbd9f688d3",
+    "bae852eecd96d3e2",
+    "a737f1f295b3a06f"
   ],
   "recent_titles": [
-    "The U.S. NSA’s CNSA 2.0 push accelerates quantum-safe networking.",
     "Exclusive: When Anthropic considers buying a startup, it asks the target's staff about their views on AI safety and whether they're more motivated by money than by Anthropic's mission.",
     "Nvidia plans to lease AI servers to some regional cloud providers, creating a potential source of recurring revenue that CEO Jensen Huang has long sought. Read more details:",
     "BREAKING: US margin debt dropped -$88 billion in November, to $1.36 trillion, its lowest since April 2026 and its biggest monthly decline on record. In percentage terms, this was -6% MoM drop, the largest since the -7% decrease in October 2023.",
@@ -5773,6 +5773,7 @@
     "Most powerful vehicle of any kind ever made by humans",
     "Interviewers like this are just actors on a stage. Their questions were written by others and they just read off the teleprompter like Anchorman 😂",
     "Salesforce executives called a consultant who described the company’s proposed AI fees as a “death knell” on LinkedIn. They asked the consultant whether his customers would view the pricing as an unfair AI tax or would be worth the added cost.",
-    "Exponentials can be difficult to visualize. Agentic tokens in the week of Nov 23: 203 trillion. Projected agentic tokens by the start of December 2027: 5.6 quadrillion."
+    "Exponentials can be difficult to visualize. Agentic tokens in the week of Nov 23: 203 trillion. Projected agentic tokens by the start of December 2027: 5.6 quadrillion.",
+    "It’s our best coding model ever, and further extends Astra’s lead on cost efficiency. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than Gemini 4 Neon, Opus 5.5 and Fable 5.2, at one-third of Opus’s estimated cost per task."
   ]
 }
