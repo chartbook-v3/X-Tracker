@@ -2605,11 +2605,10 @@
     "2131787148231667930",
     "2131794295946686700",
     "2131796049769513259",
-    "2131796001908465930"
+    "2131796001908465930",
+    "2131799742766035282"
   ],
   "title_hashes": [
-    "902c9b493e2bdf5d",
-    "10d4eee222396efa",
     "dcb5bc71d6c609f5",
     "e00c5c5da693b0f7",
     "151e172ab2559fcc",
@@ -5607,10 +5606,11 @@
     "948121b80cdf3dcb",
     "1fa0b784e6e50e9d",
     "28ee071984d935c0",
-    "29f6c4ac976ae6b4"
+    "29f6c4ac976ae6b4",
+    "0ea7c338023ab182",
+    "62464b48391d39b3"
   ],
   "recent_titles": [
-    "It is clearly working well for Dario to make big decisions after talking them through with his horse Calypso at his vacation home in Italy. They are executing at a high level.",
     "With US stocks opening calmly after yesterday’s sharp pullback, this morning’s spotlight is on plunging oil prices, which are pulling US Treasury yields lower. #economy #markets #oil #bonds",
     "It's not that strange. These forms of leisure are optimized for addictiveness, and obviously people will tend to regret things they do out of mere addiction.",
     "Better alignment, better at training Model 7 is Anthropic's first looping model, while OAI has been using loopers since Astra 6, and they still couldn't beat Claude Astra 6.3 will beat the latest public Claude models, but Anthropic will also launch much better mode",
@@ -5759,6 +5759,7 @@
     "Interesting",
     "A fun exploration of Fable 5.2 orchestrating GPT 6.3 Astra (Max effort) subagents in Perplexity. Pure code render of a town in the Arctic. No blender or video generation models.",
     "Nothing is sacred to SI 😂",
-    "the world is math"
+    "the world is math",
+    "The US government is on a major hiring spree. The government job openings rate is now up to 3.6%, its highest since October 2024. This measures the number of vacant government jobs as a % of all filled and available government positions."
   ]
 }
