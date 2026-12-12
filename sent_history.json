@@ -2595,12 +2595,12 @@
     "2131751414070419816",
     "2131759613519573319",
     "2131763883006181789",
-    "2131763065305928144"
+    "2131763065305928144",
+    "2131776475410100377",
+    "2131776958002573772",
+    "2131777505950675383"
   ],
   "title_hashes": [
-    "f24741f37477b56a",
-    "d4d9fcc7965d5108",
-    "88fc00530dfbb7cc",
     "ce96251875666aa9",
     "1ee686e839a54ab1",
     "2af0ae314df4d63a",
@@ -5597,11 +5597,12 @@
     "4b5009f405b93df3",
     "584bf075dfc35691",
     "a5852ad66c130ef1",
-    "ea4dee1aa748cb7c"
+    "ea4dee1aa748cb7c",
+    "4caefde808df4dea",
+    "5ce7b35c4d02a43c",
+    "bb72b82e6a504bb9"
   ],
   "recent_titles": [
-    "The alignment research is finally paying off",
-    "BREAKING: US oil prices fall below $77/barrel for the first time since August 7th.",
     "The UK’s monthly GDP numbers are out: After growing by 0.2% in September, the economy was flat in October.",
     "#Kingston and #Lenovo are named in a new U.S. ITC patent probe covering DDR5, SSDs, and downstream products. Could global memory, PC, and server supply chains face new import risks? 💡More: 🔗",
     "THOUSANDS OF INTERNAL DOCUMENTS LEAKED FROM SAMSUNG ELECTRONICS’ CLOUD-BASED WORK SYSTEM IN A CYBERATTACK.",
@@ -5749,6 +5750,8 @@
     "Instinct at $10 billion... that's just ridiculous. What are VCs thinking? Do they really think there's loyalty to AI agents?",
     "Why AI chips might need glass in the future",
     "BREAKING: The US 2Y/5Y Treasury yield curve has inverted for the first time in nearly 730 days. The US 2Y Treasury yield now stands at 4.76%, above the 5Y Treasury yield of 4.75%.",
-    "I read that as scatology at first. Still works."
+    "I read that as scatology at first. Still works.",
+    "I used the prompt \"Make the most AI-slop video you possibly can\" against Astra 6.3 Ultra in a fresh session in ChatGPT iOS \"Work\" mode and got this monstrosity",
+    "Astra: \"The kitten got zero likes on his birthday and cried hard enough to flood Dubai."
   ]
 }
