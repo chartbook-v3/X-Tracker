@@ -2606,11 +2606,10 @@
     "2131794295946686700",
     "2131796049769513259",
     "2131796001908465930",
-    "2131799742766035282"
+    "2131799742766035282",
+    "2131804590106431526"
   ],
   "title_hashes": [
-    "dcb5bc71d6c609f5",
-    "e00c5c5da693b0f7",
     "151e172ab2559fcc",
     "ddb16534e4d6e920",
     "298b309508c8c03a",
@@ -5608,10 +5607,11 @@
     "28ee071984d935c0",
     "29f6c4ac976ae6b4",
     "0ea7c338023ab182",
-    "62464b48391d39b3"
+    "62464b48391d39b3",
+    "10891b2cfe4d2dbc",
+    "ea5e64a7f97850e7"
   ],
   "recent_titles": [
-    "With US stocks opening calmly after yesterday’s sharp pullback, this morning’s spotlight is on plunging oil prices, which are pulling US Treasury yields lower. #economy #markets #oil #bonds",
     "It's not that strange. These forms of leisure are optimized for addictiveness, and obviously people will tend to regret things they do out of mere addiction.",
     "Better alignment, better at training Model 7 is Anthropic's first looping model, while OAI has been using loopers since Astra 6, and they still couldn't beat Claude Astra 6.3 will beat the latest public Claude models, but Anthropic will also launch much better mode",
     "Let the technology do the talking. 🎬 Watch computer graphics and simulation powered by NVIDIA CUDA-X bring science and engineering to life. As seen at #NVIDIAGTC in Washington, D.C.",
@@ -5760,6 +5760,7 @@
     "A fun exploration of Fable 5.2 orchestrating GPT 6.3 Astra (Max effort) subagents in Perplexity. Pure code render of a town in the Arctic. No blender or video generation models.",
     "Nothing is sacred to SI 😂",
     "the world is math",
-    "The US government is on a major hiring spree. The government job openings rate is now up to 3.6%, its highest since October 2024. This measures the number of vacant government jobs as a % of all filled and available government positions."
+    "The US government is on a major hiring spree. The government job openings rate is now up to 3.6%, its highest since October 2024. This measures the number of vacant government jobs as a % of all filled and available government positions.",
+    "Before buying things for your business or home, ask Grok @Bot to research the best products and prices. It will save you thousands of dollars immediately."
   ]
 }
