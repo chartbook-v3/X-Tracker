@@ -2553,11 +2553,10 @@
     "2131564147037114842",
     "2131547253709873288",
     "2131565293550092600",
-    "2131564920412266606"
+    "2131564920412266606",
+    "2131569901655429287"
   ],
   "title_hashes": [
-    "f0b6f6c194efb2d9",
-    "a707bd9a7ca3335e",
     "5816e41d9d08c52d",
     "a056a58f41dedcd6",
     "7681d65f0a18a14e",
@@ -5555,10 +5554,11 @@
     "ee7dba76eecbcbdd",
     "bdb36a8cc8c8b07b",
     "2847277ee3eb339b",
-    "38a1e719e94c8760"
+    "38a1e719e94c8760",
+    "e6a8876ed02c700c",
+    "f0a846f48a36acfc"
   ],
   "recent_titles": [
-    "Exclusive: AI startups are borrowing earlier and bigger, and some lenders are fielding requests for $20 million to $150 million from companies with no revenue.",
     "China’s AI companies could lose access to computing power in U.S. data centers. “This rule goes even further.",
     "Companies are spending billions to make AI smarter than people. We need an equal effort to make people smarter with AI. That's why I'm building @learnvectorai, a frontier human development lab.",
     "BREAKING: The US House passes a war powers resolution which aims to halt President Trump's military actions against Iran in a 213-208 vote.",
@@ -5707,6 +5707,7 @@
     "Starlink Mini 2 gives you incredible Internet anywhere, powered by its built-in battery!",
     "this is disappointing promise you can do it think bigger!",
     "Perplexity Decider on NVIDIA NIM for developers and enterprises",
-    "Extremely lucky scenario would be an incremental 20GW at the power generation level, but that allows high probability of at least 10GW"
+    "Extremely lucky scenario would be an incremental 20GW at the power generation level, but that allows high probability of at least 10GW",
+    "GPT-5.2 launched a year ago today 🫡"
   ]
 }
