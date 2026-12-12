@@ -2609,12 +2609,11 @@
     "2131799742766035282",
     "2131804590106431526",
     "2131799584922103902",
-    "2131810313263882598"
+    "2131810313263882598",
+    "2131697432878837958",
+    "2131807999442260395"
   ],
   "title_hashes": [
-    "298b309508c8c03a",
-    "094b11cf3a2d7fd3",
-    "a32af93f96048afc",
     "e5b29749e26f64b7",
     "7cf8261f5f4db14a",
     "b57385e6b314c353",
@@ -5611,11 +5610,12 @@
     "10891b2cfe4d2dbc",
     "ea5e64a7f97850e7",
     "caced0e8aca48525",
-    "46ef3434903310f7"
+    "46ef3434903310f7",
+    "b90c46d82d443d07",
+    "a9b88f0ce5da8736",
+    "985415ab069bd15d"
   ],
   "recent_titles": [
-    "Let the technology do the talking. 🎬 Watch computer graphics and simulation powered by NVIDIA CUDA-X bring science and engineering to life. As seen at #NVIDIAGTC in Washington, D.C.",
-    "Open-source is profoundly American. Freedom of speech and freedom of religion are foundational to our country. Every American is free to choose their own values rather than having them mandated by the state or a handful of institutions.",
     "U.S. businesses are turning to open-source AI models they can download and customize. We found that many developers are still in the early stages of figuring out how to prevent misuse once those models are released.",
     "They are slowly breaking away from the pack",
     "Nvidia CEO Jensen Huang told the House Intelligence Committee in closed-door testimony that the company plans to rent its chips to some regional cloud providers rather than sell them, and keep ownership of the servers.",
@@ -5763,6 +5763,8 @@
     "The US government is on a major hiring spree. The government job openings rate is now up to 3.6%, its highest since October 2024. This measures the number of vacant government jobs as a % of all filled and available government positions.",
     "Before buying things for your business or home, ask Grok @Bot to research the best products and prices. It will save you thousands of dollars immediately.",
     "GPT-6.3 for research-grade simulation:",
-    "A journey through time. Rendered in pure code by Perplexity Computer. Orchestrated by Fable 5.2 with Astra 6.3 subagents writing shaders and a custom webGL renderer."
+    "A journey through time. Rendered in pure code by Perplexity Computer. Orchestrated by Fable 5.2 with Astra 6.3 subagents writing shaders and a custom webGL renderer.",
+    "There's a good deal of poetic license here, but one notable error I should mention: it wasn't clueless Yahoo employees who rewrote the editor in C++, but Trevor Blackwell, after I left.",
+    "We decided to lean in to December grimness and watch The Hound of the Baskervilles."
   ]
 }
