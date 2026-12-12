@@ -2634,11 +2634,10 @@
     "2131861953236934938",
     "2131870791688175710",
     "2131869628229988478",
-    "2131877805571092747"
+    "2131877805571092747",
+    "2131886021113713028"
   ],
   "title_hashes": [
-    "07a048f76e73952f",
-    "34954d7308b70a74",
     "a30f665d17d28313",
     "8634a96f3bbe711b",
     "36cba95be5fdcdec",
@@ -5636,10 +5635,11 @@
     "8fd1cd0445b89a63",
     "80420845a85b52ab",
     "e7002aeefc728295",
-    "14b681b38369e8cb"
+    "14b681b38369e8cb",
+    "22545fa116042836",
+    "8f4ed5a23801c52d"
   ],
   "recent_titles": [
-    "This is exactly wrong. The factual reality is that open-source enables cyber *defense* The TRACE act would hurt the ability of American companies and individuals to defend themselves from cyber terrorists.",
     "Open-source gives people and is absolutely essential for cyber-defense. Open-source is good for American national security.",
     "2/ PSIVal is part of how we're building personal superintelligence for everyone. read more here",
     "A lawyer for Lisa Cook raised concerns Friday that Monday's inquiry at the White House looks like “an ambush” to build a criminal case against her after Kevin Hassett, one of the officials reviewing her case, said that DOJ lawyers would present evidence. https:",
@@ -5788,6 +5788,7 @@
     "ew when did windows start showing file size to the nearest unit. Now it's really hard to see what's the biggest file. It was easy when it was all KB.",
     "6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and it can even order you a lobster salad",
     "If anything, that understated the progress that will happen by 2035. I wonder what people who lived in 1035 would think of modern civilization.",
-    "Perplexity Multiagent is a beast. It can divide computation into parallel specialist agents (Neon and Opus here) and do the work of an entire team of analysts and scientists in a single prompt."
+    "Perplexity Multiagent is a beast. It can divide computation into parallel specialist agents (Neon and Opus here) and do the work of an entire team of analysts and scientists in a single prompt.",
+    "It seems notable to me that Astra 6.2 came out on November 17th and Astra 6.3 on December 11th - that's three and a half weeks between releases 6.3 feels like a HUGE upgrade on 6.2 - any credible commentary out there on how OpenAI may have pulled tha"
   ]
 }
