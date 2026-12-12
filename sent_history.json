@@ -2540,11 +2540,10 @@
     "2131530575043493916",
     "2131533716837249419",
     "2131509347549426058",
-    "2131538005672481191"
+    "2131538005672481191",
+    "2131468800231088159"
   ],
   "title_hashes": [
-    "e33d80830e50759f",
-    "b9286a8297c1434c",
     "dc2a1457cb3e7b00",
     "428b413a2de1de5b",
     "6e8a74a4ec3bc26e",
@@ -5542,10 +5541,11 @@
     "58f3855f95756019",
     "bf6c91800f336222",
     "492a16999888fea2",
-    "c5eced39875288b1"
+    "c5eced39875288b1",
+    "d56a702525ef178a",
+    "52869ef73f11f6b7"
   ],
   "recent_titles": [
-    "I would suggest current and likely-future members of Project Tapestry: EU, India, UAE, Vietnam, Japan, Korea, Switzerland, Bhutan, and seversl others. Paging @pentagoniac.",
     "Yowza. Nano banana 3 in a single shot: \"a stunning poster for hamlet, made completely out of the text in act 3 scene 1\" at 4000x6000 resolution.",
     "The chain-of-though for the Gemini 3 models was always kind of grim, but the Gemini 4 models just seem to be so happy when things are going well.",
     "Also did this one, and this is an image model!",
@@ -5694,6 +5694,7 @@
     "I'm deeply disappointed by every SF billionaire who fails to rebuild the Sutro Baths, so I guess this will have to do for the moment",
     "WSJ: OpenAI’s Revenue from Major Customers Plunged in November; Enterprise Product Revenue Missed Target by 42% The Wall Street Journal (WSJ), citing internal documents, reported that OpenAI fell short of its Q4 revenue targets across nearly all busin",
     "Here's a bicycle riding a pelican for good measure",
-    "It’s interesting that OpenAI missed its advertising revenue target as well. The failure of GPT-6.2 Astra shouldn’t have anything to do with ad revenue growth, right?"
+    "It’s interesting that OpenAI missed its advertising revenue target as well. The failure of GPT-6.2 Astra shouldn’t have anything to do with ad revenue growth, right?",
+    "Same price as GPT-6.2 Astra: $8/M input, $0.40/M cached input, $40/M output, with a 1.05M token context window. Use it now:"
   ]
 }
