@@ -2554,11 +2554,10 @@
     "2131547253709873288",
     "2131565293550092600",
     "2131564920412266606",
-    "2131569901655429287"
+    "2131569901655429287",
+    "2131571723019735066"
   ],
   "title_hashes": [
-    "5816e41d9d08c52d",
-    "a056a58f41dedcd6",
     "7681d65f0a18a14e",
     "93d862fd45ae7333",
     "d1469c9177681991",
@@ -5556,10 +5555,11 @@
     "2847277ee3eb339b",
     "38a1e719e94c8760",
     "e6a8876ed02c700c",
-    "f0a846f48a36acfc"
+    "f0a846f48a36acfc",
+    "9d0b3d52bcd91ca0",
+    "33e9295363a13487"
   ],
   "recent_titles": [
-    "China’s AI companies could lose access to computing power in U.S. data centers. “This rule goes even further.",
     "Companies are spending billions to make AI smarter than people. We need an equal effort to make people smarter with AI. That's why I'm building @learnvectorai, a frontier human development lab.",
     "BREAKING: The US House passes a war powers resolution which aims to halt President Trump's military actions against Iran in a 213-208 vote.",
     "Pls don’t. Let’s not do that.",
@@ -5708,6 +5708,7 @@
     "this is disappointing promise you can do it think bigger!",
     "Perplexity Decider on NVIDIA NIM for developers and enterprises",
     "Extremely lucky scenario would be an incremental 20GW at the power generation level, but that allows high probability of at least 10GW",
-    "GPT-5.2 launched a year ago today 🫡"
+    "GPT-5.2 launched a year ago today 🫡",
+    "ICYMI: the GPT moment for brain modeling: universal brain model from the formidable MSL FAIR Brain & AI team"
   ]
 }
