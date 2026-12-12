@@ -2578,12 +2578,11 @@
     "2131501940706361531",
     "2131491913387712596",
     "2131606595498893821",
-    "2131610620483228027"
+    "2131610620483228027",
+    "2131609238266958286",
+    "2131616103574966279"
   ],
   "title_hashes": [
-    "5d226e00a2f0a838",
-    "cda7fdf6746336fe",
-    "1b8a03e7f928d4c7",
     "370482f11f348e43",
     "4b821a51eacd7925",
     "88e00e34f28100a3",
@@ -5580,11 +5579,12 @@
     "4de4c7d4e2eb4814",
     "b5c383e1cb5560d2",
     "e35545a198a3ad39",
-    "f75880c863ebd4ec"
+    "f75880c863ebd4ec",
+    "e0985ee80478b7b8",
+    "09a6592d0807d1b2",
+    "23a1a5d88c26ea90"
   ],
   "recent_titles": [
-    "Amazing work from @JeanRemiKing and his team!",
-    "It’s awesome",
     "A great talk on how to design an LLM Training Framework from scratch. We’re using this internally right now at Perplexity",
     "How’s the temperature feeling in the Singularity?",
     "What’s the list of stuff it *hasn’t* solved? Might be shorter 😂",
@@ -5732,6 +5732,8 @@
     "Barkin was asked this morning about whether it would be better to target nominal spending. He raised the issue of how this is harder to communicate to the public when rates are rising.",
     "They shortened the FOMC statement and yet keep using real estate there to affirm the ample reserves regime.",
     "One year later exactly, Astra 6.3 in Persistent mode with the same two prompts: \"create a visually interesting shader that can run in twigl-dot-app make it like an infinite city of neo-gothic towers partially drowned in a stormy ocean with large waves\" and \"make it",
-    "It's SK Hynix"
+    "It's SK Hynix",
+    "Here it is in one video. And the Twigl link:",
+    "How are you feeling about AI/SI these days?"
   ]
 }
