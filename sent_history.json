@@ -2558,12 +2558,12 @@
     "2131571723019735066",
     "2131572499267850508",
     "2131577438459383833",
-    "2131583150673322473"
+    "2131583150673322473",
+    "2131570395572842785",
+    "2131571309171892593",
+    "2131571798068371678"
   ],
   "title_hashes": [
-    "302e4b9d7a3ad5d4",
-    "c58c46ee6b733c5e",
-    "ef7f27e31986674b",
     "93a81ee6c64e2921",
     "641caa45ee1cfe87",
     "8bf30e9095aef5ec",
@@ -5560,12 +5560,12 @@
     "33e9295363a13487",
     "4faa22735d8bbcf6",
     "304a5873da65e0dd",
-    "9f039ee866408622"
+    "9f039ee866408622",
+    "2c9647d4d7c2b506",
+    "5dfe99b48147ee96",
+    "0ab69c03a82a0d5d"
   ],
   "recent_titles": [
-    "Love it when a plan comes together.",
-    "Average 30-Year Mortgage Rate in the US… 1970s: 8.9% 1980s: 12.7% 1990s: 8.1% 2000s: 6.3% 2010s: 4.1% 2020s: 5.4% --- All-Time Low (Jan 2021): 2.65% 2023 Peak (Oct 2023): 7.79% Today's Rate: 7.23%",
-    "The Nvidia scandal may be reshaping who holds influence over AI policy in the White House. “The White House actually asked for this provision to be added, which we reported a few weeks ago.",
     "Global Central Bank Update: -Hong Kong hiked rates for the 2nd time this year, 25 bps move up to 4.50%. -Saudi Arabia hiked rates for the 2nd time this year, 25 bps move up to 4.75%.",
     "#Micron’s Dec. 17 earnings could set the tone for the 2027 memory market. Will pricing momentum hold as supply and demand dynamics shift?",
     "sqlite-utils supports database migrations, so you can create a sequence of migrations and then replay them against different databases - here's a video demo showing the CLI commands for recording and then executing migrations against SQLite",
@@ -5712,6 +5712,9 @@
     "ICYMI: the GPT moment for brain modeling: universal brain model from the formidable MSL FAIR Brain & AI team",
     "Keenly watching AI progress in this area",
     "there are no coincidences",
-    "Boring Company adds two more stations in Vegas!"
+    "Boring Company adds two more stations in Vegas!",
+    "check out its wave simulation lol",
+    "Very impressive",
+    "GLM 5.4 was an expensive experiment for Zhipu"
   ]
 }
