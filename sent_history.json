@@ -2544,11 +2544,10 @@
     "2131468800231088159",
     "2131545961357005059",
     "2131546209353634026",
-    "2131547103805469059"
+    "2131547103805469059",
+    "2131552947448274952"
   ],
   "title_hashes": [
-    "0e742f6d81a1521d",
-    "179e23defbf37fde",
     "f7e12712058ee9ad",
     "36a580a13e96afaa",
     "443564eef9700054",
@@ -5546,10 +5545,11 @@
     "c5b7ef46e101815e",
     "8722d3b47e0c418d",
     "820843ed74b42052",
-    "df2e47d63ddc6240"
+    "df2e47d63ddc6240",
+    "03201705cfed9996",
+    "c748687ad370694f"
   ],
   "recent_titles": [
-    "The Interest Expense on US Public Debt hit $1.4 trillion over the last 12 months, another record high. If it continues to increase at the current pace it will soon be the largest line item in the Federal budget, surpassing Social Security.",
     "Also, this is the same infrastructure that powers Perplexity Computer and teammates. Secure, fungible, and reliable browser sandboxes in the cloud.",
     "Tariffs went up and companies raised prices. Then $131 billion in tariffs were refunded to companies. But consumers didn't get any refund and many of those companies raised prices even more.",
     "On BU Bench V2.1 (200 live web tasks), we ran each model twice on the same Chromium build and sandbox, once with its provider's own browser tools and once with ours, and saw higher performance inside our harness + tool combination for the same mode",
@@ -5698,6 +5698,7 @@
     "Same price as GPT-6.2 Astra: $8/M input, $0.40/M cached input, $40/M output, with a 1.05M token context window. Use it now:",
     "\"Nothing else comes close in competency of design, speed, or token efficiency.\" ❤️",
     "i love to see this",
-    "Two wins for AMD at last night’s @GlobalSemi Awards 👏 Proud to be named Most Respected Public Semiconductor Company and Analyst Favorite Semiconductor Company. Thanks to our teams, customers and partners. Congrats to all the honorees!"
+    "Two wins for AMD at last night’s @GlobalSemi Awards 👏 Proud to be named Most Respected Public Semiconductor Company and Analyst Favorite Semiconductor Company. Thanks to our teams, customers and partners. Congrats to all the honorees!",
+    "BREAKING: Restoration Hardware stock, $RH, closed the day down -23% after its CEO warned that the US housing market downturn has “intensified” in recent months. The stock is now down -91% from its record high."
   ]
 }
