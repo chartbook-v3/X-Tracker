@@ -2576,11 +2576,10 @@
     "2131593749520416939",
     "2131601705741557950",
     "2131501940706361531",
-    "2131491913387712596"
+    "2131491913387712596",
+    "2131606595498893821"
   ],
   "title_hashes": [
-    "d1af0cfd957e988e",
-    "ed3e8eac8eed67a3",
     "ff40b6c74dd80579",
     "5d226e00a2f0a838",
     "cda7fdf6746336fe",
@@ -5578,10 +5577,11 @@
     "cdf3e44a6cd3d234",
     "f518ddea344ac83c",
     "8cfa4ad40a84e27e",
-    "4de4c7d4e2eb4814"
+    "4de4c7d4e2eb4814",
+    "b5c383e1cb5560d2",
+    "e35545a198a3ad39"
   ],
   "recent_titles": [
-    "Blog Post with benchmarks:",
     "U can squeeze a lot of juice out of an open model with the best cyber capability Great work from Fireworks",
     "Amazing work from @JeanRemiKing and his team!",
     "It’s awesome",
@@ -5730,6 +5730,7 @@
     "This is not the same thing as the argument that, like electricity, it will take decades before there is real value from AI. In fact, research shows the vast majority of companies have ROI from AI already.",
     "Hopes for an early December equity rebound were dashed despite falling oil prices and lower Treasury yields, as unease over the AI stack spread.",
     "Barkin was asked this morning about whether it would be better to target nominal spending. He raised the issue of how this is harder to communicate to the public when rates are rising.",
-    "They shortened the FOMC statement and yet keep using real estate there to affirm the ample reserves regime."
+    "They shortened the FOMC statement and yet keep using real estate there to affirm the ample reserves regime.",
+    "One year later exactly, Astra 6.3 in Persistent mode with the same two prompts: \"create a visually interesting shader that can run in twigl-dot-app make it like an infinite city of neo-gothic towers partially drowned in a stormy ocean with large waves\" and \"make it"
   ]
 }
