@@ -2611,11 +2611,10 @@
     "2131799584922103902",
     "2131810313263882598",
     "2131697432878837958",
-    "2131807999442260395"
+    "2131807999442260395",
+    "2131811425643594113"
   ],
   "title_hashes": [
-    "e5b29749e26f64b7",
-    "7cf8261f5f4db14a",
     "b57385e6b314c353",
     "f6db43182adc8055",
     "a691a57e4c1228e9",
@@ -5613,10 +5612,11 @@
     "46ef3434903310f7",
     "b90c46d82d443d07",
     "a9b88f0ce5da8736",
-    "985415ab069bd15d"
+    "985415ab069bd15d",
+    "3768b713b4d40a6a",
+    "7747916fa4778775"
   ],
   "recent_titles": [
-    "U.S. businesses are turning to open-source AI models they can download and customize. We found that many developers are still in the early stages of figuring out how to prevent misuse once those models are released.",
     "They are slowly breaking away from the pack",
     "Nvidia CEO Jensen Huang told the House Intelligence Committee in closed-door testimony that the company plans to rent its chips to some regional cloud providers rather than sell them, and keep ownership of the servers.",
     "Here's the link to this morning's conversation on CNBC's Squawk Box. Thank you, Becky and Andrew. #economy #markets @cnbc @SquawkCNBC @BeckyQuick @andrewrsorkin",
@@ -5765,6 +5765,7 @@
     "GPT-6.3 for research-grade simulation:",
     "A journey through time. Rendered in pure code by Perplexity Computer. Orchestrated by Fable 5.2 with Astra 6.3 subagents writing shaders and a custom webGL renderer.",
     "There's a good deal of poetic license here, but one notable error I should mention: it wasn't clueless Yahoo employees who rewrote the editor in C++, but Trevor Blackwell, after I left.",
-    "We decided to lean in to December grimness and watch The Hound of the Baskervilles."
+    "We decided to lean in to December grimness and watch The Hound of the Baskervilles.",
+    "It really is worth a quick click, as you can see from the prompts (in the thread) this was essentially designed by the AI as well, and there is a surprising amount of depth in the simulation (including puppet shows conducted by traveling theater troupes about even"
   ]
 }
