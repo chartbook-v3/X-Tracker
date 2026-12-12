@@ -2541,13 +2541,12 @@
     "2131533716837249419",
     "2131509347549426058",
     "2131538005672481191",
-    "2131468800231088159"
+    "2131468800231088159",
+    "2131545961357005059",
+    "2131546209353634026",
+    "2131547103805469059"
   ],
   "title_hashes": [
-    "dc2a1457cb3e7b00",
-    "428b413a2de1de5b",
-    "6e8a74a4ec3bc26e",
-    "260a90ced6bf4886",
     "0e742f6d81a1521d",
     "179e23defbf37fde",
     "f7e12712058ee9ad",
@@ -5543,12 +5542,13 @@
     "492a16999888fea2",
     "c5eced39875288b1",
     "d56a702525ef178a",
-    "52869ef73f11f6b7"
+    "52869ef73f11f6b7",
+    "c5b7ef46e101815e",
+    "8722d3b47e0c418d",
+    "820843ed74b42052",
+    "df2e47d63ddc6240"
   ],
   "recent_titles": [
-    "Yowza. Nano banana 3 in a single shot: \"a stunning poster for hamlet, made completely out of the text in act 3 scene 1\" at 4000x6000 resolution.",
-    "The chain-of-though for the Gemini 3 models was always kind of grim, but the Gemini 4 models just seem to be so happy when things are going well.",
-    "Also did this one, and this is an image model!",
     "The Interest Expense on US Public Debt hit $1.4 trillion over the last 12 months, another record high. If it continues to increase at the current pace it will soon be the largest line item in the Federal budget, surpassing Social Security.",
     "Also, this is the same infrastructure that powers Perplexity Computer and teammates. Secure, fungible, and reliable browser sandboxes in the cloud.",
     "Tariffs went up and companies raised prices. Then $131 billion in tariffs were refunded to companies. But consumers didn't get any refund and many of those companies raised prices even more.",
@@ -5695,6 +5695,9 @@
     "WSJ: OpenAI’s Revenue from Major Customers Plunged in November; Enterprise Product Revenue Missed Target by 42% The Wall Street Journal (WSJ), citing internal documents, reported that OpenAI fell short of its Q4 revenue targets across nearly all busin",
     "Here's a bicycle riding a pelican for good measure",
     "It’s interesting that OpenAI missed its advertising revenue target as well. The failure of GPT-6.2 Astra shouldn’t have anything to do with ad revenue growth, right?",
-    "Same price as GPT-6.2 Astra: $8/M input, $0.40/M cached input, $40/M output, with a 1.05M token context window. Use it now:"
+    "Same price as GPT-6.2 Astra: $8/M input, $0.40/M cached input, $40/M output, with a 1.05M token context window. Use it now:",
+    "\"Nothing else comes close in competency of design, speed, or token efficiency.\" ❤️",
+    "i love to see this",
+    "Two wins for AMD at last night’s @GlobalSemi Awards 👏 Proud to be named Most Respected Public Semiconductor Company and Analyst Favorite Semiconductor Company. Thanks to our teams, customers and partners. Congrats to all the honorees!"
   ]
 }
