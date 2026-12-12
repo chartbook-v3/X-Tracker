@@ -2548,12 +2548,11 @@
     "2131552947448274952",
     "2131507496208748773",
     "2131554401815089555",
-    "2131562604263014586"
+    "2131562604263014586",
+    "2131563586795483634",
+    "2131564147037114842"
   ],
   "title_hashes": [
-    "2acf184ea16ef4d7",
-    "14de035651030024",
-    "84e1be81f43238f2",
     "a0af25a32c245572",
     "4d8cc6c2198f3c28",
     "71933d18ba4616b1",
@@ -5550,11 +5549,12 @@
     "c748687ad370694f",
     "a46bb04ddfea024a",
     "ea0ee7be7fa103ad",
-    "a836ddaa3e12d7ef"
+    "a836ddaa3e12d7ef",
+    "337ce15e5ce1b14c",
+    "cbb2b051dbbb6ee6",
+    "4335fd3b48478d5d"
   ],
   "recent_titles": [
-    "The S&P 500 fell 2.9% today, the 3rd largest decline of the year (largest was on Nov 5 & 2nd largest was on Nov 20). While painful, days like today are the primary reason why you earn a higher return from equities than bonds/cash in the long run.",
-    "Will AI agents replace humans as Salesforce’s primary users? “Do you see a human consuming a UI layer in two to three years? Probably not.",
     "BREAKING: Nvidia, $NVDA, CEO Jensen Huang's full statement to the US House Intelligence Committee has been released. Key takeaways from the statement: 1. Huang apologizes for his affair and acknowledges \"poor judgment\" regarding security 2.",
     "Impressive. When I was in grad school and saw AlphaFold happen, I was told that cryo-EM-to-3D mapping was the next big problem to crack, and it would take a few years. Now a frontier model can do it in a few hours.",
     "Top 10 foundry revenue rose 13.9% QoQ to a record US$60.94B in 3Q26.",
@@ -5702,6 +5702,8 @@
     "BREAKING: Restoration Hardware stock, $RH, closed the day down -23% after its CEO warned that the US housing market downturn has “intensified” in recent months. The stock is now down -91% from its record high.",
     "which researcher i think will do the best dj set",
     "Perplexity is really good at physical engineering tasks, such as building 3D models of F1 cars.",
-    "It's December 11th... do we think we'll end the year with Gemini 4 Neon, Claude Fable 5.2, and OpenAI GPT-6.3 Astra, or do any of the top three labs have one more model release in store for us?"
+    "It's December 11th... do we think we'll end the year with Gemini 4 Neon, Claude Fable 5.2, and OpenAI GPT-6.3 Astra, or do any of the top three labs have one more model release in store for us?",
+    "Q4 was really bad for OpenAI Astra 6.3 is good But, Anthropic will soon drop Opus Next as well",
+    "Starlink Mini 2 gives you incredible Internet anywhere, powered by its built-in battery!"
   ]
 }
