@@ -2563,11 +2563,10 @@
     "2131571309171892593",
     "2131571798068371678",
     "2131587244045877295",
-    "2131587883739861226"
+    "2131587883739861226",
+    "2131578937717539270"
   ],
   "title_hashes": [
-    "8bf30e9095aef5ec",
-    "a510e13d273121e3",
     "87bc70130e86d4dc",
     "2d55b44ce7086ec1",
     "19948beef221acd1",
@@ -5565,10 +5564,11 @@
     "5dfe99b48147ee96",
     "0ab69c03a82a0d5d",
     "9a2c2a35f90c05d7",
-    "231fc1c7eebb0ca3"
+    "231fc1c7eebb0ca3",
+    "3b2292477f056dac",
+    "a277ae75eaa395ff"
   ],
   "recent_titles": [
-    "sqlite-utils supports database migrations, so you can create a sequence of migrations and then replay them against different databases - here's a video demo showing the CLI commands for recording and then executing migrations against SQLite",
     "Investors beware: Over the last 5 weeks, something appears to have changed in the way headlines are being framed by the media.",
     "Anthropic is also loopmaxxing now",
     "The most absurd number in CPI? According to the US Government, the cost of health insurance has declined 33% over the last 4 years...",
@@ -5717,6 +5717,7 @@
     "Very impressive",
     "GLM 5.4 was an expensive experiment for Zhipu",
     "Dario owns Washington.",
-    "Starlink is awesome"
+    "Starlink is awesome",
+    "So the Overhang between what the current models can do as of today and how long it will be until that full capability is actually exploited in the economy has to be over a decade right now."
   ]
 }
