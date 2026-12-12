@@ -2631,11 +2631,10 @@
     "2131837838727467199",
     "2131850007171244512",
     "2131841253012570436",
-    "2131861953236934938"
+    "2131861953236934938",
+    "2131870791688175710"
   ],
   "title_hashes": [
-    "5a26a7dcf6b6f679",
-    "6aef92b07a12d1da",
     "b48a2dafc5368eca",
     "71ad4e3c30524073",
     "aeac9699900bf6e5",
@@ -5633,10 +5632,11 @@
     "2c413daaecfd9672",
     "b191968927be782b",
     "992ab87603c4d184",
-    "704b6c944866b445"
+    "704b6c944866b445",
+    "fa02e46a64637456",
+    "8fd1cd0445b89a63"
   ],
   "recent_titles": [
-    "1/ we're sharing PSIVal, a new benchmark for personal AI agents. we want people to be able to hand off work and get time back. to make that possible, an agent needs strong memory, adaptivity, and discretion.",
     "denmark finally got onboard",
     "For inter-disciplinary tasks like building a landing page, chaining multiple models can do a much better job than asking any single model to do the whole thing on its own.",
     "This is exactly wrong. The factual reality is that open-source enables cyber *defense* The TRACE act would hurt the ability of American companies and individuals to defend themselves from cyber terrorists.",
@@ -5785,6 +5785,7 @@
     "Here is how big the gap in 3D is between GPT-6 and GPT-6.3, just a few months later.",
     "What you can build with Astra 6.3 on Perplexity: a mecha/transformers genre-based game where you battle enemies on 6 different fictional planets, each unlocking after you finish the previous planet, everything built end to end on the cloud.",
     "Side-by-side comparison.",
-    "ew when did windows start showing file size to the nearest unit. Now it's really hard to see what's the biggest file. It was easy when it was all KB."
+    "ew when did windows start showing file size to the nearest unit. Now it's really hard to see what's the biggest file. It was easy when it was all KB.",
+    "6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and it can even order you a lobster salad"
   ]
 }
