@@ -2550,11 +2550,10 @@
     "2131554401815089555",
     "2131562604263014586",
     "2131563586795483634",
-    "2131564147037114842"
+    "2131564147037114842",
+    "2131547253709873288"
   ],
   "title_hashes": [
-    "a0af25a32c245572",
-    "4d8cc6c2198f3c28",
     "71933d18ba4616b1",
     "83c6565b93501246",
     "f0b6f6c194efb2d9",
@@ -5552,10 +5551,11 @@
     "a836ddaa3e12d7ef",
     "337ce15e5ce1b14c",
     "cbb2b051dbbb6ee6",
-    "4335fd3b48478d5d"
+    "4335fd3b48478d5d",
+    "ee7dba76eecbcbdd",
+    "bdb36a8cc8c8b07b"
   ],
   "recent_titles": [
-    "BREAKING: Nvidia, $NVDA, CEO Jensen Huang's full statement to the US House Intelligence Committee has been released. Key takeaways from the statement: 1. Huang apologizes for his affair and acknowledges \"poor judgment\" regarding security 2.",
     "Impressive. When I was in grad school and saw AlphaFold happen, I was told that cryo-EM-to-3D mapping was the next big problem to crack, and it would take a few years. Now a frontier model can do it in a few hours.",
     "Top 10 foundry revenue rose 13.9% QoQ to a record US$60.94B in 3Q26.",
     "Exclusive: AI startups are borrowing earlier and bigger, and some lenders are fielding requests for $20 million to $150 million from companies with no revenue.",
@@ -5704,6 +5704,7 @@
     "Perplexity is really good at physical engineering tasks, such as building 3D models of F1 cars.",
     "It's December 11th... do we think we'll end the year with Gemini 4 Neon, Claude Fable 5.2, and OpenAI GPT-6.3 Astra, or do any of the top three labs have one more model release in store for us?",
     "Q4 was really bad for OpenAI Astra 6.3 is good But, Anthropic will soon drop Opus Next as well",
-    "Starlink Mini 2 gives you incredible Internet anywhere, powered by its built-in battery!"
+    "Starlink Mini 2 gives you incredible Internet anywhere, powered by its built-in battery!",
+    "this is disappointing promise you can do it think bigger!"
   ]
 }
