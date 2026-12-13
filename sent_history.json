@@ -2656,14 +2656,12 @@
     "2131984536808649158",
     "2131988660384076176",
     "2132030874157801477",
-    "2132036542164312338"
+    "2132036542164312338",
+    "2132037814913257755",
+    "2132045073579643187",
+    "2132046597387178193"
   ],
   "title_hashes": [
-    "02e251869e076c6b",
-    "53e0837eceb2b067",
-    "792248a5c49bd42c",
-    "618c270089877163",
-    "b697e29a8a172f70",
     "fcd8d7d9513aaf46",
     "d2fd3c1f799a4894",
     "1a93ed0c0e8864a6",
@@ -5658,12 +5656,14 @@
     "fd2d9687ce84429f",
     "fa5617f0393971fd",
     "80dcbe19cb5318ba",
-    "4951da36ee91a57b"
+    "4951da36ee91a57b",
+    "786ede49d79c4870",
+    "24d761af12d4e014",
+    "966ac0f3d1a308da",
+    "cfe14bc8cbe9a3e1",
+    "f3c6a924783fbe3f"
   ],
   "recent_titles": [
-    "There are little interiors & even skywhales, all conceived of entirely by the AI & done in code. I had to stop the AI from using image generators and stick with code (it likes to use tools as a shortcut) but the results are pretty neat.",
-    "we've been listening to the feedback, we will always work hard to iterate and improve:",
-    "Better-looking Sites. Better-working apps. GPT-6.3 Astra launches with improved frontend capability, resulting in more beautiful layouts, spacing, and typography.",
     "With Persistent mode, GPT-6.3 Astra can spend more time, even over a day, on one request. That extra time allows it to explore more ambitious approaches and improve its work through repeated experimentation.",
     "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users. In the API, gpt-6.3-astra is our fastest frontier model to date, with the same standard pricing as GPT-6.2 Astra.",
     "I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant.",
@@ -5810,6 +5810,9 @@
     "As I said many years ago, manually driving a combustion engine car will be like riding a horse while using a flip phone. Fully autonomous electric vehicles will be ~100% of distance driven. Obviously.",
     "GPT 6.3 Astra has crossed 100B tokens (external usage) in a little over 24 hours on Perplexity. Growing super fast in terms of users explicitly picking on model selector.",
     "South Korean media report that Broadcom and Japan’s TOPPAN plan to build a pilot production line for glass substrates in Singapore next year. The line will reportedly have a production capacity of around 15,000 panels per month.",
-    "Mellanox compatibility is present becuz the Chinese build heterogeneous clusters (Nvidia+ Huawei) U need a similar scale out protocol if u want to build a heterogeneous cluster"
+    "Mellanox compatibility is present becuz the Chinese build heterogeneous clusters (Nvidia+ Huawei) U need a similar scale out protocol if u want to build a heterogeneous cluster",
+    "Seeing one of my favorite X accounts start auto-generating posts with AI felt worse than having my childhood sweetheart stolen from me.",
+    "What is silly is to think that mentioning one example implies the exclusion of other examples. What is very silly is to insult someone of silliness by making this wrong assumption.",
+    "Many, many people understood perfectly what I meant. Some of these people invested $1B in my company."
   ]
 }
