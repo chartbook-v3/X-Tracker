@@ -2693,11 +2693,11 @@
     "2132194415288660478",
     "2132199771121332442",
     "2132196662814892131",
-    "2132195092957909002"
+    "2132195092957909002",
+    "2132207177377210395",
+    "2132211833134325855"
   ],
   "title_hashes": [
-    "e8e96898dc72410a",
-    "9b79b45bd777a758",
     "4646ee71f9a0620e",
     "5ce457a268379e08",
     "883c956954fa0ffa",
@@ -5695,10 +5695,11 @@
     "fadf2d2394ab4c11",
     "61d4a19fe03b4d12",
     "ce6be0bcd997bbe6",
-    "063b1662c37e8087"
+    "063b1662c37e8087",
+    "991628e6a0061e3d",
+    "ecfe856765bbc152"
   ],
   "recent_titles": [
-    "WSJ: OpenAI’s Revenue from Major Customers Plunged in November; Enterprise Product Revenue Missed Target by 42% The Wall Street Journal (WSJ), citing internal documents, reported that OpenAI fell short of its Q4 revenue targets across nearly all busin",
     "Here's a bicycle riding a pelican for good measure",
     "It’s interesting that OpenAI missed its advertising revenue target as well. The failure of GPT-6.2 Astra shouldn’t have anything to do with ad revenue growth, right?",
     "Same price as GPT-6.2 Astra: $8/M input, $0.40/M cached input, $40/M output, with a 1.05M token context window. Use it now:",
@@ -5847,6 +5848,7 @@
     "Great work from @willdepue finding 27,000 to 40,000 Blackwell GPUs in China. And terrible that any Blackwells were successfully smuggled. Important context: Nvidia has sold nearly 10 million Blackwells.",
     "Productive discussion with Australian Prime Minister @AlboMP at the G20 today on why innovation and tech safety must go hand in hand.",
     "There’s a strong correlation between those who know how to get out the best out of AIs and those who have intellectual humility.",
-    "Ridiculous to characterize 40,000 Blackwells as a “large amount” when they have sold roughly 10 million Blackwells to date."
+    "Ridiculous to characterize 40,000 Blackwells as a “large amount” when they have sold roughly 10 million Blackwells to date.",
+    "A mental exercise: assume a future AI model can be dropped into any job at a company and, if hooked up into the company's systems & data, it will figure out how to do that job."
   ]
 }
