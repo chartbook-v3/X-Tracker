@@ -2678,13 +2678,11 @@
     "2132140881524498599",
     "2132163851630317953",
     "2132169589597593880",
-    "2132172441791128013"
+    "2132172441791128013",
+    "2132167442856300956",
+    "2132169365642694839"
   ],
   "title_hashes": [
-    "2a11f396c0c05e49",
-    "c6dad5417a2b5d68",
-    "aac71324db673b0f",
-    "84f0cac72a397ba7",
     "5b30bf972ab0555e",
     "e04c94a031d70efe",
     "3cacd0749b6cdb0c",
@@ -5680,11 +5678,13 @@
     "aa2866d9079b04fa",
     "546133634d0e8ae6",
     "68d0d95f26fdc395",
-    "e984c76b0aefde0e"
+    "e984c76b0aefde0e",
+    "04620bd0439b90e6",
+    "83a67515d59403ad",
+    "8b81260484f161c2",
+    "ab87bda6de0f27af"
   ],
   "recent_titles": [
-    "The Information | TITV | December 11, 2026",
-    "Absolutely breathtaking. 6.3 Astra looks incredible",
     "Nvidia’s past efforts to build recurring revenue didn’t stick. Renting out its chips could be different.",
     "Business Insider: OpenAI is targeting an IPO in the first half of 2027.",
     "Ahead of launch, AMD engineers tested @OpenAI’s GPT-6.3. “GPT-6.3 handled demanding hardware tasks quickly and asked useful questions when it needed more context.",
@@ -5832,6 +5832,8 @@
     "I had 6.3 Astra iterate on my RTS and its branch now looks like this",
     "A founder told me he loved working on his startup because it was the first work he'd done that connected all the things he knew about. I think this is often true.",
     "What are you building with Gemini 4 this weekend?",
-    "Keep watching emotion and sentiment. Tomorrow, Oracle, $ORCL, will report earnings with a massive implied move of +/- 15%, likely moving hundreds of billions of dollars worth of S&P 500 market cap."
+    "Keep watching emotion and sentiment. Tomorrow, Oracle, $ORCL, will report earnings with a massive implied move of +/- 15%, likely moving hundreds of billions of dollars worth of S&P 500 market cap.",
+    "5 years later, you will almost certainly regret dropping out.",
+    "Same at Meta. Meta had internal demos of various chatbots in 2021/2022. But the risk-benefit analysis of releasing more than an open source research demo wasn't favorable."
   ]
 }
