@@ -2719,12 +2719,11 @@
     "2132239337399951454",
     "2132239372766646735",
     "2132246710584016981",
-    "2132246616216424590"
+    "2132246616216424590",
+    "2132248620543922506",
+    "2132254401230180430"
   ],
   "title_hashes": [
-    "e5d452913c84f802",
-    "7f79308c5b99bb94",
-    "76500b00410340cd",
     "5c0ef73ead94c02f",
     "e53b9b4023a0992d",
     "0ba38bfac9d6178f",
@@ -5721,11 +5720,12 @@
     "1f173c59384bb25c",
     "44e9385b290f2ac3",
     "2553dedc51e8ef0a",
-    "1a4263a735ba8d5b"
+    "1a4263a735ba8d5b",
+    "894e404b7628f430",
+    "7665481f167afe64",
+    "9c5f0bbe1325dcfd"
   ],
   "recent_titles": [
-    "GLM 5.4 was an expensive experiment for Zhipu",
-    "Dario owns Washington.",
     "Starlink is awesome",
     "So the Overhang between what the current models can do as of today and how long it will be until that full capability is actually exploited in the economy has to be over a decade right now.",
     "Safety experts agree.",
@@ -5873,6 +5873,8 @@
     "Yes. It was essentially an open source version of GPT-3.",
     "BREAKING: As of the latest data, the top 1% of US households are now worth over $60 trillion, which is 14 TIMES what the bottom 50% hold. Since the 2020 Pandemic, the top 1% has officially gained over +$30 trillion in net worth.",
     "Crossed 200B now. 2.5x the rate of Opus 5.5 in terms of manual model selector picks.",
-    "Taiwanese media report: To narrow the compute gap between its Gemini models and competitors, Google plans to make TPU v9 the primary chip for its internal data center buildouts starting in 2028."
+    "Taiwanese media report: To narrow the compute gap between its Gemini models and competitors, Google plans to make TPU v9 the primary chip for its internal data center buildouts starting in 2028.",
+    "It used around 2% of my weekly Pro plan.",
+    "BREAKING: US stock market futures open higher as investors prepare for economic data and US Commerce Secretary Lutnick's Senate testimony on Nvidia, $NVDA: 1. S&P 500: +0.5% 2. Nasdaq 100: +0.4% 3."
   ]
 }
