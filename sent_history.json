@@ -2661,11 +2661,10 @@
     "2132045073579643187",
     "2132046597387178193",
     "2132108971825664109",
-    "2132102195025695041"
+    "2132102195025695041",
+    "2132121602389094668"
   ],
   "title_hashes": [
-    "6f929945cd93d550",
-    "f12bdcd932fb227b",
     "f7d1e9ccf9ed433e",
     "38b00317d75402b1",
     "d6860d6752b99ad1",
@@ -5663,10 +5662,11 @@
     "9953f1823c51f57b",
     "dcec5e4dbfcc5f2f",
     "8966a4179c3c0e44",
-    "edf5a64c8d5ddc50"
+    "edf5a64c8d5ddc50",
+    "6403ffd2d5e92155",
+    "7caae483c6e303ea"
   ],
   "recent_titles": [
-    "I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant.",
     "For the first time, GPT-6.3 Astra can perceive motion and sound directly. It can connect a shift in someone’s tone or a sound off-camera to what’s happening on screen.",
     "Agents will use 1000X more tokens than humans within 2 to 3 years",
     "The US economy is seeing historic growth amid the AI boom. US nominal GDP has surged +$13.1 trillion since the 2020 pandemic, to a record $33.1 trillion.",
@@ -5815,6 +5815,7 @@
     "What is silly is to think that mentioning one example implies the exclusion of other examples. What is very silly is to insult someone of silliness by making this wrong assumption.",
     "Many, many people understood perfectly what I meant. Some of these people invested $1B in my company.",
     "Key Events This Week: 1. OPEC Monthly Report - Monday 2. November PPI Inflation data - Tuesday 3.",
-    "and I agree on this. (And on quite a few other things)"
+    "and I agree on this. (And on quite a few other things)",
+    "The WSJ on AI and mathematics: \"When today’s Harvard freshmen were in middle school, AI was worse at basic arithmetic than elementary-schoolers. When they were in high school, AI won a gold medalat the International Mathematical Olympiad."
   ]
 }
