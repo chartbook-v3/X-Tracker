@@ -2684,12 +2684,11 @@
     "2132162157269876744",
     "2132127123993489696",
     "2132185534789193779",
-    "2132187122912354581"
+    "2132187122912354581",
+    "2132181246231060504",
+    "2132186405082484891"
   ],
   "title_hashes": [
-    "13f04b8e50abca64",
-    "5077327c9d7cc671",
-    "4d2aebe53c1f0fa2",
     "74b3a58688a878a4",
     "9e98fb6e8e52a912",
     "b461a72ccaf393d9",
@@ -5686,11 +5685,12 @@
     "8ef8db2dc07f1aa2",
     "b8f0b83d67704df3",
     "6bf3395d253a7950",
-    "337ebba329c5cab4"
+    "337ebba329c5cab4",
+    "5e59c3541cd822d2",
+    "48d2a6dbc73896ba",
+    "15a422769a9309ab"
   ],
   "recent_titles": [
-    "I've come to believe it's not merely harmless for a new startup to be dismissed by the clueless, but essential. In fact it's now a heuristic I sometimes use in generating ideas. What could you make that would be dismissed?",
-    "This is easily the biggest variable with anyone attempting to predict token usage/compute demand. One person can use X amount of tokens per day but their agents can/will use magnitudes more.",
     "I believe I have approval from @caro_milanesi for this to be my CES Speaker profile image.",
     "6.3 Astra going to start to question the entire notion of a software moat.",
     "No one believed, in the early days of cloud, that businesses would want to move their workloads to cloud based solutions.",
@@ -5838,6 +5838,8 @@
     "I talked about the bout of AI mania I was suffering thanks to Fable 5.2 on @lennysan's podcast a few weeks ago Astra 6.3 is hitting me even harder. Anyone else losing sleep right now?",
     "within every model is a universe of possibilities",
     "BREAKING: The S&P 500 Information Technology-to-S&P 500 ratio is down to 0.82 points, its lowest since March 2025. This figure has declined -0.13 points since September, putting it on track for its largest 3-month decline since December 2000.",
-    "Astra is great but please send us feedback of instances where it’s not!"
+    "Astra is great but please send us feedback of instances where it’s not!",
+    "Made a video about a new plugin for Datasette, datasette-auth-atproto, which adds the ability to sign in with Bluesky I now publishing these videos with an illustrated transcript combining what I said with frames from the video",
+    "Just spotted this notification from Codex on my phone's lock screen"
   ]
 }
