@@ -2695,10 +2695,10 @@
     "2132196662814892131",
     "2132195092957909002",
     "2132207177377210395",
-    "2132211833134325855"
+    "2132211833134325855",
+    "2132208094113579080"
   ],
   "title_hashes": [
-    "4646ee71f9a0620e",
     "5ce457a268379e08",
     "883c956954fa0ffa",
     "569b3198ae2a1775",
@@ -5697,10 +5697,10 @@
     "ce6be0bcd997bbe6",
     "063b1662c37e8087",
     "991628e6a0061e3d",
-    "ecfe856765bbc152"
+    "ecfe856765bbc152",
+    "2e8ed4407d945ed3"
   ],
   "recent_titles": [
-    "Here's a bicycle riding a pelican for good measure",
     "It’s interesting that OpenAI missed its advertising revenue target as well. The failure of GPT-6.2 Astra shouldn’t have anything to do with ad revenue growth, right?",
     "Same price as GPT-6.2 Astra: $8/M input, $0.40/M cached input, $40/M output, with a 1.05M token context window. Use it now:",
     "\"Nothing else comes close in competency of design, speed, or token efficiency.\" ❤️",
@@ -5849,6 +5849,7 @@
     "Productive discussion with Australian Prime Minister @AlboMP at the G20 today on why innovation and tech safety must go hand in hand.",
     "There’s a strong correlation between those who know how to get out the best out of AIs and those who have intellectual humility.",
     "Ridiculous to characterize 40,000 Blackwells as a “large amount” when they have sold roughly 10 million Blackwells to date.",
-    "A mental exercise: assume a future AI model can be dropped into any job at a company and, if hooked up into the company's systems & data, it will figure out how to do that job."
+    "A mental exercise: assume a future AI model can be dropped into any job at a company and, if hooked up into the company's systems & data, it will figure out how to do that job.",
+    "Perplexity is really good for 3D and real estate workflows. Here, it orchestrates a full 3D Gaussian Splat reconstruction of a home from 645 frames."
   ]
 }
