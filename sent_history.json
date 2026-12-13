@@ -2696,10 +2696,10 @@
     "2132195092957909002",
     "2132207177377210395",
     "2132211833134325855",
-    "2132208094113579080"
+    "2132208094113579080",
+    "2132219277780328545"
   ],
   "title_hashes": [
-    "5ce457a268379e08",
     "883c956954fa0ffa",
     "569b3198ae2a1775",
     "03c735466a57ca8d",
@@ -5698,10 +5698,10 @@
     "063b1662c37e8087",
     "991628e6a0061e3d",
     "ecfe856765bbc152",
-    "2e8ed4407d945ed3"
+    "2e8ed4407d945ed3",
+    "15de8fef434f20a9"
   ],
   "recent_titles": [
-    "It’s interesting that OpenAI missed its advertising revenue target as well. The failure of GPT-6.2 Astra shouldn’t have anything to do with ad revenue growth, right?",
     "Same price as GPT-6.2 Astra: $8/M input, $0.40/M cached input, $40/M output, with a 1.05M token context window. Use it now:",
     "\"Nothing else comes close in competency of design, speed, or token efficiency.\" ❤️",
     "i love to see this",
@@ -5850,6 +5850,7 @@
     "There’s a strong correlation between those who know how to get out the best out of AIs and those who have intellectual humility.",
     "Ridiculous to characterize 40,000 Blackwells as a “large amount” when they have sold roughly 10 million Blackwells to date.",
     "A mental exercise: assume a future AI model can be dropped into any job at a company and, if hooked up into the company's systems & data, it will figure out how to do that job.",
-    "Perplexity is really good for 3D and real estate workflows. Here, it orchestrates a full 3D Gaussian Splat reconstruction of a home from 645 frames."
+    "Perplexity is really good for 3D and real estate workflows. Here, it orchestrates a full 3D Gaussian Splat reconstruction of a home from 645 frames.",
+    "Tesla Super Vision"
   ]
 }
