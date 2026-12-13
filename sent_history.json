@@ -2697,11 +2697,10 @@
     "2132207177377210395",
     "2132211833134325855",
     "2132208094113579080",
-    "2132219277780328545"
+    "2132219277780328545",
+    "2132220571727618099"
   ],
   "title_hashes": [
-    "883c956954fa0ffa",
-    "569b3198ae2a1775",
     "03c735466a57ca8d",
     "ee560dfc040784e3",
     "3f8274819b44880c",
@@ -5699,10 +5698,11 @@
     "991628e6a0061e3d",
     "ecfe856765bbc152",
     "2e8ed4407d945ed3",
-    "15de8fef434f20a9"
+    "15de8fef434f20a9",
+    "787a6a3fd6f51196",
+    "7ecf1e98861fcd71"
   ],
   "recent_titles": [
-    "Same price as GPT-6.2 Astra: $8/M input, $0.40/M cached input, $40/M output, with a 1.05M token context window. Use it now:",
     "\"Nothing else comes close in competency of design, speed, or token efficiency.\" ❤️",
     "i love to see this",
     "Two wins for AMD at last night’s @GlobalSemi Awards 👏 Proud to be named Most Respected Public Semiconductor Company and Analyst Favorite Semiconductor Company. Thanks to our teams, customers and partners. Congrats to all the honorees!",
@@ -5851,6 +5851,7 @@
     "Ridiculous to characterize 40,000 Blackwells as a “large amount” when they have sold roughly 10 million Blackwells to date.",
     "A mental exercise: assume a future AI model can be dropped into any job at a company and, if hooked up into the company's systems & data, it will figure out how to do that job.",
     "Perplexity is really good for 3D and real estate workflows. Here, it orchestrates a full 3D Gaussian Splat reconstruction of a home from 645 frames.",
-    "Tesla Super Vision"
+    "Tesla Super Vision",
+    "There are many founders selling AI products to industry but fewer using AI to transform industries themselves. I had GPT-6.3 Astra go through 1,012 NAICS industries & imagine ways they could be transformed with AI."
   ]
 }
