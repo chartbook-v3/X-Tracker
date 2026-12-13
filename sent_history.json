@@ -2652,11 +2652,10 @@
     "2131906994483466744",
     "2131806588713496869",
     "2131881304958660754",
-    "2131948237284311168"
+    "2131948237284311168",
+    "2131984536808649158"
   ],
   "title_hashes": [
-    "c27e6b884ae346be",
-    "e35b01a27e4706cc",
     "a6eae8967886a125",
     "f53315ae16bde59c",
     "5b922b377c99171d",
@@ -5654,10 +5653,11 @@
     "2514c49e9898f439",
     "79dc87507c2ab436",
     "6abd78640b8f110d",
-    "4da3205e59e164a6"
+    "4da3205e59e164a6",
+    "114c1b36b7b33935",
+    "86bda8f17b0c820e"
   ],
   "recent_titles": [
-    "I talked to two people today about ideas that will change the world greatly for the better if they work. One was (and had to be) a startup, and one was (and had to be) a nonprofit. You really do need both.",
     "Some early testers said 6.3 Astra is the best at pretty much everything--coding, getting work done, making videos and games, clear communication, long-horizon tasks, etc. They assumed it was going to be a very premium model.",
     "With another week of appreciation—the seventh straight—the US dollar index (DXY) is back at its March 2025 level. #economy #markets #dollar #fx #currency",
     "openai launched 11 years ago today. lots of progress towards our mission but so much more ahead of us.",
@@ -5806,6 +5806,7 @@
     "Yeah, I've shipped quite a bit of code with it already - it's an excellent code reviewer too",
     "It used ChatGPT Images to generate the 2D images and then wrote a bunch of custom C++ code to add tear animations and parallax effects",
     "me too and even if i werent lobster has always struck me as kinda gross",
-    "Jensen’s nightmare is coming... Huawei Vice President Zhang Xiwei: The parameter count of Chinese AI models will rapidly increase from 1T to 10T in 2027. A 1T-scale SOTA model has already been trained natively on Ascend and open-sourced."
+    "Jensen’s nightmare is coming... Huawei Vice President Zhang Xiwei: The parameter count of Chinese AI models will rapidly increase from 1T to 10T in 2027. A 1T-scale SOTA model has already been trained natively on Ascend and open-sourced.",
+    "As I said many years ago, manually driving a combustion engine car will be like riding a horse while using a flip phone. Fully autonomous electric vehicles will be ~100% of distance driven. Obviously."
   ]
 }
