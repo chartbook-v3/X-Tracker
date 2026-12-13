@@ -2717,11 +2717,11 @@
     "2132230802851414264",
     "2132223556310429974",
     "2132239337399951454",
-    "2132239372766646735"
+    "2132239372766646735",
+    "2132246710584016981",
+    "2132246616216424590"
   ],
   "title_hashes": [
-    "07a30d71cdf1921b",
-    "131b529b8c8b0f73",
     "e5d452913c84f802",
     "7f79308c5b99bb94",
     "76500b00410340cd",
@@ -5719,10 +5719,11 @@
     "63801a0b6785a524",
     "0f17805ebfada9b0",
     "1f173c59384bb25c",
-    "44e9385b290f2ac3"
+    "44e9385b290f2ac3",
+    "2553dedc51e8ef0a",
+    "1a4263a735ba8d5b"
   ],
   "recent_titles": [
-    "Very impressive",
     "GLM 5.4 was an expensive experiment for Zhipu",
     "Dario owns Washington.",
     "Starlink is awesome",
@@ -5871,6 +5872,7 @@
     "You know AI is speeding up since the tedious \"such-and-such lab is cooked due to their competitor's new release and this other thing I heard\" consensus on X switches which lab that is cooked more than once a week.",
     "Yes. It was essentially an open source version of GPT-3.",
     "BREAKING: As of the latest data, the top 1% of US households are now worth over $60 trillion, which is 14 TIMES what the bottom 50% hold. Since the 2020 Pandemic, the top 1% has officially gained over +$30 trillion in net worth.",
-    "Crossed 200B now. 2.5x the rate of Opus 5.5 in terms of manual model selector picks."
+    "Crossed 200B now. 2.5x the rate of Opus 5.5 in terms of manual model selector picks.",
+    "Taiwanese media report: To narrow the compute gap between its Gemini models and competitors, Google plans to make TPU v9 the primary chip for its internal data center buildouts starting in 2028."
   ]
 }
