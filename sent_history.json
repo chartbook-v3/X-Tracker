@@ -2659,11 +2659,10 @@
     "2132036542164312338",
     "2132037814913257755",
     "2132045073579643187",
-    "2132046597387178193"
+    "2132046597387178193",
+    "2132108971825664109"
   ],
   "title_hashes": [
-    "fcd8d7d9513aaf46",
-    "d2fd3c1f799a4894",
     "1a93ed0c0e8864a6",
     "0b86b0be24972006",
     "6f929945cd93d550",
@@ -5661,10 +5660,11 @@
     "24d761af12d4e014",
     "966ac0f3d1a308da",
     "cfe14bc8cbe9a3e1",
-    "f3c6a924783fbe3f"
+    "f3c6a924783fbe3f",
+    "9953f1823c51f57b",
+    "dcec5e4dbfcc5f2f"
   ],
   "recent_titles": [
-    "With Persistent mode, GPT-6.3 Astra can spend more time, even over a day, on one request. That extra time allows it to explore more ambitious approaches and improve its work through repeated experimentation.",
     "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users. In the API, gpt-6.3-astra is our fastest frontier model to date, with the same standard pricing as GPT-6.2 Astra.",
     "I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant.",
     "For the first time, GPT-6.3 Astra can perceive motion and sound directly. It can connect a shift in someone’s tone or a sound off-camera to what’s happening on screen.",
@@ -5813,6 +5813,7 @@
     "Mellanox compatibility is present becuz the Chinese build heterogeneous clusters (Nvidia+ Huawei) U need a similar scale out protocol if u want to build a heterogeneous cluster",
     "Seeing one of my favorite X accounts start auto-generating posts with AI felt worse than having my childhood sweetheart stolen from me.",
     "What is silly is to think that mentioning one example implies the exclusion of other examples. What is very silly is to insult someone of silliness by making this wrong assumption.",
-    "Many, many people understood perfectly what I meant. Some of these people invested $1B in my company."
+    "Many, many people understood perfectly what I meant. Some of these people invested $1B in my company.",
+    "Key Events This Week: 1. OPEC Monthly Report - Monday 2. November PPI Inflation data - Tuesday 3."
   ]
 }
