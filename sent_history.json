@@ -2649,10 +2649,10 @@
     "2131895221856202795",
     "2131848284692267205",
     "2131847936976031874",
-    "2131906994483466744"
+    "2131906994483466744",
+    "2131806588713496869"
   ],
   "title_hashes": [
-    "c7dde54e6544eff3",
     "e694034857a2e6c1",
     "99dff92b3acabd5e",
     "fcf04583526eb794",
@@ -5651,10 +5651,10 @@
     "262d1a96490dc5d4",
     "5bc0e44cb29c208a",
     "4f53244c9592fca4",
-    "19a1a9bf5d8ffbd8"
+    "19a1a9bf5d8ffbd8",
+    "2514c49e9898f439"
   ],
   "recent_titles": [
-    "GPT-6.3 Astra is here! Please forgive us for the last model. We are so back.",
     "GPT-6.3 Astra from @OpenAI is live on OpenRouter, with standard and fast modes served 25% faster than GPT-6.2 Astra.",
     "Everything comes together to let you build things end to end in a way we have never seen before. Give it something hard! To help with that, we are 3x'ing subscription limits compared to GPT-6.2, and it's quite token efficient.",
     "I talked to two people today about ideas that will change the world greatly for the better if they work. One was (and had to be) a startup, and one was (and had to be) a nonprofit. You really do need both.",
@@ -5803,6 +5803,7 @@
     "Herd behavior. No one can afford to fall too far behind the other guys. So they must all dig the same trench.",
     "It went down pretty well there, only a couple of people were truly furious",
     "Since it used code to create the video you can ask for changes and it will update the code and rebuild it",
-    "Yeah, I've shipped quite a bit of code with it already - it's an excellent code reviewer too"
+    "Yeah, I've shipped quite a bit of code with it already - it's an excellent code reviewer too",
+    "It used ChatGPT Images to generate the 2D images and then wrote a bunch of custom C++ code to add tear animations and parallax effects"
   ]
 }
