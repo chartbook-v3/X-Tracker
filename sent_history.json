@@ -2680,11 +2680,10 @@
     "2132169589597593880",
     "2132172441791128013",
     "2132167442856300956",
-    "2132169365642694839"
+    "2132169365642694839",
+    "2132162157269876744"
   ],
   "title_hashes": [
-    "5b30bf972ab0555e",
-    "e04c94a031d70efe",
     "3cacd0749b6cdb0c",
     "b1b595a64b777b4b",
     "91ff968044f3fbd6",
@@ -5682,10 +5681,11 @@
     "04620bd0439b90e6",
     "83a67515d59403ad",
     "8b81260484f161c2",
-    "ab87bda6de0f27af"
+    "ab87bda6de0f27af",
+    "6cf185ef16e028f4",
+    "971ad12d724823c4"
   ],
   "recent_titles": [
-    "Nvidia’s past efforts to build recurring revenue didn’t stick. Renting out its chips could be different.",
     "Business Insider: OpenAI is targeting an IPO in the first half of 2027.",
     "Ahead of launch, AMD engineers tested @OpenAI’s GPT-6.3. “GPT-6.3 handled demanding hardware tasks quickly and asked useful questions when it needed more context.",
     "An excellent eye by van Dyck.",
@@ -5834,6 +5834,7 @@
     "What are you building with Gemini 4 this weekend?",
     "Keep watching emotion and sentiment. Tomorrow, Oracle, $ORCL, will report earnings with a massive implied move of +/- 15%, likely moving hundreds of billions of dollars worth of S&P 500 market cap.",
     "5 years later, you will almost certainly regret dropping out.",
-    "Same at Meta. Meta had internal demos of various chatbots in 2021/2022. But the risk-benefit analysis of releasing more than an open source research demo wasn't favorable."
+    "Same at Meta. Meta had internal demos of various chatbots in 2021/2022. But the risk-benefit analysis of releasing more than an open source research demo wasn't favorable.",
+    "I talked about the bout of AI mania I was suffering thanks to Fable 5.2 on @lennysan's podcast a few weeks ago Astra 6.3 is hitting me even harder. Anyone else losing sleep right now?"
   ]
 }
