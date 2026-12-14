@@ -2826,12 +2826,11 @@
     "2132520618264310251",
     "2132521454285848927",
     "2132521133949800452",
-    "2132533407754408136"
+    "2132533407754408136",
+    "2132504866300060046",
+    "2132504864559452345"
   ],
   "title_hashes": [
-    "9590ecc8b1b36387",
-    "28114f6473f0533f",
-    "8defccf773e0368e",
     "b1c30ee90451538b",
     "f4bca4d51171413e",
     "3913494968ac31da",
@@ -5828,11 +5827,12 @@
     "29d91662f1db4b00",
     "8804f96108370064",
     "5edd9b49d6cd4fd3",
-    "7cc30eda3703e600"
+    "7cc30eda3703e600",
+    "74958ecaa30002c0",
+    "dc99eaf4d6427606",
+    "bee90dee26f2fb5d"
   ],
   "recent_titles": [
-    "Well said.",
-    "Every week I send a letter to tens of thousands of investors covering the most important charts and themes in markets. Join here:",
     "The Senate just enabled the CCP to continue buying American farmland.",
     "🔥 MUSE EMBER UPDATE 🔥 we listened to feedback from developers, and have now fixed muse ember 1.1’s early stopping and cache hit rate issues. please give it a try! we’re hearing great feedback about the update!",
     "muse ember 1.1 built a ray-tracing C compiler for $0.32 (but free until 12/15!) give it a shot, it’s a powerful little model 🔥",
@@ -5980,6 +5980,8 @@
     "Auto Exacto now ranks providers on a harder subset of GPQA Diamond, plus our own tool-calling benchmark. Runs are spread across the week. Here's the brand new DeepSeek 4.1 Flash, with the high-volume providers so far (@relace_ai and @Cloudflare)",
     "7 of 25 are YC companies.",
     "Good update from UBS on their cloud AI pricing/trend tracker. As VR accelerates in installed base this becomes quite a revenue compounder.",
-    "There are lots of fields that have become stuck, lots of work that is boring or bad, lots of wicked problems we have given up on."
+    "There are lots of fields that have become stuck, lots of work that is boring or bad, lots of wicked problems we have given up on.",
+    "Now, we’re post-training work agents for the enterprise with multi-agent and persistence capabilities, and our research will contribute to improving Nemotron open weights.",
+    "Perplexity has evolved from an answer engine to a work agent. Enterprise is 48% of revenue, including 52 of F100. We’ve processed 1+ quadrillion tokens YTD, 74% are agent tasks in Computer or Teammates."
   ]
 }
