@@ -2864,14 +2864,12 @@
     "2132567890729812223",
     "2132573872071270706",
     "2132551373082554427",
-    "2132580140375040288"
+    "2132580140375040288",
+    "2132570020790296922",
+    "2132572281897730180",
+    "2132578551908258128"
   ],
   "title_hashes": [
-    "2cdeb6e03f14cce2",
-    "c34fabeb3a77c872",
-    "dfc1c928692ddf10",
-    "27b7136167da96b1",
-    "66690b7f4b18d297",
     "adf531a4f5898de4",
     "3d018210369ea14e",
     "c591956b6dca37d7",
@@ -5866,12 +5864,14 @@
     "bba18ffd00d1103d",
     "3057b5937ff7c8f7",
     "398fc5bdf495c836",
-    "9aa8d2b4e8ee126d"
+    "9aa8d2b4e8ee126d",
+    "f259d9f48df0c9ab",
+    "0b154cdd37191396",
+    "211ccf33b71a8509",
+    "8703c16dedc2b27d",
+    "7dfd79fb28b08c5d"
   ],
   "recent_titles": [
-    "Existing knowledge is at your fingertips.",
-    "That goes to show that even billionaires give value to the degree. A factor in the success of Google was to hire a high proportion of PhDs early on.",
-    "A PhD teaches you to be a scientist, i.e. to learn continuously and to never stop. In today's world of accelerated technological progress, learning is what keeps you relevant.",
     "I didn't claim that everyone who drops out regrets it. I'm saying that *many* people who drop out regret it. Almost no one who completes a PhD regrets it.",
     "Knowledge can be accessed on demand. Not intelligence.",
     "An even crueler emotional roller coaster: For once, my beloved Jets gave us a massive upside surprise, marching down the field with under two minutes left to take the lead Contagious \"J-E-T-S\" chants shook the stadium.",
@@ -6018,6 +6018,9 @@
     "Congrats to all in semis. That ASP is mighty nice.",
     "Anthropic and OpenAI are driving AI's biggest advances, yet both kept a minimal presence at NeurIPS as academics there warned of a \"winner-take-all\" race.",
     "The generational monetization of compute.",
-    "“If I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had."
+    "“If I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had.",
+    "The bitter lesson pill from Perplexity's multi-agent collaboration setting (over traditional model routing) is that models will figure out how to allocate compute effectively among themselves rather than you hard-coding things.",
+    "I do wonder if I'd prefer a full VM duplicate of my main computer to run this on so I can use my main computer for all the things I'm doing.",
+    "If you were to just take the revenue we make from legal vertical on Perplexity and turn that into a company, considering the speed at which it’s growing and its margins, that company would be worth a few billion."
   ]
 }
