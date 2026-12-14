@@ -2814,11 +2814,10 @@
     "2132506048007217344",
     "2132511379730964772",
     "2132511126512431471",
-    "2132515465570419164"
+    "2132515465570419164",
+    "2132515722815316160"
   ],
   "title_hashes": [
-    "ce45d151c6993e64",
-    "38ddcb08f89c1c43",
     "dd48c25dc32ba324",
     "e2afc032468901f0",
     "9e0dffc929168f2e",
@@ -5816,10 +5815,11 @@
     "4eb91a29252ae620",
     "4dd0a6535dd130fc",
     "10ecc6d12fff6888",
-    "6541f58e31f8d591"
+    "6541f58e31f8d591",
+    "81e92c0d9f941f3a",
+    "c1097750abc05eee"
   ],
   "recent_titles": [
-    "Seeing one of my favorite X accounts start auto-generating posts with AI felt worse than having my childhood sweetheart stolen from me.",
     "What is silly is to think that mentioning one example implies the exclusion of other examples. What is very silly is to insult someone of silliness by making this wrong assumption.",
     "Many, many people understood perfectly what I meant. Some of these people invested $1B in my company.",
     "Key Events This Week: 1. OPEC Monthly Report - Monday 2. November PPI Inflation data - Tuesday 3.",
@@ -5968,6 +5968,7 @@
     "Since January 2024, Nvidia has grown to a $3 trillion valuation and OpenAI has shifted its focus from consumer apps to businesses.",
     "friendly reminder: the Gemini Decisions API is fully multimodal and available to prototype with in AI Studio at no cost run up to 1,000 yes/no, choice, or score questions in one pass across text, images, audio, video & PDFs",
     "1.7T (not released yet) is our best model so far, beating our 2.5T by a significant margin. 1.8T (looped) will obviously be much better than the 1.7T.",
-    "got some magic for you today!"
+    "got some magic for you today!",
+    "Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them."
   ]
 }
