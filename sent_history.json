@@ -2828,11 +2828,10 @@
     "2132521133949800452",
     "2132533407754408136",
     "2132504866300060046",
-    "2132504864559452345"
+    "2132504864559452345",
+    "2132533441837064587"
   ],
   "title_hashes": [
-    "b1c30ee90451538b",
-    "f4bca4d51171413e",
     "3913494968ac31da",
     "d4bc5cd62c6633c5",
     "94dc6709e08e86cc",
@@ -5830,10 +5829,11 @@
     "7cc30eda3703e600",
     "74958ecaa30002c0",
     "dc99eaf4d6427606",
-    "bee90dee26f2fb5d"
+    "bee90dee26f2fb5d",
+    "7e399e6831246ed4",
+    "2b65a3ac6d37846d"
   ],
   "recent_titles": [
-    "The Senate just enabled the CCP to continue buying American farmland.",
     "🔥 MUSE EMBER UPDATE 🔥 we listened to feedback from developers, and have now fixed muse ember 1.1’s early stopping and cache hit rate issues. please give it a try! we’re hearing great feedback about the update!",
     "muse ember 1.1 built a ray-tracing C compiler for $0.32 (but free until 12/15!) give it a shot, it’s a powerful little model 🔥",
     "I had 6.3 Astra iterate on my RTS and its branch now looks like this",
@@ -5982,6 +5982,7 @@
     "Good update from UBS on their cloud AI pricing/trend tracker. As VR accelerates in installed base this becomes quite a revenue compounder.",
     "There are lots of fields that have become stuck, lots of work that is boring or bad, lots of wicked problems we have given up on.",
     "Now, we’re post-training work agents for the enterprise with multi-agent and persistence capabilities, and our research will contribute to improving Nemotron open weights.",
-    "Perplexity has evolved from an answer engine to a work agent. Enterprise is 48% of revenue, including 52 of F100. We’ve processed 1+ quadrillion tokens YTD, 74% are agent tasks in Computer or Teammates."
+    "Perplexity has evolved from an answer engine to a work agent. Enterprise is 48% of revenue, including 52 of F100. We’ve processed 1+ quadrillion tokens YTD, 74% are agent tasks in Computer or Teammates.",
+    "What will define AI in 2027? From cryptography to Nvidia's next era, here's what our reporting indicates could happen next year. Our predictions:"
   ]
 }
