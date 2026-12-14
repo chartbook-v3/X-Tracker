@@ -2877,11 +2877,10 @@
     "2132598117719851218",
     "2132580865410564121",
     "2132602904376680898",
-    "2132601980820557856"
+    "2132601980820557856",
+    "2132605278243938364"
   ],
   "title_hashes": [
-    "59d31ced5bd4a69c",
-    "3b0011ca789e4304",
     "c7d66b3c49541a41",
     "7126e70d89ed3949",
     "c83a9f8320a21284",
@@ -5879,10 +5878,11 @@
     "e1b7903bbf55f363",
     "9023003e0d42f987",
     "84485be0e643e8dc",
-    "c1c747c202191311"
+    "c1c747c202191311",
+    "1d426276ae5b4079",
+    "fdb69f32cbdbe286"
   ],
   "recent_titles": [
-    "BREAKING: US stock market futures open higher as investors prepare for economic data and US Commerce Secretary Lutnick's Senate testimony on Nvidia, $NVDA: 1. S&P 500: +0.5% 2. Nasdaq 100: +0.4% 3.",
     "love seeing the enthusiasm for 6.3 Astra!",
     "I think we’ve entered the era of “generating” games with AI. For real. Is this bullish for established gaming companies?",
     "\"AI literally killed crypto.\" Fears that AI could break blockchain encryption have sent crypto into one of its sharpest selloffs in years.",
@@ -6031,6 +6031,7 @@
     "No more work tab! The best UI is no UI.",
     "Doomsday preppers are getting ready for the AI apocalypse, and some are building their own protective gear.",
     "Next flight will aim to catch both booster & ship",
-    "The narrative: AI is creating a jobs apocalypse. The data: there are fewer Americans filing for unemployment benefits today than at any point since 1969. Video:"
+    "The narrative: AI is creating a jobs apocalypse. The data: there are fewer Americans filing for unemployment benefits today than at any point since 1969. Video:",
+    "we have been improving our models' ability on formal verification and wanted to publish some of our most recent research on this, including open-sourcing some of our work. please take a look!"
   ]
 }
