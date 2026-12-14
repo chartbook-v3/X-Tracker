@@ -2768,10 +2768,10 @@
     "2132394492359815274",
     "2132378266942230623",
     "2132406856484376608",
-    "2132342379386650638"
+    "2132342379386650638",
+    "2132415363845665209"
   ],
   "title_hashes": [
-    "7121646a61ec1b2c",
     "a291ec6f8124a096",
     "d9230c221666d58b",
     "1aa8d5bebad56b4a",
@@ -5770,10 +5770,10 @@
     "67df882339544296",
     "4b4785d34c220480",
     "82e2043da82821e6",
-    "2ae7e97401194680"
+    "2ae7e97401194680",
+    "971c00a7359f210b"
   ],
   "recent_titles": [
-    "There's a good deal of poetic license here, but one notable error I should mention: it wasn't clueless Yahoo employees who rewrote the editor in C++, but Trevor Blackwell, after I left.",
     "We decided to lean in to December grimness and watch The Hound of the Baskervilles.",
     "It really is worth a quick click, as you can see from the prompts (in the thread) this was essentially designed by the AI as well, and there is a surprising amount of depth in the simulation (including puppet shows conducted by traveling theater troupes about even",
     "Still working your way through your to-buy holiday list? Or maybe getting some stray \"what do you want\" texts? Either way, our 2026 gift guide is here to help:",
@@ -5922,6 +5922,7 @@
     "Samsung is set to become the world’s first chipmaker to mass-produce HBM4E, with production slated to begin in March 2027, according to Korean media reports.",
     "shot-scraper uses Playwright and is fundamentally tied to web apps, an app that could do it for iOS would be cool but it would be a different piece of software",
     "How far off is fresh NAND capacity for South Korean memory giants? #SKhynix’s M17 fab is slated to begin operations in 1H29, while #Samsung’s P5 Phase 2 could see NAND equipment move-in in 2H27 at the earliest.",
-    "No, it writes and uses a YAML file for the final video - the playwright script is something it uses for its own initial investigation of the web app"
+    "No, it writes and uses a YAML file for the final video - the playwright script is something it uses for its own initial investigation of the web app",
+    "New Whale incoming?!"
   ]
 }
