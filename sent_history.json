@@ -2771,13 +2771,11 @@
     "2132342379386650638",
     "2132415363845665209",
     "2132427760551285140",
-    "2132430859869258161"
+    "2132430859869258161",
+    "2132430622522036496",
+    "2132431062282244154"
   ],
   "title_hashes": [
-    "1aa8d5bebad56b4a",
-    "c3da0863e1b10c48",
-    "774517e5677b5254",
-    "d258a199a0c6ea75",
     "210270326979b3ec",
     "6ede1ddfa2cee813",
     "7345a2618a66e8ef",
@@ -5773,11 +5771,13 @@
     "2ae7e97401194680",
     "971c00a7359f210b",
     "d758efe06ef17688",
-    "71e0a5e5296533f6"
+    "71e0a5e5296533f6",
+    "bde379b338dc22ba",
+    "0e7dbac5de55e9d1",
+    "848bef4d94c185f2",
+    "55fc990597cba9c5"
   ],
   "recent_titles": [
-    "Still working your way through your to-buy holiday list? Or maybe getting some stray \"what do you want\" texts? Either way, our 2026 gift guide is here to help:",
-    "enjoy!",
     "Most powerful vehicle of any kind ever made by humans",
     "Interviewers like this are just actors on a stage. Their questions were written by others and they just read off the teleprompter like Anchorman 😂",
     "Salesforce executives called a consultant who described the company’s proposed AI fees as a “death knell” on LinkedIn. They asked the consultant whether his customers would view the pricing as an unfair AI tax or would be worth the added cost.",
@@ -5925,6 +5925,8 @@
     "No, it writes and uses a YAML file for the final video - the playwright script is something it uses for its own initial investigation of the web app",
     "New Whale incoming?!",
     "I was talking recently to a founder who's also an actor. He was less upset about being rejected by investors than any founder I've met, and I realized it's because no one gets more practice being rejected than actors.",
-    "The whole idea of open research is that everyone profits from everyone else's ideas."
+    "The whole idea of open research is that everyone profits from everyone else's ideas.",
+    "4 years. There have been 4400 papers on JEPA since then.",
+    "He contributes to them. We'll see the results."
   ]
 }
