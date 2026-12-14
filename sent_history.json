@@ -2874,11 +2874,10 @@
     "2132582650003263905",
     "2132592532089700808",
     "2132598054641705316",
-    "2132598117719851218"
+    "2132598117719851218",
+    "2132580865410564121"
   ],
   "title_hashes": [
-    "0b07f6b668463b24",
-    "34fbc80a5ab16da6",
     "da963d5206d1cc33",
     "cd1e2c3c95abd2e5",
     "b124e63fd60e4953",
@@ -5876,10 +5875,11 @@
     "eb169e95eebe99c2",
     "0af0bd5e11caf08f",
     "9c689b6163d1c7bd",
-    "e36822cbf36f8922"
+    "e36822cbf36f8922",
+    "41f0aaf5001d5e24",
+    "e1b7903bbf55f363"
   ],
   "recent_titles": [
-    "Crossed 200B now. 2.5x the rate of Opus 5.5 in terms of manual model selector picks.",
     "Taiwanese media report: To narrow the compute gap between its Gemini models and competitors, Google plans to make TPU v9 the primary chip for its internal data center buildouts starting in 2028.",
     "It used around 2% of my weekly Pro plan.",
     "BREAKING: US stock market futures open higher as investors prepare for economic data and US Commerce Secretary Lutnick's Senate testimony on Nvidia, $NVDA: 1. S&P 500: +0.5% 2. Nasdaq 100: +0.4% 3.",
@@ -6028,6 +6028,7 @@
     "BREAKING: Oracle stock, $ORCL, rises over +6% after posting stronger than expected earnings. The company posted an +80% jump in cloud revenue.",
     "A 2D game generator built by chaining 4 models on OpenRouter: • Gemini 4 Neon writes the game design & level data • Nano Banana 3 generates transparent sprites, poses & parallax layers • Lyria 3 composes the soundtrack • Qwen TTS voices the announc",
     "Intellectual progress often consists of realizing it's not all about us. Copernicus showed we're not at the center of the universe; Darwin showed we're not created in God's image; AI is probably about to show we're not the last word in intelligence.",
-    "No more work tab! The best UI is no UI."
+    "No more work tab! The best UI is no UI.",
+    "Doomsday preppers are getting ready for the AI apocalypse, and some are building their own protective gear."
   ]
 }
