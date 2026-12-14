@@ -2776,12 +2776,11 @@
     "2132431062282244154",
     "2132438717986128262",
     "2132442497850679596",
-    "2132440639002624491"
+    "2132440639002624491",
+    "2132436449505010031",
+    "2132450021219930295"
   ],
   "title_hashes": [
-    "6139a6f0257e8551",
-    "1f7892df56cf6581",
-    "0e1685ba34d5d0a0",
     "766e99f4c43ef271",
     "f11474ae7d57d8d1",
     "8a33078a4627880c",
@@ -5778,11 +5777,12 @@
     "745c0ec4ef2b7f7c",
     "5ba731622e13319a",
     "79366aa1c8024e7b",
-    "246d70e5ccbb7683"
+    "246d70e5ccbb7683",
+    "9cc54dcb53d63d6c",
+    "c075e05e4a70bf48",
+    "9fa42fa54994835e"
   ],
   "recent_titles": [
-    "Exponentials can be difficult to visualize. Agentic tokens in the week of Nov 23: 203 trillion. Projected agentic tokens by the start of December 2027: 5.6 quadrillion.",
-    "It’s our best coding model ever, and further extends Astra’s lead on cost efficiency. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than Gemini 4 Neon, Opus 5.5 and Fable 5.2, at one-third of Opus’s estimated cost per task.",
     "Available now",
     "Given how central the distribution of gains was to the conflicts of earlier industrial revolutions, I’m surprised we don’t talk more about how the value created by AI will be divided among the AI labs, the companies deploying it & the workers discovering valuable",
     "we are in a discovery renaissance",
@@ -5930,6 +5930,8 @@
     "He contributes to them. We'll see the results.",
     "Korean media reports that Samsung is developing V8 and V9 HS versions that boost the performance of its V8 and V9 NAND. The upgrade centers on partially redesigning the peripheral circuitry (Peri) that drives the internal NAND cells.",
     "Thank you for the great conversation, Prime Minister Modi! Looking forward to all we can continue to accomplish together. @narendramodi",
-    "\"Samsung Electronics originally planned to execute major capital expenditures for V10 NAND this year, but it has postponed the spending due to NAND market conditions and business viability.\" Samsung is also worried about a downturn in NAND"
+    "\"Samsung Electronics originally planned to execute major capital expenditures for V10 NAND this year, but it has postponed the spending due to NAND market conditions and business viability.\" Samsung is also worried about a downturn in NAND",
+    "I meet a lot of engineers who had aspirations to do research and felt they missed out.",
+    "From the weekend replies, an interesting perspective for everyone who thinks Nvidia can single-handedly stop GPU smuggling into China: Some of the most sensitive parts of the F-35 were smuggled into China. What are we even talking about?"
   ]
 }
