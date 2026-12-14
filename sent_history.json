@@ -2737,10 +2737,10 @@
     "2132284436448506056",
     "2132166107192770924",
     "2132277146353860683",
-    "2132277270647824537"
+    "2132277270647824537",
+    "2132198139134378361"
   ],
   "title_hashes": [
-    "ad78e3edb9b0573e",
     "b1b0f0731d097afb",
     "32ce9f52386663a3",
     "404413ce92d5cd1b",
@@ -5739,10 +5739,10 @@
     "8a372e0a376ee31a",
     "b4970dac9d4201ad",
     "25de3259415a0010",
-    "fd40f177a12f695a"
+    "fd40f177a12f695a",
+    "b99da5336d4fddf0"
   ],
   "recent_titles": [
-    "One year later exactly, Astra 6.3 in Persistent mode with the same two prompts: \"create a visually interesting shader that can run in twigl-dot-app make it like an infinite city of neo-gothic towers partially drowned in a stormy ocean with large waves\" and \"make it",
     "It's SK Hynix",
     "Here it is in one video. And the Twigl link:",
     "How are you feeling about AI/SI these days?",
@@ -5891,6 +5891,7 @@
     "Cybercab V1 is just an extreme optimization of fully-loaded cost per mile. All cars produced with AI4 are capable of being a Robotaxi.",
     "Entirely through Codex - mostly via the ChatGPT iOS app (remote controlling Codex on my laptop)",
     "Today's video covers \"shot-scraper video\" - my CLI tool for creating video demos of web applications based on a storyboard.yml file, a format designed to be easy for agents to write so they can create demos of their work",
-    "On YouTube:"
+    "On YouTube:",
+    "So far that's been Fable selecting them, but the next one I'm going to try Astra"
   ]
 }
