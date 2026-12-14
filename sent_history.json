@@ -2740,11 +2740,10 @@
     "2132277270647824537",
     "2132198139134378361",
     "2132238660703842669",
-    "2132289776996741578"
+    "2132289776996741578",
+    "2132295374648041840"
   ],
   "title_hashes": [
-    "d1b8e513eefad8e7",
-    "6440be9e39115e41",
     "9741603659cc922b",
     "5c0839fc6ad2e346",
     "0af30b6d4eb854b8",
@@ -5742,10 +5741,11 @@
     "b99da5336d4fddf0",
     "fe0f2f679684aede",
     "490678f56543319e",
-    "4f12f16d9a55e8b8"
+    "4f12f16d9a55e8b8",
+    "04c9b020a410d860",
+    "f5d564e3909c1a8b"
   ],
   "recent_titles": [
-    "How are you feeling about AI/SI these days?",
     "OpenAI's biggest marketing opportunity",
     "WSJ: \"Price cuts introduced earlier in the year slowed revenue growth.",
     "Tesla Reality View is so beautiful",
@@ -5894,6 +5894,7 @@
     "On YouTube:",
     "So far that's been Fable selecting them, but the next one I'm going to try Astra",
     "GPT-6.3 Astra is a beast at video creation and 3D modeling:",
-    "We've met. I didn't know you had started a PhD. I didn't say that every PhD drop out regretted dropping out."
+    "We've met. I didn't know you had started a PhD. I didn't say that every PhD drop out regretted dropping out.",
+    "FundaAI just published an excellent report on cybersecurity! > Based on channel checks, cybersecurity use cases will add roughly $10b in ARR for Anthropic and OpenAI in 26Q4 > 2027 Enterprise Cyber Token Spending at ~$42b, with ~$29b Flowing to Anthr"
   ]
 }
