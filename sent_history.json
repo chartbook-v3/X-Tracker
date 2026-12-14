@@ -2733,11 +2733,12 @@
     "2132270091249320358",
     "2132275169418952805",
     "2132275296040558768",
-    "2132279060260642980"
+    "2132279060260642980",
+    "2132284436448506056",
+    "2132166107192770924",
+    "2132277146353860683"
   ],
   "title_hashes": [
-    "e25793ea632f2b4d",
-    "3c8f008d5bb26306",
     "6871bd72f90ceb98",
     "ad78e3edb9b0573e",
     "b1b0f0731d097afb",
@@ -5735,11 +5736,11 @@
     "65aa31214783ef50",
     "96f3322bb8312252",
     "04e435e483bd6709",
-    "8a372e0a376ee31a"
+    "8a372e0a376ee31a",
+    "b4970dac9d4201ad",
+    "25de3259415a0010"
   ],
   "recent_titles": [
-    "Hopes for an early December equity rebound were dashed despite falling oil prices and lower Treasury yields, as unease over the AI stack spread.",
-    "Barkin was asked this morning about whether it would be better to target nominal spending. He raised the issue of how this is harder to communicate to the public when rates are rising.",
     "They shortened the FOMC statement and yet keep using real estate there to affirm the ample reserves regime.",
     "One year later exactly, Astra 6.3 in Persistent mode with the same two prompts: \"create a visually interesting shader that can run in twigl-dot-app make it like an infinite city of neo-gothic towers partially drowned in a stormy ocean with large waves\" and \"make it",
     "It's SK Hynix",
@@ -5887,6 +5888,8 @@
     "Physics has objectively been in the slow lane since the 70’s. That said, it is still the best framework for thinking about anything.",
     "Cyber Miami",
     "Magnificent Magnitude",
-    "Cybercab V1 is just an extreme optimization of fully-loaded cost per mile. All cars produced with AI4 are capable of being a Robotaxi."
+    "Cybercab V1 is just an extreme optimization of fully-loaded cost per mile. All cars produced with AI4 are capable of being a Robotaxi.",
+    "Entirely through Codex - mostly via the ChatGPT iOS app (remote controlling Codex on my laptop)",
+    "Today's video covers \"shot-scraper video\" - my CLI tool for creating video demos of web applications based on a storyboard.yml file, a format designed to be easy for agents to write so they can create demos of their work"
   ]
 }
