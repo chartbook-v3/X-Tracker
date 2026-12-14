@@ -2863,11 +2863,10 @@
     "2132560351816548759",
     "2132567890729812223",
     "2132573872071270706",
-    "2132551373082554427"
+    "2132551373082554427",
+    "2132580140375040288"
   ],
   "title_hashes": [
-    "e05793c7d9347833",
-    "b420ac8c54603820",
     "2cdeb6e03f14cce2",
     "c34fabeb3a77c872",
     "dfc1c928692ddf10",
@@ -5865,10 +5864,11 @@
     "a2c7332227c06068",
     "db0fa25acdcebafb",
     "bba18ffd00d1103d",
-    "3057b5937ff7c8f7"
+    "3057b5937ff7c8f7",
+    "398fc5bdf495c836",
+    "9aa8d2b4e8ee126d"
   ],
   "recent_titles": [
-    "Llama-1 was built in Paris. Llama-2 was built by folks in Paris, NYC, and Menlo Park.",
     "Existing knowledge is at your fingertips.",
     "That goes to show that even billionaires give value to the degree. A factor in the success of Google was to hire a high proportion of PhDs early on.",
     "A PhD teaches you to be a scientist, i.e. to learn continuously and to never stop. In today's world of accelerated technological progress, learning is what keeps you relevant.",
@@ -6017,6 +6017,7 @@
     "As a PC user, I only briefly experimented with Skydive during the preview period so I don't have anything useful to say!",
     "Congrats to all in semis. That ASP is mighty nice.",
     "Anthropic and OpenAI are driving AI's biggest advances, yet both kept a minimal presence at NeurIPS as academics there warned of a \"winner-take-all\" race.",
-    "The generational monetization of compute."
+    "The generational monetization of compute.",
+    "“If I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had."
   ]
 }
