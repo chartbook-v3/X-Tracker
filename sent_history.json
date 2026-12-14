@@ -2798,11 +2798,10 @@
     "2132445497939919232",
     "2132459615153475950",
     "2132471470936694984",
-    "2132478868946558988"
+    "2132478868946558988",
+    "2132481069567906018"
   ],
   "title_hashes": [
-    "4312392efe5c9118",
-    "c2ba05f01a163fc4",
     "a9522a27353b3750",
     "4493d009ade57494",
     "fb87b1897f6143a1",
@@ -5800,10 +5799,11 @@
     "a563555573727dc1",
     "a0c418938feb9a6e",
     "7926318389823a4b",
-    "25c76f91232f0aca"
+    "25c76f91232f0aca",
+    "4229962dcffa91fa",
+    "57d1909471616bb4"
   ],
   "recent_titles": [
-    "Pelican Cinematic Universe",
     "I do think that attaching a 15 minute video explaining the process is acting in good faith though, and doesn't warrant such strident claims of dishonesty",
     "I think out of process is a credible approach here",
     "Yeah, it does explain that the destruction video took a full day for the models to build, so calling it \"one-shot\" in the tweet wasn't justified",
@@ -5952,6 +5952,7 @@
     "MLCC price negotiations for 1Q27 have concluded with sharply divergent outcomes among suppliers. Meanwhile, MLCC supply remains Very Tight on this week’s radar. (1/2)",
     "Yes. Auto-regressive LLMs are terrible at math. The AI systems that are good at math are not auto-regressive.",
     "The US dollar continues to strengthen, as illustrated by this Bloomberg chart of the DXY.",
-    "Notable that Deepseek uses Huawei Ascend accelerators instead of American GPUs and is starting to pull away from the other Chinese labs who are more American GPU centric."
+    "Notable that Deepseek uses Huawei Ascend accelerators instead of American GPUs and is starting to pull away from the other Chinese labs who are more American GPU centric.",
+    "BREAKING: ~2 million American children have officially received their first shares of SpaceX, $SPCX, in their Trump Accounts, according to the US Treasury."
   ]
 }
