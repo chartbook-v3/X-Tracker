@@ -2804,11 +2804,10 @@
     "2132487022300569874",
     "2132490372781871562",
     "2132480399901364253",
-    "2132498374179869180"
+    "2132498374179869180",
+    "2132498392609652776"
   ],
   "title_hashes": [
-    "f03a03bb68295ae2",
-    "d1cbe511fd14c810",
     "eee359eefdcb5825",
     "2778277c51b3e8d9",
     "25b9876332fe7f96",
@@ -5806,10 +5805,11 @@
     "be30ce7e08359fa0",
     "7486ebb007d353f9",
     "8e22df9380ff9235",
-    "bca32cfa4addc6b9"
+    "bca32cfa4addc6b9",
+    "47f7fbfc0c798a7f",
+    "c3677677bd598407"
   ],
   "recent_titles": [
-    "It went down pretty well there, only a couple of people were truly furious",
     "Since it used code to create the video you can ask for changes and it will update the code and rebuild it",
     "Yeah, I've shipped quite a bit of code with it already - it's an excellent code reviewer too",
     "It used ChatGPT Images to generate the 2D images and then wrote a bunch of custom C++ code to add tear animations and parallax effects",
@@ -5958,6 +5958,7 @@
     "The most important indicator for the health of the real economy is how wage growth compares to inflation. For the first time since 2023, we're seeing prices in the US rise faster than wages, a decline in prosperity for the American worker.",
     "I love how Micron slams the buyback button every morning",
     "I guess the new DeepSeek Flash can 3D chrome pelican then",
-    "\"Quality\" stocks have become extremely popular."
+    "\"Quality\" stocks have become extremely popular.",
+    "Doomsday prepping has spread beyond tech's super rich to people who work at AI companies. One Anthropic employee has stockpiled food, water and medical supplies and plans to buy guns, solar panels and an offline AI model next."
   ]
 }
