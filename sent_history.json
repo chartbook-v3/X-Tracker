@@ -2861,11 +2861,10 @@
     "2132569159540077025",
     "2132570430586376613",
     "2132560351816548759",
-    "2132567890729812223"
+    "2132567890729812223",
+    "2132573872071270706"
   ],
   "title_hashes": [
-    "8dfb41e93392ae30",
-    "d60bf5fb1a807bbe",
     "a493a3aa978dcadc",
     "e05793c7d9347833",
     "b420ac8c54603820",
@@ -5863,10 +5862,11 @@
     "1d3357c966a91d60",
     "c44b32775aafeb77",
     "5f8e4a3095cc25d9",
-    "a2c7332227c06068"
+    "a2c7332227c06068",
+    "db0fa25acdcebafb",
+    "bba18ffd00d1103d"
   ],
   "recent_titles": [
-    "BREAKING: Global money market funds attracted +$33.6 billion in inflows in the week ending December 9th. This follows +$116.6 billion in the previous week, bringing the 2-week total to +$150.2 billion.",
     "1. It's not just me. About 4300 papers have been published since 2022 that mentions \"Joint Embedding Predictive Architecture\" 2.",
     "Llama-1 was built in Paris. Llama-2 was built by folks in Paris, NYC, and Menlo Park.",
     "Existing knowledge is at your fingertips.",
@@ -6015,6 +6015,7 @@
     "BREAKING: Nvidia, $NVDA, CEO Jensen Huang is expected to attend a dinner with President Trump and Chinese President Xi Jinping tonight at Mar-a-Lago, per Bloomberg. Several other G20 leaders and corporate executives are also expected to attend.",
     "Skydive is very fast and when it works well you feel like a superhero. It is a small reminder of how much better technology can get.",
     "As a PC user, I only briefly experimented with Skydive during the preview period so I don't have anything useful to say!",
-    "Congrats to all in semis. That ASP is mighty nice."
+    "Congrats to all in semis. That ASP is mighty nice.",
+    "Anthropic and OpenAI are driving AI's biggest advances, yet both kept a minimal presence at NeurIPS as academics there warned of a \"winner-take-all\" race."
   ]
 }
