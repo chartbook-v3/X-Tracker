@@ -2872,10 +2872,11 @@
     "2132582850536821184",
     "2132583383171805584",
     "2132582650003263905",
-    "2132592532089700808"
+    "2132592532089700808",
+    "2132598054641705316",
+    "2132598117719851218"
   ],
   "title_hashes": [
-    "3f50c73db3e7e06d",
     "0b07f6b668463b24",
     "34fbc80a5ab16da6",
     "da963d5206d1cc33",
@@ -5874,10 +5875,10 @@
     "99ab312d91682f1f",
     "eb169e95eebe99c2",
     "0af0bd5e11caf08f",
-    "9c689b6163d1c7bd"
+    "9c689b6163d1c7bd",
+    "e36822cbf36f8922"
   ],
   "recent_titles": [
-    "BREAKING: As of the latest data, the top 1% of US households are now worth over $60 trillion, which is 14 TIMES what the bottom 50% hold. Since the 2020 Pandemic, the top 1% has officially gained over +$30 trillion in net worth.",
     "Crossed 200B now. 2.5x the rate of Opus 5.5 in terms of manual model selector picks.",
     "Taiwanese media report: To narrow the compute gap between its Gemini models and competitors, Google plans to make TPU v9 the primary chip for its internal data center buildouts starting in 2028.",
     "It used around 2% of my weekly Pro plan.",
@@ -6026,6 +6027,7 @@
     "BREAKING: The S&P 500 falls -1.2% after reports that Nvidia CEO Jensen Huang “could not attend” the White House G20 dinner tonight. US stocks lost -$800 billion worth of market cap today.",
     "BREAKING: Oracle stock, $ORCL, rises over +6% after posting stronger than expected earnings. The company posted an +80% jump in cloud revenue.",
     "A 2D game generator built by chaining 4 models on OpenRouter: • Gemini 4 Neon writes the game design & level data • Nano Banana 3 generates transparent sprites, poses & parallax layers • Lyria 3 composes the soundtrack • Qwen TTS voices the announc",
-    "Intellectual progress often consists of realizing it's not all about us. Copernicus showed we're not at the center of the universe; Darwin showed we're not created in God's image; AI is probably about to show we're not the last word in intelligence."
+    "Intellectual progress often consists of realizing it's not all about us. Copernicus showed we're not at the center of the universe; Darwin showed we're not created in God's image; AI is probably about to show we're not the last word in intelligence.",
+    "No more work tab! The best UI is no UI."
   ]
 }
