@@ -2855,13 +2855,11 @@
     "2132560336159129741",
     "2132560818055393620",
     "2132561165540864231",
-    "2132558714838389209"
+    "2132558714838389209",
+    "2132565507387576361",
+    "2132566786042110185"
   ],
   "title_hashes": [
-    "6ae82335fd5f5736",
-    "001157d47d211c8f",
-    "6c8586a4f8401e9b",
-    "0864826a337c988a",
     "5ee83126b4970d0c",
     "cc3505291d79ad9c",
     "acbca6a5c5f09eb3",
@@ -5857,11 +5855,13 @@
     "bbca6b60edb5ee83",
     "25a5bcec6372ab32",
     "8c8b5f9917083201",
-    "48071535f18d9b99"
+    "48071535f18d9b99",
+    "f7ec793b1d938462",
+    "4495fb7b3a04004f",
+    "0482962e43675f03",
+    "51b6dbbb7307b9c8"
   ],
   "recent_titles": [
-    "There are many founders selling AI products to industry but fewer using AI to transform industries themselves. I had GPT-6.3 Astra go through 1,012 NAICS industries & imagine ways they could be transformed with AI.",
-    "Some of many questions you would hear: What are the regulatory risks? What are the security risks? How do we control what the model does and know what it is doing?",
     "More fake news",
     "This is how their scam works",
     "Tesla makes great cars",
@@ -6009,6 +6009,8 @@
     "Model routing is one of the most misunderstood things in the industry.",
     "Traditional task-based auto-routers don't even beat sampling from the same model multiple times. Their value is no better than rolling a die.",
     "In a year from now, they can probably provide Skydive capability to everyone with a $20/month plan (24X7) They will likely shift to a smaller Luna tier model in 6 months They will probably roll it out for iOS & Android as well I wonder how Apple will respond to it",
-    "skydive is fast, realtime computer use. it feels like a human-first way of working with technology. one of the most delightful AI moments for many of our early testers, myself included. rolling out starting today!"
+    "skydive is fast, realtime computer use. it feels like a human-first way of working with technology. one of the most delightful AI moments for many of our early testers, myself included. rolling out starting today!",
+    "BREAKING: The number of active home sellers in the US rose +1.3% MoM in November, or +20,545, to 1,548,366, the highest since February 2020. At the same time, the number of active homebuyers fell -0.5%, or -4,129, to 897,035, the lowest on record.",
+    "Plan your next getaway and keep your sensitive travel documents on your PC. With AMD Ryzen AI Max, @perplexity_ai Computer can review those files locally and build a personalized itinerary. Watch it in action, then try it for your next trip."
   ]
 }
