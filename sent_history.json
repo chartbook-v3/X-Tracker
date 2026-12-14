@@ -2848,11 +2848,10 @@
     "2132557299093017008",
     "2132557296790298748",
     "2132557295125139942",
-    "2132551275342438594"
+    "2132551275342438594",
+    "2132558769611489366"
   ],
   "title_hashes": [
-    "569d25b573147963",
-    "e2295e577b7d092c",
     "b44ab26b646be694",
     "60efe234104c7954",
     "4cdf0123080fe57a",
@@ -5850,10 +5849,11 @@
     "b4d37a5c0ee6508b",
     "c099726dcb0948ab",
     "e731448db215bb4b",
-    "a5eefb2b7297870c"
+    "a5eefb2b7297870c",
+    "f47aa949d661a72e",
+    "46e02cd2d2cac958"
   ],
   "recent_titles": [
-    "Great work from @willdepue finding 27,000 to 40,000 Blackwell GPUs in China. And terrible that any Blackwells were successfully smuggled. Important context: Nvidia has sold nearly 10 million Blackwells.",
     "Productive discussion with Australian Prime Minister @AlboMP at the G20 today on why innovation and tech safety must go hand in hand.",
     "There’s a strong correlation between those who know how to get out the best out of AIs and those who have intellectual humility.",
     "Ridiculous to characterize 40,000 Blackwells as a “large amount” when they have sold roughly 10 million Blackwells to date.",
@@ -6002,6 +6002,7 @@
     "insights from @ankrgyl",
     "Skydive is rolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere. We’re working to bring it to Pro users in these areas, and to Windows, soon.",
     "To use Skydive for the first time, make sure your ChatGPT desktop app is updated, then click the new icon in the bottom-left corner, to the right of your profile. To start working with Skydive, just tell it what to do, by text or voice.",
-    "Nvidia's shift to renting out its chips rather than selling them gives cash-strapped AI cloud providers a lifeline and could slow an expected wave of consolidation."
+    "Nvidia's shift to renting out its chips rather than selling them gives cash-strapped AI cloud providers a lifeline and could slow an expected wave of consolidation.",
+    "Perplexity is demanding that its software vendors patch new security vulnerabilities within hours as AI-powered hacking escalates."
   ]
 }
