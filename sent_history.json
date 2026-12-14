@@ -2747,12 +2747,11 @@
     "2132291681605017744",
     "2132291059736842659",
     "2132309904459534502",
-    "2132311336210035130"
+    "2132311336210035130",
+    "2132308216235405503",
+    "2132310765893759469"
   ],
   "title_hashes": [
-    "49eec098020c25ff",
-    "e59033f91e4c3b2b",
-    "910b94b70e3e4d6b",
     "f2fe70688e6914e5",
     "c357dc588ab98961",
     "f0c925065306a73a",
@@ -5749,11 +5748,12 @@
     "b2edb507142d1f2c",
     "aa3dbf4d628cda9b",
     "b8effb4be9bc777b",
-    "aacf85754ac3f649"
+    "aacf85754ac3f649",
+    "ef5fea572f2d4ce0",
+    "e511f25ee7afe7ab",
+    "0728ff05d57b4eea"
   ],
   "recent_titles": [
-    "software is becoming disposable, and taste is becoming the moat",
-    "LMAO AOI is planning to issue more shares in the future",
     "The looping gainz are too high",
     "Honored to accept the @GlobalSemi Most Respected Public Semiconductor Company and Jefferies Analyst Favorite awards on behalf of @AMD at the annual GSA Awards celebration. Congrats to all the honorees. Proud to be part of this amazing industry.",
     "Instinct at $10 billion... that's just ridiculous. What are VCs thinking? Do they really think there's loyalty to AI agents?",
@@ -5901,6 +5901,8 @@
     "Don't work with an advisor that publish BS papers and won't let you work on your ideas.",
     "You can certainly try. But it helps to do this by talking to a more experienced person, also known as a PhD advisor.",
     "Great to meet PM @narendramodi at G20. We discussed India's momentum and how our models are being used to help people in India across healthcare, agriculture and education.",
-    "Access your Grok Bots from your Tesla!"
+    "Access your Grok Bots from your Tesla!",
+    "3D, visual arts, and game dev are ~2x more common on GPT 6.3 Astra than on Claude. The bulk of the differentiated usage is software engineering, troubleshooting, science/technical research, and heavier multi-step tool use.",
+    "I fed drone footage of a construction site into 6.3 Astra & asked it to determine needed changes to safety policy and annotate the video. The visual understanding was impressively high."
   ]
 }
