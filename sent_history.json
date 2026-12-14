@@ -2739,11 +2739,10 @@
     "2132277146353860683",
     "2132277270647824537",
     "2132198139134378361",
-    "2132238660703842669"
+    "2132238660703842669",
+    "2132289776996741578"
   ],
   "title_hashes": [
-    "32ce9f52386663a3",
-    "404413ce92d5cd1b",
     "d1b8e513eefad8e7",
     "6440be9e39115e41",
     "9741603659cc922b",
@@ -5741,10 +5740,11 @@
     "25de3259415a0010",
     "fd40f177a12f695a",
     "b99da5336d4fddf0",
-    "fe0f2f679684aede"
+    "fe0f2f679684aede",
+    "490678f56543319e",
+    "4f12f16d9a55e8b8"
   ],
   "recent_titles": [
-    "Here it is in one video. And the Twigl link:",
     "How are you feeling about AI/SI these days?",
     "OpenAI's biggest marketing opportunity",
     "WSJ: \"Price cuts introduced earlier in the year slowed revenue growth.",
@@ -5893,6 +5893,7 @@
     "Today's video covers \"shot-scraper video\" - my CLI tool for creating video demos of web applications based on a storyboard.yml file, a format designed to be easy for agents to write so they can create demos of their work",
     "On YouTube:",
     "So far that's been Fable selecting them, but the next one I'm going to try Astra",
-    "GPT-6.3 Astra is a beast at video creation and 3D modeling:"
+    "GPT-6.3 Astra is a beast at video creation and 3D modeling:",
+    "We've met. I didn't know you had started a PhD. I didn't say that every PhD drop out regretted dropping out."
   ]
 }
