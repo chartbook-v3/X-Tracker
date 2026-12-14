@@ -2811,11 +2811,10 @@
     "2132503881372356832",
     "2132504862579716497",
     "2132506052813811830",
-    "2132506048007217344"
+    "2132506048007217344",
+    "2132511379730964772"
   ],
   "title_hashes": [
-    "a7e34f75dc00d06c",
-    "a39e16071ef62390",
     "68fcd7306884aa30",
     "0469a16e5bfe7303",
     "892ca5b7e0a3bb71",
@@ -5813,10 +5812,11 @@
     "d2aef24e791715b6",
     "4a176157269ae853",
     "e95947c8eff8fb4d",
-    "b9108146149376be"
+    "b9108146149376be",
+    "75d2dfeec970e34c",
+    "4eb91a29252ae620"
   ],
   "recent_titles": [
-    "GPT 6.3 Astra has crossed 100B tokens (external usage) in a little over 24 hours on Perplexity. Growing super fast in terms of users explicitly picking on model selector.",
     "South Korean media report that Broadcom and Japan’s TOPPAN plan to build a pilot production line for glass substrates in Singapore next year. The line will reportedly have a production capacity of around 15,000 panels per month.",
     "Mellanox compatibility is present becuz the Chinese build heterogeneous clusters (Nvidia+ Huawei) U need a similar scale out protocol if u want to build a heterogeneous cluster",
     "Seeing one of my favorite X accounts start auto-generating posts with AI felt worse than having my childhood sweetheart stolen from me.",
@@ -5965,6 +5965,7 @@
     "This is why SpaceX had to rescue the astronauts",
     "Quick year-end update on where Perplexity stands heading into 2027. Revenue is up 4.5X YoY, and burn is down 47%. Gross margins are up 19 pts, > 50% of revenue is now usage-based.",
     "In 1814, England was the Bay Area: \"The first really successful machine was due to Girard, a Frenchman....",
-    "Since January 2024, Nvidia has grown to a $3 trillion valuation and OpenAI has shifted its focus from consumer apps to businesses."
+    "Since January 2024, Nvidia has grown to a $3 trillion valuation and OpenAI has shifted its focus from consumer apps to businesses.",
+    "friendly reminder: the Gemini Decisions API is fully multimodal and available to prototype with in AI Studio at no cost run up to 1,000 yes/no, choice, or score questions in one pass across text, images, audio, video & PDFs"
   ]
 }
