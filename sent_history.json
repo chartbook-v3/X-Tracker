@@ -2781,11 +2781,10 @@
     "2132450021219930295",
     "2132448657828102332",
     "2132442589995671627",
-    "2132453617072505280"
+    "2132453617072505280",
+    "2132440441928699919"
   ],
   "title_hashes": [
-    "e549117993ad1062",
-    "b7d7f8939c9c2a38",
     "cd69b4957f06cd81",
     "d3f97321770aa5bc",
     "adcb500528afb59d",
@@ -5783,10 +5782,11 @@
     "2e41d67578cba325",
     "b912854d0f2f2960",
     "93e4bcc9fea18f05",
-    "838b64a189b03ce8"
+    "838b64a189b03ce8",
+    "ebfdc0a4344a3f43",
+    "6abeab965d0805ef"
   ],
   "recent_titles": [
-    "After any existential risk, it feels like how the division of gains is going to be the major driver of how successful AI implementation is for society as a whole, and yet strangely not discussed very much.",
     "Use GPT 6.3 Astra on Perplexity Computer. It’s a really good harness with the option to pair it with other models and use it inside Teammates. Astra 6.3 is a clear step up over the previous 6.2 generation both on performance and cost.",
     "Exclusive: Blackstone and Coatue, two of the most active AI infrastructure investors, passed on investing in Nvidia-backed AI cloud provider Lambda after they had been reported as leads for its latest funding round.",
     "(1) How papers usually arrive from a conference (2) My local SmartRenamePDF tool for conference papers (3) The results",
@@ -5935,6 +5935,7 @@
     "From the weekend replies, an interesting perspective for everyone who thinks Nvidia can single-handedly stop GPU smuggling into China: Some of the most sensitive parts of the F-35 were smuggled into China. What are we even talking about?",
     "Pretty useful",
     "Hmmm... They need to spend money on data & RL environments for Science and Engineering stuff Coding looks solved",
-    "Now the question is if they have degraded cybersecurity capabilities compared to V4.1 1017 or not"
+    "Now the question is if they have degraded cybersecurity capabilities compared to V4.1 1017 or not",
+    "Yes, absolutely. AI merely automates the final step: the formal proof."
   ]
 }
