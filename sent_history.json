@@ -2853,11 +2853,10 @@
     "2132547873954836784",
     "2132561962752258116",
     "2132560336159129741",
-    "2132560818055393620"
+    "2132560818055393620",
+    "2132561165540864231"
   ],
   "title_hashes": [
-    "f58523a40333ff91",
-    "377b22333148e42a",
     "519bd30a7976b844",
     "1f7ad4dc9d1bc039",
     "6ae82335fd5f5736",
@@ -5855,10 +5854,11 @@
     "e8311a7b874b6381",
     "d2d5bd236cbbc440",
     "d03f22ea5a245b5c",
-    "8b7be877a43d951a"
+    "8b7be877a43d951a",
+    "bbca6b60edb5ee83",
+    "25a5bcec6372ab32"
   ],
   "recent_titles": [
-    "Perplexity is really good for 3D and real estate workflows. Here, it orchestrates a full 3D Gaussian Splat reconstruction of a home from 645 frames.",
     "Tesla Super Vision",
     "There are many founders selling AI products to industry but fewer using AI to transform industries themselves. I had GPT-6.3 Astra go through 1,012 NAICS industries & imagine ways they could be transformed with AI.",
     "Some of many questions you would hear: What are the regulatory risks? What are the security risks? How do we control what the model does and know what it is doing?",
@@ -6007,6 +6007,7 @@
     "Sorry it took so many applications. It shouldn't take that many.",
     "Exactly. People selling you routers don't understand how model inference works. You get tremendous cost savings from routing more tokens thanks to KV cache.",
     "Model routing is one of the most misunderstood things in the industry.",
-    "Traditional task-based auto-routers don't even beat sampling from the same model multiple times. Their value is no better than rolling a die."
+    "Traditional task-based auto-routers don't even beat sampling from the same model multiple times. Their value is no better than rolling a die.",
+    "In a year from now, they can probably provide Skydive capability to everyone with a $20/month plan (24X7) They will likely shift to a smaller Luna tier model in 6 months They will probably roll it out for iOS & Android as well I wonder how Apple will respond to it"
   ]
 }
