@@ -2738,10 +2738,10 @@
     "2132166107192770924",
     "2132277146353860683",
     "2132277270647824537",
-    "2132198139134378361"
+    "2132198139134378361",
+    "2132238660703842669"
   ],
   "title_hashes": [
-    "b1b0f0731d097afb",
     "32ce9f52386663a3",
     "404413ce92d5cd1b",
     "d1b8e513eefad8e7",
@@ -5740,10 +5740,10 @@
     "b4970dac9d4201ad",
     "25de3259415a0010",
     "fd40f177a12f695a",
-    "b99da5336d4fddf0"
+    "b99da5336d4fddf0",
+    "fe0f2f679684aede"
   ],
   "recent_titles": [
-    "It's SK Hynix",
     "Here it is in one video. And the Twigl link:",
     "How are you feeling about AI/SI these days?",
     "OpenAI's biggest marketing opportunity",
@@ -5892,6 +5892,7 @@
     "Entirely through Codex - mostly via the ChatGPT iOS app (remote controlling Codex on my laptop)",
     "Today's video covers \"shot-scraper video\" - my CLI tool for creating video demos of web applications based on a storyboard.yml file, a format designed to be easy for agents to write so they can create demos of their work",
     "On YouTube:",
-    "So far that's been Fable selecting them, but the next one I'm going to try Astra"
+    "So far that's been Fable selecting them, but the next one I'm going to try Astra",
+    "GPT-6.3 Astra is a beast at video creation and 3D modeling:"
   ]
 }
