@@ -2830,11 +2830,11 @@
     "2132504866300060046",
     "2132504864559452345",
     "2132533441837064587",
-    "2132542282016694613"
+    "2132542282016694613",
+    "2132530497482105195",
+    "2132534301069856828"
   ],
   "title_hashes": [
-    "94dc6709e08e86cc",
-    "7e88bbf22c63c497",
     "87ff5580d3052c6f",
     "d94808145d13fc16",
     "2fb20f13e5845ede",
@@ -5832,11 +5832,11 @@
     "7e399e6831246ed4",
     "2b65a3ac6d37846d",
     "6ddba40218cbfc9c",
-    "ce4f63b0e03f18bc"
+    "ce4f63b0e03f18bc",
+    "9a6c7972d6ae83d6",
+    "c19e5bf83eda06ef"
   ],
   "recent_titles": [
-    "muse ember 1.1 built a ray-tracing C compiler for $0.32 (but free until 12/15!) give it a shot, it’s a powerful little model 🔥",
-    "I had 6.3 Astra iterate on my RTS and its branch now looks like this",
     "A founder told me he loved working on his startup because it was the first work he'd done that connected all the things he knew about. I think this is often true.",
     "What are you building with Gemini 4 this weekend?",
     "Keep watching emotion and sentiment. Tomorrow, Oracle, $ORCL, will report earnings with a massive implied move of +/- 15%, likely moving hundreds of billions of dollars worth of S&P 500 market cap.",
@@ -5984,6 +5984,8 @@
     "Now, we’re post-training work agents for the enterprise with multi-agent and persistence capabilities, and our research will contribute to improving Nemotron open weights.",
     "Perplexity has evolved from an answer engine to a work agent. Enterprise is 48% of revenue, including 52 of F100. We’ve processed 1+ quadrillion tokens YTD, 74% are agent tasks in Computer or Teammates.",
     "What will define AI in 2027? From cryptography to Nvidia's next era, here's what our reporting indicates could happen next year. Our predictions:",
-    "Grok seeing dramatically improved loss curves in-line with what we have seen from other labs/models. A 5-player frontier would be quite a change from most of 2026."
+    "Grok seeing dramatically improved loss curves in-line with what we have seen from other labs/models. A 5-player frontier would be quite a change from most of 2026.",
+    "Sorry for this! We should have a fix out in the next release going out in the next day.",
+    "Congrats on a great year 🙂"
   ]
 }
