@@ -2883,11 +2883,11 @@
     "2132607433767895185",
     "2132596599419253109",
     "2132606116588863827",
-    "2132610251832832235"
+    "2132610251832832235",
+    "2132611689598042429",
+    "2132612411911979127"
   ],
   "title_hashes": [
-    "f7c10abf11b057b9",
-    "1df12df4431bd21d",
     "a98dc038845077e2",
     "598d174e67c55d26",
     "2839441d8d567a49",
@@ -5885,10 +5885,11 @@
     "32683581f9239f91",
     "59c3a23fd357eda5",
     "e35905a67120bc99",
-    "a0c103b78a31ca6c"
+    "a0c103b78a31ca6c",
+    "b1704e31e0fd01bb",
+    "faa9d77c8ad43239"
   ],
   "recent_titles": [
-    "Well said!",
     "27,000 to 40,000 Blackwells is 0.27% to 0.4% of total Blackwell sales and absolutely irrelevant amount of compute relative to what we have in America.",
     "Physics has objectively been in the slow lane since the 70’s. That said, it is still the best framework for thinking about anything.",
     "Cyber Miami",
@@ -6037,6 +6038,7 @@
     "Many people are still under the false impression that China is increasing power mainly from coal, when it is actually overwhelmingly solar",
     "Should open AI models be restricted because they can be misused? @bondcap’s @daegwonchae says no. “Do we really think that AI in the full control of three private companies is legitimately a safer way for society to access AI?”",
     "TSMC had a very good talk at @ieee_iedm. Unfortunately their inability to answer questions during the press Q&A is frustrating.",
-    "skydive for unlocking human potential and empowerment"
+    "skydive for unlocking human potential and empowerment",
+    "AI worries that used to be a big deal that have shrunk in importance with the latest models and harnesses: managing the context window, RAG, managing memories, hallucinations, knowledge cutoffs, structured outputs..."
   ]
 }
