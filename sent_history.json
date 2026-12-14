@@ -2769,10 +2769,10 @@
     "2132378266942230623",
     "2132406856484376608",
     "2132342379386650638",
-    "2132415363845665209"
+    "2132415363845665209",
+    "2132427760551285140"
   ],
   "title_hashes": [
-    "a291ec6f8124a096",
     "d9230c221666d58b",
     "1aa8d5bebad56b4a",
     "c3da0863e1b10c48",
@@ -5771,10 +5771,10 @@
     "4b4785d34c220480",
     "82e2043da82821e6",
     "2ae7e97401194680",
-    "971c00a7359f210b"
+    "971c00a7359f210b",
+    "d758efe06ef17688"
   ],
   "recent_titles": [
-    "We decided to lean in to December grimness and watch The Hound of the Baskervilles.",
     "It really is worth a quick click, as you can see from the prompts (in the thread) this was essentially designed by the AI as well, and there is a surprising amount of depth in the simulation (including puppet shows conducted by traveling theater troupes about even",
     "Still working your way through your to-buy holiday list? Or maybe getting some stray \"what do you want\" texts? Either way, our 2026 gift guide is here to help:",
     "enjoy!",
@@ -5923,6 +5923,7 @@
     "shot-scraper uses Playwright and is fundamentally tied to web apps, an app that could do it for iOS would be cool but it would be a different piece of software",
     "How far off is fresh NAND capacity for South Korean memory giants? #SKhynix’s M17 fab is slated to begin operations in 1H29, while #Samsung’s P5 Phase 2 could see NAND equipment move-in in 2H27 at the earliest.",
     "No, it writes and uses a YAML file for the final video - the playwright script is something it uses for its own initial investigation of the web app",
-    "New Whale incoming?!"
+    "New Whale incoming?!",
+    "I was talking recently to a founder who's also an actor. He was less upset about being rejected by investors than any founder I've met, and I realized it's because no one gets more practice being rejected than actors."
   ]
 }
