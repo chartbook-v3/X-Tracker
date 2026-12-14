@@ -2885,13 +2885,11 @@
     "2132606116588863827",
     "2132610251832832235",
     "2132611689598042429",
-    "2132612411911979127"
+    "2132612411911979127",
+    "2132548292768919590",
+    "2132612939320553826"
   ],
   "title_hashes": [
-    "a98dc038845077e2",
-    "598d174e67c55d26",
-    "2839441d8d567a49",
-    "781fdc9278b74ee3",
     "7f324660e3116443",
     "f613e4de06e84712",
     "e38c94869d05cf53",
@@ -5887,11 +5885,13 @@
     "e35905a67120bc99",
     "a0c103b78a31ca6c",
     "b1704e31e0fd01bb",
-    "faa9d77c8ad43239"
+    "faa9d77c8ad43239",
+    "c280a62e880cc88b",
+    "5c681bfc314d97d4",
+    "00f7a53669261f30",
+    "e7bd710bfd2947c3"
   ],
   "recent_titles": [
-    "27,000 to 40,000 Blackwells is 0.27% to 0.4% of total Blackwell sales and absolutely irrelevant amount of compute relative to what we have in America.",
-    "Physics has objectively been in the slow lane since the 70’s. That said, it is still the best framework for thinking about anything.",
     "Cyber Miami",
     "Magnificent Magnitude",
     "Cybercab V1 is just an extreme optimization of fully-loaded cost per mile. All cars produced with AI4 are capable of being a Robotaxi.",
@@ -6039,6 +6039,8 @@
     "Should open AI models be restricted because they can be misused? @bondcap’s @daegwonchae says no. “Do we really think that AI in the full control of three private companies is legitimately a safer way for society to access AI?”",
     "TSMC had a very good talk at @ieee_iedm. Unfortunately their inability to answer questions during the press Q&A is frustrating.",
     "skydive for unlocking human potential and empowerment",
-    "AI worries that used to be a big deal that have shrunk in importance with the latest models and harnesses: managing the context window, RAG, managing memories, hallucinations, knowledge cutoffs, structured outputs..."
+    "AI worries that used to be a big deal that have shrunk in importance with the latest models and harnesses: managing the context window, RAG, managing memories, hallucinations, knowledge cutoffs, structured outputs...",
+    "It's true many contain little or nothing in the way of ideas, but it will often be possible to establish this fairly conclusively.",
+    "Preserving human understanding is essential to keeping people in control of technology. It’s also a goal in its own right. We’re sharing our current thinking on the limits human understanding should place on AI capabilities."
   ]
 }
