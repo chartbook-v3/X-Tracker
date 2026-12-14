@@ -2880,11 +2880,10 @@
     "2132601980820557856",
     "2132605278243938364",
     "2132606905818227009",
-    "2132607433767895185"
+    "2132607433767895185",
+    "2132596599419253109"
   ],
   "title_hashes": [
-    "c83a9f8320a21284",
-    "4eb4307aded05017",
     "4a04b146d83890cb",
     "4f9d010225841f83",
     "7e3bbd83e1cb077e",
@@ -5882,10 +5881,11 @@
     "1d426276ae5b4079",
     "fdb69f32cbdbe286",
     "93aba33672756bfd",
-    "036bd94851991085"
+    "036bd94851991085",
+    "f00e6ec57e287020",
+    "32683581f9239f91"
   ],
   "recent_titles": [
-    "\"AI literally killed crypto.\" Fears that AI could break blockchain encryption have sent crypto into one of its sharpest selloffs in years.",
     "Starship’s Super Heavy booster has arrived at the Cape",
     "Professional investors have become extremely bullish: The S&P Global Investment Manager Index rose to +48% in December, its highest reading since April 2021.",
     "Well said!",
@@ -6034,6 +6034,7 @@
     "The narrative: AI is creating a jobs apocalypse. The data: there are fewer Americans filing for unemployment benefits today than at any point since 1969. Video:",
     "we have been improving our models' ability on formal verification and wanted to publish some of our most recent research on this, including open-sourcing some of our work. please take a look!",
     "BREAKING: Bitcoin falls below $46,000 and ETH falls below $1,300 as the selloff gains momentum.",
-    "Many people are still under the false impression that China is increasing power mainly from coal, when it is actually overwhelmingly solar"
+    "Many people are still under the false impression that China is increasing power mainly from coal, when it is actually overwhelmingly solar",
+    "Should open AI models be restricted because they can be misused? @bondcap’s @daegwonchae says no. “Do we really think that AI in the full control of three private companies is legitimately a safer way for society to access AI?”"
   ]
 }
