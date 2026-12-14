@@ -2799,11 +2799,10 @@
     "2132459615153475950",
     "2132471470936694984",
     "2132478868946558988",
-    "2132481069567906018"
+    "2132481069567906018",
+    "2132482110912880658"
   ],
   "title_hashes": [
-    "a9522a27353b3750",
-    "4493d009ade57494",
     "fb87b1897f6143a1",
     "5ed5765ac22bf166",
     "055b77f855e0f02b",
@@ -5801,10 +5800,11 @@
     "7926318389823a4b",
     "25c76f91232f0aca",
     "4229962dcffa91fa",
-    "57d1909471616bb4"
+    "57d1909471616bb4",
+    "452da616ebd48b90",
+    "38a83c21a7d91cf0"
   ],
   "recent_titles": [
-    "I do think that attaching a 15 minute video explaining the process is acting in good faith though, and doesn't warrant such strident claims of dishonesty",
     "I think out of process is a credible approach here",
     "Yeah, it does explain that the destruction video took a full day for the models to build, so calling it \"one-shot\" in the tweet wasn't justified",
     "We made Computer review its own way work that produced the domino video, write a skill file and do one more. It generated one more video that’s satisfying to keep watching.",
@@ -5953,6 +5953,7 @@
     "Yes. Auto-regressive LLMs are terrible at math. The AI systems that are good at math are not auto-regressive.",
     "The US dollar continues to strengthen, as illustrated by this Bloomberg chart of the DXY.",
     "Notable that Deepseek uses Huawei Ascend accelerators instead of American GPUs and is starting to pull away from the other Chinese labs who are more American GPU centric.",
-    "BREAKING: ~2 million American children have officially received their first shares of SpaceX, $SPCX, in their Trump Accounts, according to the US Treasury."
+    "BREAKING: ~2 million American children have officially received their first shares of SpaceX, $SPCX, in their Trump Accounts, according to the US Treasury.",
+    "At the start of 2026, the market was expecting the Fed to cut rates by 50 bps. Instead, the Fed raised rates by 50 bps. Another reminder that the future path of interest rates is far less predictable than we'd like to believe."
   ]
 }
