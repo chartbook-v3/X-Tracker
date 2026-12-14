@@ -2795,11 +2795,10 @@
     "2132459606307921989",
     "2132461842706399518",
     "2132461369467228350",
-    "2132445497939919232"
+    "2132445497939919232",
+    "2132459615153475950"
   ],
   "title_hashes": [
-    "3ae3cfcbc55f0b75",
-    "cf271fdf095c5ced",
     "6f4664e054eb6699",
     "92f119698ef87538",
     "6645cbc1f27d7d88",
@@ -5797,10 +5796,11 @@
     "8e47ec5b39d8d9df",
     "d437a8c9617c68d1",
     "794878f6fcd17e3e",
-    "4fa15a3981c96f9a"
+    "4fa15a3981c96f9a",
+    "e599fc7c23573695",
+    "bad57206b2e990f0"
   ],
   "recent_titles": [
-    "WTF. Saying that infant mortality is a big problem is virtue signalling? What is the matter with you?",
     "Off the top of my head the biggest one worldwide would probably be infant mortality.",
     "GPT-6.3 can help people in new ways:",
     "Pelican Cinematic Universe",
@@ -5949,6 +5949,7 @@
     "DeepSeek’s new V4.1 Flash is live on OpenRouter!",
     "Important trend to watch...",
     "BREAKING: Principal Financial Group's, $PFG, outage has entered its 12th day, with millions of Americans reportedly still unable to access their retirement accounts.",
-    "MLCC price negotiations for 1Q27 have concluded with sharply divergent outcomes among suppliers. Meanwhile, MLCC supply remains Very Tight on this week’s radar. (1/2)"
+    "MLCC price negotiations for 1Q27 have concluded with sharply divergent outcomes among suppliers. Meanwhile, MLCC supply remains Very Tight on this week’s radar. (1/2)",
+    "Yes. Auto-regressive LLMs are terrible at math. The AI systems that are good at math are not auto-regressive."
   ]
 }
