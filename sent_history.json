@@ -2829,11 +2829,10 @@
     "2132533407754408136",
     "2132504866300060046",
     "2132504864559452345",
-    "2132533441837064587"
+    "2132533441837064587",
+    "2132542282016694613"
   ],
   "title_hashes": [
-    "3913494968ac31da",
-    "d4bc5cd62c6633c5",
     "94dc6709e08e86cc",
     "7e88bbf22c63c497",
     "87ff5580d3052c6f",
@@ -5831,10 +5830,11 @@
     "dc99eaf4d6427606",
     "bee90dee26f2fb5d",
     "7e399e6831246ed4",
-    "2b65a3ac6d37846d"
+    "2b65a3ac6d37846d",
+    "6ddba40218cbfc9c",
+    "ce4f63b0e03f18bc"
   ],
   "recent_titles": [
-    "🔥 MUSE EMBER UPDATE 🔥 we listened to feedback from developers, and have now fixed muse ember 1.1’s early stopping and cache hit rate issues. please give it a try! we’re hearing great feedback about the update!",
     "muse ember 1.1 built a ray-tracing C compiler for $0.32 (but free until 12/15!) give it a shot, it’s a powerful little model 🔥",
     "I had 6.3 Astra iterate on my RTS and its branch now looks like this",
     "A founder told me he loved working on his startup because it was the first work he'd done that connected all the things he knew about. I think this is often true.",
@@ -5983,6 +5983,7 @@
     "There are lots of fields that have become stuck, lots of work that is boring or bad, lots of wicked problems we have given up on.",
     "Now, we’re post-training work agents for the enterprise with multi-agent and persistence capabilities, and our research will contribute to improving Nemotron open weights.",
     "Perplexity has evolved from an answer engine to a work agent. Enterprise is 48% of revenue, including 52 of F100. We’ve processed 1+ quadrillion tokens YTD, 74% are agent tasks in Computer or Teammates.",
-    "What will define AI in 2027? From cryptography to Nvidia's next era, here's what our reporting indicates could happen next year. Our predictions:"
+    "What will define AI in 2027? From cryptography to Nvidia's next era, here's what our reporting indicates could happen next year. Our predictions:",
+    "Grok seeing dramatically improved loss curves in-line with what we have seen from other labs/models. A 5-player frontier would be quite a change from most of 2026."
   ]
 }
