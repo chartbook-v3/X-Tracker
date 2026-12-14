@@ -2782,16 +2782,14 @@
     "2132448657828102332",
     "2132442589995671627",
     "2132453617072505280",
-    "2132440441928699919"
+    "2132440441928699919",
+    "2132454351193194836",
+    "2132436657710248197",
+    "2132439516535280105",
+    "2132439899802361883",
+    "2132445498694840595"
   ],
   "title_hashes": [
-    "cd69b4957f06cd81",
-    "d3f97321770aa5bc",
-    "adcb500528afb59d",
-    "334d00a407ed52a9",
-    "635dd1658500b792",
-    "7ffcf6310043b962",
-    "20599a16820b1648",
     "583ebacad18d98dc",
     "43477066f1064702",
     "754dd1fabc1951c8",
@@ -5784,14 +5782,16 @@
     "93e4bcc9fea18f05",
     "838b64a189b03ce8",
     "ebfdc0a4344a3f43",
-    "6abeab965d0805ef"
+    "6abeab965d0805ef",
+    "9ee803f216d3b84a",
+    "8f5c0ab3b013884e",
+    "09e8ef5de523befc",
+    "8365ff1161d2d15b",
+    "510ab33da9a84c5d",
+    "b3a2674a6afc0a7c",
+    "52ebfb5e11b0e4ad"
   ],
   "recent_titles": [
-    "Use GPT 6.3 Astra on Perplexity Computer. It’s a really good harness with the option to pair it with other models and use it inside Teammates. Astra 6.3 is a clear step up over the previous 6.2 generation both on performance and cost.",
-    "Exclusive: Blackstone and Coatue, two of the most active AI infrastructure investors, passed on investing in Nvidia-backed AI cloud provider Lambda after they had been reported as leads for its latest funding round.",
-    "(1) How papers usually arrive from a conference (2) My local SmartRenamePDF tool for conference papers (3) The results",
-    "Here is how big the gap in 3D is between GPT-6 and GPT-6.3, just a few months later.",
-    "What you can build with Astra 6.3 on Perplexity: a mecha/transformers genre-based game where you battle enemies on 6 different fictional planets, each unlocking after you finish the previous planet, everything built end to end on the cloud.",
     "Side-by-side comparison.",
     "ew when did windows start showing file size to the nearest unit. Now it's really hard to see what's the biggest file. It was easy when it was all KB.",
     "6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and it can even order you a lobster salad",
@@ -5936,6 +5936,11 @@
     "Pretty useful",
     "Hmmm... They need to spend money on data & RL environments for Science and Engineering stuff Coding looks solved",
     "Now the question is if they have degraded cybersecurity capabilities compared to V4.1 1017 or not",
-    "Yes, absolutely. AI merely automates the final step: the formal proof."
+    "Yes, absolutely. AI merely automates the final step: the formal proof.",
+    "DeepSeek just released a new model, and isn't the very first sentence a bit too blatant? 'Trained on both Nvidia chips and Huawei 950DT.'",
+    "You don't absolutely need to. But it helps a lot.",
+    "The myth of the \"evil scientist\" comes from a natural fear of the power of science and of people who use their science and intelligence for evil purposes. This myth is now being shifted to \"evil AI\".",
+    "Then why is it that a high proportion of folks in frontier labs have PhDs?",
+    "Component statuses hold steady this week, with only DRAM lead times edging down to 15 weeks. Year-end inventory destocking by OEMs is temporarily weighing on DRAM demand. Full read: Weekly Radar 014 🔗 (2/2)"
   ]
 }
