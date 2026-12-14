@@ -2796,11 +2796,10 @@
     "2132461842706399518",
     "2132461369467228350",
     "2132445497939919232",
-    "2132459615153475950"
+    "2132459615153475950",
+    "2132471470936694984"
   ],
   "title_hashes": [
-    "6f4664e054eb6699",
-    "92f119698ef87538",
     "6645cbc1f27d7d88",
     "22c26833e5d06c9d",
     "4312392efe5c9118",
@@ -5798,10 +5797,11 @@
     "794878f6fcd17e3e",
     "4fa15a3981c96f9a",
     "e599fc7c23573695",
-    "bad57206b2e990f0"
+    "bad57206b2e990f0",
+    "a563555573727dc1",
+    "a0c418938feb9a6e"
   ],
   "recent_titles": [
-    "Off the top of my head the biggest one worldwide would probably be infant mortality.",
     "GPT-6.3 can help people in new ways:",
     "Pelican Cinematic Universe",
     "I do think that attaching a 15 minute video explaining the process is acting in good faith though, and doesn't warrant such strident claims of dishonesty",
@@ -5950,6 +5950,7 @@
     "Important trend to watch...",
     "BREAKING: Principal Financial Group's, $PFG, outage has entered its 12th day, with millions of Americans reportedly still unable to access their retirement accounts.",
     "MLCC price negotiations for 1Q27 have concluded with sharply divergent outcomes among suppliers. Meanwhile, MLCC supply remains Very Tight on this week’s radar. (1/2)",
-    "Yes. Auto-regressive LLMs are terrible at math. The AI systems that are good at math are not auto-regressive."
+    "Yes. Auto-regressive LLMs are terrible at math. The AI systems that are good at math are not auto-regressive.",
+    "The US dollar continues to strengthen, as illustrated by this Bloomberg chart of the DXY."
   ]
 }
