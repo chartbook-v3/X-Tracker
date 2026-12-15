@@ -2920,12 +2920,12 @@
     "2132598640141050119",
     "2132686097054310623",
     "2132688751864451297",
-    "2132661630815133852"
+    "2132661630815133852",
+    "2132527554724553154",
+    "2132616906880565530",
+    "2132706969311973501"
   ],
   "title_hashes": [
-    "ee508f2cfed940f6",
-    "8cbd1729f9b8af70",
-    "216e2f537f001c38",
     "6765835c4198c2c4",
     "144db19ddbf20532",
     "9a36da6a3fd5dd68",
@@ -5922,11 +5922,12 @@
     "be26c6bb3118e335",
     "9b75d0c9abb79434",
     "6dc26fcbe546f75b",
-    "498965a291419f53"
+    "498965a291419f53",
+    "8103a1e5a2608028",
+    "209cfd1056c30bc3",
+    "9f2f94bc45c764e6"
   ],
   "recent_titles": [
-    "Samsung is set to become the world’s first chipmaker to mass-produce HBM4E, with production slated to begin in March 2027, according to Korean media reports.",
-    "shot-scraper uses Playwright and is fundamentally tied to web apps, an app that could do it for iOS would be cool but it would be a different piece of software",
     "How far off is fresh NAND capacity for South Korean memory giants? #SKhynix’s M17 fab is slated to begin operations in 1H29, while #Samsung’s P5 Phase 2 could see NAND equipment move-in in 2H27 at the earliest.",
     "No, it writes and uses a YAML file for the final video - the playwright script is something it uses for its own initial investigation of the web app",
     "New Whale incoming?!",
@@ -6074,6 +6075,8 @@
     "Yes, except there is neither embarrassement nor high blood pressure on our part 😂",
     "Intel Expects Double-Digit PC Decline in 2027 as Memory Prices Continue to Climb. 📰 News Source:",
     "BREAKING: Bitcoin falls below $45,000 and ETH nears $1,350 as selling pressure continues in crypto. $580 million worth of levered positions have been liquidated over the last 24 hours.",
-    "See live market stats benchmark scores, and try the model now:"
+    "See live market stats benchmark scores, and try the model now:",
+    "Monitor it for yourself here:",
+    "BREAKING: Nvidia, $NVDA, has given Amazon, $AMZN, up to 364 days to pay for tens of billions of Dollars worth of AI chips, per FT. In a separate deal, Nvidia has given Meta, $META, 90 days to pay for its AI chips."
   ]
 }
