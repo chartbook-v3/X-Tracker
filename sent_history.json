@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124660693056069973",
     "2124673053246312848",
     "2124680608307908707",
     "2124678745629790551",
@@ -2999,11 +2998,10 @@
     "2132941493677756440",
     "2132941470579728589",
     "2132956308865523830",
-    "2132955074507034991"
+    "2132955074507034991",
+    "2132951084398235750"
   ],
   "title_hashes": [
-    "854fae14aa03eeea",
-    "64b88cc6ebfc7e92",
     "d54beb09d8b2b72e",
     "f4ffcf421e2983bc",
     "f3fa53ab186833e5",
@@ -6001,10 +5999,11 @@
     "f68fbb9faf169f4a",
     "a7f18685bac989cf",
     "e9c79b11a9720421",
-    "be0c0b552b6dca0c"
+    "be0c0b552b6dca0c",
+    "20f5dccdf7223da2",
+    "0ed77c079ae400db"
   ],
   "recent_titles": [
-    "It's true many contain little or nothing in the way of ideas, but it will often be possible to establish this fairly conclusively.",
     "Preserving human understanding is essential to keeping people in control of technology. It’s also a goal in its own right. We’re sharing our current thinking on the limits human understanding should place on AI capabilities.",
     "Almost no one has done the very basic calculations that clearly show a massive power efficiency win for electric vehicles, EVEN IF the whole grid is powered by hydrocarbons!",
     "I can still hear @Bubbleinfo circa 2009: There’s nothing price won’t fix.",
@@ -6153,6 +6152,7 @@
     "Every question uses the same three fields: type, instructions, criteria. 16 question types, from calibrated probabilities, choices and scores to numbers, dates and lists, each answer with its own evidence (span, p_null, confidence).",
     "The Decisions API is now v1 on OpenRouter. Decisions and Extractions are now one endpoint: a single request to /api/v1/decisions can judge a document and pull typed values out of it, in one generation and on one bill.",
     "introducing Gemini Decision 2 via the Decisions API in AI Studio faster latency (120-170ms) and quality gains: - frontier on the AA Decision Index (+13 pts vs Decision 1) - stronger 256K context & multimodal judgment - same $0.10/1M input ($0 output)",
-    "Great work for the scientific community!"
+    "Great work for the scientific community!",
+    "Some companies testing AWS Greenlight say it gives them more confidence to replace hard-coded automations with AI agents."
   ]
 }
