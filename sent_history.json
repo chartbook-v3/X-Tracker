@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2124621998521212940",
-    "2124605292402946483",
     "2124619934080836039",
     "2124631858340049214",
     "2124639723016601958",
@@ -2999,11 +2997,11 @@
     "2132945397379375451",
     "2132948350731526321",
     "2132927660221485126",
-    "2132950054239613319"
+    "2132950054239613319",
+    "2132943862494573016",
+    "2132936493136261612"
   ],
   "title_hashes": [
-    "1dabf7abf178fbeb",
-    "33e07ca397d746fe",
     "b97aad702ff810ea",
     "c306e05ccad18b4b",
     "08aa15dc9416bb9c",
@@ -6001,10 +5999,11 @@
     "016d2dbd5f0a8add",
     "ed044a355e429575",
     "2427d1190c283b77",
-    "4e5f9a5832768227"
+    "4e5f9a5832768227",
+    "df5b7acecf85dbe2",
+    "857598dcb7848764"
   ],
   "recent_titles": [
-    "Many people are still under the false impression that China is increasing power mainly from coal, when it is actually overwhelmingly solar",
     "Should open AI models be restricted because they can be misused? @bondcap’s @daegwonchae says no. “Do we really think that AI in the full control of three private companies is legitimately a safer way for society to access AI?”",
     "TSMC had a very good talk at @ieee_iedm. Unfortunately their inability to answer questions during the press Q&A is frustrating.",
     "skydive for unlocking human potential and empowerment",
@@ -6153,6 +6152,7 @@
     "The growth rate of solar electricity production in China means that will exceed coal in 3 or 4 years",
     "At 6,893, the S&P 500 is now over 200 points below the lowest 2026 year-end price target from Wall Street strategists.",
     "Stoke does ambitious things reliably. That is a killer combination.",
-    "The housing market is nearing a complete halt. Restoration Hardware stock, $RH, is now down -46% this month alone."
+    "The housing market is nearing a complete halt. Restoration Hardware stock, $RH, is now down -46% this month alone.",
+    "Cyber insurance claims filed by Aon clients rose 50% in the September quarter from a year earlier. Aon’s head of cyber expects premiums to rise in 2027 as claims mount, partly because of AI-assisted hacks."
   ]
 }
