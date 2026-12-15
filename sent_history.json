@@ -2935,11 +2935,10 @@
     "2132733636118270397",
     "2132721820797161501",
     "2132735519314551126",
-    "2132740550780686522"
+    "2132740550780686522",
+    "2132616627472732374"
   ],
   "title_hashes": [
-    "2a5afa5bb83f6189",
-    "1f31e8deb509e4bf",
     "9e1ffcfc0cd600bd",
     "f72289fea3f33dc6",
     "be3293f5bc45862d",
@@ -5937,10 +5936,11 @@
     "0ffc2a6511081d09",
     "3028322edaf09137",
     "41d729940d2ff714",
-    "30954406fc94806b"
+    "30954406fc94806b",
+    "386ad1d678c10070",
+    "22f400bea40b806a"
   ],
   "recent_titles": [
-    "Pretty useful",
     "Hmmm... They need to spend money on data & RL environments for Science and Engineering stuff Coding looks solved",
     "Now the question is if they have degraded cybersecurity capabilities compared to V4.1 1017 or not",
     "Yes, absolutely. AI merely automates the final step: the formal proof.",
@@ -6089,6 +6089,7 @@
     "Nikkei reported earlier today that SK hynix plans to build a chip packaging facility in Japan’s Miyagi Prefecture. According to Korean media, SK hynix has asked the Japanese government for support on par with what it offered TSMC.",
     "Widescale Cybercab rollout must be breaking his brain",
     "It will also help DeepSeek with on-policy RL for long-horizon tasks as they have nearly doubled the speed of their rollouts 8x faster than Kimi",
-    "Cut a release today (2.41.0) that fixes excessive background disk writes. Thanks for catching this! More to come very soon 👀"
+    "Cut a release today (2.41.0) that fixes excessive background disk writes. Thanks for catching this! More to come very soon 👀",
+    "✅ en-VID-ee-uh ❌ nuh-VID-ee-uh"
   ]
 }
