@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124605881770033304",
     "2124614639409606954",
     "2124619599882920139",
     "2124621998521212940",
@@ -2999,11 +2998,10 @@
     "2132863235380621396",
     "2132939565081965009",
     "2132944485554307138",
-    "2132945397379375451"
+    "2132945397379375451",
+    "2132948350731526321"
   ],
   "title_hashes": [
-    "4c5010c62f4f4c92",
-    "9483c1d61037a178",
     "3eed37577a06626e",
     "53f88668c9e7fa67",
     "71f06331d274cfcd",
@@ -6001,10 +5999,11 @@
     "9fea978cd4b62ffa",
     "09dbbd4346ba6233",
     "50104727c4c1f2c2",
-    "453c4b2823536dcf"
+    "453c4b2823536dcf",
+    "64f8ba4174798221",
+    "016d2dbd5f0a8add"
   ],
   "recent_titles": [
-    "The narrative: AI is creating a jobs apocalypse. The data: there are fewer Americans filing for unemployment benefits today than at any point since 1969. Video:",
     "we have been improving our models' ability on formal verification and wanted to publish some of our most recent research on this, including open-sourcing some of our work. please take a look!",
     "BREAKING: Bitcoin falls below $46,000 and ETH falls below $1,300 as the selloff gains momentum.",
     "Many people are still under the false impression that China is increasing power mainly from coal, when it is actually overwhelmingly solar",
@@ -6153,6 +6152,7 @@
     "I like \"Contemplate: \" too Or sometimes \"Muse on\" or \"Riff on\" if I'm feeling creative",
     "As competition among Al models intensifies, a major beneficiary will be the platforms that consolidate these models into a single ecosystem.",
     "The S&P is now the only one of the three major US stock indices holding onto gains, year-to-date. (Bloomberg table below.) #economy #markets #stocks #investing #investors",
-    "The growth rate of solar electricity production in China means that will exceed coal in 3 or 4 years"
+    "The growth rate of solar electricity production in China means that will exceed coal in 3 or 4 years",
+    "At 6,893, the S&P 500 is now over 200 points below the lowest 2026 year-end price target from Wall Street strategists."
   ]
 }
