@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124474606702473263",
     "2124475458150334900",
     "2124477713142665551",
     "2124466805263470612",
@@ -2999,11 +2998,10 @@
     "2132901997800239446",
     "2132898503567311028",
     "2132901999847035082",
-    "2132902916914598300"
+    "2132902916914598300",
+    "2132902049868116214"
   ],
   "title_hashes": [
-    "a710751f657d575e",
-    "c81748ae49e0eea2",
     "c5f6cf2d984417d4",
     "d6e67485c30058f0",
     "3ae6e2e4b8138f9f",
@@ -6001,10 +5999,11 @@
     "2998acfa2a242a84",
     "3eb83e5d5d4bcdc2",
     "7caffef2675fef6e",
-    "0334d4e7cc1b74f9"
+    "0334d4e7cc1b74f9",
+    "3205ea0fb465a0b4",
+    "681478de9dd06c7e"
   ],
   "recent_titles": [
-    "Model routing is one of the most misunderstood things in the industry.",
     "Traditional task-based auto-routers don't even beat sampling from the same model multiple times. Their value is no better than rolling a die.",
     "In a year from now, they can probably provide Skydive capability to everyone with a $20/month plan (24X7) They will likely shift to a smaller Luna tier model in 6 months They will probably roll it out for iOS & Android as well I wonder how Apple will respond to it",
     "skydive is fast, realtime computer use. it feels like a human-first way of working with technology. one of the most delightful AI moments for many of our early testers, myself included. rolling out starting today!",
@@ -6153,6 +6152,7 @@
     "What sets frontier firms apart from others? Their teams were 7× as likely as those at typical firms to regularly use AI agents for browser or computer use.",
     "The Information | TITV | December 15, 2026",
     "However, computer use is still early. At OpenAI, 76% of weekly active users regularly used browser or computer use, compared to 15% at frontier firms and just 2% at typical firms.",
-    "New York Fed President John Williams spelled out the Fed's hawkish shift of recent months as clearly as anyone has, saying he now expects more rate increases next year. Take his speech today and put it side-by-side with his Nov."
+    "New York Fed President John Williams spelled out the Fed's hawkish shift of recent months as clearly as anyone has, saying he now expects more rate increases next year. Take his speech today and put it side-by-side with his Nov.",
+    "I hate the “narrative violation” framing for posts, but this is an important one. People gain a lot of benefit from AI outside of work. Of 1,853 US chatbot users surveyed, 79% say they saved time & 44% saved money."
   ]
 }
