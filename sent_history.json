@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124875452107870676",
     "2124877252412281142",
     "2124881883943092579",
     "2124884904811036689",
@@ -2999,10 +2998,10 @@
     "2132962671104282855",
     "2132971219674919353",
     "2132974736019964273",
-    "2132980224761688469"
+    "2132980224761688469",
+    "2132978460297662601"
   ],
   "title_hashes": [
-    "33ee49c118110623",
     "0e45dea1cf38ccc2",
     "b7f7d4485c9e1989",
     "ff1c1ba8a17fec58",
@@ -6001,10 +6000,10 @@
     "369f486b08a9f8da",
     "d52cbc805dd08622",
     "f1295f31c11619d6",
-    "9f075ae04f528563"
+    "9f075ae04f528563",
+    "2089f58860ff5211"
   ],
   "recent_titles": [
-    "I have had an iPhone since the first release, but it is really hard to ignore how much Siri is weak at everything an LLM should be good at: even easy things like telling it to message someone results in it messing up.",
     "You see that \"many\" there? That's what's known as a qualification. It means among other things that not all humanities papers are postmodern nonsense.",
     "Am I the only one who finds 6.3 Astra underwhelming for coding?",
     "Korean media report that SK hynix is sticking to its HBM-focused production strategy despite the surge in conventional DRAM prices. HBM’s share of SK hynix’s total DRAM wafer starts rose from 29.2% in Q1 to 30.8% in Q2 and 31.4% in Q3 this year.",
@@ -6153,6 +6152,7 @@
     "Cyber insurance is poised to get more expensive as AI-assisted hacks drive a surge in claims, according to Aon's head of cyber.",
     "Very cool findings and analysis!",
     "Important to give kids a stake in the future",
-    "It will be wild ride!"
+    "It will be wild ride!",
+    "and I wrote up the full breakdown here:"
   ]
 }
