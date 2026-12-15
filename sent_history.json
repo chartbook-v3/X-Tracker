@@ -2936,11 +2936,10 @@
     "2132721820797161501",
     "2132735519314551126",
     "2132740550780686522",
-    "2132616627472732374"
+    "2132616627472732374",
+    "2132759980986323346"
   ],
   "title_hashes": [
-    "9e1ffcfc0cd600bd",
-    "f72289fea3f33dc6",
     "be3293f5bc45862d",
     "2ac670ff7890d6f5",
     "6c3d47892550d6b5",
@@ -5938,10 +5937,11 @@
     "41d729940d2ff714",
     "30954406fc94806b",
     "386ad1d678c10070",
-    "22f400bea40b806a"
+    "22f400bea40b806a",
+    "3377ff0aec80004d",
+    "15c2fc1502dea9e0"
   ],
   "recent_titles": [
-    "Hmmm... They need to spend money on data & RL environments for Science and Engineering stuff Coding looks solved",
     "Now the question is if they have degraded cybersecurity capabilities compared to V4.1 1017 or not",
     "Yes, absolutely. AI merely automates the final step: the formal proof.",
     "DeepSeek just released a new model, and isn't the very first sentence a bit too blatant? 'Trained on both Nvidia chips and Huawei 950DT.'",
@@ -6090,6 +6090,7 @@
     "Widescale Cybercab rollout must be breaking his brain",
     "It will also help DeepSeek with on-policy RL for long-horizon tasks as they have nearly doubled the speed of their rollouts 8x faster than Kimi",
     "Cut a release today (2.41.0) that fixes excessive background disk writes. Thanks for catching this! More to come very soon 👀",
-    "✅ en-VID-ee-uh ❌ nuh-VID-ee-uh"
+    "✅ en-VID-ee-uh ❌ nuh-VID-ee-uh",
+    "Memory makers need to cut their 2028 capex. Currently planned capex for 2028 is far too high. Omdia: Commodity DRAM chip prices are expected to decline by 12% in 2028 and an additional 30% in 2029."
   ]
 }
