@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124589255565680900",
     "2124573346415174080",
     "2124585347929767967",
     "2124596025776087144",
@@ -2999,11 +2998,10 @@
     "2132802871481569665",
     "2132931550161596716",
     "2132928768100434137",
-    "2132932679184306486"
+    "2132932679184306486",
+    "2132895144907067678"
   ],
   "title_hashes": [
-    "4a6071b191c6b7db",
-    "15fd106946343db8",
     "94b7b76115c5a5e8",
     "f1dae3bcf42d0b2f",
     "b181dbaec88de089",
@@ -6001,10 +5999,11 @@
     "914b2de92628a9c4",
     "48116361501b09d8",
     "00802d5cfc27a03e",
-    "3f8f27702247ae27"
+    "3f8f27702247ae27",
+    "d288edcde044c0ac",
+    "2299603cf051183c"
   ],
   "recent_titles": [
-    "BREAKING: Oracle stock, $ORCL, rises over +6% after posting stronger than expected earnings. The company posted an +80% jump in cloud revenue.",
     "A 2D game generator built by chaining 4 models on OpenRouter: • Gemini 4 Neon writes the game design & level data • Nano Banana 3 generates transparent sprites, poses & parallax layers • Lyria 3 composes the soundtrack • Qwen TTS voices the announc",
     "Intellectual progress often consists of realizing it's not all about us. Copernicus showed we're not at the center of the universe; Darwin showed we're not created in God's image; AI is probably about to show we're not the last word in intelligence.",
     "No more work tab! The best UI is no UI.",
@@ -6153,6 +6152,7 @@
     "If people had listened to me, a team at FAIR-Paris would have proved the RH. The team was working on AI for theorem proving. At some point in 2022, they decided they needed a general LLM to make progress.",
     "One of the clips from this morning's interview on CNBC's Squawk on the Street. #economy #markets @cnbc @SquawkStreet",
     "A robotaxi can pull up to a restaurant, but who puts dinner in the trunk? Austin startup Autolane gives restaurant staff an app that tells the car where to park and lets workers open the trunk and load the order.",
-    "muse ember 1.1 still shows very strong on intelligence and pareto curve vs deepseek-v4.1-flash-1214 💪 give it a shot!"
+    "muse ember 1.1 still shows very strong on intelligence and pareto curve vs deepseek-v4.1-flash-1214 💪 give it a shot!",
+    "Thanks, Andy. And no, I believe you're completely mistaken on precedent. The precedent has NOT been for the first vice president to vote at FOMC meetings (except for a vacancy at the NY Fed)."
   ]
 }
