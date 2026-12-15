@@ -2979,11 +2979,10 @@
     "2132866483365835141",
     "2132868314942824880",
     "2132860811878207493",
-    "2132870570576658905"
+    "2132870570576658905",
+    "2132870558669005023"
   ],
   "title_hashes": [
-    "b1a3c53b297fdf86",
-    "5c5c5dc3c394bf2d",
     "a32d2c75b117d54f",
     "5cfd7a71d47b9fa9",
     "d4127aad5b76515b",
@@ -5981,10 +5980,11 @@
     "c596a5c1c150c80b",
     "a46b825e3afe6f24",
     "e37136c9c467cee5",
-    "edfd157ec7868bf7"
+    "edfd157ec7868bf7",
+    "ba2cde726d65e347",
+    "dcbf93c6936e2b8a"
   ],
   "recent_titles": [
-    "Good update from UBS on their cloud AI pricing/trend tracker. As VR accelerates in installed base this becomes quite a revenue compounder.",
     "There are lots of fields that have become stuck, lots of work that is boring or bad, lots of wicked problems we have given up on.",
     "Now, we’re post-training work agents for the enterprise with multi-agent and persistence capabilities, and our research will contribute to improving Nemotron open weights.",
     "Perplexity has evolved from an answer engine to a work agent. Enterprise is 48% of revenue, including 52 of F100. We’ve processed 1+ quadrillion tokens YTD, 74% are agent tasks in Computer or Teammates.",
@@ -6133,6 +6133,7 @@
     "In fields where using AI is the focus, productivity gains can be extreme. This chart from Anthropic's new report on using agents in their own AI research shows that work that used to take a month now takes an afternoon.",
     "Restart not required. Muse is now available on Windows.",
     "Anything Max describes as one of the most surprising things he knows about history is worth paying attention to, because there are few people in the world who know historical data better than him.",
-    "Read more at: Found a bug or want a model added? Tell us:"
+    "Read more at: Found a bug or want a model added? Tell us:",
+    "Realtime audio is now in alpha on OpenRouter Hold live, low-latency voice conversations with 12 realtime models from 7 labs, through one WebSocket endpoint: - OpenAI GPT Realtime 2.1 and GPT-Live 1 - Google Gemini 3.8 Live - xAI Grok Voice - Microsoft"
   ]
 }
