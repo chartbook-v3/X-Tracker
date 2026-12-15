@@ -2896,13 +2896,11 @@
     "2132618568198201713",
     "2132627792122741180",
     "2132561161283620900",
-    "2132546560806551665"
+    "2132546560806551665",
+    "2132635407590281219",
+    "2132635884449071349"
   ],
   "title_hashes": [
-    "0c7f0c0e5a2caece",
-    "f545fbf588b12fdc",
-    "90ed8226aebc0d9f",
-    "b4be18d061cbdc2c",
     "e0811eeb3b22beaf",
     "f6dc67d118943431",
     "3864825650fb2300",
@@ -5898,11 +5896,13 @@
     "39eaef475ac06671",
     "64f781ccd9052443",
     "6c01d5ca389cfd5f",
-    "04a1ebddabd98da2"
+    "04a1ebddabd98da2",
+    "ad0de520e53158f4",
+    "0ac120c207cf47d4",
+    "8c39e0ee95e535b6",
+    "17db225a52c4ac00"
   ],
   "recent_titles": [
-    "FundaAI just published an excellent report on cybersecurity! > Based on channel checks, cybersecurity use cases will add roughly $10b in ARR for Anthropic and OpenAI in 26Q4 > 2027 Enterprise Cyber Token Spending at ~$42b, with ~$29b Flowing to Anthr",
-    "BREAKING: Global debt jumped more than +$6 trillion in Q3 2026, to a record $372 trillion. Year-to-date, global debt has risen +$16 trillion, led by borrowing in China and the US.",
     "Specs circulating in China’s supply chain for a device OpenAI is rumored to be launching in 2027.",
     "Don't work with an advisor that publish BS papers and won't let you work on your ideas.",
     "You can certainly try. But it helps to do this by talking to a more experienced person, also known as a PhD advisor.",
@@ -6050,6 +6050,8 @@
     "Would be helpful to guide users more clearly to the right choice. “Standard” sounds like the obvious choice, but is incorrect.",
     "grateful for our partnership with Oracle",
     "Multi-agent collaboration is a much better form of routing that doesn't leave cost gains to chance and truly benefits from frontier intelligence while balancing token costs by delegating to workhorse models.",
-    "I bet AIs will often be able to do better than that. I bet they'll often be able to prove, paragraph by paragraph, that the paper says nothing."
+    "I bet AIs will often be able to do better than that. I bet they'll often be able to prove, paragraph by paragraph, that the paper says nothing.",
+    "BREAKING: US large time deposits, consisting of bank certificates of deposit (CDs) worth $100,000 or more, surged +$16 billion in November, to a record $2.63 trillion. This marks the 5th consecutive monthly increase, totaling +$120 billion.",
+    "A surprising amount of what constituted best practices in using AI even a year or two ago turned out to just be knowing how to compensate for the limitations of AI at the time."
   ]
 }
