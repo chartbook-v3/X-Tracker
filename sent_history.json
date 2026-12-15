@@ -2951,11 +2951,10 @@
     "2132815544294256844",
     "2132803769113133492",
     "2132816809271439641",
-    "2132793728717009079"
+    "2132793728717009079",
+    "2132823250199838934"
   ],
   "title_hashes": [
-    "c74b9f65bc99ecb3",
-    "863a430f7ee4c117",
     "da55d0912fa95796",
     "23d00d62446273b4",
     "748515c28b347c5f",
@@ -5953,10 +5952,11 @@
     "5c7bec21efd7b44a",
     "6636e191179de31b",
     "604041af6158d713",
-    "0128489e9747cf5d"
+    "0128489e9747cf5d",
+    "9b38b714efdbf0c2",
+    "33d83b66e33d7533"
   ],
   "recent_titles": [
-    "Yes. Auto-regressive LLMs are terrible at math. The AI systems that are good at math are not auto-regressive.",
     "The US dollar continues to strengthen, as illustrated by this Bloomberg chart of the DXY.",
     "Notable that Deepseek uses Huawei Ascend accelerators instead of American GPUs and is starting to pull away from the other Chinese labs who are more American GPU centric.",
     "BREAKING: ~2 million American children have officially received their first shares of SpaceX, $SPCX, in their Trump Accounts, according to the US Treasury.",
@@ -6105,6 +6105,7 @@
     "The hottest thing in AI right now may be more time to pay. #NVIDIA reportedly gives #Amazon nearly a year to pay for its GPUs, while #Meta gets 90 days.",
     "Trash A100s are being rented out at a 12% PREMIUM in 2026 DAMN...",
     "Hmm, this is interesting. From a third-party expert call on Anthropic: Anthropic appears to be on track to hit its year-end ARR target. ARR stood at roughly $89B–$91B at the end of November.",
-    "\"I HAD EXPECTED MOST COMPANIES TO BEGIN DOING WORKFLOWS WITH AGENTS; IT'S HAPPENING SOME, BUT IT'S REALLY SMALL AND FRAGMENTED\""
+    "\"I HAD EXPECTED MOST COMPANIES TO BEGIN DOING WORKFLOWS WITH AGENTS; IT'S HAPPENING SOME, BUT IT'S REALLY SMALL AND FRAGMENTED\"",
+    "Across paid and free tokens, NVIDIA models continue to lead in American open-weight on OpenRouter as competitors like Amazon's Ergo emerge. Try an NVIDIA model today:"
   ]
 }
