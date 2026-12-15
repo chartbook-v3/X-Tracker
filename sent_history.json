@@ -2909,11 +2909,10 @@
     "2132651566859764001",
     "2132669975605436863",
     "2132661830183247877",
-    "2132670615970824583"
+    "2132670615970824583",
+    "2132672139606294960"
   ],
   "title_hashes": [
-    "2ee17ff75b75e03b",
-    "4a0d80a0f7784993",
     "f28e60c07604a17c",
     "f2dc92165351cdfa",
     "fc4e1b026b91b54f",
@@ -5911,10 +5910,11 @@
     "732e7785832b212e",
     "3dd5cc59b5b131aa",
     "9c71c87f2e25bb2c",
-    "d9d0cc1eb73958ea"
+    "d9d0cc1eb73958ea",
+    "e75305206f5248b8",
+    "c54aaf9e1eb4eea3"
   ],
   "recent_titles": [
-    "Tesla Christmas/Holiday Update",
     "We are in the Singularity",
     "It remains shocking that a general purpose model can do this sort of thing. There are a ton of applications for a smart model that can understand the world & help explain it visually.",
     "Someone’s been spreading rumors about x86 server order cuts. Obviously, there’s no truth to them.",
@@ -6063,6 +6063,7 @@
     "Korean media report that SK hynix is sticking to its HBM-focused production strategy despite the surge in conventional DRAM prices. HBM’s share of SK hynix’s total DRAM wafer starts rose from 29.2% in Q1 to 30.8% in Q2 and 31.4% in Q3 this year.",
     "I didn’t even ask, but Claude set it up so clicking on “Micron” takes me straight to its IR page lol. So handy!",
     "the chrome bid didn't work, so i pivoted to being a b2b sales guy",
-    "free yourself from your keyboard and mouse"
+    "free yourself from your keyboard and mouse",
+    "According to the latest findings from Counterpoint Research, a new chip dubbed “Axion 3-LPU” has emerged on Google’s roadmap for next-generation Arm-based server CPUs, distinct from the standard Axion 3."
   ]
 }
