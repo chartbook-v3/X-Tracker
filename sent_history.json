@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124865188927291642",
     "2124866337000325454",
     "2124866266578268560",
     "2124871560028725383",
@@ -2999,10 +2998,10 @@
     "2132976188541022464",
     "2132977514209263928",
     "2132978458607411581",
-    "2132979027774189984"
+    "2132979027774189984",
+    "2132820783701655942"
   ],
   "title_hashes": [
-    "c172042d3d6620e1",
     "7aa8b49f589ba777",
     "1b632fa790912412",
     "bd9e86195dc0d41d",
@@ -6001,10 +6000,10 @@
     "bf7ebe7aecd2a909",
     "590cdb7f59c476c8",
     "9767355070195c3a",
-    "d86c916b6b50b76c"
+    "d86c916b6b50b76c",
+    "e4b31172a3486fc0"
   ],
   "recent_titles": [
-    "A surprising amount of what constituted best practices in using AI even a year or two ago turned out to just be knowing how to compensate for the limitations of AI at the time.",
     "Exactly! Automotive engines have extremely constrained mass & volume compared to giant power plants.",
     "The latest @DeepSeek_ai V4.1 Flash model broke records in just 9 hours, and did 2T tokens in 12 hours, outpacing all other paid launches ever by 5x",
     "This is not a new thought, of course. But the deeper issue is that the idea that local models were going to be the future of personal agents looks wrong.",
@@ -6153,6 +6152,7 @@
     "Electricity generation is a good proxy for industrial might",
     "After the CPI and PPI, most forecasters now anticipate another month of core PCE inflation that prints close to 3%. A November increase of 0.24% (1-mo annualized rate of 2.9%) would push the 12-month reading to 3.4%, a three-year high.",
     "Lots of teams have been waiting to use Antigravity with their Workspace accounts.",
-    "Treasuries are increasingly outperforming: The ratio of the S&P 500 to the 20+ Year Treasury Bond ETF, $TLT, is down to 84.81, its lowest since June. This follows 6 years of almost uninterrupted equity market outperformance."
+    "Treasuries are increasingly outperforming: The ratio of the S&P 500 to the 20+ Year Treasury Bond ETF, $TLT, is down to 84.81, its lowest since June. This follows 6 years of almost uninterrupted equity market outperformance.",
+    "3P on $MU / $SNDK: \"We heard one of the US CSPs told their suppliers they didn’t like their DRAM or SSD pricing, so they aren’t buying anything in Dec. Everyone is watching as the customer is just a few months into a 4-5 year deal.\""
   ]
 }
