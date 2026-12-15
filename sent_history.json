@@ -2955,11 +2955,10 @@
     "2132823250199838934",
     "2132821939874156888",
     "2132831312017035292",
-    "2132822534848704648"
+    "2132822534848704648",
+    "2132832040425066738"
   ],
   "title_hashes": [
-    "7b8809ec1f599442",
-    "688756830868c79d",
     "6a1192d4fda96454",
     "25bed2e6f29902ad",
     "ed66629778c705ee",
@@ -5957,10 +5956,11 @@
     "83c94a63e035a506",
     "dc72693a46cecca1",
     "de67e5fa80a6bf0d",
-    "41635d2f76a5a8a6"
+    "41635d2f76a5a8a6",
+    "f4c85c963383b09c",
+    "1b52f4d3472c9ee5"
   ],
   "recent_titles": [
-    "At the start of 2026, the market was expecting the Fed to cut rates by 50 bps. Instead, the Fed raised rates by 50 bps. Another reminder that the future path of interest rates is far less predictable than we'd like to believe.",
     "The most important indicator for the health of the real economy is how wage growth compares to inflation. For the first time since 2023, we're seeing prices in the US rise faster than wages, a decline in prosperity for the American worker.",
     "I love how Micron slams the buyback button every morning",
     "I guess the new DeepSeek Flash can 3D chrome pelican then",
@@ -6109,6 +6109,7 @@
     "Across paid and free tokens, NVIDIA models continue to lead in American open-weight on OpenRouter as competitors like Amazon's Ergo emerge. Try an NVIDIA model today:",
     "This is how LTAs get ripped to shreds Memory is the largest expense item for CSPs CSPs are closely watching the spot market and will try their hardest to negotiate contract prices down (even below the LTA floor price)",
     "BREAKING: November PPI Inflation falls to 5.7%, below expectations of 5.9%. Core PPI Inflation rose 4.9%, below expectations of 5.1%. This marks the first year-over-year decline in PPI inflation since August.",
-    "The conflict is likely over NAND pricing rather than DRAM"
+    "The conflict is likely over NAND pricing rather than DRAM",
+    "OpenAI will solve robotics within 6 months Skydive (based on 6.1 Terra) & Astra 6.3 release proved 3 very important things 1) Skydive can operate at extremely low latency even though it's in the cloud 2) Astra 6.3 has native audio tokenization (this can extend t"
   ]
 }
