@@ -2978,11 +2978,10 @@
     "2132863679729144211",
     "2132866483365835141",
     "2132868314942824880",
-    "2132860811878207493"
+    "2132860811878207493",
+    "2132870570576658905"
   ],
   "title_hashes": [
-    "d7cc86a9e22b96b4",
-    "31c6562a6a30c597",
     "b1a3c53b297fdf86",
     "5c5c5dc3c394bf2d",
     "a32d2c75b117d54f",
@@ -5980,10 +5979,11 @@
     "a3c68a6184313b9b",
     "a2b065882cd91bb7",
     "c596a5c1c150c80b",
-    "a46b825e3afe6f24"
+    "a46b825e3afe6f24",
+    "e37136c9c467cee5",
+    "edfd157ec7868bf7"
   ],
   "recent_titles": [
-    "7 of 25 are YC companies.",
     "Good update from UBS on their cloud AI pricing/trend tracker. As VR accelerates in installed base this becomes quite a revenue compounder.",
     "There are lots of fields that have become stuck, lots of work that is boring or bad, lots of wicked problems we have given up on.",
     "Now, we’re post-training work agents for the enterprise with multi-agent and persistence capabilities, and our research will contribute to improving Nemotron open weights.",
@@ -6132,6 +6132,7 @@
     "Come for the math updates, stay for Dan's adjective choices",
     "In fields where using AI is the focus, productivity gains can be extreme. This chart from Anthropic's new report on using agents in their own AI research shows that work that used to take a month now takes an afternoon.",
     "Restart not required. Muse is now available on Windows.",
-    "Anything Max describes as one of the most surprising things he knows about history is worth paying attention to, because there are few people in the world who know historical data better than him."
+    "Anything Max describes as one of the most surprising things he knows about history is worth paying attention to, because there are few people in the world who know historical data better than him.",
+    "Read more at: Found a bug or want a model added? Tell us:"
   ]
 }
