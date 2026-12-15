@@ -2903,11 +2903,10 @@
     "2132640669696966908",
     "2132629858849329481",
     "2132631889890713613",
-    "2132629309814874388"
+    "2132629309814874388",
+    "2132603219906015484"
   ],
   "title_hashes": [
-    "c7774b975469b27a",
-    "450a7305bede673a",
     "2fe378c4e0483997",
     "f4ab172877de216d",
     "b72de7cd3b306174",
@@ -5905,10 +5904,11 @@
     "4caa5e8c0c7ffc43",
     "caddcbd8ef08fbc2",
     "a96ebb1a4bbeb793",
-    "c220cbe365daaa2f"
+    "c220cbe365daaa2f",
+    "a39e8901e9817724",
+    "b3292a1e447d0603"
   ],
   "recent_titles": [
-    "3D, visual arts, and game dev are ~2x more common on GPT 6.3 Astra than on Claude. The bulk of the differentiated usage is software engineering, troubleshooting, science/technical research, and heavier multi-step tool use.",
     "I fed drone footage of a construction site into 6.3 Astra & asked it to determine needed changes to safety policy and annotate the video. The visual understanding was impressively high.",
     "Simulations all the way down until you reach the 1 bit universe",
     "Great game",
@@ -6057,6 +6057,7 @@
     "The latest @DeepSeek_ai V4.1 Flash model broke records in just 9 hours, and did 2T tokens in 12 hours, outpacing all other paid launches ever by 5x",
     "This is not a new thought, of course. But the deeper issue is that the idea that local models were going to be the future of personal agents looks wrong.",
     "New in Datasette: \"extract columns\" - a tool for refactoring denormalized tables by extracting one or more columns out into a separate foreign key table Here's the demo video",
-    "I have had an iPhone since the first release, but it is really hard to ignore how much Siri is weak at everything an LLM should be good at: even easy things like telling it to message someone results in it messing up."
+    "I have had an iPhone since the first release, but it is really hard to ignore how much Siri is weak at everything an LLM should be good at: even easy things like telling it to message someone results in it messing up.",
+    "You see that \"many\" there? That's what's known as a qualification. It means among other things that not all humanities papers are postmodern nonsense."
   ]
 }
