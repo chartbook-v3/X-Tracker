@@ -2900,13 +2900,11 @@
     "2132635407590281219",
     "2132635884449071349",
     "2132617939639546102",
-    "2132640669696966908"
+    "2132640669696966908",
+    "2132629858849329481",
+    "2132631889890713613"
   ],
   "title_hashes": [
-    "6e052a4ee3a8bee4",
-    "36d6856476890d14",
-    "4935643f73139606",
-    "532e3957276e0f4f",
     "4d2a6fc4ef14bbde",
     "c9f390290e0091da",
     "c7774b975469b27a",
@@ -5902,11 +5900,13 @@
     "17db225a52c4ac00",
     "631295fc062c65c5",
     "8790561cf4181cae",
-    "4c1c33be079a7b38"
+    "4c1c33be079a7b38",
+    "66dafda8c3efcfe6",
+    "dbf5f1112ed1470c",
+    "4caa5e8c0c7ffc43",
+    "caddcbd8ef08fbc2"
   ],
   "recent_titles": [
-    "You can certainly try. But it helps to do this by talking to a more experienced person, also known as a PhD advisor.",
-    "Great to meet PM @narendramodi at G20. We discussed India's momentum and how our models are being used to help people in India across healthcare, agriculture and education.",
     "Access your Grok Bots from your Tesla!",
     "3D, visual arts, and game dev are ~2x more common on GPT 6.3 Astra than on Claude. The bulk of the differentiated usage is software engineering, troubleshooting, science/technical research, and heavier multi-step tool use.",
     "I fed drone footage of a construction site into 6.3 Astra & asked it to determine needed changes to safety policy and annotate the video. The visual understanding was impressively high.",
@@ -6054,6 +6054,8 @@
     "BREAKING: US large time deposits, consisting of bank certificates of deposit (CDs) worth $100,000 or more, surged +$16 billion in November, to a record $2.63 trillion. This marks the 5th consecutive monthly increase, totaling +$120 billion.",
     "A surprising amount of what constituted best practices in using AI even a year or two ago turned out to just be knowing how to compensate for the limitations of AI at the time.",
     "Exactly! Automotive engines have extremely constrained mass & volume compared to giant power plants.",
-    "The latest @DeepSeek_ai V4.1 Flash model broke records in just 9 hours, and did 2T tokens in 12 hours, outpacing all other paid launches ever by 5x"
+    "The latest @DeepSeek_ai V4.1 Flash model broke records in just 9 hours, and did 2T tokens in 12 hours, outpacing all other paid launches ever by 5x",
+    "This is not a new thought, of course. But the deeper issue is that the idea that local models were going to be the future of personal agents looks wrong.",
+    "New in Datasette: \"extract columns\" - a tool for refactoring denormalized tables by extracting one or more columns out into a separate foreign key table Here's the demo video"
   ]
 }
