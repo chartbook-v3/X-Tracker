@@ -2913,11 +2913,10 @@
     "2132672139606294960",
     "2132668155034280346",
     "2132549554658504884",
-    "2132680511080309021"
+    "2132680511080309021",
+    "2132681545945366892"
   ],
   "title_hashes": [
-    "b805d8029de50b94",
-    "3417c2dfefd885b6",
     "5de8858b8dbcfcfb",
     "dda77f4e65a03bdb",
     "e3a4dec5b6e562ff",
@@ -5915,10 +5914,11 @@
     "fe3a19844af8a8d1",
     "ba899a0cb5169f1b",
     "b10986b72e602046",
-    "6a3cd5dbe02c5f5f"
+    "6a3cd5dbe02c5f5f",
+    "1f635ac62baa37fd",
+    "12f9a01ffeea7ee3"
   ],
   "recent_titles": [
-    "My wife is one of the most optimistic [mathematicians] indeed in today’s Terence Tao’s blog",
     "Back in 2023 gave a small talk at Anthropic about scarcity, abundance and data At the end discussed brainstormy ideas for use of AI including detecting fraud in scientific papers Excited to see these sorts of things happening today",
     "Just say we’re in a computer, it’s easier",
     "Many churches are burning in Europe",
@@ -6067,6 +6067,7 @@
     "According to the latest findings from Counterpoint Research, a new chip dubbed “Axion 3-LPU” has emerged on Google’s roadmap for next-generation Arm-based server CPUs, distinct from the standard Axion 3.",
     "I just built a widget with Claude in five minutes that shows me when companies report earnings. It’s so handy! Adding new features is super easy, too.",
     "Really enjoy using the new Gemini agent in one continuous thread, we are rolling it out starting today and will be expanding to many countries soon!",
-    "The AI investment boom shows no signs of slowing: Amazon, $AMZN, Alphabet, $GOOGL, Meta, $META, Microsoft, $MSFT, and Oracle, $ORCL, are estimated to increase CapEx by +0.9 percentage points of US GDP in 2027, to a record 3.3%."
+    "The AI investment boom shows no signs of slowing: Amazon, $AMZN, Alphabet, $GOOGL, Meta, $META, Microsoft, $MSFT, and Oracle, $ORCL, are estimated to increase CapEx by +0.9 percentage points of US GDP in 2027, to a record 3.3%.",
+    "Washington’s crackdown on overseas AI compute access is hitting home."
   ]
 }
