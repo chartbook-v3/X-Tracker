@@ -2911,12 +2911,11 @@
     "2132661830183247877",
     "2132670615970824583",
     "2132672139606294960",
-    "2132668155034280346"
+    "2132668155034280346",
+    "2132549554658504884",
+    "2132680511080309021"
   ],
   "title_hashes": [
-    "fc4e1b026b91b54f",
-    "4023daedb5468157",
-    "20dc9c61c4b0b25a",
     "b805d8029de50b94",
     "3417c2dfefd885b6",
     "5de8858b8dbcfcfb",
@@ -5913,11 +5912,12 @@
     "e75305206f5248b8",
     "c54aaf9e1eb4eea3",
     "967930f6d8ce4c60",
-    "fe3a19844af8a8d1"
+    "fe3a19844af8a8d1",
+    "ba899a0cb5169f1b",
+    "b10986b72e602046",
+    "6a3cd5dbe02c5f5f"
   ],
   "recent_titles": [
-    "It remains shocking that a general purpose model can do this sort of thing. There are a ton of applications for a smart model that can understand the world & help explain it visually.",
-    "Someone’s been spreading rumors about x86 server order cuts. Obviously, there’s no truth to them.",
     "My wife is one of the most optimistic [mathematicians] indeed in today’s Terence Tao’s blog",
     "Back in 2023 gave a small talk at Anthropic about scarcity, abundance and data At the end discussed brainstormy ideas for use of AI including detecting fraud in scientific papers Excited to see these sorts of things happening today",
     "Just say we’re in a computer, it’s easier",
@@ -6065,6 +6065,8 @@
     "the chrome bid didn't work, so i pivoted to being a b2b sales guy",
     "free yourself from your keyboard and mouse",
     "According to the latest findings from Counterpoint Research, a new chip dubbed “Axion 3-LPU” has emerged on Google’s roadmap for next-generation Arm-based server CPUs, distinct from the standard Axion 3.",
-    "I just built a widget with Claude in five minutes that shows me when companies report earnings. It’s so handy! Adding new features is super easy, too."
+    "I just built a widget with Claude in five minutes that shows me when companies report earnings. It’s so handy! Adding new features is super easy, too.",
+    "Really enjoy using the new Gemini agent in one continuous thread, we are rolling it out starting today and will be expanding to many countries soon!",
+    "The AI investment boom shows no signs of slowing: Amazon, $AMZN, Alphabet, $GOOGL, Meta, $META, Microsoft, $MSFT, and Oracle, $ORCL, are estimated to increase CapEx by +0.9 percentage points of US GDP in 2027, to a record 3.3%."
   ]
 }
