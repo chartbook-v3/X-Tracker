@@ -1,11 +1,5 @@
 {
   "status_ids": [
-    "2124893698429169898",
-    "2124895247121654238",
-    "2124895744775667767",
-    "2124903303569916136",
-    "2124910852461490297",
-    "2124915587239555566",
     "2124922362663502064",
     "2124925429052329989",
     "2124924349710741798",
@@ -2999,21 +2993,15 @@
     "2132719547497271541",
     "2132932233430548657",
     "2132942079806583230",
-    "2132977919509324082"
+    "2132977919509324082",
+    "2132964551985664247",
+    "2132964735016632504",
+    "2132967879163392378",
+    "2132970491849936981",
+    "2132973089751449980",
+    "2132983407772872734"
   ],
   "title_hashes": [
-    "524c63afee51375a",
-    "ee243eedfe7aaa68",
-    "318a52d1f92af561",
-    "5a843f39f364794f",
-    "f9f2be4be01db6b9",
-    "9d990e11538af415",
-    "c303725795d89490",
-    "55337f4b75a03210",
-    "d7bab8bbfedae2c7",
-    "88b8f2ff1262b753",
-    "fbf1830b9a7e9a36",
-    "477ee7301fd97d01",
     "041a1e70377ddfd4",
     "d70a61515e0f0616",
     "7a0dbdf1a2f4eec4",
@@ -6001,15 +5989,21 @@
     "1d388550a04fadac",
     "2c774af6d7b91d39",
     "e8c018950b561acc",
-    "4a4a5f2cb6f8fa24"
+    "4a4a5f2cb6f8fa24",
+    "205e29bffb7d7f29",
+    "bf5e96641a59f0ab",
+    "95b05c02db648774",
+    "aad3ca21b0b1d7d6",
+    "e0978a49223ed6d3",
+    "5e0aa05bc125a797",
+    "aef9d63618dbeacf",
+    "3eefadc93f0f545a",
+    "6e0f4b351155b896",
+    "d79a0489a5f4abb4",
+    "f83f1f7702639990",
+    "bf9a527c94d535dd"
   ],
   "recent_titles": [
-    "the chrome bid didn't work, so i pivoted to being a b2b sales guy",
-    "free yourself from your keyboard and mouse",
-    "According to the latest findings from Counterpoint Research, a new chip dubbed “Axion 3-LPU” has emerged on Google’s roadmap for next-generation Arm-based server CPUs, distinct from the standard Axion 3.",
-    "I just built a widget with Claude in five minutes that shows me when companies report earnings. It’s so handy! Adding new features is super easy, too.",
-    "Really enjoy using the new Gemini agent in one continuous thread, we are rolling it out starting today and will be expanding to many countries soon!",
-    "The AI investment boom shows no signs of slowing: Amazon, $AMZN, Alphabet, $GOOGL, Meta, $META, Microsoft, $MSFT, and Oracle, $ORCL, are estimated to increase CapEx by +0.9 percentage points of US GDP in 2027, to a record 3.3%.",
     "Washington’s crackdown on overseas AI compute access is hitting home.",
     "I will admit that I'm a VLA decel. Not surprised of your reaction as a VLA bro.",
     "As one of the key AI chip solution providers that the Chinese government is actively seeking to nurture, Huawei is expected to continue receiving substantial resource allocations over the next few years, despite severe HBM and advanced foundry capacity shor",
@@ -6153,6 +6147,12 @@
     "They will get bored a lot faster than the car",
     "Thanks for Failing Better Test-Time Search from Wrong Attempts paper:",
     "Wow they read my tweets!",
-    "Sounds like a reasonable move?"
+    "Sounds like a reasonable move?",
+    "Trump threatened to cut trade ties with several countries over large US trade deficits, calling it “a much stronger power” than tariffs.",
+    "Trump on AI guardrails ahead of tonight’s dinner with Xi: “If they’re going to do guardrails, we’re going to do guardrails. But if they’re not going to do guardrails, we can’t.",
+    "Trump blames the election for the Dow and Nasdaq erasing their gains for the year. “We made $25 trillion, created $25 trillion in wealth. Then we had an election that the world didn’t like.” “Now it’s coming back.”",
+    "Trump on Nvidia CEO Jensen Huang: “I don’t bet on the wrong horse.” He calls Huang “a genius with a chip” and says he’s 10 years ahead of China, with two new chips that could make Blackwell obsolete.",
+    "Trump just explained why he wanted Jensen Huang back at Nvidia: “Certainly $NVDA hurt the economy … I watched what happened with Lehman Brothers.” “I watched Lehman take down a stock market.",
+    "$GOOGL PAUSED WORK WITH $20 BILLION AI STARTUP MERCOR AFTER A CYBERATTACK THAT MAY HAVE AFFECTED BOTH GOOGLE & OPENAI, FORBES REPORTS MERCOR SUPPLIES DATA USED TO TRAIN AI MODELS"
   ]
 }
