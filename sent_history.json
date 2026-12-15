@@ -2982,14 +2982,13 @@
     "2132870570576658905",
     "2132870558669005023",
     "2132871227039416589",
-    "2132871032969023535"
+    "2132871032969023535",
+    "2132847018271793229",
+    "2132879400748404996",
+    "2132866348225359937",
+    "2132875877155234014"
   ],
   "title_hashes": [
-    "36b836fd131f833b",
-    "684a4636915a039b",
-    "1b58af81711a35f1",
-    "ec5962b3f1f9a24f",
-    "724d760c3fae8c32",
     "5deb173b743e08d7",
     "352885b121d76605",
     "baa6bab8bbc20c05",
@@ -5984,13 +5983,14 @@
     "4ff68174ccef7613",
     "ed07bfe8ee09e9bc",
     "f94b2d6e1b2e5847",
-    "7f6f140c4e8ebd0f"
+    "7f6f140c4e8ebd0f",
+    "17849543fcdd1b09",
+    "e26eacdeef2ca938",
+    "93a639520dd6c718",
+    "70819b65343ac258",
+    "acacf82e71f108d1"
   ],
   "recent_titles": [
-    "Perplexity has evolved from an answer engine to a work agent. Enterprise is 48% of revenue, including 52 of F100. We’ve processed 1+ quadrillion tokens YTD, 74% are agent tasks in Computer or Teammates.",
-    "What will define AI in 2027? From cryptography to Nvidia's next era, here's what our reporting indicates could happen next year. Our predictions:",
-    "Grok seeing dramatically improved loss curves in-line with what we have seen from other labs/models. A 5-player frontier would be quite a change from most of 2026.",
-    "Sorry for this! We should have a fix out in the next release going out in the next day.",
     "Congrats on a great year 🙂",
     "The Information | TITV | December 14, 2026",
     "This still has old Model S/X cars in the mix. Tesla maintenance cost today are already much lower.",
@@ -6136,6 +6136,10 @@
     "Read more at: Found a bug or want a model added? Tell us:",
     "Realtime audio is now in alpha on OpenRouter Hold live, low-latency voice conversations with 12 realtime models from 7 labs, through one WebSocket endpoint: - OpenAI GPT Realtime 2.1 and GPT-Live 1 - Google Gemini 3.8 Live - xAI Grok Voice - Microsoft",
     "Thank you to the European Union member countries who voted overwhelmingly to approve Tesla supervised FSD in Europe (called Assisted Driving there)!",
-    "AI models keep getting better. How do you make them better at the work your team actually does?"
+    "AI models keep getting better. How do you make them better at the work your team actually does?",
+    "Yes. A fractured board doesn’t help. I think about what Yellen said about Greenspan.",
+    "Perplexity is the work operating system for the enterprise.",
+    "Astra 6.3 usage has crossed 500B tokens on Perplexity Computer (external usage). Remains the #1 model in terms of deliberate model picker (non default) choice. Here’s a fun artifact Astra 6.3 on Perplexity can produce in plain JavaScript + shaders.",
+    "BREAKING: Monthly stablecoin card spending surged to a record $1.48 billion in November, up +157% since January. Monthly spending has now nearly tripled over the last 11 months and has risen in every single month over this period."
   ]
 }
