@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124716114710073668",
     "2124719968499777546",
     "2124765417378099414",
     "2124821281170203032",
@@ -2999,11 +2998,10 @@
     "2132965473541029939",
     "2132966525447332284",
     "2132959630611362083",
-    "2132934540863943033"
+    "2132934540863943033",
+    "2132973758302548014"
   ],
   "title_hashes": [
-    "8f292add4a09cac4",
-    "87989715778a1a9f",
     "d161ab865806f301",
     "f75a68b04e8f50ae",
     "6a82232972dd9546",
@@ -6001,10 +5999,11 @@
     "1df08da4f823b317",
     "fdcdb6acc86bc062",
     "f1fb0244c404743b",
-    "41062bd37f4e65ce"
+    "41062bd37f4e65ce",
+    "de81057933621ad2",
+    "6afb7b961b58e794"
   ],
   "recent_titles": [
-    "A couple days ago I was wishing we had some Christmas tea to fend off the short, grey days, but there was none in the house. The next day a hamper from Fortnum & Mason appears, containing... Christmas tea.",
     "We’re actively pruning our third party vendor dependencies and building more things in-house.",
     "Would be helpful to guide users more clearly to the right choice. “Standard” sounds like the obvious choice, but is incorrect.",
     "grateful for our partnership with Oracle",
@@ -6153,6 +6152,7 @@
     "* Today marks the final day of SK hynix’s share buyback program. $SKHY",
     "After OpenAI's GPT-6.2 drew lukewarm reviews, GPT-6.3 Astra is winning people over. “I think everyone just loves it. We haven’t seen this from an OpenAI model for a long while.” — @petergostev, @arena",
     "Is Oracle still the biggest risk in the AI buildout? Its stock is down about 50% this year, and @rbccm’s Rishi Jaluria says it now trades at nine times earnings. “To a certain extent, it’s become a little bit of a trade on OpenAI as a company.”",
-    "Hearing stories of enterprises results with their Mythos scans is 😱. The $$ about to pour into solving this will be exponential."
+    "Hearing stories of enterprises results with their Mythos scans is 😱. The $$ about to pour into solving this will be exponential.",
+    "Hoping to start distributing @SpaceX shares to kids in America this week. Make sure to sign up your child as soon as possible!"
   ]
 }
