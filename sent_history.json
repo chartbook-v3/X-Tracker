@@ -2924,11 +2924,10 @@
     "2132527554724553154",
     "2132616906880565530",
     "2132706969311973501",
-    "2132705710786167284"
+    "2132705710786167284",
+    "2132702949541618061"
   ],
   "title_hashes": [
-    "144db19ddbf20532",
-    "9a36da6a3fd5dd68",
     "9a90bf6e672f80d6",
     "e88eff01900aa55e",
     "72bb8b51ba7a235b",
@@ -5926,10 +5925,11 @@
     "8103a1e5a2608028",
     "209cfd1056c30bc3",
     "9f2f94bc45c764e6",
-    "5a29dc5f90dc7ded"
+    "5a29dc5f90dc7ded",
+    "41eec91701523e6c",
+    "0826f6320afb1e4f"
   ],
   "recent_titles": [
-    "No, it writes and uses a YAML file for the final video - the playwright script is something it uses for its own initial investigation of the web app",
     "New Whale incoming?!",
     "I was talking recently to a founder who's also an actor. He was less upset about being rejected by investors than any founder I've met, and I realized it's because no one gets more practice being rejected than actors.",
     "The whole idea of open research is that everyone profits from everyone else's ideas.",
@@ -6078,6 +6078,7 @@
     "See live market stats benchmark scores, and try the model now:",
     "Monitor it for yourself here:",
     "BREAKING: Nvidia, $NVDA, has given Amazon, $AMZN, up to 364 days to pay for tens of billions of Dollars worth of AI chips, per FT. In a separate deal, Nvidia has given Meta, $META, 90 days to pay for its AI chips.",
-    "I mostly agree, except you can’t play with friends in SSF"
+    "I mostly agree, except you can’t play with friends in SSF",
+    "Now 6.3 goes: \"Make a game about Imminence."
   ]
 }
