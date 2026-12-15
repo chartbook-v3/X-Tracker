@@ -2938,11 +2938,10 @@
     "2132740550780686522",
     "2132616627472732374",
     "2132759980986323346",
-    "2132547263381778535"
+    "2132547263381778535",
+    "2132762831464329404"
   ],
   "title_hashes": [
-    "2ac670ff7890d6f5",
-    "6c3d47892550d6b5",
     "99d91b9e42f1cdeb",
     "5056da2a2d85c4d1",
     "dd70539f09257c05",
@@ -5940,10 +5939,11 @@
     "22f400bea40b806a",
     "3377ff0aec80004d",
     "15c2fc1502dea9e0",
-    "801de83107882d74"
+    "801de83107882d74",
+    "157141a32578ab07",
+    "9536c61ec6ec230f"
   ],
   "recent_titles": [
-    "Yes, absolutely. AI merely automates the final step: the formal proof.",
     "DeepSeek just released a new model, and isn't the very first sentence a bit too blatant? 'Trained on both Nvidia chips and Huawei 950DT.'",
     "You don't absolutely need to. But it helps a lot.",
     "The myth of the \"evil scientist\" comes from a natural fear of the power of science and of people who use their science and intelligence for evil purposes. This myth is now being shifted to \"evil AI\".",
@@ -6092,6 +6092,7 @@
     "Cut a release today (2.41.0) that fixes excessive background disk writes. Thanks for catching this! More to come very soon 👀",
     "✅ en-VID-ee-uh ❌ nuh-VID-ee-uh",
     "Memory makers need to cut their 2028 capex. Currently planned capex for 2028 is far too high. Omdia: Commodity DRAM chip prices are expected to decline by 12% in 2028 and an additional 30% in 2029.",
-    "The rigor will come from outside, much as it does in, say, a financial audit. And the authors of bogus papers will be discredited; whether they feel shame about it doesn't matter that much."
+    "The rigor will come from outside, much as it does in, say, a financial audit. And the authors of bogus papers will be discredited; whether they feel shame about it doesn't matter that much.",
+    "According to Korean media reports, Intel Foundry has been pitching itself to Korean NPU design firms as a design house or design partner, even if they don’t use Intel’s own process technology."
   ]
 }
