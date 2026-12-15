@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124555029885460532",
     "2124561296787943647",
     "2124551883130114403",
     "2124550037912920090",
@@ -2999,11 +2998,10 @@
     "2132919339900887054",
     "2132920781206114530",
     "2132922678726349249",
-    "2132904759476601217"
+    "2132904759476601217",
+    "2132927707235463285"
   ],
   "title_hashes": [
-    "123d260521907011",
-    "6f49425c08fdbe0c",
     "5f23bb807c54b187",
     "c34c3120503299b9",
     "3916b1829f7ccc3d",
@@ -6001,10 +5999,11 @@
     "3e263db8b8869f22",
     "53b005740174855b",
     "c411e67ad4e0a22f",
-    "436fdb113aaee15b"
+    "436fdb113aaee15b",
+    "1c150c7fbdea9641",
+    "a9dcd4cebc0cd568"
   ],
   "recent_titles": [
-    "The generational monetization of compute.",
     "“If I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had.",
     "The bitter lesson pill from Perplexity's multi-agent collaboration setting (over traditional model routing) is that models will figure out how to allocate compute effectively among themselves rather than you hard-coding things.",
     "I do wonder if I'd prefer a full VM duplicate of my main computer to run this on so I can use my main computer for all the things I'm doing.",
@@ -6153,6 +6152,7 @@
     "Real world engineering 2026 is approximately at the same point as software engineering was at the end of 2025. We’re going to see more people do industrial design, 3D printing, and small-scale manufacturing inside agent harnesses.",
     "I just got an email reply saying \"You are exactly right\" and my initial reaction was ugh, AI. In fact I'm sure it wasn't. But that phrase has been burned for me, perhaps permanently.",
     "They look weirdly Asian. They look like designs for postage stamps from Singapore from the 1990s.",
-    "Texas in general is an industrial powerhouse"
+    "Texas in general is an industrial powerhouse",
+    "For this AI buildout, the value of land power shell will stay constant for AI factories. The marginal upside value of the software layers on top of that will vary greatly by provider."
   ]
 }
