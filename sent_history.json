@@ -2892,10 +2892,10 @@
     "2132593349886361745",
     "2132619578677006654",
     "2132623067516191157",
-    "2132619450667212964"
+    "2132619450667212964",
+    "2132618568198201713"
   ],
   "title_hashes": [
-    "5397d756bc5db30d",
     "9ec21ef93788919c",
     "95cbbb14960d3990",
     "6eb691c69651818d",
@@ -5894,10 +5894,10 @@
     "fbe09041f97e6392",
     "9547f7b79419e5a8",
     "0ed29ae872c4b1a9",
-    "252bb7634500a216"
+    "252bb7634500a216",
+    "7213b274d9f761f2"
   ],
   "recent_titles": [
-    "On YouTube:",
     "So far that's been Fable selecting them, but the next one I'm going to try Astra",
     "GPT-6.3 Astra is a beast at video creation and 3D modeling:",
     "We've met. I didn't know you had started a PhD. I didn't say that every PhD drop out regretted dropping out.",
@@ -6046,6 +6046,7 @@
     "I can still hear @Bubbleinfo circa 2009: There’s nothing price won’t fix.",
     "BREAKING: Chipotle stock, $CMG, fell as much as -7% today amid social media backlash over the company's new \"nonstick\" grills, erasing -$3.5 billion in market value.",
     "A couple days ago I was wishing we had some Christmas tea to fend off the short, grey days, but there was none in the house. The next day a hamper from Fortnum & Mason appears, containing... Christmas tea.",
-    "We’re actively pruning our third party vendor dependencies and building more things in-house."
+    "We’re actively pruning our third party vendor dependencies and building more things in-house.",
+    "Would be helpful to guide users more clearly to the right choice. “Standard” sounds like the obvious choice, but is incorrect."
   ]
 }
