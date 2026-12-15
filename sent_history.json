@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2124639723016601958",
-    "2124636606959345776",
     "2124660693056069973",
     "2124673053246312848",
     "2124680608307908707",
@@ -2999,12 +2997,11 @@
     "2132943862494573016",
     "2132936493136261612",
     "2132941493677756440",
-    "2132941470579728589"
+    "2132941470579728589",
+    "2132956308865523830",
+    "2132955074507034991"
   ],
   "title_hashes": [
-    "bf2c4709a15a7087",
-    "2ab30e2945c414da",
-    "43bbc5f53ea6533a",
     "854fae14aa03eeea",
     "64b88cc6ebfc7e92",
     "d54beb09d8b2b72e",
@@ -6001,11 +5998,12 @@
     "089a3fecb1337414",
     "f6ac15bde1fdf40f",
     "036afb350dc5d6f1",
-    "f68fbb9faf169f4a"
+    "f68fbb9faf169f4a",
+    "a7f18685bac989cf",
+    "e9c79b11a9720421",
+    "be0c0b552b6dca0c"
   ],
   "recent_titles": [
-    "skydive for unlocking human potential and empowerment",
-    "AI worries that used to be a big deal that have shrunk in importance with the latest models and harnesses: managing the context window, RAG, managing memories, hallucinations, knowledge cutoffs, structured outputs...",
     "It's true many contain little or nothing in the way of ideas, but it will often be possible to establish this fairly conclusively.",
     "Preserving human understanding is essential to keeping people in control of technology. It’s also a goal in its own right. We’re sharing our current thinking on the limits human understanding should place on AI capabilities.",
     "Almost no one has done the very basic calculations that clearly show a massive power efficiency win for electric vehicles, EVEN IF the whole grid is powered by hydrocarbons!",
@@ -6153,6 +6151,8 @@
     "The housing market is nearing a complete halt. Restoration Hardware stock, $RH, is now down -46% this month alone.",
     "Cyber insurance claims filed by Aon clients rose 50% in the September quarter from a year earlier. Aon’s head of cyber expects premiums to rise in 2027 as claims mount, partly because of AI-assisted hacks.",
     "Every question uses the same three fields: type, instructions, criteria. 16 question types, from calibrated probabilities, choices and scores to numbers, dates and lists, each answer with its own evidence (span, p_null, confidence).",
-    "The Decisions API is now v1 on OpenRouter. Decisions and Extractions are now one endpoint: a single request to /api/v1/decisions can judge a document and pull typed values out of it, in one generation and on one bill."
+    "The Decisions API is now v1 on OpenRouter. Decisions and Extractions are now one endpoint: a single request to /api/v1/decisions can judge a document and pull typed values out of it, in one generation and on one bill.",
+    "introducing Gemini Decision 2 via the Decisions API in AI Studio faster latency (120-170ms) and quality gains: - frontier on the AA Decision Index (+13 pts vs Decision 1) - stronger 256K context & multimodal judgment - same $0.10/1M input ($0 output)",
+    "Great work for the scientific community!"
   ]
 }
