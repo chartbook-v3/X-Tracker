@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2124493051070710121",
-    "2124496118377816255",
     "2124528759395029267",
     "2124539743098802456",
     "2124546222031622222",
@@ -2999,10 +2997,11 @@
     "2132874521308963280",
     "2132910649848082868",
     "2132905957931814963",
-    "2132894067952386302"
+    "2132894067952386302",
+    "2132902001805758867",
+    "2132912541135159610"
   ],
   "title_hashes": [
-    "4d08cb5fe0a3c1a5",
     "c254f98148b36134",
     "31b7b44c094afb66",
     "ccf26b047e8cf696",
@@ -6001,10 +6000,10 @@
     "1a3a473cd97a947c",
     "c994ed66b62f3774",
     "10a75a5360faa0b8",
-    "79228374806c1129"
+    "79228374806c1129",
+    "d40b6c0a257b0cf6"
   ],
   "recent_titles": [
-    "Plan your next getaway and keep your sensitive travel documents on your PC. With AMD Ryzen AI Max, @perplexity_ai Computer can review those files locally and build a personalized itinerary. Watch it in action, then try it for your next trip.",
     "BREAKING: Nvidia, $NVDA, CEO Jensen Huang is expected to attend a dinner with President Trump and Chinese President Xi Jinping tonight at Mar-a-Lago, per Bloomberg. Several other G20 leaders and corporate executives are also expected to attend.",
     "Skydive is very fast and when it works well you feel like a superhero. It is a small reminder of how much better technology can get.",
     "As a PC user, I only briefly experimented with Skydive during the preview period so I don't have anything useful to say!",
@@ -6153,6 +6152,7 @@
     "As I've said through the years, the frontier labs want to entirely usurp the OS of your devices. Hopefully that is clear by now.",
     "BREAKING: The Dow Jones Industrial Average extends losses to nearly -700 points on the day, now down -13% from its record high.",
     "And this is with free models! 64% pay nothing for their most-used AI.",
-    "Perhaps an argument in favor of simulation theory"
+    "Perhaps an argument in favor of simulation theory",
+    "For the first time, eligible ChatGPT Enterprise users can Sign in with ChatGPT⁠ to see how their organization compares to frontier firms in our Enterprise Signals report."
   ]
 }
