@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2124719968499777546",
-    "2124765417378099414",
     "2124821281170203032",
     "2124826740199481624",
     "2124838190666199095",
@@ -2999,11 +2997,11 @@
     "2132966525447332284",
     "2132959630611362083",
     "2132934540863943033",
-    "2132973758302548014"
+    "2132973758302548014",
+    "2132965672938508774",
+    "2132974166089359449"
   ],
   "title_hashes": [
-    "d161ab865806f301",
-    "f75a68b04e8f50ae",
     "6a82232972dd9546",
     "4d13e68ea62ba775",
     "959b87df87ce4f43",
@@ -6001,11 +5999,11 @@
     "f1fb0244c404743b",
     "41062bd37f4e65ce",
     "de81057933621ad2",
-    "6afb7b961b58e794"
+    "6afb7b961b58e794",
+    "ed0c6c5c77066347",
+    "a53d416a22353c8d"
   ],
   "recent_titles": [
-    "We’re actively pruning our third party vendor dependencies and building more things in-house.",
-    "Would be helpful to guide users more clearly to the right choice. “Standard” sounds like the obvious choice, but is incorrect.",
     "grateful for our partnership with Oracle",
     "Multi-agent collaboration is a much better form of routing that doesn't leave cost gains to chance and truly benefits from frontier intelligence while balancing token costs by delegating to workhorse models.",
     "I bet AIs will often be able to do better than that. I bet they'll often be able to prove, paragraph by paragraph, that the paper says nothing.",
@@ -6153,6 +6151,8 @@
     "After OpenAI's GPT-6.2 drew lukewarm reviews, GPT-6.3 Astra is winning people over. “I think everyone just loves it. We haven’t seen this from an OpenAI model for a long while.” — @petergostev, @arena",
     "Is Oracle still the biggest risk in the AI buildout? Its stock is down about 50% this year, and @rbccm’s Rishi Jaluria says it now trades at nine times earnings. “To a certain extent, it’s become a little bit of a trade on OpenAI as a company.”",
     "Hearing stories of enterprises results with their Mythos scans is 😱. The $$ about to pour into solving this will be exponential.",
-    "Hoping to start distributing @SpaceX shares to kids in America this week. Make sure to sign up your child as soon as possible!"
+    "Hoping to start distributing @SpaceX shares to kids in America this week. Make sure to sign up your child as soon as possible!",
+    "Ah crap, I should get my videos out 😂",
+    "dynamic weird machine programming: a new technique where a model customizes and adapts an exploit for a live target. defenders need to use these same techniques to understand emerging attacker capabilities."
   ]
 }
