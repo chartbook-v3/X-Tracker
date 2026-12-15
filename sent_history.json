@@ -2933,11 +2933,10 @@
     "2132729718835425443",
     "2132731013163778258",
     "2132733636118270397",
-    "2132721820797161501"
+    "2132721820797161501",
+    "2132735519314551126"
   ],
   "title_hashes": [
-    "9f438ca0d635b23b",
-    "89329851cd68590c",
     "4f344f681c6b97d6",
     "6f6b803e28408219",
     "2a5afa5bb83f6189",
@@ -5935,10 +5934,11 @@
     "8c4fd2b978df7117",
     "4ef4106b55289c1f",
     "f8242fe0047f8489",
-    "80838b3d0d397401"
+    "80838b3d0d397401",
+    "0ffc2a6511081d09",
+    "3028322edaf09137"
   ],
   "recent_titles": [
-    "I meet a lot of engineers who had aspirations to do research and felt they missed out.",
     "From the weekend replies, an interesting perspective for everyone who thinks Nvidia can single-handedly stop GPU smuggling into China: Some of the most sensitive parts of the F-35 were smuggled into China. What are we even talking about?",
     "Pretty useful",
     "Hmmm... They need to spend money on data & RL environments for Science and Engineering stuff Coding looks solved",
@@ -6087,6 +6087,7 @@
     "Make and manage apps with Grok @Bot",
     "An amazing evening at the G20 dinner at Mar-a-Lago.",
     "Nikkei reported earlier today that SK hynix plans to build a chip packaging facility in Japan’s Miyagi Prefecture. According to Korean media, SK hynix has asked the Japanese government for support on par with what it offered TSMC.",
-    "Widescale Cybercab rollout must be breaking his brain"
+    "Widescale Cybercab rollout must be breaking his brain",
+    "It will also help DeepSeek with on-policy RL for long-horizon tasks as they have nearly doubled the speed of their rollouts 8x faster than Kimi"
   ]
 }
