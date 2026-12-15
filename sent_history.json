@@ -1,9 +1,5 @@
 {
   "status_ids": [
-    "2124680608307908707",
-    "2124678745629790551",
-    "2124698492618629213",
-    "2124695652341035179",
     "2124702374040158676",
     "2124709710074970406",
     "2124716114710073668",
@@ -2999,11 +2995,13 @@
     "2132956308865523830",
     "2132955074507034991",
     "2132951084398235750",
-    "2132960061362458936"
+    "2132960061362458936",
+    "2132963443158511930",
+    "2132963662205706663",
+    "2132965473541029939",
+    "2132966525447332284"
   ],
   "title_hashes": [
-    "f3fa53ab186833e5",
-    "cb42abdecc1332b4",
     "495281f3f78b4557",
     "41b7679125956532",
     "eab11b63b5f37757",
@@ -6001,10 +5999,11 @@
     "20f5dccdf7223da2",
     "0ed77c079ae400db",
     "6ff6f1afc7cdd99c",
-    "5eb0a74a6dff6c21"
+    "5eb0a74a6dff6c21",
+    "08405a78917cab91",
+    "31abf564b7fc077e"
   ],
   "recent_titles": [
-    "Almost no one has done the very basic calculations that clearly show a massive power efficiency win for electric vehicles, EVEN IF the whole grid is powered by hydrocarbons!",
     "I can still hear @Bubbleinfo circa 2009: There’s nothing price won’t fix.",
     "BREAKING: Chipotle stock, $CMG, fell as much as -7% today amid social media backlash over the company's new \"nonstick\" grills, erasing -$3.5 billion in market value.",
     "A couple days ago I was wishing we had some Christmas tea to fend off the short, grey days, but there was none in the house. The next day a hamper from Fortnum & Mason appears, containing... Christmas tea.",
@@ -6153,6 +6152,7 @@
     "introducing Gemini Decision 2 via the Decisions API in AI Studio faster latency (120-170ms) and quality gains: - frontier on the AA Decision Index (+13 pts vs Decision 1) - stronger 256K context & multimodal judgment - same $0.10/1M input ($0 output)",
     "Great work for the scientific community!",
     "Some companies testing AWS Greenlight say it gives them more confidence to replace hard-coded automations with AI agents.",
-    "* Today marks the final day of SK hynix’s share buyback program. $SKHY"
+    "* Today marks the final day of SK hynix’s share buyback program. $SKHY",
+    "After OpenAI's GPT-6.2 drew lukewarm reviews, GPT-6.3 Astra is winning people over. “I think everyone just loves it. We haven’t seen this from an OpenAI model for a long while.” — @petergostev, @arena"
   ]
 }
