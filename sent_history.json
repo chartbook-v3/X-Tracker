@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124551883130114403",
     "2124550037912920090",
     "2124558713646428663",
     "2124557326233563170",
@@ -2999,11 +2998,10 @@
     "2132922678726349249",
     "2132904759476601217",
     "2132927707235463285",
-    "2132930722490953756"
+    "2132930722490953756",
+    "2132928835847168097"
   ],
   "title_hashes": [
-    "3916b1829f7ccc3d",
-    "a0ac300dc18ca091",
     "b0576e939ef8c8af",
     "7827ecc093ab1aa0",
     "e21341c97ef29303",
@@ -6001,10 +5999,11 @@
     "1c150c7fbdea9641",
     "a9dcd4cebc0cd568",
     "16dc711efa27da4e",
-    "680c378621eec888"
+    "680c378621eec888",
+    "9f90d9e89916b4ee",
+    "034ee5fb02280729"
   ],
   "recent_titles": [
-    "The bitter lesson pill from Perplexity's multi-agent collaboration setting (over traditional model routing) is that models will figure out how to allocate compute effectively among themselves rather than you hard-coding things.",
     "I do wonder if I'd prefer a full VM duplicate of my main computer to run this on so I can use my main computer for all the things I'm doing.",
     "If you were to just take the revenue we make from legal vertical on Perplexity and turn that into a company, considering the speed at which it’s growing and its margins, that company would be worth a few billion.",
     "New TAM unlocked",
@@ -6153,6 +6152,7 @@
     "They look weirdly Asian. They look like designs for postage stamps from Singapore from the 1990s.",
     "Texas in general is an industrial powerhouse",
     "For this AI buildout, the value of land power shell will stay constant for AI factories. The marginal upside value of the software layers on top of that will vary greatly by provider.",
-    "BREAKING: The Dow Jones Industrial Average officially turns negative on the year. Market sentiment is extremely fearful right now. Keep watching sentiment."
+    "BREAKING: The Dow Jones Industrial Average officially turns negative on the year. Market sentiment is extremely fearful right now. Keep watching sentiment.",
+    "built-in analytics and a live database viewer are now in Google Al Studio - view & edit @Firebase Firestore data in the editor - publish 10 apps (up from 2) at no cost - track app visits, errors & referrers with zero setup"
   ]
 }
