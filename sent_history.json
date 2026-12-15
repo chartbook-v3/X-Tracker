@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2124550037912920090",
-    "2124558713646428663",
     "2124557326233563170",
     "2124582684840399311",
     "2124589255565680900",
@@ -2999,13 +2997,11 @@
     "2132904759476601217",
     "2132927707235463285",
     "2132930722490953756",
-    "2132928835847168097"
+    "2132928835847168097",
+    "2132802871481569665",
+    "2132931550161596716"
   ],
   "title_hashes": [
-    "b0576e939ef8c8af",
-    "7827ecc093ab1aa0",
-    "e21341c97ef29303",
-    "f9a43b847983df27",
     "e00aa1770c5806aa",
     "5cb758642ce0ca3a",
     "bbe91661a76c1501",
@@ -6001,11 +5997,13 @@
     "16dc711efa27da4e",
     "680c378621eec888",
     "9f90d9e89916b4ee",
-    "034ee5fb02280729"
+    "034ee5fb02280729",
+    "bc31abdb59509db4",
+    "24a6fb584e19fcb1",
+    "13898329b1b6822e",
+    "aa49e843f31474fe"
   ],
   "recent_titles": [
-    "I do wonder if I'd prefer a full VM duplicate of my main computer to run this on so I can use my main computer for all the things I'm doing.",
-    "If you were to just take the revenue we make from legal vertical on Perplexity and turn that into a company, considering the speed at which it’s growing and its margins, that company would be worth a few billion.",
     "New TAM unlocked",
     "BREAKING: The S&P 500 falls -1.2% after reports that Nvidia CEO Jensen Huang “could not attend” the White House G20 dinner tonight. US stocks lost -$800 billion worth of market cap today.",
     "BREAKING: Oracle stock, $ORCL, rises over +6% after posting stronger than expected earnings. The company posted an +80% jump in cloud revenue.",
@@ -6153,6 +6151,8 @@
     "Texas in general is an industrial powerhouse",
     "For this AI buildout, the value of land power shell will stay constant for AI factories. The marginal upside value of the software layers on top of that will vary greatly by provider.",
     "BREAKING: The Dow Jones Industrial Average officially turns negative on the year. Market sentiment is extremely fearful right now. Keep watching sentiment.",
-    "built-in analytics and a live database viewer are now in Google Al Studio - view & edit @Firebase Firestore data in the editor - publish 10 apps (up from 2) at no cost - track app visits, errors & referrers with zero setup"
+    "built-in analytics and a live database viewer are now in Google Al Studio - view & edit @Firebase Firestore data in the editor - publish 10 apps (up from 2) at no cost - track app visits, errors & referrers with zero setup",
+    "If people had listened to me, a team at FAIR-Paris would have proved the RH. The team was working on AI for theorem proving. At some point in 2022, they decided they needed a general LLM to make progress.",
+    "One of the clips from this morning's interview on CNBC's Squawk on the Street. #economy #markets @cnbc @SquawkStreet"
   ]
 }
