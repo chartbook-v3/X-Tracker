@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """
-X-Tracker - 글로벌 빅테크·AI·반도체·매크로·네오클라우드 주요 인사 및 공식 계정 70곳 X(트위터) 24시간 실시간 추적 봇
+X-Tracker - 글로벌 빅테크·AI·반도체·매크로·네오클라우드 주요 인사 및 공식 계정 61곳 X(트위터) 24시간 실시간 추적 봇
 - 출력 대상: 텔레그램 채널 (@chartbookx)
 - 핵심 개선 사항:
-  1) 고빈도 핵심 인물(일론 머스크 등) 단독 쿼리 + 나머지 소그룹 37개 분할 (저빈도 CEO·공식 그룹은 24h 윈도우 적용)
+  1) 고빈도 핵심 인물(일론 머스크 등) 단독 쿼리 + 나머지 소그룹 35개 분할 (저빈도 CEO·공식 그룹은 24h 윈도우 적용)
   2) 키워드 필터 전면 폐지(누락 방지) + 최소 위생 필터만 유지 (빈 리포스트 껍데기·초단문·짧은 답글·스포츠/연예 노이즈만 차단)
   3) X Article(장문 아티클) 블록 추출 지원 + URL 단독 입력 번역 환각 차단 가드레일
   4) X Snowflake 64비트 Status ID 기반 100% 정확한 UTC 발행시각 및 원작성자 핸들 검증
@@ -78,13 +78,11 @@ HEADERS = {
 
 # X 주요 인사 및 공식 계정 핸들 매핑 (한글 이름(현재직책))
 X_VIP_PROFILES = {
-    # 1. 반도체 · 하드웨어 · 빅테크 애널리스트 (8개)
+    # 1. 반도체 · 하드웨어 · 빅테크 애널리스트 (6개)
     "zephyr_z9": "X ｜ 제피르(시트리니 리서치 AI·반도체 분석가)",
     "mingchikuo": "X ｜ 밍치궈(TF인터내셔널 증권 분석가)",
     "divestech": "X ｜ 댄 아이브스(요크빌 아이브스 공동대표)",
     "benbajarin": "X ｜ 벤 바자린(크리에이티브 스트래티지스 CEO)",
-    "patrickmoorhead": "X ｜ 패트릭 무어헤드(무어인사이츠 대표)",
-    "iancutress": "X ｜ 이안 커트리스(모어댄무어 대표·테크테크포테이토)",
     "markgurman": "X ｜ 마크 거먼(블룸버그 글로벌 테크 에디터)",
     "jukan05": "X ｜ 주칸(반도체 공급망 분석가)",
     # 2. 거시경제(매크로) · 월가 시장 전략가 (8명)
@@ -96,28 +94,22 @@ X_VIP_PROFILES = {
     "gavinsbaker": "X ｜ 개빈 베이커(아트레이디스 경영총괄 CIO)",
     "markzandi": "X ｜ 마크 잔디(무디스 애널리틱스 수석 이코노미스트)",
     "sean_________": "X ｜ 션(The Cleanest Setup · TMT·반도체 리서치 트레이더)",
-    # 3. AI 연구자 · 빌더 · 뉴스 큐레이터 (11명)
+    # 3. AI 연구자 · 빌더 · 뉴스 큐레이터 (8명)
     "karpathy": "X ｜ 안드레이 카파시(앤트로픽 사전학습 연구원)",
     "jeffdean": "X ｜ 제프 딘(디스커버리 루프 공동창립자·CEO)",
     "ilyasut": "X ｜ 일리야 수츠케버(SSI 공동창립자·CEO)",
     "andrewyng": "X ｜ 앤드류 응(딥러닝AI 창립자·스탠퍼드 겸임교수)",
     "ylecun": "X ｜ 얀 르쿤(AMI 랩스 이사회 의장·NYU 교수)",
     "drjimfan": "X ｜ 짐 판(엔비디아 선임연구원·GEAR 공동리드)",
-    "emollick": "X ｜ 에단 몰릭(와튼스쿨 경영학 부교수)",
     "rowancheung": "X ｜ 로완 청(더 런다운 AI 창립자·CEO)",
-    "simonw": "X ｜ 사이먼 윌리슨(데이터세트 창작자·오픈소스 개발자)",
     "_akhaliq": "X ｜ 아크(허깅페이스 연구원·AI 논문 큐레이터)",
-    "_mohansolo": "X ｜ 바룬 모한(구글 딥마인드·안티그래비티 리드)",
-    # 4. 실리콘밸리 VC · 창업가 · 테크 리뷰어 (8명)
+    # 4. 실리콘밸리 VC · 창업가 (5명)
     "pmarca": "X ｜ 마크 안드레센(a16z 공동창립자·연준 자문위원)",
-    "paulg": "X ｜ 폴 그레이엄(와이콤비네이터 공동창립자)",
     "garrytan": "X ｜ 게리 탄(와이콤비네이터 사장·CEO)",
     "patrickc": "X ｜ 패트릭 콜리슨(스트라이프 공동창립자·CEO)",
     "peterthiel": "X ｜ 피터 틸(파운더스펀드 파트너·팔란티어 의장)",
     "davidsacks": "X ｜ 데이비드 색스(크래프트벤처스 공동창립자·백악관 PCAST 공동의장)",
-    "eladgil": "X ｜ 엘라드 길(1인 벤처캐피털 투자자·작가)",
-    "mkbhd": "X ｜ 마르케스 브라운리(MKBHD 테크 리뷰어)",
-    # 5. 빅테크 · 반도체 · 프론티어 AI 수장 (19명)
+    # 5. 빅테크 · 반도체 · 프론티어 AI 수장 (18명)
     "elonmusk": "X ｜ 일론 머스크(테슬라·xAI·스페이스X CEO)",
     "jeffbezos": "X ｜ 제프 베이조스(아마존 의장·블루오리진·프로메테우스 공동CEO)",
     "tim_cook": "X ｜ 팀 쿡(애플 이사회 의장)",
@@ -126,7 +118,6 @@ X_VIP_PROFILES = {
     "mustafasuleyman": "X ｜ 무스타파 술레이만(마이크로소프트 AI CEO)",
     "ajassy": "X ｜ 앤디 재시(아마존 사장·CEO)",
     "finkd": "X ｜ 마크 저커버그(메타 이사회 의장·CEO)",
-    "tobi": "X ｜ 토비 뤼트케(쇼피파이 공동창립자·CEO)",
     "lisasu": "X ｜ 리사 수(AMD 이사회 의장·CEO)",
     "jimkxa": "X ｜ 짐 켈러(텐스토렌트 CEO)",
     "jensenhuang": "X ｜ 젠슨 황(엔비디아 창립자·CEO)",
@@ -162,7 +153,6 @@ VIP_SHORT_ALLOW_HANDLES = {
     "zephyr_z9",
     "googleaistudio",
     "mustafasuleyman",
-    "_mohansolo",
     "jeffdean",
     "ilyasut",
     "jeffbezos",
@@ -214,14 +204,12 @@ LOW_FREQ_GROUPS = {
     "X-AI-Res2",
     "X-AI-Res3",
     "X-AI-Res4",
-    "X-AI-Res5",
     "X-VC1",
-    "X-VC2",
     "X-VC3",
     "X-Policy-Sacks",
 }
 
-# 고빈도 3개 그룹(when:2h) + 저/중빈도 및 색인 지연 방어 34개 그룹(when:1d) = 총 37개 정밀 분할 쿼리
+# 고빈도 3개 그룹(when:2h) + 저/중빈도 및 색인 지연 방어 32개 그룹(when:1d) = 총 35개 정밀 분할 쿼리
 X_QUERY_GROUPS = [
     # 고빈도 실시간 VIP 단독 쿼리 (when:2h)
     ("X-ElonMusk", ["elonmusk"]),
@@ -233,7 +221,7 @@ X_QUERY_GROUPS = [
     ("X-SamAltman", ["sama"]),
     ("X-Jensen-Karpathy", ["jensenhuang", "karpathy"]),
     ("X-BigTech1", ["tim_cook", "sundarpichai", "satyanadella"]),
-    ("X-BigTech2", ["ajassy", "finkd", "tobi"]),
+    ("X-BigTech2", ["ajassy", "finkd"]),
     ("X-BigTech3", ["JeffBezos", "jimkxa", "patrickc"]),
     ("X-ChipCEO", ["LisaSu", "AMD", "Intel"]),
     ("X-AI-CEO1", ["gdb", "DarioAmodei", "demishassabis"]),
@@ -251,8 +239,8 @@ X_QUERY_GROUPS = [
     ("X-Neocloud-Exec2", ["romanchernin", "marcboroditsky", "sjkirschner"]),
     # 반도체·하드웨어 애널리스트 소그룹 (when:1d)
     ("X-Semi1", ["mingchikuo", "divestech"]),
-    ("X-Semi2", ["benbajarin", "patrickmoorhead"]),
-    ("X-Semi3", ["iancutress", "markgurman"]),
+    ("X-Semi2", ["benbajarin"]),
+    ("X-Semi3", ["markgurman"]),
     # 매크로 전략가 소그룹 (when:1d)
     ("X-Macro1", ["NickTimiraos", "elerianm", "Schuldensuehner"]),
     ("X-Macro2", ["charliebilello"]),
@@ -260,13 +248,11 @@ X_QUERY_GROUPS = [
     ("X-TMT-Sean", ["sean_________"]),
     # AI 연구자·빌더 소그룹 (when:1d)
     ("X-AI-Res1", ["AndrewYNg", "ylecun", "DrJimFan"]),
-    ("X-AI-Res2", ["emollick", "rowancheung"]),
-    ("X-AI-Res3", ["simonw", "_akhaliq"]),
+    ("X-AI-Res2", ["rowancheung"]),
+    ("X-AI-Res3", ["_akhaliq"]),
     ("X-AI-Res4", ["JeffDean", "ilyasut"]),
-    ("X-AI-Res5", ["_mohansolo"]),
     # 실리콘밸리 VC 소그룹 (when:1d)
-    ("X-VC1", ["pmarca", "paulg", "garrytan"]),
-    ("X-VC2", ["eladgil", "MKBHD"]),
+    ("X-VC1", ["pmarca", "garrytan"]),
     ("X-VC3", ["GavinSBaker", "peterthiel"]),
     ("X-Policy-Sacks", ["DavidSacks"]),
 ]
