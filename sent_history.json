@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124619934080836039",
     "2124631858340049214",
     "2124639723016601958",
     "2124636606959345776",
@@ -2999,11 +2998,10 @@
     "2132927660221485126",
     "2132950054239613319",
     "2132943862494573016",
-    "2132936493136261612"
+    "2132936493136261612",
+    "2132941493677756440"
   ],
   "title_hashes": [
-    "b97aad702ff810ea",
-    "c306e05ccad18b4b",
     "08aa15dc9416bb9c",
     "a395fe924316434d",
     "bf2c4709a15a7087",
@@ -6001,10 +5999,11 @@
     "2427d1190c283b77",
     "4e5f9a5832768227",
     "df5b7acecf85dbe2",
-    "857598dcb7848764"
+    "857598dcb7848764",
+    "089a3fecb1337414",
+    "f6ac15bde1fdf40f"
   ],
   "recent_titles": [
-    "Should open AI models be restricted because they can be misused? @bondcap’s @daegwonchae says no. “Do we really think that AI in the full control of three private companies is legitimately a safer way for society to access AI?”",
     "TSMC had a very good talk at @ieee_iedm. Unfortunately their inability to answer questions during the press Q&A is frustrating.",
     "skydive for unlocking human potential and empowerment",
     "AI worries that used to be a big deal that have shrunk in importance with the latest models and harnesses: managing the context window, RAG, managing memories, hallucinations, knowledge cutoffs, structured outputs...",
@@ -6153,6 +6152,7 @@
     "At 6,893, the S&P 500 is now over 200 points below the lowest 2026 year-end price target from Wall Street strategists.",
     "Stoke does ambitious things reliably. That is a killer combination.",
     "The housing market is nearing a complete halt. Restoration Hardware stock, $RH, is now down -46% this month alone.",
-    "Cyber insurance claims filed by Aon clients rose 50% in the September quarter from a year earlier. Aon’s head of cyber expects premiums to rise in 2027 as claims mount, partly because of AI-assisted hacks."
+    "Cyber insurance claims filed by Aon clients rose 50% in the September quarter from a year earlier. Aon’s head of cyber expects premiums to rise in 2027 as claims mount, partly because of AI-assisted hacks.",
+    "Every question uses the same three fields: type, instructions, criteria. 16 question types, from calibrated probabilities, choices and scores to numbers, dates and lists, each answer with its own evidence (span, p_null, confidence)."
   ]
 }
