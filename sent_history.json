@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124826740199481624",
     "2124838190666199095",
     "2124852873653575727",
     "2124865188927291642",
@@ -2999,11 +2998,10 @@
     "2132973758302548014",
     "2132965672938508774",
     "2132974166089359449",
-    "2132976188541022464"
+    "2132976188541022464",
+    "2132977514209263928"
   ],
   "title_hashes": [
-    "4d13e68ea62ba775",
-    "959b87df87ce4f43",
     "bf94d9ec8c92c3f6",
     "fe42faf435bad4b0",
     "8c12437b66fca0ac",
@@ -6001,10 +5999,11 @@
     "6afb7b961b58e794",
     "ed0c6c5c77066347",
     "a53d416a22353c8d",
-    "07c0930b094d7b2e"
+    "07c0930b094d7b2e",
+    "cdff8d63354614c2",
+    "09ba39c89d72aadc"
   ],
   "recent_titles": [
-    "Multi-agent collaboration is a much better form of routing that doesn't leave cost gains to chance and truly benefits from frontier intelligence while balancing token costs by delegating to workhorse models.",
     "I bet AIs will often be able to do better than that. I bet they'll often be able to prove, paragraph by paragraph, that the paper says nothing.",
     "BREAKING: US large time deposits, consisting of bank certificates of deposit (CDs) worth $100,000 or more, surged +$16 billion in November, to a record $2.63 trillion. This marks the 5th consecutive monthly increase, totaling +$120 billion.",
     "A surprising amount of what constituted best practices in using AI even a year or two ago turned out to just be knowing how to compensate for the limitations of AI at the time.",
@@ -6153,6 +6152,7 @@
     "Hoping to start distributing @SpaceX shares to kids in America this week. Make sure to sign up your child as soon as possible!",
     "Ah crap, I should get my videos out 😂",
     "dynamic weird machine programming: a new technique where a model customizes and adapts an exploit for a live target. defenders need to use these same techniques to understand emerging attacker capabilities.",
-    "Electricity generation is a good proxy for industrial might"
+    "Electricity generation is a good proxy for industrial might",
+    "After the CPI and PPI, most forecasters now anticipate another month of core PCE inflation that prints close to 3%. A November increase of 0.24% (1-mo annualized rate of 2.9%) would push the 12-month reading to 3.4%, a three-year high."
   ]
 }
