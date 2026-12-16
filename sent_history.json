@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125215779662512174",
-    "2125216146387239296",
     "2125268889428701485",
     "2125332209821200682",
     "2125369126877286662",
@@ -2999,13 +2997,11 @@
     "2133258351509405766",
     "2133283541911847137",
     "2133287262255497443",
-    "2133271025706291367"
+    "2133271025706291367",
+    "2133275531970056599",
+    "2133289145275715760"
   ],
   "title_hashes": [
-    "2c71f020d1ee4fe0",
-    "95d4348485cf4437",
-    "8ce45cc8b6459803",
-    "b2fd257607dd3526",
     "6a67b9ae38cee3cd",
     "ac67099c5a0b9b8c",
     "305579afa1d1e478",
@@ -6001,11 +5997,13 @@
     "b237bdc07b49f681",
     "0499b6c2b2ac5d5f",
     "5e4c4e47f517f757",
-    "4a7a02c073ab4465"
+    "4a7a02c073ab4465",
+    "5654058b94fad482",
+    "d1f005ccfa36c060",
+    "5f28d8a0be14a0d2",
+    "f8a10c3dee3de93e"
   ],
   "recent_titles": [
-    "Korean media report that Micron has developed an 8-high HBM sample using hybrid bonding and has begun internal qualification testing. Micron is reportedly exploring a “2-2-2-2” configuration, where the eight DRAM dies are hybrid-bonded in pairs.",
-    "TRUMP & XI AGREED TO COOPERATE ON CHIPS OVER DINNER IN MIAMI, WITH TRUMP SAYING THE US 🇺🇸 IS WILLING TO EXPORT MORE OF THEM TO CHINA 🇨🇳, XINHUA REPORTS",
     "Today's Key Events (All EST) — 12/16/2026 07:00: US MBA Mortgage Applications 08:30: US Retail Sales 09:00: Fed's Bowman 09:15: US Industrial Production MoM 09:45: US S&P Manufacturing PMI Flash 09:45: US S&P Services PMI Flash 10:00: US NAH",
     "Only 4 HB application per HBM stack. and they are also using W2W like Huawei rather that D2D",
     "unbelievable levels of cooking happening rn at msl hq",
@@ -6153,6 +6151,8 @@
     "Just-in-Time Worlds An Agentic World Model That Grows Where You Go paper:",
     "AI performance is about the entire rack. AMD Helios is designed to deliver 15% more AI compute, 50% more memory and 50% more networking bandwidth compared to competing rack-scale solutions.",
     "WHIRLPOOL LOSES ONE OF AMERICA’S BIGGEST HOMEBUILDERS TO SAMSUNG Starting in 2027, Samsung will be the exclusive supplier of major appliances for every new home built by Meritage Homes, the fifth-largest publicly traded homebuilder in th",
-    "They arrested the father of the little girl who was being gangraped when he tried to rescue her"
+    "They arrested the father of the little girl who was being gangraped when he tried to rescue her",
+    "Fun tracking GPU pricing gen on gen and what that may signal about the future value of compute and value of the workload. New report. The Generational Monetization of Compute",
+    "U.S. 🇺🇸 Treasury Secretary Scott Bessent says the Fed did a “horrendous job” on inflation under Biden and hopes it doesn’t overtighten now."
   ]
 }
