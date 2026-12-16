@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125318846571524580",
     "2125320533172682962",
     "2125305172721320165",
     "2125319978924830938",
@@ -2999,10 +2998,10 @@
     "2133235475754500318",
     "2133236721273991172",
     "2133238232372621564",
-    "2133238713794838755"
+    "2133238713794838755",
+    "2133225907590758749"
   ],
   "title_hashes": [
-    "7b180051155241ae",
     "154baf1477f8abe2",
     "5eee74dc2a2b5cc5",
     "fb351acc17016577",
@@ -6001,10 +6000,10 @@
     "3b8d70adef4f2cae",
     "c76e57f0aab88243",
     "4d11b84daaf260cd",
-    "25386025a866e70c"
+    "25386025a866e70c",
+    "28d0613532debccd"
   ],
   "recent_titles": [
-    "Every question uses the same three fields: type, instructions, criteria. 16 question types, from calibrated probabilities, choices and scores to numbers, dates and lists, each answer with its own evidence (span, p_null, confidence).",
     "The Decisions API is now v1 on OpenRouter. Decisions and Extractions are now one endpoint: a single request to /api/v1/decisions can judge a document and pull typed values out of it, in one generation and on one bill.",
     "introducing Gemini Decision 2 via the Decisions API in AI Studio faster latency (120-170ms) and quality gains: - frontier on the AA Decision Index (+13 pts vs Decision 1) - stronger 256K context & multimodal judgment - same $0.10/1M input ($0 output)",
     "Great work for the scientific community!",
@@ -6153,6 +6152,7 @@
     "About Neuralink",
     "MICHAEL BURRY HAS CLOSED HIS LAST $NVDA PUTS & IS NOW BUYING NVIDIA CALLS HE SAYS IT'S MAINLY A HEDGE AGAINST A BIG BEAR MARKET RALLY IN AI STOCKS, BUT ONE THAT \"LOOKS INCREASINGLY LIKE A CONTRARIAN VALUE",
     "Texas granted Chevron $CVX and Joulent air permits for Project Kilby, a 2.7 GW natural gas plant to power a Microsoft $MSFT data center in the Permian Basin. That’s enough power for a city the size of Nashville.",
-    "Anthropic is in early talks to borrow $17 billion to buy Nvidia chips, Bloomberg reports. Goldman Sachs, Apollo and Blackstone are in talks to arrange the financing, the first such deal under Anthropic’s $ANT $500 billion partnership with $NVDA."
+    "Anthropic is in early talks to borrow $17 billion to buy Nvidia chips, Bloomberg reports. Goldman Sachs, Apollo and Blackstone are in talks to arrange the financing, the first such deal under Anthropic’s $ANT $500 billion partnership with $NVDA.",
+    "Video pod is up!"
   ]
 }
