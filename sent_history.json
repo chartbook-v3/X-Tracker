@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125265828346282068",
-    "2125267894644916669",
     "2125269856966820316",
     "2125271395886358739",
     "2125271836867039722",
@@ -2999,12 +2997,11 @@
     "2133212066412683420",
     "2133200592474354121",
     "2133212616537637228",
-    "2133216138733777247"
+    "2133216138733777247",
+    "2133218680939110568",
+    "2133218868957262177"
   ],
   "title_hashes": [
-    "454271db36f66f50",
-    "0022ea1b1d366c54",
-    "d69d3cff176c4bf8",
     "4ff249e3c454093c",
     "f53470f3ea2d3291",
     "a3a601c6c75e1372",
@@ -6001,11 +5998,12 @@
     "9d95f94461086ecb",
     "f319683c277b8d7b",
     "3a365cba57ffeecc",
-    "673b94fc0a18f787"
+    "673b94fc0a18f787",
+    "f53d9427e12346de",
+    "67bf9f78053a62b0",
+    "290f075ada911968"
   ],
   "recent_titles": [
-    "Perhaps an argument in favor of simulation theory",
-    "For the first time, eligible ChatGPT Enterprise users can Sign in with ChatGPT⁠ to see how their organization compares to frontier firms in our Enterprise Signals report.",
     "Skydive is neat. That said, it certainly takes some highly less efficient paths to the desired outcome especially when using multiple apps.",
     "Real world engineering 2026 is approximately at the same point as software engineering was at the end of 2025. We’re going to see more people do industrial design, 3D printing, and small-scale manufacturing inside agent harnesses.",
     "I just got an email reply saying \"You are exactly right\" and my initial reaction was ugh, AI. In fact I'm sure it wasn't. But that phrase has been burned for me, perhaps permanently.",
@@ -6153,6 +6151,8 @@
     "US S&P GLOBAL FLASH PMI DATA (DECEMBER): Services: 51.7 (Est. 54.4, Prior 53.8) Manufacturing: 52.2 (Est.",
     "Trying to turn your expertise into a palatable lesson plan or lecture can be daunting.",
     "THE BIGGEST US CLOUD COMPANIES ARE EXPECTED TO PUT 67% OF THEIR REVENUE INTO CAPITAL SPENDING NEXT YEAR AS THEY RACE TO BUILD OUT AI, MORGAN STANLEY ESTIMATES",
-    "OpenAI says the rate at which the world’s top 1,000 websites blocked ChatGPT agents fell by more than half in just two weeks in November, Bloomberg reports."
+    "OpenAI says the rate at which the world’s top 1,000 websites blocked ChatGPT agents fell by more than half in just two weeks in November, Bloomberg reports.",
+    "US 🇺🇸 HOMEBUILDER CONFIDENCE INDEX FALLS TO A 15-YEAR LOW",
+    "NAHB CHIEF ECONOMIST ROBERT DIETZ ON U.S. HOUSING: “HOME BUYER DEMAND HAS FROZEN AMID ELEVATED INTEREST RATES, A HIGH PRICE-TO-INCOME RATIO AND RISING CONSTRUCTION COSTS.” “NAHB FORECASTS A FURTHER D"
   ]
 }
