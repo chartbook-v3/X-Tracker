@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125242013914468442",
     "2125245807632724112",
     "2125249325340983345",
     "2125249654358966324",
@@ -2999,11 +2998,10 @@
     "2133192364982141297",
     "2133196816967721410",
     "2133197201002369147",
-    "2133198411931476209"
+    "2133198411931476209",
+    "2133200743704474091"
   ],
   "title_hashes": [
-    "9b94762225279d63",
-    "2666abcdbf3ee11d",
     "2522d4f40994b03f",
     "0da81a300a76e493",
     "658b84795e26f218",
@@ -6001,10 +5999,11 @@
     "3fe47fcb0fe8e421",
     "5eb23e43665ab8db",
     "695cb207f86bc06a",
-    "0b45aafe14414fbf"
+    "0b45aafe14414fbf",
+    "4141248f7ba4d839",
+    "57d8ec4b89f53fbe"
   ],
   "recent_titles": [
-    "We believe open-source AI is essential to enabling the next generation of scientific discoveries. Proud to have @drfeifei and @theworldlabs team helping shape that future.",
     "introducing Lyria 4, our newest music model: - generate and extend songs up to 5 min in 48kHz - restyle a track into a new genre (UK Garage, R&B, Island Pop) - translate lyrics across languages while keeping the melody available via the Gemini API and in AI",
     "Thanks for the feedback. We will make this change.",
     "What sets frontier firms apart from others? Their teams were 7× as likely as those at typical firms to regularly use AI agents for browser or computer use.",
@@ -6153,6 +6152,7 @@
     "Lowest relative multiple for tech in the last 10 years. Close to an absolute trough multiple as well. Token spend broadly accelerating in December per early 3P data.",
     "$META SAYS IT HIT ITS 2026 DATA CENTER CAPACITY TARGET AHEAD OF SCHEDULE & IS ALREADY BUILDING FOR 2027",
     "BREAKING: AMD stock, $AMD, surges +7% on reports that President Trump is willing to expand US semiconductor exports to China.",
-    "UNITEDHEALTH $UNH SAYS IT HAS DROPPED NEARLY TWO-THIRDS OF ITS INSURANCE APPROVAL REQUIREMENTS FOR CHILDREN UNDER 18"
+    "UNITEDHEALTH $UNH SAYS IT HAS DROPPED NEARLY TWO-THIRDS OF ITS INSURANCE APPROVAL REQUIREMENTS FOR CHILDREN UNDER 18",
+    "Jabil says major cloud providers are giving it a bigger share of their AI hardware business, with demand still far outpacing supply. $JBL AI revenue is on track to more than triple in just two years."
   ]
 }
