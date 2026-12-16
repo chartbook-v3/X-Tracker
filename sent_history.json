@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125357895856582690",
     "2125348768870744487",
     "2125364172397666355",
     "2125366757389156377",
@@ -2999,11 +2998,10 @@
     "2133248396215582842",
     "2133248240258597162",
     "2133234929551229152",
-    "2133251895842206118"
+    "2133251895842206118",
+    "2133238260188983737"
   ],
   "title_hashes": [
-    "e935dcd06881e3c4",
-    "85aa2723469b1cb4",
     "ad05e0bda501be28",
     "1ca5a0de5ceca10e",
     "1182eb3a46d21590",
@@ -6001,10 +5999,11 @@
     "5de0f8b85bf27f00",
     "42cea6ce1096b484",
     "a8df017da161d656",
-    "ea39a9d774652784"
+    "ea39a9d774652784",
+    "20f22b0e0f07eac6",
+    "7cfb5197c01753c1"
   ],
   "recent_titles": [
-    "After the CPI and PPI, most forecasters now anticipate another month of core PCE inflation that prints close to 3%. A November increase of 0.24% (1-mo annualized rate of 2.9%) would push the 12-month reading to 3.4%, a three-year high.",
     "Lots of teams have been waiting to use Antigravity with their Workspace accounts.",
     "Treasuries are increasingly outperforming: The ratio of the S&P 500 to the 20+ Year Treasury Bond ETF, $TLT, is down to 84.81, its lowest since June. This follows 6 years of almost uninterrupted equity market outperformance.",
     "3P on $MU / $SNDK: \"We heard one of the US CSPs told their suppliers they didn’t like their DRAM or SSD pricing, so they aren’t buying anything in Dec. Everyone is watching as the customer is just a few months into a 4-5 year deal.\"",
@@ -6153,6 +6152,7 @@
     "A single missed bug can cost a chipmaker up to $100 million and delay a launch by a year. @VoltaiOfficial just launched Bitlevel, an AI tool that finds flaws in chip designs and shows engineers how to reproduce them.",
     "Another tough trading session for crypto assets, including Bitcoin (CNBC chart).",
     "Looks like Titanium is just Neon post-trained for cyber",
-    "GIORGIO ARMANI’S FASHION HOUSE AGREES TO SELL A 15% STAKE AS DIRECTED IN HIS WILL Giorgio Armani spent five decades keeping the 🇮🇹 fashion empire he built in 1975 independent."
+    "GIORGIO ARMANI’S FASHION HOUSE AGREES TO SELL A 15% STAKE AS DIRECTED IN HIS WILL Giorgio Armani spent five decades keeping the 🇮🇹 fashion empire he built in 1975 independent.",
+    "Commerce Secretary Howard Lutnick raised last-minute concerns about how OpenAI’s GPT-6.2 models handled cybersecurity questions, delaying their release by about a week, The Information has learned."
   ]
 }
