@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124970360445796544",
     "2124971026383794570",
     "2124972719234326621",
     "2124974519567737034",
@@ -2999,11 +2998,10 @@
     "2133027828031750624",
     "2133070158088602085",
     "2132961213529354445",
-    "2133027839788417483"
+    "2133027839788417483",
+    "2133083042852053411"
   ],
   "title_hashes": [
-    "e210059ab181041c",
-    "8f5edcf8d2be5f8b",
     "92609bddfbc02f2d",
     "d43d10d9d0529ee4",
     "cb777e89843d2463",
@@ -6001,10 +5999,11 @@
     "94713ca1a237bfb0",
     "baea11ca58d29ed4",
     "88b6dfccf8bdf959",
-    "f6c2ec7db6dae9ba"
+    "f6c2ec7db6dae9ba",
+    "4cdd72df6a0d2acf",
+    "27ce9e25be4bf871"
   ],
   "recent_titles": [
-    "It will also help DeepSeek with on-policy RL for long-horizon tasks as they have nearly doubled the speed of their rollouts 8x faster than Kimi",
     "Cut a release today (2.41.0) that fixes excessive background disk writes. Thanks for catching this! More to come very soon 👀",
     "✅ en-VID-ee-uh ❌ nuh-VID-ee-uh",
     "Memory makers need to cut their 2028 capex. Currently planned capex for 2028 is far too high. Omdia: Commodity DRAM chip prices are expected to decline by 12% in 2028 and an additional 30% in 2029.",
@@ -6153,6 +6152,7 @@
     "1/ Lyria 4 from @GoogleDeepMind is live on OpenRouter. Generate full-length songs (45s to 5 minutes) in 48 kHz stereo MP3. Supports vocals and lyrics or instrumental tracks, with optional 5–20s instrumental input_audio references.",
     "Apple needs to add the AI platforms (including Siri AI & Gemini) into Safari. Many people have moved on from regular Google.",
     "The SBA Director shares a photo of herself with Fed Chairman Kevin Warsh at Monday’s G20 dinner at Mar-a-Lago.",
-    "2/ $0.10 per song, flat per generation. 1M token context window. Try it now:"
+    "2/ $0.10 per song, flat per generation. 1M token context window. Try it now:",
+    "Jang-seok Choi, Head of Memory Product Planning at Samsung Electronics: “KV cache requirements for AI inference are growing 2.5x every year. By 2030, they will exceed the combined capacity of all DRAM and NAND flash produced that year.”"
   ]
 }
