@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125583416825389151",
-    "2125585039320646034",
     "2125587042197238002",
     "2125588551660151197",
     "2125589573514477838",
@@ -2999,13 +2997,11 @@
     "2133288779591078116",
     "2133303754602762554",
     "2133304841422426137",
-    "2133305901343973448"
+    "2133305901343973448",
+    "2133291626789507166",
+    "2133307917202022584"
   ],
   "title_hashes": [
-    "b8e949a9b20c045f",
-    "fe433fbdc5aef2cb",
-    "e3999d6e230a49a7",
-    "fa41699b85f8d27a",
     "1a870cc8b96fd167",
     "cfdf6a9685e436c8",
     "dd5045d5f5e59123",
@@ -6001,11 +5997,13 @@
     "5438808836686e22",
     "0b902fcff06ecc4e",
     "8e6729e998d92dc0",
-    "20c0e2662a4160f0"
+    "20c0e2662a4160f0",
+    "a2727eb6027e5ff0",
+    "6c2412f01539e551",
+    "adda5a78766cd34d",
+    "bb0b1394a85d06fe"
   ],
   "recent_titles": [
-    "CALIFORNIA POLICE RECOVER MORE THAN $200 MILLION IN STOLEN NVIDIA CHIPS It all started on Dec. 9 with a report of a single stolen truck. Police in Ontario, California, spotted the truck on a freeway and arrested the driver.",
-    "Former Google chief scientist Jeff Dean is seeking a $22 Billion valuation for his AI startup, Discovery Loop, down from his $50B target in September, per Business Insider. The startup has yet to launch a product or generate revenue.",
     "TRENDFORCE EXPECTS DEMAND FOR LASER CHIPS USED IN AI DATA CENTERS TO GROW 20-FOLD FROM 2025 TO 2031, REACHING NEARLY 5 BILLION UNITS A YEAR",
     "Good morning. Dollar strength continues this morning, with the DXY appreciating 0.5% to 106.30. The yen has weakened to 162, while the euro is nearing a break below 1.07.",
     "$HSBC -3% premarket HSBC expects an $8.5 billion hit to book value as it changes how it values its 16% stake in China’s Bank of Communications starting Jan. 1. The bank expects no impact on its 2027 or 2028 dividends.",
@@ -6153,6 +6151,8 @@
     "Even the Mormon birthrate is low these days",
     "Cantor on Nvidia $NVDA: \"Don't sleep on Nvidia. They are in DC crosshairs today, but we believe that too will pass... we are just waiting for some semblance of an all-clear signal from Washington, DC.\"",
     "$UBER is in talks with Capital One, Synchrony and others to launch a credit card for Uber One members, the WSJ reports. Users could earn Uber Cash on rides, deliveries, rentals and hotels.",
-    "SpaceX $SPCX IS developing its own AI chip with Broadcom $AVGO, aiming to complete the design as early as 2028, with TSMC set to handle manufacturing, Reuters reports."
+    "SpaceX $SPCX IS developing its own AI chip with Broadcom $AVGO, aiming to complete the design as early as 2028, with TSMC set to handle manufacturing, Reuters reports.",
+    "Build with Gemini Live Duplex 1 in @GoogleAIStudio + Live Interactions API. Gemini Live 1 is in @GoogleAIStudio, the Gemini API + Gemini Live in the @GeminiApp. More below.",
+    "$META WILL INTRODUCE MONTHLY AI TOKEN BUDGETS FOR EMPLOYEES STARTING IN JANUARY Earlier this year, some Meta employees were competing on an internal leaderboard to see who could consume the most AI tokens, a practice dubbed “to"
   ]
 }
