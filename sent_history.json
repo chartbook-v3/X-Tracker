@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125305172721320165",
-    "2125319978924830938",
     "2125322756783046784",
     "2125328996221231313",
     "2125334383490105601",
@@ -2999,12 +2997,11 @@
     "2133238232372621564",
     "2133238713794838755",
     "2133225907590758749",
-    "2133243824051007910"
+    "2133243824051007910",
+    "2133224411905794553",
+    "2133243826164875356"
   ],
   "title_hashes": [
-    "fb351acc17016577",
-    "09da950075079ca1",
-    "1a2d4a2551109fd6",
     "8275ab5b8f0a68ef",
     "2b8349e3e84e8048",
     "7c41b4aa43ddd33e",
@@ -6001,11 +5998,12 @@
     "25386025a866e70c",
     "28d0613532debccd",
     "5995fb5eeaf35481",
-    "d1dbab758dfcddd3"
+    "d1dbab758dfcddd3",
+    "07082c217da4086d",
+    "af29881c915b5abb",
+    "2b82663feb2c60df"
   ],
   "recent_titles": [
-    "introducing Gemini Decision 2 via the Decisions API in AI Studio faster latency (120-170ms) and quality gains: - frontier on the AA Decision Index (+13 pts vs Decision 1) - stronger 256K context & multimodal judgment - same $0.10/1M input ($0 output)",
-    "Great work for the scientific community!",
     "Some companies testing AWS Greenlight say it gives them more confidence to replace hard-coded automations with AI agents.",
     "* Today marks the final day of SK hynix’s share buyback program. $SKHY",
     "After OpenAI's GPT-6.2 drew lukewarm reviews, GPT-6.3 Astra is winning people over. “I think everyone just loves it. We haven’t seen this from an OpenAI model for a long while.” — @petergostev, @arena",
@@ -6153,6 +6151,8 @@
     "Texas granted Chevron $CVX and Joulent air permits for Project Kilby, a 2.7 GW natural gas plant to power a Microsoft $MSFT data center in the Permian Basin. That’s enough power for a city the size of Nashville.",
     "Anthropic is in early talks to borrow $17 billion to buy Nvidia chips, Bloomberg reports. Goldman Sachs, Apollo and Blackstone are in talks to arrange the financing, the first such deal under Anthropic’s $ANT $500 billion partnership with $NVDA.",
     "Video pod is up!",
-    "OPENAI COULD GO PUBLIC THIS SPRING Some executives have discussed making the IPO filing public as early as late February, The Information reports. It would be the third trillion-dollar IPO in less than a year, after SpaceX and Anthropic."
+    "OPENAI COULD GO PUBLIC THIS SPRING Some executives have discussed making the IPO filing public as early as late February, The Information reports. It would be the third trillion-dollar IPO in less than a year, after SpaceX and Anthropic.",
+    "The tools we have at our disposal now can only make research and scholarly work more impactful. AI helps us access and disseminate knowledge, it helps us answer questions and solve problems.",
+    "BREAKING: OpenAI executives are discussing a potential spring IPO, potentially filing public IPO paperwork as early as late-February, per The Information."
   ]
 }
