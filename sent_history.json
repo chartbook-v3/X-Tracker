@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125363024169222530",
     "2125373983025734076",
     "2125334394491801883",
     "2125383610266157090",
@@ -2999,11 +2998,10 @@
     "2133255045508743257",
     "2133257002264740287",
     "2133235673201262995",
-    "2133252635482533991"
+    "2133252635482533991",
+    "2133258542245425371"
   ],
   "title_hashes": [
-    "6f14c6b21bd963f8",
-    "bbae9626880cd95f",
     "98d3b3d982e6d049",
     "c563d79a8d6002a7",
     "4f6c9295378f7fd3",
@@ -6001,10 +5999,11 @@
     "7cfb5197c01753c1",
     "14a3f8c054c85b91",
     "79754818667bf556",
-    "d98364b354a8b03a"
+    "d98364b354a8b03a",
+    "3ff760fde1bb3595",
+    "67897c9ac68621d8"
   ],
   "recent_titles": [
-    "Cyber insurance is poised to get more expensive as AI-assisted hacks drive a surge in claims, according to Aon's head of cyber.",
     "Very cool findings and analysis!",
     "Important to give kids a stake in the future",
     "It will be wild ride!",
@@ -6153,6 +6152,7 @@
     "Commerce Secretary Howard Lutnick raised last-minute concerns about how OpenAI’s GPT-6.2 models handled cybersecurity questions, delaying their release by about a week, The Information has learned.",
     "Grok @Bot upgrades",
     "VulcanBench on Muse Ember 1.1",
-    "I was joking in the above post, but the majority of these cyberattacks are of Chinese origin (done by sophisticated hackers as well as amateurs) using DeepSeek or GLM"
+    "I was joking in the above post, but the majority of these cyberattacks are of Chinese origin (done by sophisticated hackers as well as amateurs) using DeepSeek or GLM",
+    "American Airlines is RAISING elite status requirements for the first time in 4 years. It’s also cutting mileage earnings by 40% for members without status, from 5 to 3 miles per dollar spent on eligible flights."
   ]
 }
