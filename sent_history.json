@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124824009258705095",
     "2124911928153899203",
     "2124911934000738464",
     "2124911931555491943",
@@ -2999,11 +2998,10 @@
     "2133171756177526903",
     "2133172381850157485",
     "2133173459425640923",
-    "2133170502315172345"
+    "2133170502315172345",
+    "2133174423331230048"
   ],
   "title_hashes": [
-    "24f88f8f030b59a8",
-    "196cd9ee3babe486",
     "e0e104313b96af5d",
     "1187bf4966e76e8a",
     "83217c4d42ef4b98",
@@ -6001,10 +5999,11 @@
     "548b7aebb8cf5ba8",
     "676479aa6e965a66",
     "ff7d496224221600",
-    "7b5fe9c581df1995"
+    "7b5fe9c581df1995",
+    "a97b45a23d30fb24",
+    "84576b4a44728c62"
   ],
   "recent_titles": [
-    "In fields where using AI is the focus, productivity gains can be extreme. This chart from Anthropic's new report on using agents in their own AI research shows that work that used to take a month now takes an afternoon.",
     "Restart not required. Muse is now available on Windows.",
     "Anything Max describes as one of the most surprising things he knows about history is worth paying attention to, because there are few people in the world who know historical data better than him.",
     "Read more at: Found a bug or want a model added? Tell us:",
@@ -6153,6 +6152,7 @@
     "Four U.S. 🇺🇸 states are suing OpenAI, Anthropic and other AI companies to halt development of the most advanced AI models, calling it an “ultrahazardous activity” and comparing the technology to nuclear weapons, The New York Times reports.",
     "William Blair’s 5 biggest winners in the race to protect data centers from quantum attacks: 1. Arista Networks $ANET 2. Cisco $CSCO 3.",
     "Susquehanna initiated coverage of Cerebras $CBRS at Positive with a $150 PT, citing its speed advantage in agentic AI. Beyond OpenAI, Cerebras has landed AWS, Oracle & Microsoft in 6 months.",
-    "#Intel was once expected to make most of Nova Lake's compute tiles in-house. But now, only one small design may end up using 18A-P, with the rest said to be on #TSMC's N2P."
+    "#Intel was once expected to make most of Nova Lake's compute tiles in-house. But now, only one small design may end up using 18A-P, with the rest said to be on #TSMC's N2P.",
+    "AEYE $LIDR +60% AFTER SIGNING A 5-YEAR DEAL TO SUPPLY LIDAR SENSORS FOR ANDURIL'S SELF-FLYING AIRCRAFT DELIVERIES START IN 2027. THE SENSORS HELP THEM FLY FAST & LOW BY SPOTTING OBSTACLES AS THIN AS POWE"
   ]
 }
