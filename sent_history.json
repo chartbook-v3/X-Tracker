@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125182397918416965",
-    "2125205423850418584",
     "2125216303875035217",
     "2125221185549910051",
     "2125225609500512757",
@@ -2999,13 +2997,11 @@
     "2133189643915100381",
     "2133189715159396365",
     "2133191974002053212",
-    "2133193221631275430"
+    "2133193221631275430",
+    "2133193042685260233",
+    "2133194007597764667"
   ],
   "title_hashes": [
-    "534053d0765c248e",
-    "1de98288e741cefe",
-    "eb3fdfe5f0a2cc2e",
-    "e5d245807f7b024d",
     "87ed65608a10b5f0",
     "ea61e2471bacd599",
     "131d7c62e57ea780",
@@ -6001,11 +5997,13 @@
     "0cdb46001d4fd803",
     "d054366f292b6a8e",
     "bc32f86c57a2a9ff",
-    "ff8976c8d0e57fcf"
+    "ff8976c8d0e57fcf",
+    "2311c231eaa53b38",
+    "875f83db7c37e6ab",
+    "33f8bae1cd60f2f8",
+    "96311fa63e9e448d"
   ],
   "recent_titles": [
-    "A note of nostalgia for a less partisan Fed at today's Senate hearing: Sen.",
-    "Again, if/when Powell leaves the Fed, unless there is either some miracle by which Trump and Warren can agree on a Fed candidate and/or additional vacancies, the board math goes to 3-3.",
     "BREAKING: The Strategic Petroleum Reserve (SPR) fell -4.0 million barrels last week, to 263.1 million barrels, marking the lowest level on record. This is now -7.4 million barrels below the 270.5 million low posted when records began in August 1982.",
     "wtf!? Who is funding this abomination?",
     "There is a lot more data in the report that all points in the same direction: AI is massively speeding up work on building the next generation of AI, which has plenty of implications besides productivity, obviously.",
@@ -6153,6 +6151,8 @@
     "CHIP STOCKS ARE TRADING HIGHER: STMicro: +8.7% AMD: +6.9% ARM: +5.4% KLA: +5.3% Lam Research: +5.3% Micron: +4.7% Marvell: +4.7% Applied Materials: +4.5% Intel: +4.4% ASML: +4.0% TSMC: +3.1% Broadcom: +2.9% Oracle +2% Nvidia: +1.",
     "NY Fed President John Williams’s statement that further hikes “will likely be appropriate next year” reinforces the notion that a repeat of late 2018–early 2019, when the Fed pivoted in response to market fragility, looks unlikely.",
     "Databricks is raising $4 Billion at a $236B valuation, up 24% since August. Its annual revenue run rate topped $8B in October, up from $7B this summer. Less than 10% comes from reselling AI tokens.",
-    "Ramp has RAISED $3 Billion at a $78 Billion valuation in a Coatue-led round. That’s up 30% from $60B in October & 77% from $44B in June. The corporate card startup’s annualized revenue topped $2.5B, up from $2B in October."
+    "Ramp has RAISED $3 Billion at a $78 Billion valuation in a Coatue-led round. That’s up 30% from $60B in October & 77% from $44B in June. The corporate card startup’s annualized revenue topped $2.5B, up from $2B in October.",
+    "BREAKING: Anthropic, $ANT, rises above $135/share for the first time in history, now worth nearly $1.8 trillion. Anthropic is now the 7th largest public company in the world.",
+    "US 🇺🇸 RETAIL SALES DATA (NOVEMBER): Retail Sales MoM: 0.0% (Est. 0.0%) Retail Sales Ex-Autos MoM: 0.0% (Est. -0.1%) Control Group MoM: 0.7% (Est. 0.4%)"
   ]
 }
