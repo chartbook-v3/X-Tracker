@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125268803206398206",
     "2125284835518279763",
     "2125294871695315188",
     "2125287248459628639",
@@ -2999,10 +2998,10 @@
     "2133222567356023043",
     "2133198628088942770",
     "2133223468124753966",
-    "2133224379895234935"
+    "2133224379895234935",
+    "2133226177959735674"
   ],
   "title_hashes": [
-    "65c3c050f087a487",
     "c0d1de1fac9f7681",
     "27a187a645de47eb",
     "d93275bdd16822d2",
@@ -6001,10 +6000,10 @@
     "09fc33e4c6838a16",
     "9387bfe7de04f960",
     "d0b1fa6e36e9dc19",
-    "e044b1318ba02754"
+    "e044b1318ba02754",
+    "da023fdcce012feb"
   ],
   "recent_titles": [
-    "BREAKING: The Dow Jones Industrial Average officially turns negative on the year. Market sentiment is extremely fearful right now. Keep watching sentiment.",
     "built-in analytics and a live database viewer are now in Google Al Studio - view & edit @Firebase Firestore data in the editor - publish 10 apps (up from 2) at no cost - track app visits, errors & referrers with zero setup",
     "If people had listened to me, a team at FAIR-Paris would have proved the RH. The team was working on AI for theorem proving. At some point in 2022, they decided they needed a general LLM to make progress.",
     "One of the clips from this morning's interview on CNBC's Squawk on the Street. #economy #markets @cnbc @SquawkStreet",
@@ -6153,6 +6152,7 @@
     "Samsung is increasing its planned investment in Texas from $37B to as much as $133 billion. It plans to build 3 more fabs for 2nm & more advanced chips & has secured enough land for 11 fabs in total.",
     "I very, very strongly disagree. Every field of science uses abstract representations of natural phenomena that ignore many details about the underlying state of the system. All of science is based on this precise idea.",
     "BREAKING: Bitcoin falls below $43,000 and ETH nears $1,300 as selling pressure continues in crypto markets. Bitcoin is now officially down over -50% in 2026.",
-    "Tesla has applied for a permit to test fully driverless vehicles on California’s public roads, per bloomberg. The state’s DMV says the application is under review. $TSLA's current testing permit requires a safety driver behind the wheel."
+    "Tesla has applied for a permit to test fully driverless vehicles on California’s public roads, per bloomberg. The state’s DMV says the application is under review. $TSLA's current testing permit requires a safety driver behind the wheel.",
+    "GOOGLE WILL PAY $1 BILLION & LET SCHOOLS OPT OUT OF AI MODE AS PART OF AN FTC SETTLEMENT OVER AI AND CHILDREN’S DATA - Reuters"
   ]
 }
