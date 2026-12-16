@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125335287975104538",
-    "2125334392814051724",
     "2125341356503748716",
     "2125343839275700225",
     "2125334385272774887",
@@ -2999,12 +2997,11 @@
     "2133243826164875356",
     "2133230833615937997",
     "2133231056509649101",
-    "2133244707798941904"
+    "2133244707798941904",
+    "2133236581146443841",
+    "2133246829181669750"
   ],
   "title_hashes": [
-    "ff99139c95e03a60",
-    "8a944887beaa5179",
-    "729f70aa2a7f1f47",
     "41668bf6b37f710b",
     "5258a021c392b5d7",
     "73816102dd3b73f4",
@@ -6001,11 +5998,12 @@
     "994d6c9bb3c3afba",
     "610bdc8abeb59b7f",
     "2a02e66b04f39ca4",
-    "fd6d4ddc2036c821"
+    "fd6d4ddc2036c821",
+    "29237df04040abe3",
+    "30e6d874a6def728",
+    "d3f2e056985bdc4c"
   ],
   "recent_titles": [
-    "Is Oracle still the biggest risk in the AI buildout? Its stock is down about 50% this year, and @rbccm’s Rishi Jaluria says it now trades at nine times earnings. “To a certain extent, it’s become a little bit of a trade on OpenAI as a company.”",
-    "Hearing stories of enterprises results with their Mythos scans is 😱. The $$ about to pour into solving this will be exponential.",
     "Hoping to start distributing @SpaceX shares to kids in America this week. Make sure to sign up your child as soon as possible!",
     "Ah crap, I should get my videos out 😂",
     "dynamic weird machine programming: a new technique where a model customizes and adapts an exploit for a live target. defenders need to use these same techniques to understand emerging attacker capabilities.",
@@ -6153,6 +6151,8 @@
     "BREAKING: OpenAI executives are discussing a potential spring IPO, potentially filing public IPO paperwork as early as late-February, per The Information.",
     "Replit acquired open-source coding startup Cline for a price close to its last valuation of $110 million, The Information has learned. That works out to roughly $6.5 million in stock for each of Cline’s 17 engineers and researchers.",
     "As the AI computing race intensifies, global tech giants are securing upstream laser chip capacity.",
-    "Exclusive: OpenAI executives have discussed going public in the spring, after Anthropic's shares climbed 56% above their IPO price."
+    "Exclusive: OpenAI executives have discussed going public in the spring, after Anthropic's shares climbed 56% above their IPO price.",
+    "Perplexity Computer creates millions of isolated SPACE sandboxes a day. We are partnering with @CrowdStrike to let our Enterprise customers run SPACE sandboxes with Crowdstrike’s Falcon sensor inside them.",
+    "The U.S. Justice Department was hit by an AI-powered cyberattack on its emergency alert system, Forbes reports. Hackers exploited a flaw in Microsoft’s $MSFT web server software."
   ]
 }
