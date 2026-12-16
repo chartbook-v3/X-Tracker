@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125298918061728146",
     "2125297945884995935",
     "2125297504858305021",
     "2125305608597590018",
@@ -2999,11 +2998,10 @@
     "2133226177959735674",
     "2133227144968884731",
     "2133230161286049800",
-    "2133231027661447595"
+    "2133231027661447595",
+    "2133230996388827377"
   ],
   "title_hashes": [
-    "44d0eda6b2b53e63",
-    "8234f24be06b2985",
     "12e761f97c3c4d35",
     "642fa965d0d26610",
     "ad16cf0a04dc86a9",
@@ -6001,10 +5999,11 @@
     "0488533d77252268",
     "46f4aedd2e07fdaf",
     "e1b3fc5f4903d83d",
-    "392e1354d9f308dd"
+    "392e1354d9f308dd",
+    "dc21a3f69a95826d",
+    "0ebe1b42c029ee66"
   ],
   "recent_titles": [
-    "A robotaxi can pull up to a restaurant, but who puts dinner in the trunk? Austin startup Autolane gives restaurant staff an app that tells the car where to park and lets workers open the trunk and load the order.",
     "muse ember 1.1 still shows very strong on intelligence and pareto curve vs deepseek-v4.1-flash-1214 💪 give it a shot!",
     "Thanks, Andy. And no, I believe you're completely mistaken on precedent. The precedent has NOT been for the first vice president to vote at FOMC meetings (except for a vacancy at the NY Fed).",
     "Exa raised $500 million at a $7 billion valuation, including the new funding. The AI search startup plans to grow from about 225 employees to more than 500 next year and spend more on computing power and data partnerships.",
@@ -6153,6 +6152,7 @@
     "GOOGLE WILL PAY $1 BILLION & LET SCHOOLS OPT OUT OF AI MODE AS PART OF AN FTC SETTLEMENT OVER AI AND CHILDREN’S DATA - Reuters",
     "BREAKING: Market expectations for Bitcoin to fall below $40,000 by the end of 2026 rise to a 65% chance. Markets now expect Bitcoin below $40,000 within the next 16 days.",
     "Agents will drive communication bandwidth requirements up by >1000X. Bodes well for Starlink.",
-    "ANTHROPIC & $ARM TEAM UP TO LET AI AGENTS CONTROL FLEETS OF ROBOTS The companies are expanding the Model Hardware Standard (MHS), a technology first previewed in August that allows AI agents to operate physical equipment through a s"
+    "ANTHROPIC & $ARM TEAM UP TO LET AI AGENTS CONTROL FLEETS OF ROBOTS The companies are expanding the Model Hardware Standard (MHS), a technology first previewed in August that allows AI agents to operate physical equipment through a s",
+    "Gemini Titanium is our new frontier cybersecurity model with state-of-the-art performance built for the hardest security tasks."
   ]
 }
