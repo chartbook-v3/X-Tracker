@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125041014587146384",
     "2125046184007929862",
     "2124887162206495228",
     "2125047213416206638",
@@ -2999,11 +2998,10 @@
     "2133146872642761022",
     "2133141311075365237",
     "2133150225418322092",
-    "2133150986088902688"
+    "2133150986088902688",
+    "2133152413498671612"
   ],
   "title_hashes": [
-    "c27704f7ae7a0bc5",
-    "98d3193abebfc2c9",
     "0e7bf1645130cada",
     "f20d26b35900f9f9",
     "bf640493ed71740b",
@@ -6001,10 +5999,11 @@
     "a9b8d9b4e7ab7557",
     "410853f4dcdacb82",
     "2c5941718ee10bbf",
-    "72ab1bb193eb44d4"
+    "72ab1bb193eb44d4",
+    "1fa83c8e151e5097",
+    "68b519a59d20b047"
   ],
   "recent_titles": [
-    "Mixed news on the US PPI inflation front: Headline PPI fell by 0.1% in November, equal to the consensus forecast.",
     "Speaking of dollar strength, the DXY index is now trading at 106 (Bloomberg chart below). #economy #markets #dollar #currency #fx",
     "While on data, today's global macro prints that surprised on the downside—China's retail sales and industrial production, alongside UK labor market figures—point to the following takeaways: • They highlight widening activity divergences, reinforcing the dollar'",
     "Softening chip demand. Mounting pressure on neoclouds. Is the AI infrastructure boom slowing down?",
@@ -6153,6 +6152,7 @@
     "A RECORD 53% OF AMERICANS PREFER GOVERNMENT-RUN HEALTH CARE OVER PRIVATE INSURANCE, THE FIRST MAJORITY SINCE GALLUP BEGAN ASKING IN 2001",
     "Freedom of speech really is why I bought Twitter",
     "China’s 🇨🇳 10-year government bond yield dipped below 1.5% this week, hitting a record low. Until April 2022, China’s 10-year yield was higher than America’s. Today, the U.S. yield is more than triple China’s.",
-    "Anthropic may be gearing up to release a new AI model dubbed “Fable Next.” Some Claude Code users report that their requests are already being routed to the unreleased model even when they select Fable 5.2."
+    "Anthropic may be gearing up to release a new AI model dubbed “Fable Next.” Some Claude Code users report that their requests are already being routed to the unreleased model even when they select Fable 5.2.",
+    "Where global stock markets stand in 2026: Taiwan 🇹🇼 +27% South Korea 🇰🇷 (KOSPI) +20% Japan 🇯🇵 (Nikkei 225) +15% Europe 🇪🇺 (STOXX 600) +6% UK 🇬🇧 (FTSE 100) +6% Germany 🇩🇪 (DAX) +2% S&P 500 🇺🇸 +0.7% Nasdaq 🇺🇸 -0.6% Dow 🇺🇸 -0.7%"
   ]
 }
