@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125526313167659244",
     "2125292276297720258",
     "2125541966314418448",
     "2125550868825092175",
@@ -2999,11 +2998,10 @@
     "2133280573611557191",
     "2133281159861932386",
     "2133260893228032439",
-    "2133281977830875412"
+    "2133281977830875412",
+    "2133282553146818874"
   ],
   "title_hashes": [
-    "5d8d7daeb45e2496",
-    "f8097783481314bd",
     "578890b9469222f8",
     "8265ee887502363f",
     "439e052af53d857f",
@@ -6001,10 +5999,11 @@
     "b92e6324c9c93ad9",
     "2872e8bfe7ac2fcb",
     "a56174413a27a6e0",
-    "6c8fef37f4683fa9"
+    "6c8fef37f4683fa9",
+    "0322e53f9ea35278",
+    "3940251d02dcab6c"
   ],
   "recent_titles": [
-    "The SBA Director shares a photo of herself with Fed Chairman Kevin Warsh at Monday’s G20 dinner at Mar-a-Lago.",
     "2/ $0.10 per song, flat per generation. 1M token context window. Try it now:",
     "Jang-seok Choi, Head of Memory Product Planning at Samsung Electronics: “KV cache requirements for AI inference are growing 2.5x every year. By 2030, they will exceed the combined capacity of all DRAM and NAND flash produced that year.”",
     "Perplexity Computer built an 87-second deep-sea horror demo in Unreal Engine 5.9.",
@@ -6153,6 +6152,7 @@
     "BREAKING: The S&P 500 is now on track for its 4th consecutive monthly decline, set to mark its longest monthly losing streak since 2011. This would also be its 3rd-longest losing streak since 2000.",
     "$FICO +8% TD Cowen says FICO could benefit if Bill Pulte becomes U.S. ambassador to the UN. He currently heads the agency that decides which credit scores Fannie Mae and Freddie Mac can use.",
     "The Information | TITV | December 16, 2026",
-    "Perplexity just launched Guardian 1 Decider, an AI model built for cybersecurity. It assesses threats ranging from phishing emails and suspicious logins to prompt injections and AI agents leaking sensitive data."
+    "Perplexity just launched Guardian 1 Decider, an AI model built for cybersecurity. It assesses threats ranging from phishing emails and suspicious logins to prompt injections and AI agents leaking sensitive data.",
+    "INDIA 🇮🇳 & THE EU 🇪🇺 HAVE SIGNED THEIR FREE TRADE DEAL, ALMOST 20 YEARS AFTER TALKS BEGAN INDIA WILL CUT OR SCRAP TARIFFS ON 96.6% OF EU GOODS EXPORTS."
   ]
 }
