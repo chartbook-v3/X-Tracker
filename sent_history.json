@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125297945884995935",
     "2125297504858305021",
     "2125305608597590018",
     "2125305606685053416",
@@ -2999,11 +2998,10 @@
     "2133227144968884731",
     "2133230161286049800",
     "2133231027661447595",
-    "2133230996388827377"
+    "2133230996388827377",
+    "2133233145646551491"
   ],
   "title_hashes": [
-    "12e761f97c3c4d35",
-    "642fa965d0d26610",
     "ad16cf0a04dc86a9",
     "af164c7f274d3a61",
     "601187fa938a29e6",
@@ -6001,10 +5999,11 @@
     "e1b3fc5f4903d83d",
     "392e1354d9f308dd",
     "dc21a3f69a95826d",
-    "0ebe1b42c029ee66"
+    "0ebe1b42c029ee66",
+    "81b183e6eea16d57",
+    "20ee88c9d28f1d1b"
   ],
   "recent_titles": [
-    "muse ember 1.1 still shows very strong on intelligence and pareto curve vs deepseek-v4.1-flash-1214 💪 give it a shot!",
     "Thanks, Andy. And no, I believe you're completely mistaken on precedent. The precedent has NOT been for the first vice president to vote at FOMC meetings (except for a vacancy at the NY Fed).",
     "Exa raised $500 million at a $7 billion valuation, including the new funding. The AI search startup plans to grow from about 225 employees to more than 500 next year and spend more on computing power and data partnerships.",
     "I like \"Contemplate: \" too Or sometimes \"Muse on\" or \"Riff on\" if I'm feeling creative",
@@ -6153,6 +6152,7 @@
     "BREAKING: Market expectations for Bitcoin to fall below $40,000 by the end of 2026 rise to a 65% chance. Markets now expect Bitcoin below $40,000 within the next 16 days.",
     "Agents will drive communication bandwidth requirements up by >1000X. Bodes well for Starlink.",
     "ANTHROPIC & $ARM TEAM UP TO LET AI AGENTS CONTROL FLEETS OF ROBOTS The companies are expanding the Model Hardware Standard (MHS), a technology first previewed in August that allows AI agents to operate physical equipment through a s",
-    "Gemini Titanium is our new frontier cybersecurity model with state-of-the-art performance built for the hardest security tasks."
+    "Gemini Titanium is our new frontier cybersecurity model with state-of-the-art performance built for the hardest security tasks.",
+    "$GOOGL JUST LAUNCHED GEMINI TITANIUM, ITS NEW CYBERSECURITY AI MODEL Titanium topped all 8 cyber benchmarks in its comparison, outperforming OpenAI’s GPT Astra models in all 6 direct comparisons and Claude models in all 3."
   ]
 }
