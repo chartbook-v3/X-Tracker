@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125478593048477997",
     "2125492766419644779",
     "2125519423142322382",
     "2125516475712844116",
@@ -2999,11 +2998,10 @@
     "2133260774294630616",
     "2133272426998120754",
     "2133274065846796770",
-    "2133268449442799844"
+    "2133268449442799844",
+    "2133253359402389877"
   ],
   "title_hashes": [
-    "758d70d2d003d247",
-    "fd0fcb74c7b19397",
     "c399a8271c0f22ff",
     "a7d8ccfea84eeb09",
     "98a81561249fa2ee",
@@ -6001,10 +5999,11 @@
     "d1fed435bd111baf",
     "23ef46ac2d9d3f16",
     "7e39b14e406d39e7",
-    "75d26c1b59cd7c75"
+    "75d26c1b59cd7c75",
+    "b727838f2ac43d27",
+    "81217da5fc53650e"
   ],
   "recent_titles": [
-    "woah didn't expect ember 1.1 to be > argon",
     "🚨 MUSE LAUNCH ALERT 🚨 muse just touched down in india ✈️🇮🇳 download the muse app or try it via whatsapp starting to roll out on ios now and available everywhere soon",
     "Yeah, I managed to coauthor over 50 papers in 2026 and start a new AI company without actually working on AI 😂",
     "inspired by @yuktasbc",
@@ -6153,6 +6152,7 @@
     "The main finding is that open-ended research scales cleanly along three axes: RL training compute, test-time reasoning effort, and team size. Across 200B+ trained tokens, held-out reward on WANDR climbs from 29.8% to 63.6% with no sign of saturation.",
     "Every robot, camera and sensor works differently, so connecting them to AI can take months. $ARM helped build the fix with Anthropic and HHMI Janelia: one standard that lets an AI agent find and run them all, from one device to a whole fleet.",
     "STOCKS ARE SURGING TO THEIR HIGHS OF THE DAY S&P 500: +1.3% NASDAQ 100: +2.1% CHIP STOCKS $SMH: +5.7% $AMD IS UP 9.7%, MICRON 7.5% & $NVDA 3%",
-    "Private equity firms are buying AI consultancies to build custom tools for the companies they own."
+    "Private equity firms are buying AI consultancies to build custom tools for the companies they own.",
+    "📺 Today on TITV Tune in at 10 am PT / 1 pm ET on:"
   ]
 }
