@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125619997796123135",
-    "2125620479461573034",
     "2125620592174838027",
     "2125620607870206038",
     "2125622291652575411",
@@ -2999,13 +2997,11 @@
     "2133322789226758426",
     "2133321672648524212",
     "2133313755320549735",
-    "2133312101859164660"
+    "2133312101859164660",
+    "2133325072886898842",
+    "2133327148090085773"
   ],
   "title_hashes": [
-    "ed92c0efa6157dea",
-    "5d941f2386fd294b",
-    "c3df1095a80e5eca",
-    "b0de127f28c71e5c",
     "2a66161281ab69cd",
     "912a5cd1f497274b",
     "db003c32d8c5bb56",
@@ -6001,11 +5997,13 @@
     "5003d534ebd15fb5",
     "fabb0a75f2303296",
     "aa825464ea045995",
-    "b5d72c8a6d02d69e"
+    "b5d72c8a6d02d69e",
+    "c9c21bb64c9fb2ee",
+    "5354481ff21b2e23",
+    "08be46049e730d26",
+    "c6b98bafb0cfb512"
   ],
   "recent_titles": [
-    "#Intel was once expected to make most of Nova Lake's compute tiles in-house. But now, only one small design may end up using 18A-P, with the rest said to be on #TSMC's N2P.",
-    "AEYE $LIDR +60% AFTER SIGNING A 5-YEAR DEAL TO SUPPLY LIDAR SENSORS FOR ANDURIL'S SELF-FLYING AIRCRAFT DELIVERIES START IN 2027. THE SENSORS HELP THEM FLY FAST & LOW BY SPOTTING OBSTACLES AS THIN AS POWE",
     "$TMC BECOMES THE FIRST TO HAVE A DEEP-SEA MINING APPLICATION CERTIFIED UNDER US 🇺🇸 LAW, WITH AN ENVIRONMENTAL REVIEW NEXT & FINAL APPROVAL STILL PENDING.",
     "$ALKS +15% ALKERMES SAYS ITS PILL FOR IDIOPATHIC HYPERSOMNIA, A CONDITION THAT LEAVES PEOPLE EXTREMELY SLEEPY, WORKED IN A MID-STAGE TRIAL IT PLANS TO START A LATE-STAGE TRIAL IN 2027",
     "【512Gb TLC Wafer Spot Prices Fall 6.89%, Further Declines May Moderate】 After a month of panic-driven price cuts and aggressive selling, the spot market has not seen large-scale buying from buyers at low prices.",
@@ -6153,6 +6151,8 @@
     "Axiom Math says its AI agents found dozens of bugs in OpenSSL, software that helps secure 3.2 billion devices worldwide These issues had gone unnoticed despite decades of testing and code reviews In under a month, the agents generated over 11 million li",
     "🚨 MODEL LAUNCH 🚨 1/ muse video 2 & muse image 2 are here! the model now generates, extends & edits, with audio made alongside the picture. taking video generation from single clips to whole stories. check out this video that @henrydaubrez made:",
     "The midterms gave Democrats full control of government in 22 states, up from 16. Those states accounted for about half of U.S. new-car sales last year, making them central to an effort to revive EV incentives at the state level.",
-    "raven-1 is now free on OpenRouter through Dec 31. Go eval all your agent runs"
+    "raven-1 is now free on OpenRouter through Dec 31. Go eval all your agent runs",
+    "🚨 MUSE LAUNCH ALERT 🚨 muse video 2 and muse image 2 starting to roll out today in muse! also powering new features across ig, edits, and whatsapp muse is now the ultimate creative partner (and the secret weapon behind my meme game). try it out now",
+    "muse video 2 and muse image 2 out now enjoy this cuteness overload :)"
   ]
 }
