@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2125266920874328356",
-    "2125277755239756213",
-    "2125272191407423779",
     "2125268803206398206",
     "2125284835518279763",
     "2125294871695315188",
@@ -2999,15 +2996,12 @@
     "2133218868957262177",
     "2133220732251558177",
     "2133221195030155524",
-    "2133222567356023043"
+    "2133222567356023043",
+    "2133198628088942770",
+    "2133223468124753966",
+    "2133224379895234935"
   ],
   "title_hashes": [
-    "754afc701f3a3c64",
-    "d37efe96ca1d53bd",
-    "f490f1c270ac9b5e",
-    "79f0a3e4ac565899",
-    "59e51c5cc5a2df9b",
-    "b25a101a8b8d009e",
     "65c3c050f087a487",
     "c0d1de1fac9f7681",
     "27a187a645de47eb",
@@ -6001,12 +5995,15 @@
     "13af8a87f4954e80",
     "ff9b741b0a141b7d",
     "76fa6138540119df",
-    "3ee94bc0bd1a0d14"
+    "3ee94bc0bd1a0d14",
+    "a2fc0f3311de7761",
+    "c43b1ec656b4f3e7",
+    "09fc33e4c6838a16",
+    "9387bfe7de04f960",
+    "d0b1fa6e36e9dc19",
+    "e044b1318ba02754"
   ],
   "recent_titles": [
-    "They look weirdly Asian. They look like designs for postage stamps from Singapore from the 1990s.",
-    "Texas in general is an industrial powerhouse",
-    "For this AI buildout, the value of land power shell will stay constant for AI factories. The marginal upside value of the software layers on top of that will vary greatly by provider.",
     "BREAKING: The Dow Jones Industrial Average officially turns negative on the year. Market sentiment is extremely fearful right now. Keep watching sentiment.",
     "built-in analytics and a live database viewer are now in Google Al Studio - view & edit @Firebase Firestore data in the editor - publish 10 apps (up from 2) at no cost - track app visits, errors & referrers with zero setup",
     "If people had listened to me, a team at FAIR-Paris would have proved the RH. The team was working on AI for theorem proving. At some point in 2022, they decided they needed a general LLM to make progress.",
@@ -6153,6 +6150,9 @@
     "NAHB CHIEF ECONOMIST ROBERT DIETZ ON U.S. HOUSING: “HOME BUYER DEMAND HAS FROZEN AMID ELEVATED INTEREST RATES, A HIGH PRICE-TO-INCOME RATIO AND RISING CONSTRUCTION COSTS.” “NAHB FORECASTS A FURTHER D",
     "OPENAI HAS ASKED BANKS FOR A BIGGER CREDIT LINE IN RECENT WEEKS, AND SOME ARE REPORTEDLY PUSHING BACK, REUTERS REPORTS",
     "NEARLY 90%, OR $4 BILLION, OF THE TRUMP FAMILY'S WEALTH IN THREE MAIN CRYPTO HOLDINGS HAS DISAPPEARED ON PAPER THIS YEAR: CNBC",
-    "Samsung is increasing its planned investment in Texas from $37B to as much as $133 billion. It plans to build 3 more fabs for 2nm & more advanced chips & has secured enough land for 11 fabs in total."
+    "Samsung is increasing its planned investment in Texas from $37B to as much as $133 billion. It plans to build 3 more fabs for 2nm & more advanced chips & has secured enough land for 11 fabs in total.",
+    "I very, very strongly disagree. Every field of science uses abstract representations of natural phenomena that ignore many details about the underlying state of the system. All of science is based on this precise idea.",
+    "BREAKING: Bitcoin falls below $43,000 and ETH nears $1,300 as selling pressure continues in crypto markets. Bitcoin is now officially down over -50% in 2026.",
+    "Tesla has applied for a permit to test fully driverless vehicles on California’s public roads, per bloomberg. The state’s DMV says the application is under review. $TSLA's current testing permit requires a safety driver behind the wheel."
   ]
 }
