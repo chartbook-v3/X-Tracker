@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124942828274925651",
     "2124942766862131397",
     "2124952311847878866",
     "2124955847000535482",
@@ -2999,10 +2998,10 @@
     "2132992627712864470",
     "2133009079757160857",
     "2132889075896262774",
-    "2133009933968740546"
+    "2133009933968740546",
+    "2133020034025074728"
   ],
   "title_hashes": [
-    "ce166b7061f59459",
     "e656e391cc05090d",
     "a13488b10d3797d4",
     "229c83abefb3b822",
@@ -6001,10 +6000,10 @@
     "4bb11cb83243bab7",
     "6af6196fb0b3e8be",
     "e0287bd96958a10c",
-    "c37489db5233ae8d"
+    "c37489db5233ae8d",
+    "12e7f9be15a97605"
   ],
   "recent_titles": [
-    "BREAKING: Nvidia, $NVDA, has given Amazon, $AMZN, up to 364 days to pay for tens of billions of Dollars worth of AI chips, per FT. In a separate deal, Nvidia has given Meta, $META, 90 days to pay for its AI chips.",
     "I mostly agree, except you can’t play with friends in SSF",
     "Now 6.3 goes: \"Make a game about Imminence.",
     "“Despite the extension of the payment deadline, NVIDIA was able to recognize those chip sales as revenue in 2026.” How is this even legal?",
@@ -6153,6 +6152,7 @@
     "And here’s last week’s news if you want to catch up:",
     "Update: I ran several diagnostics on the Duo and there’s no apparent hardware issue. So I reinstalled iOS from scratch and - it’s early - but my battery life has essentially doubled to what I’d consider normal.",
     "\"Claude, find the hidden NIPA tables.\" 🙃",
-    "on a more serious note, i very much agree this is what technology should be, and i am confident we will also find a way to use AI to make lots of cheap ram!"
+    "on a more serious note, i very much agree this is what technology should be, and i am confident we will also find a way to use AI to make lots of cheap ram!",
+    "The best semiconductor and AI research firm in the industry is using Perplexity Teammates as their work agents inside Slack."
   ]
 }
