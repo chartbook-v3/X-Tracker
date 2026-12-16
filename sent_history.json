@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125435494003523667",
-    "2125450435935019397",
     "2125458638823379123",
     "2125464682580623467",
     "2125463852146114994",
@@ -2999,13 +2997,11 @@
     "2133251026480517122",
     "2133253479993098623",
     "2133264814776684737",
-    "2133269709105860750"
+    "2133269709105860750",
+    "2133268957524291604",
+    "2133260774294630616"
   ],
   "title_hashes": [
-    "fc9c227a8e76c5c5",
-    "d0d55fa474ba9b56",
-    "609caadae52b85ee",
-    "c2fcfe89ee9fb95f",
     "a7565a974afb6844",
     "db6984a37699aec0",
     "12c8415fe2d2bcfa",
@@ -6001,11 +5997,13 @@
     "c85344da9faf7cc9",
     "a36388b4a8f563a1",
     "b97888de3a862fb4",
-    "d31e1e129f3194f3"
+    "d31e1e129f3194f3",
+    "75a4a058561afbc5",
+    "de2e054cabbdcf88",
+    "597fe774759c074e",
+    "d9035ffe00ff8bd0"
   ],
   "recent_titles": [
-    "\"Claude, find the hidden NIPA tables.\" 🙃",
-    "on a more serious note, i very much agree this is what technology should be, and i am confident we will also find a way to use AI to make lots of cheap ram!",
     "The best semiconductor and AI research firm in the industry is using Perplexity Teammates as their work agents inside Slack.",
     "Hi RAM Altman, please don’t use AI to make RAM cheaper. South Korea would be doomed.",
     "US market breadth is worsening: The NYSE and NASDAQ have recorded 74 consecutive trading sessions with more stocks hitting new 52-week lows than new highs, the longest streak since at least 2016.",
@@ -6153,6 +6151,8 @@
     "DAMN DeepSeek v4.1 1214 dropped just 2 days ago",
     "There is no way around having persistent cyber agents running at all times.",
     "Hydra is the best open-weight model for Legal. Trained by Perplexity.",
-    "The world in 2027 will be even wilder"
+    "The world in 2027 will be even wilder",
+    "A Chinese researcher says it took just 10 hours using OpenAI’s GPT-6.3 Astra to develop a new method of attacking the cryptography behind Bitcoin and much of the internet, the FT reports.",
+    "The main finding is that open-ended research scales cleanly along three axes: RL training compute, test-time reasoning effort, and team size. Across 200B+ trained tokens, held-out reward on WANDR climbs from 29.8% to 63.6% with no sign of saturation."
   ]
 }
