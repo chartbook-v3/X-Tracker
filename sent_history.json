@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125428062216925608",
     "2125477398896693373",
     "2125210964417262009",
     "2125221023994028165",
@@ -2999,11 +2998,10 @@
     "2133290418376941954",
     "2133288306201014779",
     "2133291624889458987",
-    "2133291717407494608"
+    "2133291717407494608",
+    "2133292828755407322"
   ],
   "title_hashes": [
-    "f183aa797e6dd09e",
-    "ae3ac5dc3dc4e77c",
     "717fbe793cb224ad",
     "b1f1b15bc1f437fb",
     "998c4734dcc57251",
@@ -6001,10 +5999,11 @@
     "85a2f50dbe7427ff",
     "58fe83f0d4eb32fa",
     "f7b68cd6a9e6e23b",
-    "e589f10c983954fe"
+    "e589f10c983954fe",
+    "72485f18b6e2f267",
+    "ed51244822355883"
   ],
   "recent_titles": [
-    "Fresh install and restore from iCloud backup",
     "Jensen Huang is real life Ash Ketchum",
     "I wonder if Lutnick/Trump pushed for a stake in TSMC or not",
     "According to the FT, U.S. Commerce Secretary Howard Lutnick called South Korean President Lee Jae-myung just before last year’s U.S.–South Korea summit and told him that the U.S. government wanted a 15% stake in Samsung.",
@@ -6153,6 +6152,7 @@
     "ANTHROPIC $ANT COULD SELL $10 BILLION OR MORE IN BONDS IN EARLY 2027, A SENIOR DEBT BANKER TELLS THE FT A FORMAL CREDIT RATING IS DUE IN THE NEW YEAR. AN INVESTMENT-GRADE RATING WOULD OPEN UP AN $8.6 TRILL",
     "Introducing Perplexity Guardian - a new family of cyber models, starting with Guardian 1 Decider, a simple yet effective detection model that can screen live logs and agent sessions. Outperforms anything else out there at a fraction of the cost.",
     "Some more major upgrades with two new live models out today: Gemini Live Duplex 1 and Gemini Live 1. These models are advancing both the frontier of natural, real-time conversation and the production voice agents developers build at scale.",
-    "introducing two Gemini Live models in AI Studio & the API: Gemini Live Duplex 1: full-duplex collaborator that sees, chimes in & talks at once Gemini Live 1: for your production voice agents in 70+ languages, warmer voice & tools https://"
+    "introducing two Gemini Live models in AI Studio & the API: Gemini Live Duplex 1: full-duplex collaborator that sees, chimes in & talks at once Gemini Live 1: for your production voice agents in 70+ languages, warmer voice & tools https://",
+    "Robinhood $HOOD has applied for a U.S. national trust bank charter, according to a filing made public today. If approved, the bank would provide crypto custody services and execute transactions at customers’ request."
   ]
 }
