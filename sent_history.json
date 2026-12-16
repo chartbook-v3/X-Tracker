@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125371388743565562",
-    "2125382912535081186",
     "2125428062216925608",
     "2125477398896693373",
     "2125210964417262009",
@@ -2999,13 +2997,11 @@
     "2133289145275715760",
     "2133289858760335599",
     "2133290418376941954",
-    "2133288306201014779"
+    "2133288306201014779",
+    "2133291624889458987",
+    "2133291717407494608"
   ],
   "title_hashes": [
-    "a6731fb80ec01992",
-    "78a9ee3cd323b6f5",
-    "596b803cc9cf9474",
-    "5d16ce43358e07ae",
     "f183aa797e6dd09e",
     "ae3ac5dc3dc4e77c",
     "717fbe793cb224ad",
@@ -6001,11 +5997,13 @@
     "189a068317b6306a",
     "62c7ff564033d4b6",
     "61e23718f3551cf3",
-    "c557c069d1163457"
+    "c557c069d1163457",
+    "85a2f50dbe7427ff",
+    "58fe83f0d4eb32fa",
+    "f7b68cd6a9e6e23b",
+    "e589f10c983954fe"
   ],
   "recent_titles": [
-    "Sam Altman is confident AI can be used to make RAM cheap again.",
-    "Why are OpenAI's Astra models regressing in Instruction Following??",
     "Fresh install and restore from iCloud backup",
     "Jensen Huang is real life Ash Ketchum",
     "I wonder if Lutnick/Trump pushed for a stake in TSMC or not",
@@ -6153,6 +6151,8 @@
     "U.S. 🇺🇸 Treasury Secretary Scott Bessent says the Fed did a “horrendous job” on inflation under Biden and hopes it doesn’t overtighten now.",
     "U.S. 🇺🇸 Treasury Secretary Scott Bessent says a slowdown in AI spending “could have even been healthy.” “You get rid of some of the froth.” He says he’s not worried about debt or financial stability given the profitability of companies like Microsoft, Meta, Goog",
     "ANTHROPIC $ANT COULD SELL $10 BILLION OR MORE IN BONDS IN EARLY 2027, A SENIOR DEBT BANKER TELLS THE FT A FORMAL CREDIT RATING IS DUE IN THE NEW YEAR. AN INVESTMENT-GRADE RATING WOULD OPEN UP AN $8.6 TRILL",
-    "Introducing Perplexity Guardian - a new family of cyber models, starting with Guardian 1 Decider, a simple yet effective detection model that can screen live logs and agent sessions. Outperforms anything else out there at a fraction of the cost."
+    "Introducing Perplexity Guardian - a new family of cyber models, starting with Guardian 1 Decider, a simple yet effective detection model that can screen live logs and agent sessions. Outperforms anything else out there at a fraction of the cost.",
+    "Some more major upgrades with two new live models out today: Gemini Live Duplex 1 and Gemini Live 1. These models are advancing both the frontier of natural, real-time conversation and the production voice agents developers build at scale.",
+    "introducing two Gemini Live models in AI Studio & the API: Gemini Live Duplex 1: full-duplex collaborator that sees, chimes in & talks at once Gemini Live 1: for your production voice agents in 70+ languages, warmer voice & tools https://"
   ]
 }
