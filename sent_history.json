@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125216303875035217",
     "2125221185549910051",
     "2125225609500512757",
     "2125233442992398737",
@@ -2999,11 +2998,10 @@
     "2133191974002053212",
     "2133193221631275430",
     "2133193042685260233",
-    "2133194007597764667"
+    "2133194007597764667",
+    "2133192364982141297"
   ],
   "title_hashes": [
-    "87ed65608a10b5f0",
-    "ea61e2471bacd599",
     "131d7c62e57ea780",
     "25143a16615fb09a",
     "c608bd266aafd27f",
@@ -6001,10 +5999,11 @@
     "2311c231eaa53b38",
     "875f83db7c37e6ab",
     "33f8bae1cd60f2f8",
-    "96311fa63e9e448d"
+    "96311fa63e9e448d",
+    "d50c918c0f770e95",
+    "a51adcdc5d8f7178"
   ],
   "recent_titles": [
-    "BREAKING: The Strategic Petroleum Reserve (SPR) fell -4.0 million barrels last week, to 263.1 million barrels, marking the lowest level on record. This is now -7.4 million barrels below the 270.5 million low posted when records began in August 1982.",
     "wtf!? Who is funding this abomination?",
     "There is a lot more data in the report that all points in the same direction: AI is massively speeding up work on building the next generation of AI, which has plenty of implications besides productivity, obviously.",
     "I really, really want Google Books to allow LLM access, at least for scholars. We are sitting on a treasure trove of data about everything, much of which no living person has ever read, and it is all locked away.",
@@ -6153,6 +6152,7 @@
     "Databricks is raising $4 Billion at a $236B valuation, up 24% since August. Its annual revenue run rate topped $8B in October, up from $7B this summer. Less than 10% comes from reselling AI tokens.",
     "Ramp has RAISED $3 Billion at a $78 Billion valuation in a Coatue-led round. That’s up 30% from $60B in October & 77% from $44B in June. The corporate card startup’s annualized revenue topped $2.5B, up from $2B in October.",
     "BREAKING: Anthropic, $ANT, rises above $135/share for the first time in history, now worth nearly $1.8 trillion. Anthropic is now the 7th largest public company in the world.",
-    "US 🇺🇸 RETAIL SALES DATA (NOVEMBER): Retail Sales MoM: 0.0% (Est. 0.0%) Retail Sales Ex-Autos MoM: 0.0% (Est. -0.1%) Control Group MoM: 0.7% (Est. 0.4%)"
+    "US 🇺🇸 RETAIL SALES DATA (NOVEMBER): Retail Sales MoM: 0.0% (Est. 0.0%) Retail Sales Ex-Autos MoM: 0.0% (Est. -0.1%) Control Group MoM: 0.7% (Est. 0.4%)",
+    "Lowest relative multiple for tech in the last 10 years. Close to an absolute trough multiple as well. Token spend broadly accelerating in December per early 3P data."
   ]
 }
