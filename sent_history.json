@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125443488871293242",
-    "2125525873483014489",
     "2125526770166444349",
     "2125544086568661221",
     "2125580585972228367",
@@ -2999,12 +2997,11 @@
     "2133291157035593927",
     "2133264200965530019",
     "2133297308355961341",
-    "2133296878439804928"
+    "2133296878439804928",
+    "2133294632452886784",
+    "2133299471614406986"
   ],
   "title_hashes": [
-    "cb7f38ccf5586809",
-    "b22ef0310dd6df97",
-    "faa82be7f724cbbe",
     "c692045629ba7350",
     "7c5e4b618ea7b5de",
     "56c06df1f8ee9382",
@@ -6001,11 +5998,12 @@
     "34bee25d04042936",
     "667cf536dd9e00a9",
     "13aaa5257c7e411b",
-    "dfc6c33cdd305fcb"
+    "dfc6c33cdd305fcb",
+    "1cfff4f1e804136b",
+    "baceea5521013fcf",
+    "42ad9eb3a65df37e"
   ],
   "recent_titles": [
-    "HOW MANY TIMES WILL THE FED RAISE 🇺🇸 RATES IN 2027? Goldman Sachs: 1 Citi: 1 Bank of America: 2 Barclays: 2 Deutsche Bank: 2 Nomura: 2 UBS: 2 Morgan Stanley: 3 Kalshi traders slightly favor 2 hikes",
-    "A RECORD 53% OF AMERICANS PREFER GOVERNMENT-RUN HEALTH CARE OVER PRIVATE INSURANCE, THE FIRST MAJORITY SINCE GALLUP BEGAN ASKING IN 2001",
     "Freedom of speech really is why I bought Twitter",
     "China’s 🇨🇳 10-year government bond yield dipped below 1.5% this week, hitting a record low. Until April 2022, China’s 10-year yield was higher than America’s. Today, the U.S. yield is more than triple China’s.",
     "Anthropic may be gearing up to release a new AI model dubbed “Fable Next.” Some Claude Code users report that their requests are already being routed to the unreleased model even when they select Fable 5.2.",
@@ -6153,6 +6151,8 @@
     "Broadcom invested $5 million in Hyperlight, people familiar with the deal told The Information. The startup makes chips that use light to move large amounts of data at high speeds inside AI data centers.",
     "A lot of directional signals for who is best positioned in semis (vendors) over time but just knowing who is wafer allocation rich and who is wafer allocation poor.",
     "Google just launched Gemini Live Duplex 1, and it can see, listen and talk at the same time. It's really good too, ranked #1 for voice AI by Artificial Analysis. Now imagine this in smart glasses.",
-    "Volatility across semiconductor stocks is intensifying: The Semiconductor Index, SOX, has seen an average 4.1% daily move, either up or down, over the last 20 trading sessions, near the highest reading since April 2020."
+    "Volatility across semiconductor stocks is intensifying: The Semiconductor Index, SOX, has seen an average 4.1% daily move, either up or down, over the last 20 trading sessions, near the highest reading since April 2020.",
+    "Perplexity Guardian, the best cyber detection model, is available on OpenRouter.",
+    "U.S."
   ]
 }
