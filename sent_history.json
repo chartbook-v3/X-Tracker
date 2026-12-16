@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125458638823379123",
     "2125464682580623467",
     "2125463852146114994",
     "2125478593048477997",
@@ -2999,11 +2998,10 @@
     "2133264814776684737",
     "2133269709105860750",
     "2133268957524291604",
-    "2133260774294630616"
+    "2133260774294630616",
+    "2133272426998120754"
   ],
   "title_hashes": [
-    "a7565a974afb6844",
-    "db6984a37699aec0",
     "12c8415fe2d2bcfa",
     "cc33cf21c757147b",
     "bd7db21a8cacac79",
@@ -6001,10 +5999,11 @@
     "75a4a058561afbc5",
     "de2e054cabbdcf88",
     "597fe774759c074e",
-    "d9035ffe00ff8bd0"
+    "d9035ffe00ff8bd0",
+    "2f654899dd20f1af",
+    "7cc0a080612f9fa0"
   ],
   "recent_titles": [
-    "The best semiconductor and AI research firm in the industry is using Perplexity Teammates as their work agents inside Slack.",
     "Hi RAM Altman, please don’t use AI to make RAM cheaper. South Korea would be doomed.",
     "US market breadth is worsening: The NYSE and NASDAQ have recorded 74 consecutive trading sessions with more stocks hitting new 52-week lows than new highs, the longest streak since at least 2016.",
     "woah didn't expect ember 1.1 to be > argon",
@@ -6153,6 +6152,7 @@
     "Hydra is the best open-weight model for Legal. Trained by Perplexity.",
     "The world in 2027 will be even wilder",
     "A Chinese researcher says it took just 10 hours using OpenAI’s GPT-6.3 Astra to develop a new method of attacking the cryptography behind Bitcoin and much of the internet, the FT reports.",
-    "The main finding is that open-ended research scales cleanly along three axes: RL training compute, test-time reasoning effort, and team size. Across 200B+ trained tokens, held-out reward on WANDR climbs from 29.8% to 63.6% with no sign of saturation."
+    "The main finding is that open-ended research scales cleanly along three axes: RL training compute, test-time reasoning effort, and team size. Across 200B+ trained tokens, held-out reward on WANDR climbs from 29.8% to 63.6% with no sign of saturation.",
+    "Every robot, camera and sensor works differently, so connecting them to AI can take months. $ARM helped build the fix with Anthropic and HHMI Janelia: one standard that lets an AI agent find and run them all, from one device to a whole fleet."
   ]
 }
