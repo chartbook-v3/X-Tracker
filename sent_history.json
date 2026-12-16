@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125305758254563647",
     "2125311868168515603",
     "2125318846571524580",
     "2125320533172682962",
@@ -2999,11 +2998,10 @@
     "2133232158236164525",
     "2133232220055965818",
     "2133235475754500318",
-    "2133236721273991172"
+    "2133236721273991172",
+    "2133238232372621564"
   ],
   "title_hashes": [
-    "7577f81834e057dd",
-    "b7550d4f0ca8ae36",
     "6a8b82e5c7ba482f",
     "1198fd739c1aac7e",
     "7b180051155241ae",
@@ -6001,10 +5999,11 @@
     "dcc145570791a796",
     "c662cc5cae70d3cf",
     "2651024faf42235f",
-    "bf26b27e6072d5b8"
+    "bf26b27e6072d5b8",
+    "3b8d70adef4f2cae",
+    "c76e57f0aab88243"
   ],
   "recent_titles": [
-    "The housing market is nearing a complete halt. Restoration Hardware stock, $RH, is now down -46% this month alone.",
     "Cyber insurance claims filed by Aon clients rose 50% in the September quarter from a year earlier. Aon’s head of cyber expects premiums to rise in 2027 as claims mount, partly because of AI-assisted hacks.",
     "Every question uses the same three fields: type, instructions, criteria. 16 question types, from calibrated probabilities, choices and scores to numbers, dates and lists, each answer with its own evidence (span, p_null, confidence).",
     "The Decisions API is now v1 on OpenRouter. Decisions and Extractions are now one endpoint: a single request to /api/v1/decisions can judge a document and pull typed values out of it, in one generation and on one bill.",
@@ -6153,6 +6152,7 @@
     "Apps like docs and sheets will be used inside AIs, not the other way round where AI copilots will live inside docs and sheets. AI is the super app for the enterprise.",
     "Non negotiable now for a frontier model provider to also offer a cybersecurity model. Cyber and AI models is still greenfield opportunity which I still think is largely underestimated.",
     "About Neuralink",
-    "MICHAEL BURRY HAS CLOSED HIS LAST $NVDA PUTS & IS NOW BUYING NVIDIA CALLS HE SAYS IT'S MAINLY A HEDGE AGAINST A BIG BEAR MARKET RALLY IN AI STOCKS, BUT ONE THAT \"LOOKS INCREASINGLY LIKE A CONTRARIAN VALUE"
+    "MICHAEL BURRY HAS CLOSED HIS LAST $NVDA PUTS & IS NOW BUYING NVIDIA CALLS HE SAYS IT'S MAINLY A HEDGE AGAINST A BIG BEAR MARKET RALLY IN AI STOCKS, BUT ONE THAT \"LOOKS INCREASINGLY LIKE A CONTRARIAN VALUE",
+    "Texas granted Chevron $CVX and Joulent air permits for Project Kilby, a 2.7 GW natural gas plant to power a Microsoft $MSFT data center in the Permian Basin. That’s enough power for a city the size of Nashville."
   ]
 }
