@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2125550868825092175",
-    "2125553476306411951",
-    "2125214015001428456",
     "2125214783775404186",
     "2125215779662512174",
     "2125216146387239296",
@@ -2999,15 +2996,12 @@
     "2133281977830875412",
     "2133282553146818874",
     "2133283161413177380",
-    "2133285469521887545"
+    "2133285469521887545",
+    "2133258351509405766",
+    "2133283541911847137",
+    "2133287262255497443"
   ],
   "title_hashes": [
-    "98f853b2b83c6ba0",
-    "f68f3ef4ccd0fd7b",
-    "8f17a08bde19253b",
-    "e70ef515c1608230",
-    "714a3df631588aab",
-    "2b1112e9738980ca",
     "f365e7196d3ed6ae",
     "2c71f020d1ee4fe0",
     "95d4348485cf4437",
@@ -6001,12 +5995,15 @@
     "3940251d02dcab6c",
     "21793d0b74afd990",
     "d57b6dc24962e81b",
-    "2a609372196af5ad"
+    "2a609372196af5ad",
+    "3da08835611b49b4",
+    "3550899bebc496e8",
+    "5554456dc8a1869d",
+    "b237bdc07b49f681",
+    "0499b6c2b2ac5d5f",
+    "5e4c4e47f517f757"
   ],
   "recent_titles": [
-    "Perplexity Computer built an 87-second deep-sea horror demo in Unreal Engine 5.9.",
-    "We passed a 1T tokens of Astra 6.3 usage within 100 hours of its release. 70-30 in terms of external vs internal split. Still continuing to grow at a crazy pace.",
-    "AMAZON SIGNS MULTIBILLION-DOLLAR DEAL WITH STMICROELECTRONICS FOR AI DATA CENTER LASERS Under the multiyear agreement, $STM will supply $AMZN’s AWS with lasers that allow data to travel between AI chips using light, making it fast",
     "$META’s AI AGENT, MUSE, IS OFFICIALLY IN INDIA",
     "Korean media report that Micron has developed an 8-high HBM sample using hybrid bonding and has begun internal qualification testing. Micron is reportedly exploring a “2-2-2-2” configuration, where the eight DRAM dies are hybrid-bonded in pairs.",
     "TRUMP & XI AGREED TO COOPERATE ON CHIPS OVER DINNER IN MIAMI, WITH TRUMP SAYING THE US 🇺🇸 IS WILLING TO EXPORT MORE OF THEM TO CHINA 🇨🇳, XINHUA REPORTS",
@@ -6153,6 +6150,9 @@
     "Perplexity just launched Guardian 1 Decider, an AI model built for cybersecurity. It assesses threats ranging from phishing emails and suspicious logins to prompt injections and AI agents leaking sensitive data.",
     "INDIA 🇮🇳 & THE EU 🇪🇺 HAVE SIGNED THEIR FREE TRADE DEAL, ALMOST 20 YEARS AFTER TALKS BEGAN INDIA WILL CUT OR SCRAP TARIFFS ON 96.6% OF EU GOODS EXPORTS.",
     "In the Information Age cycle, new technologies typically have diffused then matured over the course of 10-15 years. We are still in pre-diffusion of AI and until more “standardization” of the thing happens we will remain here.",
-    "US 🇺🇸 TREASURY SECRETARY BESSENT SAYS THE STOCK MARKET IS VOTING AGAINST THE DEMOCRATIC AGENDA"
+    "US 🇺🇸 TREASURY SECRETARY BESSENT SAYS THE STOCK MARKET IS VOTING AGAINST THE DEMOCRATIC AGENDA",
+    "Just-in-Time Worlds An Agentic World Model That Grows Where You Go paper:",
+    "AI performance is about the entire rack. AMD Helios is designed to deliver 15% more AI compute, 50% more memory and 50% more networking bandwidth compared to competing rack-scale solutions.",
+    "WHIRLPOOL LOSES ONE OF AMERICA’S BIGGEST HOMEBUILDERS TO SAMSUNG Starting in 2027, Samsung will be the exclusive supplier of major appliances for every new home built by Meritage Homes, the fifth-largest publicly traded homebuilder in th"
   ]
 }
