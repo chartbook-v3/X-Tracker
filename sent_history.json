@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124964737305706498",
     "2124965820220756280",
     "2124971344043622642",
     "2124970360445796544",
@@ -2999,11 +2998,10 @@
     "2133057298092486758",
     "2132964016804835361",
     "2133057299430412637",
-    "2133027828031750624"
+    "2133027828031750624",
+    "2133070158088602085"
   ],
   "title_hashes": [
-    "e33ded8cf550ea6c",
-    "db9672910adff33d",
     "f6663f545e3f06bb",
     "a432f4e39b230eb0",
     "12f43864de4b488e",
@@ -6001,10 +5999,11 @@
     "e0dba5dcca40e3ad",
     "98c5e8c149662fa6",
     "e3cc43567f0c9647",
-    "987fa31025f9746d"
+    "987fa31025f9746d",
+    "9348d484f804b5c9",
+    "68d1c2ec460d79cf"
   ],
   "recent_titles": [
-    "An amazing evening at the G20 dinner at Mar-a-Lago.",
     "Nikkei reported earlier today that SK hynix plans to build a chip packaging facility in Japan’s Miyagi Prefecture. According to Korean media, SK hynix has asked the Japanese government for support on par with what it offered TSMC.",
     "Widescale Cybercab rollout must be breaking his brain",
     "It will also help DeepSeek with on-policy RL for long-horizon tasks as they have nearly doubled the speed of their rollouts 8x faster than Kimi",
@@ -6153,6 +6152,7 @@
     "🚨 MUSE LAUNCH ALERT 🚨 muse just touched down in india ✈️🇮🇳 download the muse app or try it via whatsapp starting to roll out on ios now and available everywhere soon",
     "Yeah, I managed to coauthor over 50 papers in 2026 and start a new AI company without actually working on AI 😂",
     "inspired by @yuktasbc",
-    "1/ Lyria 4 from @GoogleDeepMind is live on OpenRouter. Generate full-length songs (45s to 5 minutes) in 48 kHz stereo MP3. Supports vocals and lyrics or instrumental tracks, with optional 5–20s instrumental input_audio references."
+    "1/ Lyria 4 from @GoogleDeepMind is live on OpenRouter. Generate full-length songs (45s to 5 minutes) in 48 kHz stereo MP3. Supports vocals and lyrics or instrumental tracks, with optional 5–20s instrumental input_audio references.",
+    "Apple needs to add the AI platforms (including Siri AI & Gemini) into Safari. Many people have moved on from regular Google."
   ]
 }
