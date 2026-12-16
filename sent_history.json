@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125269856966820316",
-    "2125271395886358739",
     "2125271836867039722",
     "2125266920874328356",
     "2125277755239756213",
@@ -2999,11 +2997,11 @@
     "2133212616537637228",
     "2133216138733777247",
     "2133218680939110568",
-    "2133218868957262177"
+    "2133218868957262177",
+    "2133220732251558177",
+    "2133221195030155524"
   ],
   "title_hashes": [
-    "4ff249e3c454093c",
-    "f53470f3ea2d3291",
     "a3a601c6c75e1372",
     "574732db879342b7",
     "754afc701f3a3c64",
@@ -6001,11 +5999,11 @@
     "673b94fc0a18f787",
     "f53d9427e12346de",
     "67bf9f78053a62b0",
-    "290f075ada911968"
+    "290f075ada911968",
+    "13af8a87f4954e80",
+    "ff9b741b0a141b7d"
   ],
   "recent_titles": [
-    "Skydive is neat. That said, it certainly takes some highly less efficient paths to the desired outcome especially when using multiple apps.",
-    "Real world engineering 2026 is approximately at the same point as software engineering was at the end of 2025. We’re going to see more people do industrial design, 3D printing, and small-scale manufacturing inside agent harnesses.",
     "I just got an email reply saying \"You are exactly right\" and my initial reaction was ugh, AI. In fact I'm sure it wasn't. But that phrase has been burned for me, perhaps permanently.",
     "They look weirdly Asian. They look like designs for postage stamps from Singapore from the 1990s.",
     "Texas in general is an industrial powerhouse",
@@ -6153,6 +6151,8 @@
     "THE BIGGEST US CLOUD COMPANIES ARE EXPECTED TO PUT 67% OF THEIR REVENUE INTO CAPITAL SPENDING NEXT YEAR AS THEY RACE TO BUILD OUT AI, MORGAN STANLEY ESTIMATES",
     "OpenAI says the rate at which the world’s top 1,000 websites blocked ChatGPT agents fell by more than half in just two weeks in November, Bloomberg reports.",
     "US 🇺🇸 HOMEBUILDER CONFIDENCE INDEX FALLS TO A 15-YEAR LOW",
-    "NAHB CHIEF ECONOMIST ROBERT DIETZ ON U.S. HOUSING: “HOME BUYER DEMAND HAS FROZEN AMID ELEVATED INTEREST RATES, A HIGH PRICE-TO-INCOME RATIO AND RISING CONSTRUCTION COSTS.” “NAHB FORECASTS A FURTHER D"
+    "NAHB CHIEF ECONOMIST ROBERT DIETZ ON U.S. HOUSING: “HOME BUYER DEMAND HAS FROZEN AMID ELEVATED INTEREST RATES, A HIGH PRICE-TO-INCOME RATIO AND RISING CONSTRUCTION COSTS.” “NAHB FORECASTS A FURTHER D",
+    "OPENAI HAS ASKED BANKS FOR A BIGGER CREDIT LINE IN RECENT WEEKS, AND SOME ARE REPORTEDLY PUSHING BACK, REUTERS REPORTS",
+    "NEARLY 90%, OR $4 BILLION, OF THE TRUMP FAMILY'S WEALTH IN THREE MAIN CRYPTO HOLDINGS HAS DISAPPEARED ON PAPER THIS YEAR: CNBC"
   ]
 }
