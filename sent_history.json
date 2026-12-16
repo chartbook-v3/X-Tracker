@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125245807632724112",
     "2125249325340983345",
     "2125249654358966324",
     "2125245031842042301",
@@ -2999,11 +2998,10 @@
     "2133196816967721410",
     "2133197201002369147",
     "2133198411931476209",
-    "2133200743704474091"
+    "2133200743704474091",
+    "2133202111483789571"
   ],
   "title_hashes": [
-    "2522d4f40994b03f",
-    "0da81a300a76e493",
     "658b84795e26f218",
     "62313c7a790c6e98",
     "399a093232984dbc",
@@ -6001,10 +5999,11 @@
     "695cb207f86bc06a",
     "0b45aafe14414fbf",
     "4141248f7ba4d839",
-    "57d8ec4b89f53fbe"
+    "57d8ec4b89f53fbe",
+    "e3d4b08ecd0a058b",
+    "0e625dcbe88931e8"
   ],
   "recent_titles": [
-    "introducing Lyria 4, our newest music model: - generate and extend songs up to 5 min in 48kHz - restyle a track into a new genre (UK Garage, R&B, Island Pop) - translate lyrics across languages while keeping the melody available via the Gemini API and in AI",
     "Thanks for the feedback. We will make this change.",
     "What sets frontier firms apart from others? Their teams were 7× as likely as those at typical firms to regularly use AI agents for browser or computer use.",
     "The Information | TITV | December 15, 2026",
@@ -6153,6 +6152,7 @@
     "$META SAYS IT HIT ITS 2026 DATA CENTER CAPACITY TARGET AHEAD OF SCHEDULE & IS ALREADY BUILDING FOR 2027",
     "BREAKING: AMD stock, $AMD, surges +7% on reports that President Trump is willing to expand US semiconductor exports to China.",
     "UNITEDHEALTH $UNH SAYS IT HAS DROPPED NEARLY TWO-THIRDS OF ITS INSURANCE APPROVAL REQUIREMENTS FOR CHILDREN UNDER 18",
-    "Jabil says major cloud providers are giving it a bigger share of their AI hardware business, with demand still far outpacing supply. $JBL AI revenue is on track to more than triple in just two years."
+    "Jabil says major cloud providers are giving it a bigger share of their AI hardware business, with demand still far outpacing supply. $JBL AI revenue is on track to more than triple in just two years.",
+    "U.S. Commerce Secretary Howard Lutnick delayed OpenAI’s GPT-6.2 launch by about a week over concerns about the models’ safeguards and responses to cybersecurity questions, The Information reports. OpenAI launched GPT-6.2 on Nov."
   ]
 }
