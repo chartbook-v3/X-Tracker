@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125588551660151197",
-    "2125589573514477838",
     "2125584973520404760",
     "2125592140244033985",
     "2125591938015613197",
@@ -2999,13 +2997,11 @@
     "2133305901343973448",
     "2133291626789507166",
     "2133307917202022584",
-    "2133254955574395387"
+    "2133254955574395387",
+    "2133308773569855957",
+    "2133308981091381578"
   ],
   "title_hashes": [
-    "dd5045d5f5e59123",
-    "bb93d876a7440827",
-    "c48207841bb120c9",
-    "850299688e494d5c",
     "54aea0203779bebb",
     "3e72ed8cbd56416a",
     "f50feab6440e3f19",
@@ -6001,11 +5997,13 @@
     "adda5a78766cd34d",
     "bb0b1394a85d06fe",
     "3a08c2b34762a167",
-    "6243b812099ede7f"
+    "6243b812099ede7f",
+    "991026911d3f2ae7",
+    "fefb748959b10c74",
+    "874d9b86c6022d37",
+    "14f31dee2f1e06d9"
   ],
   "recent_titles": [
-    "Good morning. Dollar strength continues this morning, with the DXY appreciating 0.5% to 106.30. The yen has weakened to 162, while the euro is nearing a break below 1.07.",
-    "$HSBC -3% premarket HSBC expects an $8.5 billion hit to book value as it changes how it values its 16% stake in China’s Bank of Communications starting Jan. 1. The bank expects no impact on its 2027 or 2028 dividends.",
     "AUDI WILL INVEST ABOUT $4 BILLION TO BUILD ITS FIRST US 🇺🇸 FACTORY IN GEORGIA, EXPECTED TO CREATE ABOUT 4,500 JOBS.",
     "Sphere Entertainment $SPHR is expected to announce a new full-size Sphere in the coming weeks, with Orlando the most likely location, according to Bank of America.",
     "Bernstein says the mystery customer behind Cloudflare’s $8.6 billion AI deal is “very likely OpenAI,” with $NET expected to support OpenAI’s personal AI agent Dots and ChatGPT Sites.",
@@ -6153,6 +6151,8 @@
     "SpaceX $SPCX IS developing its own AI chip with Broadcom $AVGO, aiming to complete the design as early as 2028, with TSMC set to handle manufacturing, Reuters reports.",
     "Build with Gemini Live Duplex 1 in @GoogleAIStudio + Live Interactions API. Gemini Live 1 is in @GoogleAIStudio, the Gemini API + Gemini Live in the @GeminiApp. More below.",
     "$META WILL INTRODUCE MONTHLY AI TOKEN BUDGETS FOR EMPLOYEES STARTING IN JANUARY Earlier this year, some Meta employees were competing on an internal leaderboard to see who could consume the most AI tokens, a practice dubbed “to",
-    "Juice 1 is now on OpenRouter: a small design model that works as a taste layer. Pair it with a frontier LLM through the OpenRouter MCP. See how it compares with frontier models:"
+    "Juice 1 is now on OpenRouter: a small design model that works as a taste layer. Pair it with a frontier LLM through the OpenRouter MCP. See how it compares with frontier models:",
+    "TRUMP TELLS REUTERS THE U.S. 🇺🇸 IS WILLING TO COOPERATE WITH CHINA 🇨🇳 ON “NON-ELITE” CHIPS TRUMP & XI JINPING ALSO DISCUSSED THE CONTROVERSY SURROUNDING NVIDIA CEO JENSEN HUANG “THEY FELT IT WAS TOO BAD",
+    "U.S. stocks closed higher as chip stocks surged 6%, posting their best day in over 3 weeks. S&P 500: +1.2% Nasdaq: +1.5% Dow: +0.4% Chip Index: +6.0% The Dow snapped a 5-day losing streak."
   ]
 }
