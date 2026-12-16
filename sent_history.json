@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125592140244033985",
     "2125591938015613197",
     "2125589946887028899",
     "2125573131582492870",
@@ -2999,11 +2998,10 @@
     "2133254955574395387",
     "2133308773569855957",
     "2133308981091381578",
-    "2133311326336487523"
+    "2133311326336487523",
+    "2133311614699159799"
   ],
   "title_hashes": [
-    "f50feab6440e3f19",
-    "acec07d7667a4009",
     "7961c3a81b1e9ebd",
     "e62bd1ea0d3ff9b0",
     "a4d4223ad990a100",
@@ -6001,10 +5999,11 @@
     "874d9b86c6022d37",
     "14f31dee2f1e06d9",
     "1c0828a87783a8b0",
-    "377dd2a09b330906"
+    "377dd2a09b330906",
+    "11f52e3b8b600ab8",
+    "fa13701ab6201784"
   ],
   "recent_titles": [
-    "Sphere Entertainment $SPHR is expected to announce a new full-size Sphere in the coming weeks, with Orlando the most likely location, according to Bank of America.",
     "Bernstein says the mystery customer behind Cloudflare’s $8.6 billion AI deal is “very likely OpenAI,” with $NET expected to support OpenAI’s personal AI agent Dots and ChatGPT Sites.",
     "Just ahead of tomorrow's policy meeting at the Bank of England, UK inflation for November held unchanged at 3.6% (slightly better than expected) as services inflation remained at 3.7%.",
     "EUROPE 🇪🇺 HAS APPROVED ELI LILLY'S $LLY WEIGHT-LOSS PILL, FOUNDAYO, FOR BOTH OBESITY & TYPE 2 DIABETES",
@@ -6153,6 +6152,7 @@
     "Juice 1 is now on OpenRouter: a small design model that works as a taste layer. Pair it with a frontier LLM through the OpenRouter MCP. See how it compares with frontier models:",
     "TRUMP TELLS REUTERS THE U.S. 🇺🇸 IS WILLING TO COOPERATE WITH CHINA 🇨🇳 ON “NON-ELITE” CHIPS TRUMP & XI JINPING ALSO DISCUSSED THE CONTROVERSY SURROUNDING NVIDIA CEO JENSEN HUANG “THEY FELT IT WAS TOO BAD",
     "U.S. stocks closed higher as chip stocks surged 6%, posting their best day in over 3 weeks. S&P 500: +1.2% Nasdaq: +1.5% Dow: +0.4% Chip Index: +6.0% The Dow snapped a 5-day losing streak.",
-    "OPENAI IS STILL STRUGGLING TO FILL ITS $20 BILLION FUNDING ROUND, INVESTORS AND FORMER EMPLOYEES TELL FORTUNE IT'S SEEKING A $1.25 TRILLION VALUATION, DOWN FROM AN EARLIER TARGET OF AT LEAST $1.4 TRILLION"
+    "OPENAI IS STILL STRUGGLING TO FILL ITS $20 BILLION FUNDING ROUND, INVESTORS AND FORMER EMPLOYEES TELL FORTUNE IT'S SEEKING A $1.25 TRILLION VALUATION, DOWN FROM AN EARLIER TARGET OF AT LEAST $1.4 TRILLION",
+    "Worth watching for those who believe that 2026 was the peak or 2027 will be the peak. Recommitting to AWS growing 40% in both 2027 and 2028."
   ]
 }
