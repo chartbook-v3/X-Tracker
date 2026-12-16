@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124926480228422077",
     "2124941625935667510",
     "2124957270928732637",
     "2124987020464329090",
@@ -2999,10 +2998,10 @@
     "2133094788823941193",
     "2133094064635715724",
     "2133096988166230311",
-    "2133102610488152479"
+    "2133102610488152479",
+    "2133103554932113781"
   ],
   "title_hashes": [
-    "eb84593889c83528",
     "9c86722be5875be2",
     "2a5b71a804c18556",
     "96eb082728e4198d",
@@ -6001,10 +6000,10 @@
     "171e0b8c83e2c3eb",
     "870e207f61b99a45",
     "552c772fdd7930eb",
-    "30357c9b5d5ff728"
+    "30357c9b5d5ff728",
+    "b8bd2b15225ca259"
   ],
   "recent_titles": [
-    "It was never a debate.",
     "BREAKING: MetLife, $MET, one of the largest insurance companies in the world, says that customer data was exposed in a \"cybersecurity breach\" affecting its US Group Benefits portals, per a newly filed SEC disclosure.",
     "A proud milestone for Apple’s U.S. manufacturing, and for the team making it happen.",
     "The hottest thing in AI right now may be more time to pay. #NVIDIA reportedly gives #Amazon nearly a year to pay for its GPUs, while #Meta gets 90 days.",
@@ -6153,6 +6152,7 @@
     "Today's Key Events (All EST) — 12/16/2026 07:00: US MBA Mortgage Applications 08:30: US Retail Sales 09:00: Fed's Bowman 09:15: US Industrial Production MoM 09:45: US S&P Manufacturing PMI Flash 09:45: US S&P Services PMI Flash 10:00: US NAH",
     "Only 4 HB application per HBM stack. and they are also using W2W like Huawei rather that D2D",
     "unbelievable levels of cooking happening rn at msl hq",
-    "Sam Altman is confident AI can be used to make RAM cheap again."
+    "Sam Altman is confident AI can be used to make RAM cheap again.",
+    "Why are OpenAI's Astra models regressing in Instruction Following??"
   ]
 }
