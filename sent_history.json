@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124942055952482332",
     "2124942828274925651",
     "2124942766862131397",
     "2124952311847878866",
@@ -2999,10 +2998,10 @@
     "2133002545165381762",
     "2132992627712864470",
     "2133009079757160857",
-    "2132889075896262774"
+    "2132889075896262774",
+    "2133009933968740546"
   ],
   "title_hashes": [
-    "d6a9b015d1b50d60",
     "ce166b7061f59459",
     "e656e391cc05090d",
     "a13488b10d3797d4",
@@ -6001,10 +6000,10 @@
     "c7ffba132d7e3b2d",
     "4bb11cb83243bab7",
     "6af6196fb0b3e8be",
-    "e0287bd96958a10c"
+    "e0287bd96958a10c",
+    "c37489db5233ae8d"
   ],
   "recent_titles": [
-    "Monitor it for yourself here:",
     "BREAKING: Nvidia, $NVDA, has given Amazon, $AMZN, up to 364 days to pay for tens of billions of Dollars worth of AI chips, per FT. In a separate deal, Nvidia has given Meta, $META, 90 days to pay for its AI chips.",
     "I mostly agree, except you can’t play with friends in SSF",
     "Now 6.3 goes: \"Make a game about Imminence.",
@@ -6153,6 +6152,7 @@
     "BREAKING: Nvidia, $NVDA, CEO Jensen Huang reportedly admitted to having “additional extramarital affairs” with at least two foreign nationals during a classified congressional hearing last week, per NYT.",
     "And here’s last week’s news if you want to catch up:",
     "Update: I ran several diagnostics on the Duo and there’s no apparent hardware issue. So I reinstalled iOS from scratch and - it’s early - but my battery life has essentially doubled to what I’d consider normal.",
-    "\"Claude, find the hidden NIPA tables.\" 🙃"
+    "\"Claude, find the hidden NIPA tables.\" 🙃",
+    "on a more serious note, i very much agree this is what technology should be, and i am confident we will also find a way to use AI to make lots of cheap ram!"
   ]
 }
