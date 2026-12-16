@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2125322756783046784",
-    "2125328996221231313",
-    "2125334383490105601",
     "2125335287975104538",
     "2125334392814051724",
     "2125341356503748716",
@@ -2999,15 +2996,12 @@
     "2133225907590758749",
     "2133243824051007910",
     "2133224411905794553",
-    "2133243826164875356"
+    "2133243826164875356",
+    "2133230833615937997",
+    "2133231056509649101",
+    "2133244707798941904"
   ],
   "title_hashes": [
-    "8275ab5b8f0a68ef",
-    "2b8349e3e84e8048",
-    "7c41b4aa43ddd33e",
-    "36077aaf47b9ae33",
-    "bccb30ae76b169b9",
-    "d0f031973ffc8172",
     "ff99139c95e03a60",
     "8a944887beaa5179",
     "729f70aa2a7f1f47",
@@ -6001,12 +5995,15 @@
     "d1dbab758dfcddd3",
     "07082c217da4086d",
     "af29881c915b5abb",
-    "2b82663feb2c60df"
+    "2b82663feb2c60df",
+    "ba9b8c32d322105a",
+    "ee8175ab6b8c8f5c",
+    "994d6c9bb3c3afba",
+    "610bdc8abeb59b7f",
+    "2a02e66b04f39ca4",
+    "fd6d4ddc2036c821"
   ],
   "recent_titles": [
-    "Some companies testing AWS Greenlight say it gives them more confidence to replace hard-coded automations with AI agents.",
-    "* Today marks the final day of SK hynix’s share buyback program. $SKHY",
-    "After OpenAI's GPT-6.2 drew lukewarm reviews, GPT-6.3 Astra is winning people over. “I think everyone just loves it. We haven’t seen this from an OpenAI model for a long while.” — @petergostev, @arena",
     "Is Oracle still the biggest risk in the AI buildout? Its stock is down about 50% this year, and @rbccm’s Rishi Jaluria says it now trades at nine times earnings. “To a certain extent, it’s become a little bit of a trade on OpenAI as a company.”",
     "Hearing stories of enterprises results with their Mythos scans is 😱. The $$ about to pour into solving this will be exponential.",
     "Hoping to start distributing @SpaceX shares to kids in America this week. Make sure to sign up your child as soon as possible!",
@@ -6153,6 +6150,9 @@
     "Video pod is up!",
     "OPENAI COULD GO PUBLIC THIS SPRING Some executives have discussed making the IPO filing public as early as late February, The Information reports. It would be the third trillion-dollar IPO in less than a year, after SpaceX and Anthropic.",
     "The tools we have at our disposal now can only make research and scholarly work more impactful. AI helps us access and disseminate knowledge, it helps us answer questions and solve problems.",
-    "BREAKING: OpenAI executives are discussing a potential spring IPO, potentially filing public IPO paperwork as early as late-February, per The Information."
+    "BREAKING: OpenAI executives are discussing a potential spring IPO, potentially filing public IPO paperwork as early as late-February, per The Information.",
+    "Replit acquired open-source coding startup Cline for a price close to its last valuation of $110 million, The Information has learned. That works out to roughly $6.5 million in stock for each of Cline’s 17 engineers and researchers.",
+    "As the AI computing race intensifies, global tech giants are securing upstream laser chip capacity.",
+    "Exclusive: OpenAI executives have discussed going public in the spring, after Anthropic's shares climbed 56% above their IPO price."
   ]
 }
