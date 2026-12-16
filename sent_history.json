@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124911934000738464",
     "2124911931555491943",
     "2124936394896490625",
     "2124987241109823606",
@@ -2999,11 +2998,10 @@
     "2133173459425640923",
     "2133170502315172345",
     "2133174423331230048",
-    "2133175055563862248"
+    "2133175055563862248",
+    "2133176012439724430"
   ],
   "title_hashes": [
-    "1187bf4966e76e8a",
-    "83217c4d42ef4b98",
     "792de3ad5b52f16f",
     "7d592ff4925991a0",
     "650993ce74abf4ce",
@@ -6001,10 +5999,11 @@
     "7b5fe9c581df1995",
     "a97b45a23d30fb24",
     "84576b4a44728c62",
-    "4a9909124242c94b"
+    "4a9909124242c94b",
+    "6e19bc42d286fd19",
+    "b7f5846ef22f6648"
   ],
   "recent_titles": [
-    "Anything Max describes as one of the most surprising things he knows about history is worth paying attention to, because there are few people in the world who know historical data better than him.",
     "Read more at: Found a bug or want a model added? Tell us:",
     "Realtime audio is now in alpha on OpenRouter Hold live, low-latency voice conversations with 12 realtime models from 7 labs, through one WebSocket endpoint: - OpenAI GPT Realtime 2.1 and GPT-Live 1 - Google Gemini 3.8 Live - xAI Grok Voice - Microsoft",
     "Thank you to the European Union member countries who voted overwhelmingly to approve Tesla supervised FSD in Europe (called Assisted Driving there)!",
@@ -6153,6 +6152,7 @@
     "Susquehanna initiated coverage of Cerebras $CBRS at Positive with a $150 PT, citing its speed advantage in agentic AI. Beyond OpenAI, Cerebras has landed AWS, Oracle & Microsoft in 6 months.",
     "#Intel was once expected to make most of Nova Lake's compute tiles in-house. But now, only one small design may end up using 18A-P, with the rest said to be on #TSMC's N2P.",
     "AEYE $LIDR +60% AFTER SIGNING A 5-YEAR DEAL TO SUPPLY LIDAR SENSORS FOR ANDURIL'S SELF-FLYING AIRCRAFT DELIVERIES START IN 2027. THE SENSORS HELP THEM FLY FAST & LOW BY SPOTTING OBSTACLES AS THIN AS POWE",
-    "$TMC BECOMES THE FIRST TO HAVE A DEEP-SEA MINING APPLICATION CERTIFIED UNDER US 🇺🇸 LAW, WITH AN ENVIRONMENTAL REVIEW NEXT & FINAL APPROVAL STILL PENDING."
+    "$TMC BECOMES THE FIRST TO HAVE A DEEP-SEA MINING APPLICATION CERTIFIED UNDER US 🇺🇸 LAW, WITH AN ENVIRONMENTAL REVIEW NEXT & FINAL APPROVAL STILL PENDING.",
+    "$ALKS +15% ALKERMES SAYS ITS PILL FOR IDIOPATHIC HYPERSOMNIA, A CONDITION THAT LEAVES PEOPLE EXTREMELY SLEEPY, WORKED IN A MID-STAGE TRIAL IT PLANS TO START A LATE-STAGE TRIAL IN 2027"
   ]
 }
