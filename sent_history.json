@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124957270928732637",
     "2124987020464329090",
     "2125007927098699827",
     "2124980590717911527",
@@ -2999,10 +2998,10 @@
     "2133096988166230311",
     "2133102610488152479",
     "2133103554932113781",
-    "2133013911561814069"
+    "2133013911561814069",
+    "2133120641398448281"
   ],
   "title_hashes": [
-    "2a5b71a804c18556",
     "96eb082728e4198d",
     "4706ce4ae8027e1d",
     "4be3f9435546e27f",
@@ -6001,10 +6000,10 @@
     "552c772fdd7930eb",
     "30357c9b5d5ff728",
     "b8bd2b15225ca259",
-    "993d63c70892ce8c"
+    "993d63c70892ce8c",
+    "d3a5eee7d655f058"
   ],
   "recent_titles": [
-    "A proud milestone for Apple’s U.S. manufacturing, and for the team making it happen.",
     "The hottest thing in AI right now may be more time to pay. #NVIDIA reportedly gives #Amazon nearly a year to pay for its GPUs, while #Meta gets 90 days.",
     "Trash A100s are being rented out at a 12% PREMIUM in 2026 DAMN...",
     "Hmm, this is interesting. From a third-party expert call on Anthropic: Anthropic appears to be on track to hit its year-end ARR target. ARR stood at roughly $89B–$91B at the end of November.",
@@ -6153,6 +6152,7 @@
     "unbelievable levels of cooking happening rn at msl hq",
     "Sam Altman is confident AI can be used to make RAM cheap again.",
     "Why are OpenAI's Astra models regressing in Instruction Following??",
-    "Fresh install and restore from iCloud backup"
+    "Fresh install and restore from iCloud backup",
+    "Jensen Huang is real life Ash Ketchum"
   ]
 }
