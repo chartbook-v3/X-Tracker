@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125624808893538497",
     "2125629827323674642",
     "2125630274520457326",
     "2125630749256860108",
@@ -2999,11 +2998,10 @@
     "2133327061813186900",
     "2133328235463365060",
     "2133330860967637238",
-    "2133331439680700451"
+    "2133331439680700451",
+    "2133333994620203139"
   ],
   "title_hashes": [
-    "e358d66f407d45e8",
-    "45125665a4be30f8",
     "4ae8511e34d7409c",
     "1143a1e1e10bf56c",
     "b5168d1ad5a44fff",
@@ -6001,10 +5999,11 @@
     "ef2f46ec8782d809",
     "26df2386536934c2",
     "9af0cf96bcc64f9c",
-    "72741b95c86e9e71"
+    "72741b95c86e9e71",
+    "32d71f9b879dc132",
+    "7572c4d3d2a5a29b"
   ],
   "recent_titles": [
-    "JABIL $JBL Q1’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $12.55B (Est. $11.03B) 🟢; +51% YoY 🔹 Adj. EPS: $4.96 (Est.",
     "I signed this. I believe strongly that open models are an important piece of the AI ecosystem.",
     "is betting on AI to deliver \"lots of cheap ram.\" When it happens, we'll be the first to chart it. Follow @trendforce to watch memory prices as they move.",
     "Competitive intensity at the frontier going to be much higher in 2027 vs. 2026.",
@@ -6153,6 +6152,7 @@
     "gpt-6.3 astra is incredibly good at economically useful tasks",
     "you wanna know the secret behind my memes? muse video 2 and muse image 2 💥 try it out yourself on muse:",
     "$META JUST TOOK THE #1 SPOT IN AI VIDEO Meta launched Muse Video 2 today, debuting at #1 on Arena’s Text-to-Video leaderboard.",
-    "Exclusive: OpenAI's IPO could come sooner than you think. Some OpenAI executives have discussed making the company's IPO filing public as early as February, which could set up a listing this spring."
+    "Exclusive: OpenAI's IPO could come sooner than you think. Some OpenAI executives have discussed making the company's IPO filing public as early as February, which could set up a listing this spring.",
+    "Anthropic will cover roughly one-sixth of the interest on the $5.25 billion TeraWulf is borrowing to build a Kentucky data center campus. At 10.25%, annual interest totals nearly $540 million."
   ]
 }
