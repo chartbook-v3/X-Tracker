@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125240534566596695",
     "2125280197423559061",
     "2125326944321343652",
     "2125364071734071468",
@@ -2999,10 +2998,10 @@
     "2133292828755407322",
     "2133294805702885479",
     "2133295022107955435",
-    "2133261574341325045"
+    "2133261574341325045",
+    "2133051661761511876"
   ],
   "title_hashes": [
-    "22b6d5b3091734de",
     "7982c9fad0e4cde3",
     "23c2a07696006be9",
     "c2cdb3d0022c4838",
@@ -6001,10 +6000,10 @@
     "981377f77dddf915",
     "9a9db3c377c280f4",
     "98c4d879d16f6693",
-    "e52d3f6ef8de7a37"
+    "e52d3f6ef8de7a37",
+    "7e146ca195c98d37"
   ],
   "recent_titles": [
-    "Then what is Bytedance doing with all that compute??",
     "【DDR5 Prices Continue to Ease; DDR4 Falls 1.36% as Legacy Chip Rebound Fades】 Although sellers in the DRAM spot market have refrained from actively offering quotes this week, spot prices in general are showing a gradual downward correction.",
     "TSMC IS COMING TO TEXAS WITH A $22.6 BILLION CHIPMAKING CAMPUS The world's largest contract chip manufacturer has picked Brazos County, home of Texas A&M University, for its new semiconductor campus. 1. Investment: $22.6B 2.",
     "A CYBERATTACK HAPPENS EVERY SIX MINUTES IN AUSTRALIA 🇦🇺, ACCORDING TO GOVERNMENT ESTIMATES",
@@ -6153,6 +6152,7 @@
     "Robinhood $HOOD has applied for a U.S. national trust bank charter, according to a filing made public today. If approved, the bank would provide crypto custody services and execute transactions at customers’ request.",
     "Google just launched Gemini Live Duplex 1, an experimental AI model that can see, listen and speak simultaneously. It debuted at #1 on the Artificial Analysis Speech-to-Speech Index with a score of 90.9.",
     "Here are the benchmark results for Google’s Gemini Live Duplex 1:",
-    "Another very interesting thing we have been hearing from enterprises is them running Mythos in parallel to their code development to make sure all software/products, etc., are hardened in real time."
+    "Another very interesting thing we have been hearing from enterprises is them running Mythos in parallel to their code development to make sure all software/products, etc., are hardened in real time.",
+    "Despite their reliance on advanced 5nm and 7nm nodes, China’s major intelligent driving chips appear to be weathering the latest U.S. export curbs, with several already securing regulatory clearance."
   ]
 }
