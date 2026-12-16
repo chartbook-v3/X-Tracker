@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125284835518279763",
     "2125294871695315188",
     "2125287248459628639",
     "2125298918061728146",
@@ -2999,11 +2998,10 @@
     "2133198628088942770",
     "2133223468124753966",
     "2133224379895234935",
-    "2133226177959735674"
+    "2133226177959735674",
+    "2133227144968884731"
   ],
   "title_hashes": [
-    "c0d1de1fac9f7681",
-    "27a187a645de47eb",
     "d93275bdd16822d2",
     "c49926879d87d6ea",
     "52793bf9770e985e",
@@ -6001,10 +5999,11 @@
     "9387bfe7de04f960",
     "d0b1fa6e36e9dc19",
     "e044b1318ba02754",
-    "da023fdcce012feb"
+    "da023fdcce012feb",
+    "c9760b9e0095e7ed",
+    "0488533d77252268"
   ],
   "recent_titles": [
-    "built-in analytics and a live database viewer are now in Google Al Studio - view & edit @Firebase Firestore data in the editor - publish 10 apps (up from 2) at no cost - track app visits, errors & referrers with zero setup",
     "If people had listened to me, a team at FAIR-Paris would have proved the RH. The team was working on AI for theorem proving. At some point in 2022, they decided they needed a general LLM to make progress.",
     "One of the clips from this morning's interview on CNBC's Squawk on the Street. #economy #markets @cnbc @SquawkStreet",
     "A robotaxi can pull up to a restaurant, but who puts dinner in the trunk? Austin startup Autolane gives restaurant staff an app that tells the car where to park and lets workers open the trunk and load the order.",
@@ -6153,6 +6152,7 @@
     "I very, very strongly disagree. Every field of science uses abstract representations of natural phenomena that ignore many details about the underlying state of the system. All of science is based on this precise idea.",
     "BREAKING: Bitcoin falls below $43,000 and ETH nears $1,300 as selling pressure continues in crypto markets. Bitcoin is now officially down over -50% in 2026.",
     "Tesla has applied for a permit to test fully driverless vehicles on California’s public roads, per bloomberg. The state’s DMV says the application is under review. $TSLA's current testing permit requires a safety driver behind the wheel.",
-    "GOOGLE WILL PAY $1 BILLION & LET SCHOOLS OPT OUT OF AI MODE AS PART OF AN FTC SETTLEMENT OVER AI AND CHILDREN’S DATA - Reuters"
+    "GOOGLE WILL PAY $1 BILLION & LET SCHOOLS OPT OUT OF AI MODE AS PART OF AN FTC SETTLEMENT OVER AI AND CHILDREN’S DATA - Reuters",
+    "BREAKING: Market expectations for Bitcoin to fall below $40,000 by the end of 2026 rise to a 65% chance. Markets now expect Bitcoin below $40,000 within the next 16 days."
   ]
 }
