@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125007927098699827",
     "2124980590717911527",
     "2125025952568898001",
     "2124922133545714160",
@@ -2999,11 +2998,10 @@
     "2133103554932113781",
     "2133013911561814069",
     "2133120641398448281",
-    "2133122630475727286"
+    "2133122630475727286",
+    "2133121550085955923"
   ],
   "title_hashes": [
-    "4706ce4ae8027e1d",
-    "4be3f9435546e27f",
     "3f640e5cc36b1481",
     "057ca70e31030657",
     "d600c9879bae9b72",
@@ -6001,10 +5999,11 @@
     "b8bd2b15225ca259",
     "993d63c70892ce8c",
     "d3a5eee7d655f058",
-    "fbdb49c80825438a"
+    "fbdb49c80825438a",
+    "aa2fc5e9274110bf",
+    "c106517136f9b287"
   ],
   "recent_titles": [
-    "Trash A100s are being rented out at a 12% PREMIUM in 2026 DAMN...",
     "Hmm, this is interesting. From a third-party expert call on Anthropic: Anthropic appears to be on track to hit its year-end ARR target. ARR stood at roughly $89B–$91B at the end of November.",
     "\"I HAD EXPECTED MOST COMPANIES TO BEGIN DOING WORKFLOWS WITH AGENTS; IT'S HAPPENING SOME, BUT IT'S REALLY SMALL AND FRAGMENTED\"",
     "Across paid and free tokens, NVIDIA models continue to lead in American open-weight on OpenRouter as competitors like Amazon's Ergo emerge. Try an NVIDIA model today:",
@@ -6153,6 +6152,7 @@
     "Why are OpenAI's Astra models regressing in Instruction Following??",
     "Fresh install and restore from iCloud backup",
     "Jensen Huang is real life Ash Ketchum",
-    "I wonder if Lutnick/Trump pushed for a stake in TSMC or not"
+    "I wonder if Lutnick/Trump pushed for a stake in TSMC or not",
+    "According to the FT, U.S. Commerce Secretary Howard Lutnick called South Korean President Lee Jae-myung just before last year’s U.S.–South Korea summit and told him that the U.S. government wanted a 15% stake in Samsung."
   ]
 }
