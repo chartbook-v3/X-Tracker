@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2125341356503748716",
-    "2125343839275700225",
-    "2125334385272774887",
     "2125340219558027455",
     "2125348756027842934",
     "2125357895856582690",
@@ -2999,13 +2996,12 @@
     "2133231056509649101",
     "2133244707798941904",
     "2133236581146443841",
-    "2133246829181669750"
+    "2133246829181669750",
+    "2133246790933606487",
+    "2133248396215582842",
+    "2133248240258597162"
   ],
   "title_hashes": [
-    "41668bf6b37f710b",
-    "5258a021c392b5d7",
-    "73816102dd3b73f4",
-    "89a855eccc776784",
     "d20084fffc7e7841",
     "c6b1ab0be933b419",
     "2367ff383d67d979",
@@ -6001,11 +5997,13 @@
     "fd6d4ddc2036c821",
     "29237df04040abe3",
     "30e6d874a6def728",
-    "d3f2e056985bdc4c"
+    "d3f2e056985bdc4c",
+    "7424ad8bed090de6",
+    "bd4b4567f5439b46",
+    "628c3d3fcaf41ede",
+    "5de0f8b85bf27f00"
   ],
   "recent_titles": [
-    "Hoping to start distributing @SpaceX shares to kids in America this week. Make sure to sign up your child as soon as possible!",
-    "Ah crap, I should get my videos out 😂",
     "dynamic weird machine programming: a new technique where a model customizes and adapts an exploit for a live target. defenders need to use these same techniques to understand emerging attacker capabilities.",
     "Electricity generation is a good proxy for industrial might",
     "After the CPI and PPI, most forecasters now anticipate another month of core PCE inflation that prints close to 3%. A November increase of 0.24% (1-mo annualized rate of 2.9%) would push the 12-month reading to 3.4%, a three-year high.",
@@ -6153,6 +6151,8 @@
     "As the AI computing race intensifies, global tech giants are securing upstream laser chip capacity.",
     "Exclusive: OpenAI executives have discussed going public in the spring, after Anthropic's shares climbed 56% above their IPO price.",
     "Perplexity Computer creates millions of isolated SPACE sandboxes a day. We are partnering with @CrowdStrike to let our Enterprise customers run SPACE sandboxes with Crowdstrike’s Falcon sensor inside them.",
-    "The U.S. Justice Department was hit by an AI-powered cyberattack on its emergency alert system, Forbes reports. Hackers exploited a flaw in Microsoft’s $MSFT web server software."
+    "The U.S. Justice Department was hit by an AI-powered cyberattack on its emergency alert system, Forbes reports. Hackers exploited a flaw in Microsoft’s $MSFT web server software.",
+    "A single missed bug can cost a chipmaker up to $100 million and delay a launch by a year. @VoltaiOfficial just launched Bitlevel, an AI tool that finds flaws in chip designs and shows engineers how to reproduce them.",
+    "Another tough trading session for crypto assets, including Bitcoin (CNBC chart)."
   ]
 }
