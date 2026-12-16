@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125616524035608611",
     "2125619997796123135",
     "2125620479461573034",
     "2125620592174838027",
@@ -2999,11 +2998,10 @@
     "2133314709332140102",
     "2133322789226758426",
     "2133321672648524212",
-    "2133313755320549735"
+    "2133313755320549735",
+    "2133312101859164660"
   ],
   "title_hashes": [
-    "4e29c7c664e5c99b",
-    "c47c5c253b01c1af",
     "ed92c0efa6157dea",
     "5d941f2386fd294b",
     "c3df1095a80e5eca",
@@ -6001,10 +5999,11 @@
     "e691b08eae1f6924",
     "7e24cf38c3373819",
     "5003d534ebd15fb5",
-    "fabb0a75f2303296"
+    "fabb0a75f2303296",
+    "aa825464ea045995",
+    "b5d72c8a6d02d69e"
   ],
   "recent_titles": [
-    "Susquehanna initiated coverage of Cerebras $CBRS at Positive with a $150 PT, citing its speed advantage in agentic AI. Beyond OpenAI, Cerebras has landed AWS, Oracle & Microsoft in 6 months.",
     "#Intel was once expected to make most of Nova Lake's compute tiles in-house. But now, only one small design may end up using 18A-P, with the rest said to be on #TSMC's N2P.",
     "AEYE $LIDR +60% AFTER SIGNING A 5-YEAR DEAL TO SUPPLY LIDAR SENSORS FOR ANDURIL'S SELF-FLYING AIRCRAFT DELIVERIES START IN 2027. THE SENSORS HELP THEM FLY FAST & LOW BY SPOTTING OBSTACLES AS THIN AS POWE",
     "$TMC BECOMES THE FIRST TO HAVE A DEEP-SEA MINING APPLICATION CERTIFIED UNDER US 🇺🇸 LAW, WITH AN ENVIRONMENTAL REVIEW NEXT & FINAL APPROVAL STILL PENDING.",
@@ -6153,6 +6152,7 @@
     "And at some point - hopefully - the enclosed form-factor makes a comeback in something far lighter and more practical. And with work on the OS and content continuing, the software platform will be more than ready for it.",
     "Axiom Math says its AI agents found dozens of bugs in OpenSSL, software that helps secure 3.2 billion devices worldwide These issues had gone unnoticed despite decades of testing and code reviews In under a month, the agents generated over 11 million li",
     "🚨 MODEL LAUNCH 🚨 1/ muse video 2 & muse image 2 are here! the model now generates, extends & edits, with audio made alongside the picture. taking video generation from single clips to whole stories. check out this video that @henrydaubrez made:",
-    "The midterms gave Democrats full control of government in 22 states, up from 16. Those states accounted for about half of U.S. new-car sales last year, making them central to an effort to revive EV incentives at the state level."
+    "The midterms gave Democrats full control of government in 22 states, up from 16. Those states accounted for about half of U.S. new-car sales last year, making them central to an effort to revive EV incentives at the state level.",
+    "raven-1 is now free on OpenRouter through Dec 31. Go eval all your agent runs"
   ]
 }
