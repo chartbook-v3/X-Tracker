@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125634495793582310",
     "2125634685300867283",
     "2125635213116252555",
     "2125635627341561995",
@@ -2999,11 +2998,10 @@
     "2133338112294302061",
     "2133322031886389634",
     "2133330829464236059",
-    "2133343015813189905"
+    "2133343015813189905",
+    "2133343635907498234"
   ],
   "title_hashes": [
-    "9893ade22c05e265",
-    "427c621cdb3b5c4a",
     "a6133ca99a32908e",
     "2830bb191ae69b8e",
     "11949687453d33af",
@@ -6001,10 +5999,11 @@
     "2abd14b465d220df",
     "cb4a0a951c4a8029",
     "1d26d145c363e380",
-    "f4aec3e8040e5f8f"
+    "f4aec3e8040e5f8f",
+    "237052c1f18d07ec",
+    "2f95bb86f2bae4f2"
   ],
   "recent_titles": [
-    "CHIP STOCKS ARE TRADING HIGHER: STMicro: +8.7% AMD: +6.9% ARM: +5.4% KLA: +5.3% Lam Research: +5.3% Micron: +4.7% Marvell: +4.7% Applied Materials: +4.5% Intel: +4.4% ASML: +4.0% TSMC: +3.1% Broadcom: +2.9% Oracle +2% Nvidia: +1.",
     "NY Fed President John Williams’s statement that further hikes “will likely be appropriate next year” reinforces the notion that a repeat of late 2018–early 2019, when the Fed pivoted in response to market fragility, looks unlikely.",
     "Databricks is raising $4 Billion at a $236B valuation, up 24% since August. Its annual revenue run rate topped $8B in October, up from $7B this summer. Less than 10% comes from reselling AI tokens.",
     "Ramp has RAISED $3 Billion at a $78 Billion valuation in a Coatue-led round. That’s up 30% from $60B in October & 77% from $44B in June. The corporate card startup’s annualized revenue topped $2.5B, up from $2B in October.",
@@ -6153,6 +6152,7 @@
     "We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt.",
     "2/ edit videos you already have. describe a change like the character or camera angle or physics and the model will only change that, keeping the rest of the scene intact down to the length and timing check out this video from @voxelplot",
     "thoughtful review of muse video 2!",
-    "But, we did get that flying car (the Tesla Roadster)"
+    "But, we did get that flying car (the Tesla Roadster)",
+    "Here’s how $META’s new Muse Video 2 stacks up against its rivals on Arena. Ranks #1 in all 3 categories, including text-to-video, image-to-video and video editing."
   ]
 }
