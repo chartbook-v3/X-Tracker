@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125268268193648943",
     "2125265828346282068",
     "2125267894644916669",
     "2125269856966820316",
@@ -2999,11 +2998,10 @@
     "2133210063661912443",
     "2133212066412683420",
     "2133200592474354121",
-    "2133212616537637228"
+    "2133212616537637228",
+    "2133216138733777247"
   ],
   "title_hashes": [
-    "1f4f1580164227bf",
-    "bcd24d06c6f02781",
     "454271db36f66f50",
     "0022ea1b1d366c54",
     "d69d3cff176c4bf8",
@@ -6001,10 +5999,11 @@
     "53033586bc84090c",
     "5fc63ea7351ef1fa",
     "9d95f94461086ecb",
-    "f319683c277b8d7b"
+    "f319683c277b8d7b",
+    "3a365cba57ffeecc",
+    "673b94fc0a18f787"
   ],
   "recent_titles": [
-    "And this is with free models! 64% pay nothing for their most-used AI.",
     "Perhaps an argument in favor of simulation theory",
     "For the first time, eligible ChatGPT Enterprise users can Sign in with ChatGPT⁠ to see how their organization compares to frontier firms in our Enterprise Signals report.",
     "Skydive is neat. That said, it certainly takes some highly less efficient paths to the desired outcome especially when using multiple apps.",
@@ -6153,6 +6152,7 @@
     "BREAKING: Apple, $AAPL, and Micron, $MU, announce an $8.5 billion partnership to produce advanced memory chips in the US. As part of the agreement, Micron will invest over $1 billion to expand its manufacturing capacity in Virginia.",
     "US S&P GLOBAL FLASH PMI DATA (DECEMBER): Services: 51.7 (Est. 54.4, Prior 53.8) Manufacturing: 52.2 (Est.",
     "Trying to turn your expertise into a palatable lesson plan or lecture can be daunting.",
-    "THE BIGGEST US CLOUD COMPANIES ARE EXPECTED TO PUT 67% OF THEIR REVENUE INTO CAPITAL SPENDING NEXT YEAR AS THEY RACE TO BUILD OUT AI, MORGAN STANLEY ESTIMATES"
+    "THE BIGGEST US CLOUD COMPANIES ARE EXPECTED TO PUT 67% OF THEIR REVENUE INTO CAPITAL SPENDING NEXT YEAR AS THEY RACE TO BUILD OUT AI, MORGAN STANLEY ESTIMATES",
+    "OpenAI says the rate at which the world’s top 1,000 websites blocked ChatGPT agents fell by more than half in just two weeks in November, Bloomberg reports."
   ]
 }
