@@ -1,9 +1,5 @@
 {
   "status_ids": [
-    "2125305610678010244",
-    "2125307164768317922",
-    "2125304376344686903",
-    "2125313022625509703",
     "2125305758254563647",
     "2125311868168515603",
     "2125318846571524580",
@@ -2999,14 +2995,13 @@
     "2133230999920345423",
     "2133234026949595541",
     "2133221018978398620",
-    "2133233543954546918"
+    "2133233543954546918",
+    "2133232158236164525",
+    "2133232220055965818",
+    "2133235475754500318",
+    "2133236721273991172"
   ],
   "title_hashes": [
-    "eb8f9599a4b09517",
-    "bb88a3edcc5316ed",
-    "80c5b0ea6fad8ca1",
-    "7d99b60b4359ddc8",
-    "5e28ed0f36fefdfc",
     "7577f81834e057dd",
     "b7550d4f0ca8ae36",
     "6a8b82e5c7ba482f",
@@ -6001,13 +5996,14 @@
     "d0a048962dcb9a09",
     "17df538f7e6a4939",
     "cf7c2f8d81f4da3e",
-    "28c3a1a7051b177c"
+    "28c3a1a7051b177c",
+    "b270b0bc4b74e329",
+    "dcc145570791a796",
+    "c662cc5cae70d3cf",
+    "2651024faf42235f",
+    "bf26b27e6072d5b8"
   ],
   "recent_titles": [
-    "The S&P is now the only one of the three major US stock indices holding onto gains, year-to-date. (Bloomberg table below.) #economy #markets #stocks #investing #investors",
-    "The growth rate of solar electricity production in China means that will exceed coal in 3 or 4 years",
-    "At 6,893, the S&P 500 is now over 200 points below the lowest 2026 year-end price target from Wall Street strategists.",
-    "Stoke does ambitious things reliably. That is a killer combination.",
     "The housing market is nearing a complete halt. Restoration Hardware stock, $RH, is now down -46% this month alone.",
     "Cyber insurance claims filed by Aon clients rose 50% in the September quarter from a year earlier. Aon’s head of cyber expects premiums to rise in 2027 as claims mount, partly because of AI-assisted hacks.",
     "Every question uses the same three fields: type, instructions, criteria. 16 question types, from calibrated probabilities, choices and scores to numbers, dates and lists, each answer with its own evidence (span, p_null, confidence).",
@@ -6153,6 +6149,10 @@
     "We've started rolling out Titanium to teams inside Google, leading security researchers and Fairwind Beacon partners like CrowdStrike, Snowflake, and Zscaler with strong early results. More here:",
     "I first met Charlie Munger around 2009, when he invited me to lunch at in LA with two other CEOs. At the time, I really admired Charlie. He spent the whole lunch telling me that Tesla would fail and it was a dumb idea.",
     "More walled gardens...",
-    "The ExploitBench score is crazzzy Scary model"
+    "The ExploitBench score is crazzzy Scary model",
+    "Apps like docs and sheets will be used inside AIs, not the other way round where AI copilots will live inside docs and sheets. AI is the super app for the enterprise.",
+    "Non negotiable now for a frontier model provider to also offer a cybersecurity model. Cyber and AI models is still greenfield opportunity which I still think is largely underestimated.",
+    "About Neuralink",
+    "MICHAEL BURRY HAS CLOSED HIS LAST $NVDA PUTS & IS NOW BUYING NVIDIA CALLS HE SAYS IT'S MAINLY A HEDGE AGAINST A BIG BEAR MARKET RALLY IN AI STOCKS, BUT ONE THAT \"LOOKS INCREASINGLY LIKE A CONTRARIAN VALUE"
   ]
 }
