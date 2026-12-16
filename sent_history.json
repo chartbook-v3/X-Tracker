@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125630871806033981",
-    "2125630874515616188",
     "2125632024606294086",
     "2125634495793582310",
     "2125634685300867283",
@@ -2999,12 +2997,11 @@
     "2133333994620203139",
     "2133334926045196632",
     "2133329265529659886",
-    "2133338112294302061"
+    "2133338112294302061",
+    "2133322031886389634",
+    "2133330829464236059"
   ],
   "title_hashes": [
-    "2029932093c3984c",
-    "f20d9f3954cca3e3",
-    "cb8aa7a88c97089f",
     "029023c0b159875f",
     "9893ade22c05e265",
     "427c621cdb3b5c4a",
@@ -6001,11 +5998,12 @@
     "e9798251a6a87ff4",
     "90040932d3669cff",
     "7b918e2231142f1b",
-    "a778d2567576abad"
+    "a778d2567576abad",
+    "2abd14b465d220df",
+    "cb4a0a951c4a8029",
+    "1d26d145c363e380"
   ],
   "recent_titles": [
-    "TERAWULF $WULF BRINGS A 168 MW AI DATA CENTER ONLINE IN NEW YORK, SUPPORTING ANTHROPIC’S AI MODELS The completion unlocks an additional $1.2 billion in credit support from Google, bringing the total at its Lake Mariner campus to $1.",
-    "SPHERE ANNOUNCES PLANS FOR A FULL-SIZE VENUE IN ORLANDO $SPHR is partnering with Comcast’s Universal to build an approximately 18,000-seat venue next to Universal’s Epic Universe theme park, matching the scale of the Las Vegas Sphere.",
     "APPLOVIN $APP HAS MADE A BINDING $27.50 A SHARE CASH OFFER FOR CRITEO $CRTO, VALUING THE AD TECH COMPANY AT ABOUT $1.5 BILLION",
     "CHIP STOCKS ARE TRADING HIGHER: STMicro: +8.7% AMD: +6.9% ARM: +5.4% KLA: +5.3% Lam Research: +5.3% Micron: +4.7% Marvell: +4.7% Applied Materials: +4.5% Intel: +4.4% ASML: +4.0% TSMC: +3.1% Broadcom: +2.9% Oracle +2% Nvidia: +1.",
     "NY Fed President John Williams’s statement that further hikes “will likely be appropriate next year” reinforces the notion that a repeat of late 2018–early 2019, when the Fed pivoted in response to market fragility, looks unlikely.",
@@ -6153,6 +6151,8 @@
     "Anthropic will cover roughly one-sixth of the interest on the $5.25 billion TeraWulf is borrowing to build a Kentucky data center campus. At 10.25%, annual interest totals nearly $540 million.",
     "muse video 2 🥇",
     "Global investors remain heavily invested: Global managers’ cash allocation fell -0.1 percentage point MoM, to 3.6%, its lowest since August 2026, according to a BofA survey from December 4th to 10th, covering 161 participants overseeing $464 billion in asset",
-    "We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt."
+    "We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt.",
+    "2/ edit videos you already have. describe a change like the character or camera angle or physics and the model will only change that, keeping the rest of the scene intact down to the length and timing check out this video from @voxelplot",
+    "thoughtful review of muse video 2!"
   ]
 }
