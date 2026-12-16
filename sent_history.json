@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124990877412004024",
     "2124991158111842802",
     "2124989372630184215",
     "2125003801186980297",
@@ -2999,11 +2998,10 @@
     "2133082683316351376",
     "2133084281463619584",
     "2133090585326268768",
-    "2133091420131213490"
+    "2133091420131213490",
+    "2133091168733012460"
   ],
   "title_hashes": [
-    "5bf762c73488958c",
-    "32694f491b096964",
     "b727838f2ac43d27",
     "81217da5fc53650e",
     "4a7d0abf7a4939dd",
@@ -6001,10 +5999,11 @@
     "e811be2510eac27d",
     "91a39010983b2bd6",
     "d78c58c2f4a984a3",
-    "0691a30be9c87501"
+    "0691a30be9c87501",
+    "79f471953449c44c",
+    "f4ef4355143e0505"
   ],
   "recent_titles": [
-    "According to Korean media reports, Intel Foundry has been pitching itself to Korean NPU design firms as a design house or design partner, even if they don’t use Intel’s own process technology.",
     "👉 From redesigning chips to retain access to China to reportedly suspending even export-compliant products, #NVIDIA’s China strategy appears to be at a turning point.",
     "A few more details on OpenAI's first consumer AI hardware device: 1. Mass production is now expected to start in 2Q27 (vs. 1Q27 previously), with 2027 shipments of 6–7 million units.",
     "From the FT: \"China’s borrowing costs have sunk to a record low of 1.5 per cent, as a combination of weaker growth and persistent deflationary pressures makes the world’s second-biggest economy an increasing outlier in global bond markets.\" #economy #ch",
@@ -6153,6 +6152,7 @@
     "Perplexity Computer built an 87-second deep-sea horror demo in Unreal Engine 5.9.",
     "We passed a 1T tokens of Astra 6.3 usage within 100 hours of its release. 70-30 in terms of external vs internal split. Still continuing to grow at a crazy pace.",
     "AMAZON SIGNS MULTIBILLION-DOLLAR DEAL WITH STMICROELECTRONICS FOR AI DATA CENTER LASERS Under the multiyear agreement, $STM will supply $AMZN’s AWS with lasers that allow data to travel between AI chips using light, making it fast",
-    "$META’s AI AGENT, MUSE, IS OFFICIALLY IN INDIA"
+    "$META’s AI AGENT, MUSE, IS OFFICIALLY IN INDIA",
+    "Korean media report that Micron has developed an 8-high HBM sample using hybrid bonding and has begun internal qualification testing. Micron is reportedly exploring a “2-2-2-2” configuration, where the eight DRAM dies are hybrid-bonded in pairs."
   ]
 }
