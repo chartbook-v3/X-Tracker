@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125300446978101642",
     "2125305610678010244",
     "2125307164768317922",
     "2125304376344686903",
@@ -2999,11 +2998,10 @@
     "2133233145646551491",
     "2133230999920345423",
     "2133234026949595541",
-    "2133221018978398620"
+    "2133221018978398620",
+    "2133233543954546918"
   ],
   "title_hashes": [
-    "6fece7f7563d48c7",
-    "54024c6ced21c380",
     "eb8f9599a4b09517",
     "bb88a3edcc5316ed",
     "80c5b0ea6fad8ca1",
@@ -6001,10 +5999,11 @@
     "027dede96243b39c",
     "45bd8a3acd1c3fdd",
     "d0a048962dcb9a09",
-    "17df538f7e6a4939"
+    "17df538f7e6a4939",
+    "cf7c2f8d81f4da3e",
+    "28c3a1a7051b177c"
   ],
   "recent_titles": [
-    "As competition among Al models intensifies, a major beneficiary will be the platforms that consolidate these models into a single ecosystem.",
     "The S&P is now the only one of the three major US stock indices holding onto gains, year-to-date. (Bloomberg table below.) #economy #markets #stocks #investing #investors",
     "The growth rate of solar electricity production in China means that will exceed coal in 3 or 4 years",
     "At 6,893, the S&P 500 is now over 200 points below the lowest 2026 year-end price target from Wall Street strategists.",
@@ -6153,6 +6152,7 @@
     "$GOOGL JUST LAUNCHED GEMINI TITANIUM, ITS NEW CYBERSECURITY AI MODEL Titanium topped all 8 cyber benchmarks in its comparison, outperforming OpenAI’s GPT Astra models in all 6 direct comparisons and Claude models in all 3.",
     "We've started rolling out Titanium to teams inside Google, leading security researchers and Fairwind Beacon partners like CrowdStrike, Snowflake, and Zscaler with strong early results. More here:",
     "I first met Charlie Munger around 2009, when he invited me to lunch at in LA with two other CEOs. At the time, I really admired Charlie. He spent the whole lunch telling me that Tesla would fail and it was a dumb idea.",
-    "More walled gardens..."
+    "More walled gardens...",
+    "The ExploitBench score is crazzzy Scary model"
   ]
 }
