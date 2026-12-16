@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124938048253116837",
     "2124934587818381373",
     "2124942055952482332",
     "2124942828274925651",
@@ -2999,10 +2998,10 @@
     "2132872808673992924",
     "2132990566854189205",
     "2133002545165381762",
-    "2132992627712864470"
+    "2132992627712864470",
+    "2133009079757160857"
   ],
   "title_hashes": [
-    "7e3e9747ec263ee6",
     "93bb5916d832316d",
     "d6a9b015d1b50d60",
     "ce166b7061f59459",
@@ -6001,10 +6000,10 @@
     "8454dc178b1d631f",
     "92c0b6b18b5704fc",
     "c7ffba132d7e3b2d",
-    "4bb11cb83243bab7"
+    "4bb11cb83243bab7",
+    "6af6196fb0b3e8be"
   ],
   "recent_titles": [
-    "BREAKING: Bitcoin falls below $45,000 and ETH nears $1,350 as selling pressure continues in crypto. $580 million worth of levered positions have been liquidated over the last 24 hours.",
     "See live market stats benchmark scores, and try the model now:",
     "Monitor it for yourself here:",
     "BREAKING: Nvidia, $NVDA, has given Amazon, $AMZN, up to 364 days to pay for tens of billions of Dollars worth of AI chips, per FT. In a separate deal, Nvidia has given Meta, $META, 90 days to pay for its AI chips.",
@@ -6153,6 +6152,7 @@
     "Here’s the full, uncut exchange between Trump and Bloomberg’s Annmarie Hordern about Nvidia and Jensen Huang.",
     "u are not factoring in cost or yield of a quad die package",
     "BREAKING: Nvidia, $NVDA, CEO Jensen Huang reportedly admitted to having “additional extramarital affairs” with at least two foreign nationals during a classified congressional hearing last week, per NYT.",
-    "And here’s last week’s news if you want to catch up:"
+    "And here’s last week’s news if you want to catch up:",
+    "Update: I ran several diagnostics on the Duo and there’s no apparent hardware issue. So I reinstalled iOS from scratch and - it’s early - but my battery life has essentially doubled to what I’d consider normal."
   ]
 }
