@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125636143198941260",
     "2125637522655183145",
     "2125638790593274259",
     "2125639418849714280",
@@ -2999,11 +2998,10 @@
     "2133338224638742597",
     "2133347559540412837",
     "2133345734464520634",
-    "2133349742088466617"
+    "2133349742088466617",
+    "2133350180275863985"
   ],
   "title_hashes": [
-    "65e03591cfe61aed",
-    "0afcf9a9556ebd47",
     "76a145594610fff0",
     "75a2d68e27d22f5e",
     "55fd978983540160",
@@ -6001,10 +5999,11 @@
     "a7d97749a307d605",
     "9aa0928ec28e39d1",
     "8d38b5966ff15aaf",
-    "9e5c3dcd5731619a"
+    "9e5c3dcd5731619a",
+    "9058ec5b655e27b1",
+    "795f4317a547ec64"
   ],
   "recent_titles": [
-    "US 🇺🇸 RETAIL SALES DATA (NOVEMBER): Retail Sales MoM: 0.0% (Est. 0.0%) Retail Sales Ex-Autos MoM: 0.0% (Est. -0.1%) Control Group MoM: 0.7% (Est. 0.4%)",
     "Lowest relative multiple for tech in the last 10 years. Close to an absolute trough multiple as well. Token spend broadly accelerating in December per early 3P data.",
     "$META SAYS IT HIT ITS 2026 DATA CENTER CAPACITY TARGET AHEAD OF SCHEDULE & IS ALREADY BUILDING FOR 2027",
     "BREAKING: AMD stock, $AMD, surges +7% on reports that President Trump is willing to expand US semiconductor exports to China.",
@@ -6153,6 +6152,7 @@
     "(And several hundred dollars of spend authorization on your credit card for parts, motors, etc.)",
     "TEXAS GRID OPERATOR ERCOT DELAYS DATA CENTER REVIEWS UNTIL APRIL 2027, BLOOMBERG REPORTS. NEW DATA CENTERS NEED THESE REVIEWS TO CONNECT TO THE POWER GRID. ERCOT NOW EXPECTS TO FINISH REVIEWS BY",
     "Perplexity is well liked by regulatory and litigation teams in law firms. We are actively signing new law firms as customers and existing law firms are expanding their enterprise Perplexity commitment.",
-    "LOUISIANA REGULATORS APPROVE 7 NEW GAS POWER PLANTS TO SERVE $META’S BIGGEST DATA CENTER, A $50 BILLION PROJECT THE PLANTS WILL SUPPLY MORE THAN 5.2 GW OF ELECTRICITY, OVER FOUR TIMES THE PEAK POWER D"
+    "LOUISIANA REGULATORS APPROVE 7 NEW GAS POWER PLANTS TO SERVE $META’S BIGGEST DATA CENTER, A $50 BILLION PROJECT THE PLANTS WILL SUPPLY MORE THAN 5.2 GW OF ELECTRICITY, OVER FOUR TIMES THE PEAK POWER D",
+    "TRUMP SAYS AMAZON & MICROSOFT WILL SIGN THE WHITE HOUSE'S VOLUNTARY AI SAFETY PLEDGE COMPANIES THAT SIGN AGREE TO SAFETY CONTROLS & OUTSIDE AUDITS OF THEIR AI GOOGLE, META, NVIDIA, OPENAI, ANTHROPIC & S"
   ]
 }
