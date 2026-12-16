@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125271836867039722",
     "2125266920874328356",
     "2125277755239756213",
     "2125272191407423779",
@@ -2999,11 +2998,10 @@
     "2133218680939110568",
     "2133218868957262177",
     "2133220732251558177",
-    "2133221195030155524"
+    "2133221195030155524",
+    "2133222567356023043"
   ],
   "title_hashes": [
-    "a3a601c6c75e1372",
-    "574732db879342b7",
     "754afc701f3a3c64",
     "d37efe96ca1d53bd",
     "f490f1c270ac9b5e",
@@ -6001,10 +5999,11 @@
     "67bf9f78053a62b0",
     "290f075ada911968",
     "13af8a87f4954e80",
-    "ff9b741b0a141b7d"
+    "ff9b741b0a141b7d",
+    "76fa6138540119df",
+    "3ee94bc0bd1a0d14"
   ],
   "recent_titles": [
-    "I just got an email reply saying \"You are exactly right\" and my initial reaction was ugh, AI. In fact I'm sure it wasn't. But that phrase has been burned for me, perhaps permanently.",
     "They look weirdly Asian. They look like designs for postage stamps from Singapore from the 1990s.",
     "Texas in general is an industrial powerhouse",
     "For this AI buildout, the value of land power shell will stay constant for AI factories. The marginal upside value of the software layers on top of that will vary greatly by provider.",
@@ -6153,6 +6152,7 @@
     "US 🇺🇸 HOMEBUILDER CONFIDENCE INDEX FALLS TO A 15-YEAR LOW",
     "NAHB CHIEF ECONOMIST ROBERT DIETZ ON U.S. HOUSING: “HOME BUYER DEMAND HAS FROZEN AMID ELEVATED INTEREST RATES, A HIGH PRICE-TO-INCOME RATIO AND RISING CONSTRUCTION COSTS.” “NAHB FORECASTS A FURTHER D",
     "OPENAI HAS ASKED BANKS FOR A BIGGER CREDIT LINE IN RECENT WEEKS, AND SOME ARE REPORTEDLY PUSHING BACK, REUTERS REPORTS",
-    "NEARLY 90%, OR $4 BILLION, OF THE TRUMP FAMILY'S WEALTH IN THREE MAIN CRYPTO HOLDINGS HAS DISAPPEARED ON PAPER THIS YEAR: CNBC"
+    "NEARLY 90%, OR $4 BILLION, OF THE TRUMP FAMILY'S WEALTH IN THREE MAIN CRYPTO HOLDINGS HAS DISAPPEARED ON PAPER THIS YEAR: CNBC",
+    "Samsung is increasing its planned investment in Texas from $37B to as much as $133 billion. It plans to build 3 more fabs for 2nm & more advanced chips & has secured enough land for 11 fabs in total."
   ]
 }
