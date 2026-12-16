@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125012744000688471",
     "2125041014587146384",
     "2125046184007929862",
     "2124887162206495228",
@@ -2999,11 +2998,10 @@
     "2133145598731944327",
     "2133146872642761022",
     "2133141311075365237",
-    "2133150225418322092"
+    "2133150225418322092",
+    "2133150986088902688"
   ],
   "title_hashes": [
-    "fe4300cb8fffd603",
-    "0930f27f7bdde8d6",
     "c27704f7ae7a0bc5",
     "98d3193abebfc2c9",
     "0e7bf1645130cada",
@@ -6001,10 +5999,11 @@
     "4b7d56b75169ace4",
     "6ee206666b250258",
     "a9b8d9b4e7ab7557",
-    "410853f4dcdacb82"
+    "410853f4dcdacb82",
+    "2c5941718ee10bbf",
+    "72ab1bb193eb44d4"
   ],
   "recent_titles": [
-    "🚨 AI Capex Doubts Sent CoreWeave CDS Past 1,400 bps.",
     "Mixed news on the US PPI inflation front: Headline PPI fell by 0.1% in November, equal to the consensus forecast.",
     "Speaking of dollar strength, the DXY index is now trading at 106 (Bloomberg chart below). #economy #markets #dollar #currency #fx",
     "While on data, today's global macro prints that surprised on the downside—China's retail sales and industrial production, alongside UK labor market figures—point to the following takeaways: • They highlight widening activity divergences, reinforcing the dollar'",
@@ -6153,6 +6152,7 @@
     "HOW MANY TIMES WILL THE FED RAISE 🇺🇸 RATES IN 2027? Goldman Sachs: 1 Citi: 1 Bank of America: 2 Barclays: 2 Deutsche Bank: 2 Nomura: 2 UBS: 2 Morgan Stanley: 3 Kalshi traders slightly favor 2 hikes",
     "A RECORD 53% OF AMERICANS PREFER GOVERNMENT-RUN HEALTH CARE OVER PRIVATE INSURANCE, THE FIRST MAJORITY SINCE GALLUP BEGAN ASKING IN 2001",
     "Freedom of speech really is why I bought Twitter",
-    "China’s 🇨🇳 10-year government bond yield dipped below 1.5% this week, hitting a record low. Until April 2022, China’s 10-year yield was higher than America’s. Today, the U.S. yield is more than triple China’s."
+    "China’s 🇨🇳 10-year government bond yield dipped below 1.5% this week, hitting a record low. Until April 2022, China’s 10-year yield was higher than America’s. Today, the U.S. yield is more than triple China’s.",
+    "Anthropic may be gearing up to release a new AI model dubbed “Fable Next.” Some Claude Code users report that their requests are already being routed to the unreleased model even when they select Fable 5.2."
   ]
 }
