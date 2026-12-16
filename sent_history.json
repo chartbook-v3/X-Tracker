@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125115240690201049",
     "2125132836105809951",
     "2125150185143906642",
     "2124865060397019480",
@@ -2999,10 +2998,10 @@
     "2133180591546019841",
     "2133181817163538893",
     "2133181605690683397",
-    "2133018565951578441"
+    "2133018565951578441",
+    "2133183651131117806"
   ],
   "title_hashes": [
-    "c694e88cfefadee4",
     "3b123b244739209f",
     "f712b0c501f9ea56",
     "dbc62a0049c386fe",
@@ -6001,10 +6000,10 @@
     "9b5d26c61e5cfeb8",
     "cbc2cb57d0cdb6a4",
     "da67eb71433f93ea",
-    "e3e824cf3684ef8c"
+    "e3e824cf3684ef8c",
+    "87fcba8711e6a4e6"
   ],
   "recent_titles": [
-    "Perplexity is the work operating system for the enterprise.",
     "Astra 6.3 usage has crossed 500B tokens on Perplexity Computer (external usage). Remains the #1 model in terms of deliberate model picker (non default) choice. Here’s a fun artifact Astra 6.3 on Perplexity can produce in plain JavaScript + shaders.",
     "BREAKING: Monthly stablecoin card spending surged to a record $1.48 billion in November, up +157% since January. Monthly spending has now nearly tripled over the last 11 months and has risen in every single month over this period.",
     "🚨 MUSE LAUNCH ALERT 🚨 muse is now live on windows! your pc just got a personal agent in honor of this day, my muse and i made a classic windows pinball game, with a twist 🔀",
@@ -6153,6 +6152,7 @@
     "US 🇺🇸 COMPANIES EXPECT TO RAISE PRICES BY 4.4% IN 2027, DOWN FROM 6% THIS YEAR, A FED SURVEY OF 450 CFOs SHOWS",
     "JABIL $JBL Q1’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $12.55B (Est. $11.03B) 🟢; +51% YoY 🔹 Adj. EPS: $4.96 (Est.",
     "I signed this. I believe strongly that open models are an important piece of the AI ecosystem.",
-    "is betting on AI to deliver \"lots of cheap ram.\" When it happens, we'll be the first to chart it. Follow @trendforce to watch memory prices as they move."
+    "is betting on AI to deliver \"lots of cheap ram.\" When it happens, we'll be the first to chart it. Follow @trendforce to watch memory prices as they move.",
+    "Competitive intensity at the frontier going to be much higher in 2027 vs. 2026."
   ]
 }
