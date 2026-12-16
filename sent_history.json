@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124974519567737034",
     "2124971840997040163",
     "2124990877412004024",
     "2124991158111842802",
@@ -2999,11 +2998,10 @@
     "2133027839788417483",
     "2133083042852053411",
     "2133082683316351376",
-    "2133084281463619584"
+    "2133084281463619584",
+    "2133090585326268768"
   ],
   "title_hashes": [
-    "6a8f577c9b889fa3",
-    "b587c7decab2e085",
     "2fe9f4381c7f4539",
     "5bf762c73488958c",
     "32694f491b096964",
@@ -6001,10 +5999,11 @@
     "27ce9e25be4bf871",
     "bed05b4ff0724a59",
     "b26ccc89219cd0b8",
-    "e811be2510eac27d"
+    "e811be2510eac27d",
+    "91a39010983b2bd6",
+    "d78c58c2f4a984a3"
   ],
   "recent_titles": [
-    "Memory makers need to cut their 2028 capex. Currently planned capex for 2028 is far too high. Omdia: Commodity DRAM chip prices are expected to decline by 12% in 2028 and an additional 30% in 2029.",
     "The rigor will come from outside, much as it does in, say, a financial audit. And the authors of bogus papers will be discredited; whether they feel shame about it doesn't matter that much.",
     "According to Korean media reports, Intel Foundry has been pitching itself to Korean NPU design firms as a design house or design partner, even if they don’t use Intel’s own process technology.",
     "👉 From redesigning chips to retain access to China to reportedly suspending even export-compliant products, #NVIDIA’s China strategy appears to be at a turning point.",
@@ -6153,6 +6152,7 @@
     "2/ $0.10 per song, flat per generation. 1M token context window. Try it now:",
     "Jang-seok Choi, Head of Memory Product Planning at Samsung Electronics: “KV cache requirements for AI inference are growing 2.5x every year. By 2030, they will exceed the combined capacity of all DRAM and NAND flash produced that year.”",
     "Perplexity Computer built an 87-second deep-sea horror demo in Unreal Engine 5.9.",
-    "We passed a 1T tokens of Astra 6.3 usage within 100 hours of its release. 70-30 in terms of external vs internal split. Still continuing to grow at a crazy pace."
+    "We passed a 1T tokens of Astra 6.3 usage within 100 hours of its release. 70-30 in terms of external vs internal split. Still continuing to grow at a crazy pace.",
+    "AMAZON SIGNS MULTIBILLION-DOLLAR DEAL WITH STMICROELECTRONICS FOR AI DATA CENTER LASERS Under the multiyear agreement, $STM will supply $AMZN’s AWS with lasers that allow data to travel between AI chips using light, making it fast"
   ]
 }
