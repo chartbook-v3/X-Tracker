@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125516475712844116",
     "2125516099664097403",
     "2125525157464973661",
     "2125526313167659244",
@@ -2999,11 +2998,10 @@
     "2133268449442799844",
     "2133253359402389877",
     "2133279443343003926",
-    "2133280573611557191"
+    "2133280573611557191",
+    "2133281159861932386"
   ],
   "title_hashes": [
-    "3477543ca5710186",
-    "6c74e7d0f33fb901",
     "b3acd33d9366eed3",
     "e31c3e40f9a3016d",
     "104bb6ac80bbd893",
@@ -6001,10 +5999,11 @@
     "81217da5fc53650e",
     "9c798a8b990d2843",
     "068624cca6045f07",
-    "54deb92c2b00eea9"
+    "54deb92c2b00eea9",
+    "026ed595b941896b",
+    "b92e6324c9c93ad9"
   ],
   "recent_titles": [
-    "inspired by @yuktasbc",
     "1/ Lyria 4 from @GoogleDeepMind is live on OpenRouter. Generate full-length songs (45s to 5 minutes) in 48 kHz stereo MP3. Supports vocals and lyrics or instrumental tracks, with optional 5–20s instrumental input_audio references.",
     "Apple needs to add the AI platforms (including Siri AI & Gemini) into Safari. Many people have moved on from regular Google.",
     "The SBA Director shares a photo of herself with Fed Chairman Kevin Warsh at Monday’s G20 dinner at Mar-a-Lago.",
@@ -6153,6 +6152,7 @@
     "Private equity firms are buying AI consultancies to build custom tools for the companies they own.",
     "📺 Today on TITV Tune in at 10 am PT / 1 pm ET on:",
     "PRINCIPAL FINANCIAL $PFG CEO SAYS A CYBERATTACK CAUSED THE 12-DAY OUTAGE THAT FROZE 401(K) TRANSACTIONS, WITH SIGNS THAT AI WAS INVOLVED: CNBC",
-    "BREAKING: The S&P 500 is now on track for its 4th consecutive monthly decline, set to mark its longest monthly losing streak since 2011. This would also be its 3rd-longest losing streak since 2000."
+    "BREAKING: The S&P 500 is now on track for its 4th consecutive monthly decline, set to mark its longest monthly losing streak since 2011. This would also be its 3rd-longest losing streak since 2000.",
+    "$FICO +8% TD Cowen says FICO could benefit if Bill Pulte becomes U.S. ambassador to the UN. He currently heads the agency that decides which credit scores Fannie Mae and Freddie Mac can use."
   ]
 }
