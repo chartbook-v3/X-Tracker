@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2124989372630184215",
-    "2125003801186980297",
     "2125011444358131842",
     "2125020939901362321",
     "2124894264564092952",
@@ -2999,11 +2997,11 @@
     "2133090585326268768",
     "2133091420131213490",
     "2133091168733012460",
-    "2133093027019375076"
+    "2133093027019375076",
+    "2132890988225904826",
+    "2133094788823941193"
   ],
   "title_hashes": [
-    "81217da5fc53650e",
-    "4a7d0abf7a4939dd",
     "5ffc36449406c90e",
     "75170589cb5ea588",
     "7664e2e23b7cba01",
@@ -6001,10 +5999,11 @@
     "0691a30be9c87501",
     "79f471953449c44c",
     "f4ef4355143e0505",
-    "ae5eeeac9feb7a76"
+    "ae5eeeac9feb7a76",
+    "e6ab816e5f281308",
+    "171e0b8c83e2c3eb"
   ],
   "recent_titles": [
-    "A few more details on OpenAI's first consumer AI hardware device: 1. Mass production is now expected to start in 2Q27 (vs. 1Q27 previously), with 2027 shipments of 6–7 million units.",
     "From the FT: \"China’s borrowing costs have sunk to a record low of 1.5 per cent, as a combination of weaker growth and persistent deflationary pressures makes the world’s second-biggest economy an increasing outlier in global bond markets.\" #economy #ch",
     "One forecast in last week's FOMC projections stood out: a single participant expected interest rates to be lower at the end of 2027, while everyone else saw them higher.",
     "Some Fed personnel comings and goings: • Beth Anne Wilson, who has led the board's division of international finance since 2020, has set plans to retire next spring. • Tim Murphy, a longtime Mastercard executive, is set to join the Fed and run the division ove",
@@ -6153,6 +6152,7 @@
     "AMAZON SIGNS MULTIBILLION-DOLLAR DEAL WITH STMICROELECTRONICS FOR AI DATA CENTER LASERS Under the multiyear agreement, $STM will supply $AMZN’s AWS with lasers that allow data to travel between AI chips using light, making it fast",
     "$META’s AI AGENT, MUSE, IS OFFICIALLY IN INDIA",
     "Korean media report that Micron has developed an 8-high HBM sample using hybrid bonding and has begun internal qualification testing. Micron is reportedly exploring a “2-2-2-2” configuration, where the eight DRAM dies are hybrid-bonded in pairs.",
-    "TRUMP & XI AGREED TO COOPERATE ON CHIPS OVER DINNER IN MIAMI, WITH TRUMP SAYING THE US 🇺🇸 IS WILLING TO EXPORT MORE OF THEM TO CHINA 🇨🇳, XINHUA REPORTS"
+    "TRUMP & XI AGREED TO COOPERATE ON CHIPS OVER DINNER IN MIAMI, WITH TRUMP SAYING THE US 🇺🇸 IS WILLING TO EXPORT MORE OF THEM TO CHINA 🇨🇳, XINHUA REPORTS",
+    "Today's Key Events (All EST) — 12/16/2026 07:00: US MBA Mortgage Applications 08:30: US Retail Sales 09:00: Fed's Bowman 09:15: US Industrial Production MoM 09:45: US S&P Manufacturing PMI Flash 09:45: US S&P Services PMI Flash 10:00: US NAH"
   ]
 }
