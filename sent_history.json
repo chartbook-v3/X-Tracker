@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125418102049628201",
     "2125436846410969250",
     "2125441333703881132",
     "2125435494003523667",
@@ -2999,10 +2998,10 @@
     "2133260964401218004",
     "2133263234828521579",
     "2133264845009277383",
-    "2133251026480517122"
+    "2133251026480517122",
+    "2133253479993098623"
   ],
   "title_hashes": [
-    "9e0e8a56fc99f6e5",
     "0f903fd586e64a61",
     "acd29d59a099b4f7",
     "fc9c227a8e76c5c5",
@@ -6001,10 +6000,10 @@
     "145db5447d8a98d9",
     "37a248ff9e446893",
     "d22180a2b119b018",
-    "c85344da9faf7cc9"
+    "c85344da9faf7cc9",
+    "a36388b4a8f563a1"
   ],
   "recent_titles": [
-    "BREAKING: Nvidia, $NVDA, CEO Jensen Huang reportedly admitted to having “additional extramarital affairs” with at least two foreign nationals during a classified congressional hearing last week, per NYT.",
     "And here’s last week’s news if you want to catch up:",
     "Update: I ran several diagnostics on the Duo and there’s no apparent hardware issue. So I reinstalled iOS from scratch and - it’s early - but my battery life has essentially doubled to what I’d consider normal.",
     "\"Claude, find the hidden NIPA tables.\" 🙃",
@@ -6153,6 +6152,7 @@
     "We’re liking every angle of AMD Ryzen AI Halo. 😎 • Angle 1: Power-on to AI tokens in minutes. • Angle 2: Preconfigured software + AI Playbooks for real AI workloads. • Angle 3: Built for open frameworks. • Angle 4: Windows or Linux. Your call.",
     "A few things I want to highlight here: 1. @denisyarats and @andrewgwils are building a great research team at Perplexity and have an exciting roadmap for multi-agent RL. This is the start of more papers and releases. 2.",
     "Cognition, the startup behind AI coding agent Devin, has acquired crypto auditor Zellic in its second cybersecurity deal in under two months. Zellic has worked with Polymarket and the Solana Foundation.",
-    "DAMN DeepSeek v4.1 1214 dropped just 2 days ago"
+    "DAMN DeepSeek v4.1 1214 dropped just 2 days ago",
+    "There is no way around having persistent cyber agents running at all times."
   ]
 }
