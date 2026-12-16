@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125132836105809951",
     "2125150185143906642",
     "2124865060397019480",
     "2125175567310037298",
@@ -2999,11 +2998,10 @@
     "2133181817163538893",
     "2133181605690683397",
     "2133018565951578441",
-    "2133183651131117806"
+    "2133183651131117806",
+    "2133187040904872023"
   ],
   "title_hashes": [
-    "3b123b244739209f",
-    "f712b0c501f9ea56",
     "dbc62a0049c386fe",
     "51d218e136315530",
     "f55cf0d9304c3cd0",
@@ -6001,10 +5999,11 @@
     "cbc2cb57d0cdb6a4",
     "da67eb71433f93ea",
     "e3e824cf3684ef8c",
-    "87fcba8711e6a4e6"
+    "87fcba8711e6a4e6",
+    "363f33dc31c359bd",
+    "cb073cc06f591a0e"
   ],
   "recent_titles": [
-    "Astra 6.3 usage has crossed 500B tokens on Perplexity Computer (external usage). Remains the #1 model in terms of deliberate model picker (non default) choice. Here’s a fun artifact Astra 6.3 on Perplexity can produce in plain JavaScript + shaders.",
     "BREAKING: Monthly stablecoin card spending surged to a record $1.48 billion in November, up +157% since January. Monthly spending has now nearly tripled over the last 11 months and has risen in every single month over this period.",
     "🚨 MUSE LAUNCH ALERT 🚨 muse is now live on windows! your pc just got a personal agent in honor of this day, my muse and i made a classic windows pinball game, with a twist 🔀",
     "The chair might care who votes or doesn’t but if you read the transcripts, it’s clearly a mistake to confuse “someone who is a voter” with “someone who makes persuasive committee arguments” or to treat these as one and the same.",
@@ -6153,6 +6152,7 @@
     "JABIL $JBL Q1’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $12.55B (Est. $11.03B) 🟢; +51% YoY 🔹 Adj. EPS: $4.96 (Est.",
     "I signed this. I believe strongly that open models are an important piece of the AI ecosystem.",
     "is betting on AI to deliver \"lots of cheap ram.\" When it happens, we'll be the first to chart it. Follow @trendforce to watch memory prices as they move.",
-    "Competitive intensity at the frontier going to be much higher in 2027 vs. 2026."
+    "Competitive intensity at the frontier going to be much higher in 2027 vs. 2026.",
+    "TERAWULF $WULF BRINGS A 168 MW AI DATA CENTER ONLINE IN NEW YORK, SUPPORTING ANTHROPIC’S AI MODELS The completion unlocks an additional $1.2 billion in credit support from Google, bringing the total at its Lake Mariner campus to $1."
   ]
 }
