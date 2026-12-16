@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125366757389156377",
-    "2125364190802227680",
     "2125363024169222530",
     "2125373983025734076",
     "2125334394491801883",
@@ -2999,11 +2997,11 @@
     "2133251895842206118",
     "2133238260188983737",
     "2133255045508743257",
-    "2133257002264740287"
+    "2133257002264740287",
+    "2133235673201262995",
+    "2133252635482533991"
   ],
   "title_hashes": [
-    "1ca5a0de5ceca10e",
-    "1182eb3a46d21590",
     "6f14c6b21bd963f8",
     "bbae9626880cd95f",
     "98d3b3d982e6d049",
@@ -6001,11 +5999,11 @@
     "ea39a9d774652784",
     "20f22b0e0f07eac6",
     "7cfb5197c01753c1",
-    "14a3f8c054c85b91"
+    "14a3f8c054c85b91",
+    "79754818667bf556",
+    "d98364b354a8b03a"
   ],
   "recent_titles": [
-    "Treasuries are increasingly outperforming: The ratio of the S&P 500 to the 20+ Year Treasury Bond ETF, $TLT, is down to 84.81, its lowest since June. This follows 6 years of almost uninterrupted equity market outperformance.",
-    "3P on $MU / $SNDK: \"We heard one of the US CSPs told their suppliers they didn’t like their DRAM or SSD pricing, so they aren’t buying anything in Dec. Everyone is watching as the customer is just a few months into a 4-5 year deal.\"",
     "Cyber insurance is poised to get more expensive as AI-assisted hacks drive a surge in claims, according to Aon's head of cyber.",
     "Very cool findings and analysis!",
     "Important to give kids a stake in the future",
@@ -6153,6 +6151,8 @@
     "Looks like Titanium is just Neon post-trained for cyber",
     "GIORGIO ARMANI’S FASHION HOUSE AGREES TO SELL A 15% STAKE AS DIRECTED IN HIS WILL Giorgio Armani spent five decades keeping the 🇮🇹 fashion empire he built in 1975 independent.",
     "Commerce Secretary Howard Lutnick raised last-minute concerns about how OpenAI’s GPT-6.2 models handled cybersecurity questions, delaying their release by about a week, The Information has learned.",
-    "Grok @Bot upgrades"
+    "Grok @Bot upgrades",
+    "VulcanBench on Muse Ember 1.1",
+    "I was joking in the above post, but the majority of these cyberattacks are of Chinese origin (done by sophisticated hackers as well as amateurs) using DeepSeek or GLM"
   ]
 }
