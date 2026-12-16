@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2124965820220756280",
     "2124971344043622642",
     "2124970360445796544",
     "2124971026383794570",
@@ -2999,11 +2998,10 @@
     "2132964016804835361",
     "2133057299430412637",
     "2133027828031750624",
-    "2133070158088602085"
+    "2133070158088602085",
+    "2132961213529354445"
   ],
   "title_hashes": [
-    "f6663f545e3f06bb",
-    "a432f4e39b230eb0",
     "12f43864de4b488e",
     "b55db85263bf5b44",
     "e210059ab181041c",
@@ -6001,10 +5999,11 @@
     "e3cc43567f0c9647",
     "987fa31025f9746d",
     "9348d484f804b5c9",
-    "68d1c2ec460d79cf"
+    "68d1c2ec460d79cf",
+    "94713ca1a237bfb0",
+    "baea11ca58d29ed4"
   ],
   "recent_titles": [
-    "Nikkei reported earlier today that SK hynix plans to build a chip packaging facility in Japan’s Miyagi Prefecture. According to Korean media, SK hynix has asked the Japanese government for support on par with what it offered TSMC.",
     "Widescale Cybercab rollout must be breaking his brain",
     "It will also help DeepSeek with on-policy RL for long-horizon tasks as they have nearly doubled the speed of their rollouts 8x faster than Kimi",
     "Cut a release today (2.41.0) that fixes excessive background disk writes. Thanks for catching this! More to come very soon 👀",
@@ -6153,6 +6152,7 @@
     "Yeah, I managed to coauthor over 50 papers in 2026 and start a new AI company without actually working on AI 😂",
     "inspired by @yuktasbc",
     "1/ Lyria 4 from @GoogleDeepMind is live on OpenRouter. Generate full-length songs (45s to 5 minutes) in 48 kHz stereo MP3. Supports vocals and lyrics or instrumental tracks, with optional 5–20s instrumental input_audio references.",
-    "Apple needs to add the AI platforms (including Siri AI & Gemini) into Safari. Many people have moved on from regular Google."
+    "Apple needs to add the AI platforms (including Siri AI & Gemini) into Safari. Many people have moved on from regular Google.",
+    "The SBA Director shares a photo of herself with Fed Chairman Kevin Warsh at Monday’s G20 dinner at Mar-a-Lago."
   ]
 }
