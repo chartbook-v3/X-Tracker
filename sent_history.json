@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125526770166444349",
     "2125544086568661221",
     "2125580585972228367",
     "2125583144338260387",
@@ -2999,10 +2998,10 @@
     "2133297308355961341",
     "2133296878439804928",
     "2133294632452886784",
-    "2133299471614406986"
+    "2133299471614406986",
+    "2133288779591078116"
   ],
   "title_hashes": [
-    "c692045629ba7350",
     "7c5e4b618ea7b5de",
     "56c06df1f8ee9382",
     "31b99aaa8341f521",
@@ -6001,10 +6000,10 @@
     "dfc6c33cdd305fcb",
     "1cfff4f1e804136b",
     "baceea5521013fcf",
-    "42ad9eb3a65df37e"
+    "42ad9eb3a65df37e",
+    "ef58487b14239b9b"
   ],
   "recent_titles": [
-    "Freedom of speech really is why I bought Twitter",
     "China’s 🇨🇳 10-year government bond yield dipped below 1.5% this week, hitting a record low. Until April 2022, China’s 10-year yield was higher than America’s. Today, the U.S. yield is more than triple China’s.",
     "Anthropic may be gearing up to release a new AI model dubbed “Fable Next.” Some Claude Code users report that their requests are already being routed to the unreleased model even when they select Fable 5.2.",
     "Where global stock markets stand in 2026: Taiwan 🇹🇼 +27% South Korea 🇰🇷 (KOSPI) +20% Japan 🇯🇵 (Nikkei 225) +15% Europe 🇪🇺 (STOXX 600) +6% UK 🇬🇧 (FTSE 100) +6% Germany 🇩🇪 (DAX) +2% S&P 500 🇺🇸 +0.7% Nasdaq 🇺🇸 -0.6% Dow 🇺🇸 -0.7%",
@@ -6153,6 +6152,7 @@
     "Google just launched Gemini Live Duplex 1, and it can see, listen and talk at the same time. It's really good too, ranked #1 for voice AI by Artificial Analysis. Now imagine this in smart glasses.",
     "Volatility across semiconductor stocks is intensifying: The Semiconductor Index, SOX, has seen an average 4.1% daily move, either up or down, over the last 20 trading sessions, near the highest reading since April 2020.",
     "Perplexity Guardian, the best cyber detection model, is available on OpenRouter.",
-    "U.S."
+    "U.S.",
+    "Even the Mormon birthrate is low these days"
   ]
 }
