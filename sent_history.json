@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125604336940003830",
     "2125614758774849615",
     "2125616524035608611",
     "2125619997796123135",
@@ -2999,11 +2998,10 @@
     "2133312958642205179",
     "2133318276013068790",
     "2133314709332140102",
-    "2133322789226758426"
+    "2133322789226758426",
+    "2133321672648524212"
   ],
   "title_hashes": [
-    "bc9da6dc8c067dd6",
-    "033cd12ba51cdcb6",
     "5aedf77cc2608a85",
     "028838ef1f898fac",
     "4e29c7c664e5c99b",
@@ -6001,10 +5999,11 @@
     "ad330f988207645c",
     "0a188eb07bed51fd",
     "9fcad79e0651c3fc",
-    "49bcd6272365850f"
+    "49bcd6272365850f",
+    "e691b08eae1f6924",
+    "7e24cf38c3373819"
   ],
   "recent_titles": [
-    "Four U.S. 🇺🇸 states are suing OpenAI, Anthropic and other AI companies to halt development of the most advanced AI models, calling it an “ultrahazardous activity” and comparing the technology to nuclear weapons, The New York Times reports.",
     "William Blair’s 5 biggest winners in the race to protect data centers from quantum attacks: 1. Arista Networks $ANET 2. Cisco $CSCO 3.",
     "Susquehanna initiated coverage of Cerebras $CBRS at Positive with a $150 PT, citing its speed advantage in agentic AI. Beyond OpenAI, Cerebras has landed AWS, Oracle & Microsoft in 6 months.",
     "#Intel was once expected to make most of Nova Lake's compute tiles in-house. But now, only one small design may end up using 18A-P, with the rest said to be on #TSMC's N2P.",
@@ -6153,6 +6152,7 @@
     "The cleanest way for Apple to save face is to hope Vision Pro inventory lasts until it unveils “Apple Vision Glasses” next year.",
     "🚀 2027 loading...",
     "And at some point - hopefully - the enclosed form-factor makes a comeback in something far lighter and more practical. And with work on the OS and content continuing, the software platform will be more than ready for it.",
-    "Axiom Math says its AI agents found dozens of bugs in OpenSSL, software that helps secure 3.2 billion devices worldwide These issues had gone unnoticed despite decades of testing and code reviews In under a month, the agents generated over 11 million li"
+    "Axiom Math says its AI agents found dozens of bugs in OpenSSL, software that helps secure 3.2 billion devices worldwide These issues had gone unnoticed despite decades of testing and code reviews In under a month, the agents generated over 11 million li",
+    "🚨 MODEL LAUNCH 🚨 1/ muse video 2 & muse image 2 are here! the model now generates, extends & edits, with audio made alongside the picture. taking video generation from single clips to whole stories. check out this video that @henrydaubrez made:"
   ]
 }
