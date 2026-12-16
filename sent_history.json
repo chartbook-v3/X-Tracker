@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125025952568898001",
     "2124922133545714160",
     "2124985602722676794",
     "2125007029442114041",
@@ -2999,11 +2998,10 @@
     "2133120641398448281",
     "2133122630475727286",
     "2133121550085955923",
-    "2133073082818654712"
+    "2133073082818654712",
+    "2133132652479701085"
   ],
   "title_hashes": [
-    "057ca70e31030657",
-    "d600c9879bae9b72",
     "da091848b5f73828",
     "03d3147b45a5af9d",
     "f7b83ddbf88ead3d",
@@ -6001,10 +5999,11 @@
     "fbdb49c80825438a",
     "aa2fc5e9274110bf",
     "c106517136f9b287",
-    "7331e6d670afdb09"
+    "7331e6d670afdb09",
+    "a7846ad0a06c2e66",
+    "54d1e7fcaa9cab66"
   ],
   "recent_titles": [
-    "\"I HAD EXPECTED MOST COMPANIES TO BEGIN DOING WORKFLOWS WITH AGENTS; IT'S HAPPENING SOME, BUT IT'S REALLY SMALL AND FRAGMENTED\"",
     "Across paid and free tokens, NVIDIA models continue to lead in American open-weight on OpenRouter as competitors like Amazon's Ergo emerge. Try an NVIDIA model today:",
     "This is how LTAs get ripped to shreds Memory is the largest expense item for CSPs CSPs are closely watching the spot market and will try their hardest to negotiate contract prices down (even below the LTA floor price)",
     "BREAKING: November PPI Inflation falls to 5.7%, below expectations of 5.9%. Core PPI Inflation rose 4.9%, below expectations of 5.1%. This marks the first year-over-year decline in PPI inflation since August.",
@@ -6153,6 +6152,7 @@
     "Jensen Huang is real life Ash Ketchum",
     "I wonder if Lutnick/Trump pushed for a stake in TSMC or not",
     "According to the FT, U.S. Commerce Secretary Howard Lutnick called South Korean President Lee Jae-myung just before last year’s U.S.–South Korea summit and told him that the U.S. government wanted a 15% stake in Samsung.",
-    "Then what is Bytedance doing with all that compute??"
+    "Then what is Bytedance doing with all that compute??",
+    "【DDR5 Prices Continue to Ease; DDR4 Falls 1.36% as Legacy Chip Rebound Fades】 Although sellers in the DRAM spot market have refrained from actively offering quotes this week, spot prices in general are showing a gradual downward correction."
   ]
 }
