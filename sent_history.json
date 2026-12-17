@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125763056059777481",
-    "2125790980599067018",
     "2125864501019070680",
     "2125867873218470307",
     "2125865347802956231",
@@ -2999,13 +2997,11 @@
     "2133532785948156219",
     "2133533089506922949",
     "2133533845526036873",
-    "2133532734501060609"
+    "2133532734501060609",
+    "2133534154096525592",
+    "2133529390428619228"
   ],
   "title_hashes": [
-    "4d2f1d19c4db2b96",
-    "00e88b130688290d",
-    "74f1aad8b6f0208c",
-    "dbe1a7907f7159b9",
     "76c8a1a2321b336f",
     "5bd71a2a9ef8579e",
     "5cf0d20abf3f1db2",
@@ -6001,11 +5997,13 @@
     "2d01f97fc947d1ca",
     "06299662ae413e57",
     "492c677efb0657ca",
-    "23ec4059397bcee1"
+    "23ec4059397bcee1",
+    "cb730280d5f42ef1",
+    "fb920edca31c5c6e",
+    "6b7a66a0a14c2c29",
+    "188c325b015d094b"
   ],
   "recent_titles": [
-    "Cognition, the startup behind AI coding agent Devin, has acquired crypto auditor Zellic in its second cybersecurity deal in under two months. Zellic has worked with Polymarket and the Solana Foundation.",
-    "DAMN DeepSeek v4.1 1214 dropped just 2 days ago",
     "There is no way around having persistent cyber agents running at all times.",
     "Hydra is the best open-weight model for Legal. Trained by Perplexity.",
     "The world in 2027 will be even wilder",
@@ -6153,6 +6151,8 @@
     "GENERAL MILLS $GIS Q2’27 EARNINGS HIGHLIGHTS 🔹 Net Sales: $4.7B (Est. $4.71B) 🔴; -4% YoY 🔹 Adj. EPS: $1.06 (Est.",
     "THE BANK OF ENGLAND 🇬🇧 UNEXPECTEDLY HOLDS RATES AT 4% IN A 5-4 VOTE. MARKETS & ECONOMISTS HAD EXPECTED A HIKE TO 4.25%",
     "$IREN has delivered its first managed Kubernetes cluster to a customer at its Mackenzie data center in British Columbia, bringing its first managed AI cloud capacity online. The cluster runs on Nvidia B300 GPUs.",
-    "BREAKING: Moderna stock, $MRNA, surges over +40% after early trial results indicate that its personalized cancer vaccine, with Merck's Keytruda, could delay cancer recurrence in patients with bladder cancer."
+    "BREAKING: Moderna stock, $MRNA, surges over +40% after early trial results indicate that its personalized cancer vaccine, with Merck's Keytruda, could delay cancer recurrence in patients with bladder cancer.",
+    "As detailed in earlier posts, this was always going to be a knife-edge Bank of England call—a true 50-50. In the end, rates were held steady at 4%.",
+    "\"Brin backed Thomas Kurian's push for more TPUs for Google Cloud\" LOL, so Sergey was responsible for taking away GDM's compute"
   ]
 }
