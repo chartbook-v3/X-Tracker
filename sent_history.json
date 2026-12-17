@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126147641423937581",
-    "2126143734735577552",
     "2126153788407136277",
     "2126160576342901213",
     "2126141182619050140",
@@ -2999,13 +2997,11 @@
     "2133596871092265385",
     "2133587860359888955",
     "2133594146409775551",
-    "2133604407409262798"
+    "2133604407409262798",
+    "2133540215243346208",
+    "2133607194734239842"
   ],
   "title_hashes": [
-    "6cd8f9b08c844157",
-    "4639709e1398aa60",
-    "059cb1d77c8e36f4",
-    "e4ec00a9ed9e5d91",
     "a9863292cb6f3524",
     "ca6410553266c555",
     "f642424abc4fad07",
@@ -6001,11 +5997,13 @@
     "2be20213dd018856",
     "57b7972ca758495f",
     "ac8ce620a7e7c075",
-    "8acbeb5a44022b9f"
+    "8acbeb5a44022b9f",
+    "6df40e4cc767de78",
+    "1e88c25a58099fea",
+    "a6ce0734377b18c4",
+    "8d4896e8040b6fad"
   ],
   "recent_titles": [
-    "thoughtful review of muse video 2!",
-    "But, we did get that flying car (the Tesla Roadster)",
     "Here’s how $META’s new Muse Video 2 stacks up against its rivals on Arena. Ranks #1 in all 3 categories, including text-to-video, image-to-video and video editing.",
     "(And several hundred dollars of spend authorization on your credit card for parts, motors, etc.)",
     "TEXAS GRID OPERATOR ERCOT DELAYS DATA CENTER REVIEWS UNTIL APRIL 2027, BLOOMBERG REPORTS. NEW DATA CENTERS NEED THESE REVIEWS TO CONNECT TO THE POWER GRID. ERCOT NOW EXPECTS TO FINISH REVIEWS BY",
@@ -6153,6 +6151,8 @@
     "Exclusive: OpenAI's first AI device, a screenless speaker from Jony Ive's team, has been delayed, and the company now wants it to offer at least one use for business customers.",
     "Exclusive: Alibaba, ByteDance and Tencent are pushing to shrink their long-term memory chip contracts with Samsung and SK Hynix as U.S. restrictions cut their supply of AI chips.",
     "we’re rolling out muse to the glasses! just ask your muse to try it!",
-    "Exclusive: Models from Anthropic, Google and Meta agents struggle with honesty, memory and social cues. According to a new Scale AI benchmark, even the top model solved just 51.8% of everyday general tasks."
+    "Exclusive: Models from Anthropic, Google and Meta agents struggle with honesty, memory and social cues. According to a new Scale AI benchmark, even the top model solved just 51.8% of everyday general tasks.",
+    "The revised FY2027 NDAA has stalled three times in the House, but its MATCH Act provisions could be reintroduced in 2027. If enacted, the controls could constrain China’s fab expansion in the near term.",
+    "GTE has launched Edge, an AI agent for financial research and trading. It can analyze market data, track trader positioning, send market alerts and build custom dashboards from a single prompt."
   ]
 }
