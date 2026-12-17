@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2125946564715971059",
-    "2125969190268150086",
-    "2125707366989742468",
     "2125662309955813629",
     "2125673700032905321",
     "2125708508024975657",
@@ -2999,14 +2996,12 @@
     "2133549014155170144",
     "2133557012457726115",
     "2133561810985074817",
-    "2133562869837148592"
+    "2133562869837148592",
+    "2133564307506106717",
+    "2133564370517110906",
+    "2133564903776829756"
   ],
   "title_hashes": [
-    "cee04b2d822fe49d",
-    "9a918dba59fef649",
-    "e38b0e17e9094807",
-    "349cea30298faaf3",
-    "20bea26fbbc705c1",
     "a67ca3367aab6497",
     "94712b8fb7184c94",
     "9c43d080dd144ada",
@@ -6001,12 +5996,14 @@
     "0935df4e51254a5b",
     "e656a122f079a58f",
     "1fa2ea8dd5f80f26",
-    "fcb749bd520e7dc6"
+    "fcb749bd520e7dc6",
+    "26bfa03777395a5e",
+    "2e00950cd7e03d5a",
+    "55554ddcc18d497d",
+    "efcf82daf819d8fe",
+    "7dae339fa789ca20"
   ],
   "recent_titles": [
-    "Fun tracking GPU pricing gen on gen and what that may signal about the future value of compute and value of the workload. New report. The Generational Monetization of Compute",
-    "U.S. 🇺🇸 Treasury Secretary Scott Bessent says the Fed did a “horrendous job” on inflation under Biden and hopes it doesn’t overtighten now.",
-    "U.S. 🇺🇸 Treasury Secretary Scott Bessent says a slowdown in AI spending “could have even been healthy.” “You get rid of some of the froth.” He says he’s not worried about debt or financial stability given the profitability of companies like Microsoft, Meta, Goog",
     "ANTHROPIC $ANT COULD SELL $10 BILLION OR MORE IN BONDS IN EARLY 2027, A SENIOR DEBT BANKER TELLS THE FT A FORMAL CREDIT RATING IS DUE IN THE NEW YEAR. AN INVESTMENT-GRADE RATING WOULD OPEN UP AN $8.6 TRILL",
     "Introducing Perplexity Guardian - a new family of cyber models, starting with Guardian 1 Decider, a simple yet effective detection model that can screen live logs and agent sessions. Outperforms anything else out there at a fraction of the cost.",
     "Some more major upgrades with two new live models out today: Gemini Live Duplex 1 and Gemini Live 1. These models are advancing both the frontier of natural, real-time conversation and the production voice agents developers build at scale.",
@@ -6153,6 +6150,9 @@
     "🚢 something cool in few hours",
     "On US data, weekly initial jobless claims fell even further below 200,000, coming in at 181,000 and beating consensus expectations of 195,000.",
     "Texas grid operator ERCOT has confirmed 1.63 GW of base-load power capacity for Galaxy Digital’s $GLXY Helios data center campus, reducing uncertainty around its access to power.",
-    "Build it before you build it. ✈️ Aircraft engineers test designs virtually long before a plane takes flight."
+    "Build it before you build it. ✈️ Aircraft engineers test designs virtually long before a plane takes flight.",
+    "Broken LTAs...",
+    "BREAKING: US House Speaker Mike Johnson says Congress is likely to override President Trump's veto of the Epstein files bill, setting up the potential first presidential veto override since January 2021.",
+    "Micron $MU and Wolfspeed $WOLF announced a $600 million strategic partnership, including a $200 million equity investment by Micron at a 20% premium."
   ]
 }
