@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125797953965072554",
     "2125488568101736872",
     "2125812805534183923",
     "2125816458911600681",
@@ -2999,10 +2998,10 @@
     "2133457456407970190",
     "2133481214774567198",
     "2133442288944869591",
-    "2133363030872473915"
+    "2133363030872473915",
+    "2133486146906972664"
   ],
   "title_hashes": [
-    "c23c8ab4a4e3aa0d",
     "3042d8ba30265408",
     "7385717911ceca26",
     "c37b98cb20d77b9c",
@@ -6001,10 +6000,10 @@
     "ae5faa61f4f10b29",
     "31106e10ea382ae3",
     "55d9092c72197797",
-    "a4a8286cde2181df"
+    "a4a8286cde2181df",
+    "7fd844b0fd94235d"
   ],
   "recent_titles": [
-    "Exclusive: OpenAI executives have discussed going public in the spring, after Anthropic's shares climbed 56% above their IPO price.",
     "Perplexity Computer creates millions of isolated SPACE sandboxes a day. We are partnering with @CrowdStrike to let our Enterprise customers run SPACE sandboxes with Crowdstrike’s Falcon sensor inside them.",
     "The U.S. Justice Department was hit by an AI-powered cyberattack on its emergency alert system, Forbes reports. Hackers exploited a flaw in Microsoft’s $MSFT web server software.",
     "A single missed bug can cost a chipmaker up to $100 million and delay a launch by a year. @VoltaiOfficial just launched Bitlevel, an AI tool that finds flaws in chip designs and shows engineers how to reproduce them.",
@@ -6153,6 +6152,7 @@
     "Tour the World Using Internet Photos paper:",
     "japan is loving muse video 2",
     "Thank you Grok for being so rational.",
-    "The end goal is current Vision Pro functionality in something the size and shape of glasses with less immersion"
+    "The end goal is current Vision Pro functionality in something the size and shape of glasses with less immersion",
+    "lofi muse video 2 to study to/relax"
   ]
 }
