@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125961876597252376",
-    "2125980206053708183",
     "2125983454097543386",
     "2125983591389974980",
     "2125977040574959852",
@@ -2999,11 +2997,11 @@
     "2133565713986306222",
     "2133569199071265210",
     "2133569665897210100",
-    "2133570206199115819"
+    "2133570206199115819",
+    "2133571772985536591",
+    "2133571523403546862"
   ],
   "title_hashes": [
-    "33d97bc96a3851f7",
-    "c01de96af1a4aeb6",
     "d483bf74f375b5c0",
     "5941cd1c917d987b",
     "b69438dbda897f1d",
@@ -6001,11 +5999,11 @@
     "66ad0afbe2666a82",
     "94179a6c285c951b",
     "8d91115cfc01cbef",
-    "f6b7e265d67c8b02"
+    "f6b7e265d67c8b02",
+    "058f2b66bab899de",
+    "8395c30e714b9563"
   ],
   "recent_titles": [
-    "Google just launched Gemini Live Duplex 1, an experimental AI model that can see, listen and speak simultaneously. It debuted at #1 on the Artificial Analysis Speech-to-Speech Index with a score of 90.9.",
-    "Here are the benchmark results for Google’s Gemini Live Duplex 1:",
     "Another very interesting thing we have been hearing from enterprises is them running Mythos in parallel to their code development to make sure all software/products, etc., are hardened in real time.",
     "Despite their reliance on advanced 5nm and 7nm nodes, China’s major intelligent driving chips appear to be weathering the latest U.S. export curbs, with several already securing regulatory clearance.",
     "Broadcom invested $5 million in Hyperlight, people familiar with the deal told The Information. The startup makes chips that use light to move large amounts of data at high speeds inside AI data centers.",
@@ -6153,6 +6151,8 @@
     "The Chinese hyperscalers are just playing hardball by demanding price cuts here. There’s no way the Big Three memory makers will give in. What worries me is how long it’ll take U.S. hyperscalers to absorb the volumes originally earmarked for China.",
     "MICRON PLANS $25 BILLION HBM PACKAGING PLANT IN NEW YORK The Marcy facility will be Micron’s $MU first U.S. advanced packaging site for HBM, the high-speed memory used in AI chips.",
     "US 🇺🇸 COMMERCE SECRETARY LUTNICK SAYS HE EXPECTS ALICE HUANG, THE FORMER MEGASPEED EXECUTIVE, TO BE INDICTED \"VERY SOON\"",
-    "Here’s Howard Lutnick’s full opening statement at today’s Senate hearing on export controls. He says the U.S. is on track to produce 40–50% of the advanced chips it needs."
+    "Here’s Howard Lutnick’s full opening statement at today’s Senate hearing on export controls. He says the U.S. is on track to produce 40–50% of the advanced chips it needs.",
+    "U.S. 🇺🇸 Commerce Secretary Lutnick says Jensen Huang texted him that H200 export licenses for China cost Nvidia $40 billion in sales.",
+    "BREAKING: The S&P 500 extends gains to over +1.5% on the day as US Commerce Secretary Lutnick's Senate testimony begins."
   ]
 }
