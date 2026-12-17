@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126375863121834116",
-    "2126376500584702103",
     "2126388636325499201",
     "2126390700660920546",
     "2126398247552037042",
@@ -2999,12 +2997,11 @@
     "2133627496352661822",
     "2133608691312329059",
     "2133623280338657624",
-    "2133624759003001014"
+    "2133624759003001014",
+    "2133585773995622415",
+    "2133629258794938698"
   ],
   "title_hashes": [
-    "d3d384123d48dfac",
-    "a96ed3e029c87330",
-    "8d6d43580c0d8f49",
     "0eee4c8c01bbf21c",
     "6da83920c6358310",
     "34cf10c4037207da",
@@ -6001,11 +5998,12 @@
     "2b74096c013fd91a",
     "f9e20c60ef56b530",
     "dd1f25057fbbeeb1",
-    "a3a5ce0789dce0f7"
+    "a3a5ce0789dce0f7",
+    "07f157c6eb209e30",
+    "7b2d2cac276225dc",
+    "d9674a59387d0fec"
   ],
   "recent_titles": [
-    "gotta be well versed in refresh cycles when it happens.",
-    "there was a time where we typed the code by hand, imagining every character and using our actual fingers",
     "Elon denied a Reuters report that Broadcom and SpaceX are jointly developing an ASIC.",
     "try out muse video 2! worth the hype imo",
     "great cinema",
@@ -6153,6 +6151,8 @@
     "Hedra just launched mINT, a tool that fixes errors in AI world models without costly retraining, a process that can take over 1,000 GPU-hours to improve a single skill.",
     "I don't know if China will ever be able to match US semi companies across accelerators, CPUs, and networking, (all required to actually compete) but I don't see them ever stop trying.",
     "The Information | TITV | December 17, 2026",
-    "🚨 MODEL LAUNCH ALERT🚨 1/ we’re bringing muse realtime voice, the model powering voice in muse, to the api! it’s a conversational speech model on the pareto frontier that delegates to reasoning and agentic text backends, to deliver top-tier performance"
+    "🚨 MODEL LAUNCH ALERT🚨 1/ we’re bringing muse realtime voice, the model powering voice in muse, to the api! it’s a conversational speech model on the pareto frontier that delegates to reasoning and agentic text backends, to deliver top-tier performance",
+    "Powell made this point in 2022. Someone asked him what he'd look for to see whether expectations were coming unglued, and his answer was essentially that the point is not to see it, because by then it's too late.",
+    "thanks to the ~1,500 of you for celebrating Gemini 4 with us last week from 3D on Neon and agentic video evals to a 3D-printed robot dog running Gemini on a Raspberry Pi we asked founders at Gemini 4 Night in San Francisco what changed when Gemini 4"
   ]
 }
