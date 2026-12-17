@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125870759243620650",
     "2125872083393446092",
     "2125877031816630636",
     "2125887732035867002",
@@ -2999,11 +2998,10 @@
     "2133542656269865385",
     "2133545512531787780",
     "2133546041534210054",
-    "2133547913024569385"
+    "2133547913024569385",
+    "2133549730299064398"
   ],
   "title_hashes": [
-    "7dc0be61f14d3b28",
-    "c18659629a2874ea",
     "f42d025fd3956621",
     "376cdffed0c0aae5",
     "700fa820869ddaf8",
@@ -6001,10 +5999,11 @@
     "3ea7dae47ab2bd1d",
     "6b32fab6433c6748",
     "0364a8e2b97f4a34",
-    "3f38947c474ae8be"
+    "3f38947c474ae8be",
+    "b2012f4fa185c532",
+    "5ed9bcf3604825db"
   ],
   "recent_titles": [
-    "Private equity firms are buying AI consultancies to build custom tools for the companies they own.",
     "📺 Today on TITV Tune in at 10 am PT / 1 pm ET on:",
     "PRINCIPAL FINANCIAL $PFG CEO SAYS A CYBERATTACK CAUSED THE 12-DAY OUTAGE THAT FROZE 401(K) TRANSACTIONS, WITH SIGNS THAT AI WAS INVOLVED: CNBC",
     "BREAKING: The S&P 500 is now on track for its 4th consecutive monthly decline, set to mark its longest monthly losing streak since 2011. This would also be its 3rd-longest losing streak since 2000.",
@@ -6153,6 +6152,7 @@
     "Cleveland Fed President Beth Hammack says she's worrying about \"an inflationary mindset\" taking hold: \"I expect the Committee will need to raise rates a few more times in 2027.\"",
     "The \"end of the world\" trade is very nervous right now. Calls for a stock market collapse and the bursting of the \"AI bubble\" are everywhere. However, this trade appears to be at an increasing risk of an unwind.",
     "$GOOGL co-founder Sergey Brin is reportedly increasingly deciding which AI projects get chips, sometimes without consulting CEO Sundar Pichai, the FT reports. Brin has no formal operating role and controls 25% of Alphabet’s voting power.",
-    "BMO expects $GOOGL to be the best-performing mega-cap stock in 2027, citing its full-stack AI strategy, growing TPU sales and improving foundational AI models."
+    "BMO expects $GOOGL to be the best-performing mega-cap stock in 2027, citing its full-stack AI strategy, growing TPU sales and improving foundational AI models.",
+    "Cerence $CRNC plans to run its xUI platform on Nvidia’s DRIVE AGX Thor, bringing AI to cars that can see, listen and answer questions about their surroundings. It can work with existing infotainment systems."
   ]
 }
