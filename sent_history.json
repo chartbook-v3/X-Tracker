@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2126572259896623544",
-    "2126569877221621795",
-    "2126573369726578946",
     "2126582346937930238",
     "2126632186053050655",
     "2126647880987422755",
@@ -2999,12 +2996,12 @@
     "2133674888447848764",
     "2133624836899717201",
     "2133674846479589546",
-    "2133676046763606430"
+    "2133676046763606430",
+    "2133676131924500583",
+    "2133676688894796269",
+    "2133677528049234393"
   ],
   "title_hashes": [
-    "a59cc6fcda6bec02",
-    "7c1002dbcc724aa8",
-    "fc69881e1c61d5ad",
     "9b70e55f2f72bc00",
     "5831bf75790df19b",
     "3919ae0290322068",
@@ -6001,11 +5998,12 @@
     "1a063495960a5910",
     "6da15e3fa1d275e7",
     "737b91564c5f0236",
-    "8c47bb04e317a798"
+    "8c47bb04e317a798",
+    "a29765deaef05605",
+    "d5e260707adcce59",
+    "578b15003037ccdc"
   ],
   "recent_titles": [
-    "Cerence $CRNC plans to run its xUI platform on Nvidia’s DRIVE AGX Thor, bringing AI to cars that can see, listen and answer questions about their surroundings. It can work with existing infotainment systems.",
-    "$MU downgrade at Wells Fargo:",
     "THE ECB 🇪🇺 RAISES ITS DEPOSIT RATE TO 2.75% FROM 2.5%, AS EXPECTED IT SAYS THE ENERGY SHOCK THAT STARTED IN MARCH HAS PROVED MORE PERSISTENT STAFF NOW SEE INFLATION AT 3.1% IN 2026 AND 2027, BACK TO 2% IN 2",
     "BREAKING: President Trump says he will veto the Epstein Files Transparency Act II “again and again” and calls it an “unconstitutional bill.”",
     "Trump says he’ll veto the Epstein files bill “again and again” if Congress sends it back, warning that the DOJ will be consumed by Epstein again if lawmakers override his veto today.",
@@ -6153,6 +6151,8 @@
     "Micron expects industry DRAM shipment growth to slow from the high 20% range in 2026 to the low 20% range in 2027 and 2028, with NAND growth in the low-to-mid 20% range both years.",
     "4/ this model already powers millions of conversations in muse. huge amount of work from teams across meta on this one. more here →",
     "BREAKING: Nike stock, $NKE, falls after the company reports an -8% decline in North America revenue and a -29% decline in Greater China sales. Nike says sales declined in all of its major geographic markets.",
-    "$MU is sold out of high-bandwidth memory for 2027, with pricing & volumes finalized. Announced its first custom HBM5 program."
+    "$MU is sold out of high-bandwidth memory for 2027, with pricing & volumes finalized. Announced its first custom HBM5 program.",
+    "Meta plans to launch Muse for Enterprise in the first half of 2027, according to an internal memo.",
+    "Micron $MU CEO: \"In calendar 2026, we expect total DRAM and NAND industry revenue to be approximately $1 TRILLION, which is projected to be more than 50% of the semiconductor industry.\""
   ]
 }
