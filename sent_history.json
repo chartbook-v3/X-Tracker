@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125799278782431401",
     "2125797953965072554",
     "2125488568101736872",
     "2125812805534183923",
@@ -2999,10 +2998,10 @@
     "2133459549306941766",
     "2133457456407970190",
     "2133481214774567198",
-    "2133442288944869591"
+    "2133442288944869591",
+    "2133363030872473915"
   ],
   "title_hashes": [
-    "0fea214e83e3ceeb",
     "c23c8ab4a4e3aa0d",
     "3042d8ba30265408",
     "7385717911ceca26",
@@ -6001,10 +6000,10 @@
     "0f28b7c3289caf80",
     "ae5faa61f4f10b29",
     "31106e10ea382ae3",
-    "55d9092c72197797"
+    "55d9092c72197797",
+    "a4a8286cde2181df"
   ],
   "recent_titles": [
-    "As the AI computing race intensifies, global tech giants are securing upstream laser chip capacity.",
     "Exclusive: OpenAI executives have discussed going public in the spring, after Anthropic's shares climbed 56% above their IPO price.",
     "Perplexity Computer creates millions of isolated SPACE sandboxes a day. We are partnering with @CrowdStrike to let our Enterprise customers run SPACE sandboxes with Crowdstrike’s Falcon sensor inside them.",
     "The U.S. Justice Department was hit by an AI-powered cyberattack on its emergency alert system, Forbes reports. Hackers exploited a flaw in Microsoft’s $MSFT web server software.",
@@ -6153,6 +6152,7 @@
     "IDEdit IDentity-Preserving Post-Training for Faithful Video Editing paper:",
     "Tour the World Using Internet Photos paper:",
     "japan is loving muse video 2",
-    "Thank you Grok for being so rational."
+    "Thank you Grok for being so rational.",
+    "The end goal is current Vision Pro functionality in something the size and shape of glasses with less immersion"
   ]
 }
