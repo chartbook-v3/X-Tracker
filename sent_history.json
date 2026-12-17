@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125638790593274259",
     "2125639418849714280",
     "2125640216530882666",
     "2125640464863056148",
@@ -2999,11 +2998,10 @@
     "2133345734464520634",
     "2133349742088466617",
     "2133350180275863985",
-    "2133323626653069321"
+    "2133323626653069321",
+    "2133327904079528104"
   ],
   "title_hashes": [
-    "55fd978983540160",
-    "c219729699a548cd",
     "9571679390709c5d",
     "a522124d09d02560",
     "e0990b878641b1fc",
@@ -6001,10 +5999,11 @@
     "9058ec5b655e27b1",
     "795f4317a547ec64",
     "d5fea00c947a7e5b",
-    "51c6ec6d7ba01b49"
+    "51c6ec6d7ba01b49",
+    "26e53f468b84adc4",
+    "568d9a04b9ccaad5"
   ],
   "recent_titles": [
-    "$META SAYS IT HIT ITS 2026 DATA CENTER CAPACITY TARGET AHEAD OF SCHEDULE & IS ALREADY BUILDING FOR 2027",
     "BREAKING: AMD stock, $AMD, surges +7% on reports that President Trump is willing to expand US semiconductor exports to China.",
     "UNITEDHEALTH $UNH SAYS IT HAS DROPPED NEARLY TWO-THIRDS OF ITS INSURANCE APPROVAL REQUIREMENTS FOR CHILDREN UNDER 18",
     "Jabil says major cloud providers are giving it a bigger share of their AI hardware business, with demand still far outpacing supply. $JBL AI revenue is on track to more than triple in just two years.",
@@ -6153,6 +6152,7 @@
     "Perplexity is well liked by regulatory and litigation teams in law firms. We are actively signing new law firms as customers and existing law firms are expanding their enterprise Perplexity commitment.",
     "LOUISIANA REGULATORS APPROVE 7 NEW GAS POWER PLANTS TO SERVE $META’S BIGGEST DATA CENTER, A $50 BILLION PROJECT THE PLANTS WILL SUPPLY MORE THAN 5.2 GW OF ELECTRICITY, OVER FOUR TIMES THE PEAK POWER D",
     "TRUMP SAYS AMAZON & MICROSOFT WILL SIGN THE WHITE HOUSE'S VOLUNTARY AI SAFETY PLEDGE COMPANIES THAT SIGN AGREE TO SAFETY CONTROLS & OUTSIDE AUDITS OF THEIR AI GOOGLE, META, NVIDIA, OPENAI, ANTHROPIC & S",
-    "4/ it can also keep a scene going. extension picks up from the last frame of any video and carries the motion, lighting, audio and dialogue forward, so you can chain videos together into a longer film. check out this video from @Unca"
+    "4/ it can also keep a scene going. extension picks up from the last frame of any video and carries the motion, lighting, audio and dialogue forward, so you can chain videos together into a longer film. check out this video from @Unca",
+    ".@reidhoffman on why we need to keep open-weight models out of the hands of bad actors: \"...rogue actors, rogue states, criminal organizations, terrorists, etc. can't then pull it to then go, okay, now I'm going to remodel this myself for doing attacks on, Western"
   ]
 }
