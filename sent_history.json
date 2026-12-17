@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125769316427784671",
     "2125763140314882385",
     "2125791910543360088",
     "2125797463047258119",
@@ -2999,11 +2998,10 @@
     "2133401907532378210",
     "2133457275151131074",
     "2133463713604853814",
-    "2133460178498728431"
+    "2133460178498728431",
+    "2133459549306941766"
   ],
   "title_hashes": [
-    "f87b14c43db7a6aa",
-    "47c30b3caa02009a",
     "dd401e5547b1c744",
     "e60af2e97c5c694c",
     "f8fab14922160f5f",
@@ -6001,10 +5999,11 @@
     "d833292b4863b07c",
     "b4d3d20909ac8d48",
     "18a099df59d43d49",
-    "1fe1399f8bc1049d"
+    "1fe1399f8bc1049d",
+    "31f9d1535fa2dcfb",
+    "0136c96e26122982"
   ],
   "recent_titles": [
-    "OPENAI COULD GO PUBLIC THIS SPRING Some executives have discussed making the IPO filing public as early as late February, The Information reports. It would be the third trillion-dollar IPO in less than a year, after SpaceX and Anthropic.",
     "The tools we have at our disposal now can only make research and scholarly work more impactful. AI helps us access and disseminate knowledge, it helps us answer questions and solve problems.",
     "BREAKING: OpenAI executives are discussing a potential spring IPO, potentially filing public IPO paperwork as early as late-February, per The Information.",
     "Replit acquired open-source coding startup Cline for a price close to its last valuation of $110 million, The Information has learned. That works out to roughly $6.5 million in stock for each of Cline’s 17 engineers and researchers.",
@@ -6153,6 +6152,7 @@
     "Unless Jokic threatened to walk I don’t know why they’d trade Cleveland’s first in 31. That’s insane.",
     "Bullish for ARR",
     "music videos on demand w/muse video 2",
-    "#TSMC announced an additional $22.6 billion investment to establish a new fab campus in #Texas, initially targeting #2nm production, and plans to seek state incentives for the project."
+    "#TSMC announced an additional $22.6 billion investment to establish a new fab campus in #Texas, initially targeting #2nm production, and plans to seek state incentives for the project.",
+    "IDEdit IDentity-Preserving Post-Training for Faithful Video Editing paper:"
   ]
 }
