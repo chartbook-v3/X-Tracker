@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125851320997605562",
     "2125763056059777481",
     "2125790980599067018",
     "2125864501019070680",
@@ -2999,11 +2998,10 @@
     "2133532880869486765",
     "2133532785948156219",
     "2133533089506922949",
-    "2133533845526036873"
+    "2133533845526036873",
+    "2133532734501060609"
   ],
   "title_hashes": [
-    "baa09af108301c61",
-    "6164b8df996827fc",
     "4d2f1d19c4db2b96",
     "00e88b130688290d",
     "74f1aad8b6f0208c",
@@ -6001,10 +5999,11 @@
     "9593f2d8fa634ebf",
     "779bd6914b777277",
     "2d01f97fc947d1ca",
-    "06299662ae413e57"
+    "06299662ae413e57",
+    "492c677efb0657ca",
+    "23ec4059397bcee1"
   ],
   "recent_titles": [
-    "A few things I want to highlight here: 1. @denisyarats and @andrewgwils are building a great research team at Perplexity and have an exciting roadmap for multi-agent RL. This is the start of more papers and releases. 2.",
     "Cognition, the startup behind AI coding agent Devin, has acquired crypto auditor Zellic in its second cybersecurity deal in under two months. Zellic has worked with Polymarket and the Solana Foundation.",
     "DAMN DeepSeek v4.1 1214 dropped just 2 days ago",
     "There is no way around having persistent cyber agents running at all times.",
@@ -6153,6 +6152,7 @@
     "FACTSET $FDS Q1’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $643.8M (Est. $643M) 🟡; +6% YoY 🔹 Organic Revenue: +6.1% 🔹 Adj. EPS: $5.25 (Est.",
     "GENERAL MILLS $GIS Q2’27 EARNINGS HIGHLIGHTS 🔹 Net Sales: $4.7B (Est. $4.71B) 🔴; -4% YoY 🔹 Adj. EPS: $1.06 (Est.",
     "THE BANK OF ENGLAND 🇬🇧 UNEXPECTEDLY HOLDS RATES AT 4% IN A 5-4 VOTE. MARKETS & ECONOMISTS HAD EXPECTED A HIKE TO 4.25%",
-    "$IREN has delivered its first managed Kubernetes cluster to a customer at its Mackenzie data center in British Columbia, bringing its first managed AI cloud capacity online. The cluster runs on Nvidia B300 GPUs."
+    "$IREN has delivered its first managed Kubernetes cluster to a customer at its Mackenzie data center in British Columbia, bringing its first managed AI cloud capacity online. The cluster runs on Nvidia B300 GPUs.",
+    "BREAKING: Moderna stock, $MRNA, surges over +40% after early trial results indicate that its personalized cancer vaccine, with Merck's Keytruda, could delay cancer recurrence in patients with bladder cancer."
   ]
 }
