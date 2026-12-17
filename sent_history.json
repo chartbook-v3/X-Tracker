@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126064597039997254",
-    "2126066121333715109",
     "2125989107121963063",
     "2126045409613385834",
     "2126040550239576118",
@@ -2999,12 +2997,11 @@
     "2133590900085535105",
     "2133591347538063388",
     "2133591907980997110",
-    "2133592942871027869"
+    "2133592942871027869",
+    "2133593292998869309",
+    "2133593555310711155"
   ],
   "title_hashes": [
-    "4d6d2625571f91b5",
-    "99e734db1cb96965",
-    "4420aafc4fe78cdd",
     "76f33ad602780ca3",
     "3f5eeb45c943e2a8",
     "b75e143d900d4a09",
@@ -6001,11 +5998,12 @@
     "61d93df51f696d27",
     "259e1cbbce9b8821",
     "3146f9006d285cbc",
-    "c0972eb812d6ca9f"
+    "c0972eb812d6ca9f",
+    "ccc8aa6694cfa03b",
+    "41581a5439c3ccf7",
+    "3b76bdf740c9c6fc"
   ],
   "recent_titles": [
-    "And at some point - hopefully - the enclosed form-factor makes a comeback in something far lighter and more practical. And with work on the OS and content continuing, the software platform will be more than ready for it.",
-    "Axiom Math says its AI agents found dozens of bugs in OpenSSL, software that helps secure 3.2 billion devices worldwide These issues had gone unnoticed despite decades of testing and code reviews In under a month, the agents generated over 11 million li",
     "🚨 MODEL LAUNCH 🚨 1/ muse video 2 & muse image 2 are here! the model now generates, extends & edits, with audio made alongside the picture. taking video generation from single clips to whole stories. check out this video that @henrydaubrez made:",
     "The midterms gave Democrats full control of government in 22 states, up from 16. Those states accounted for about half of U.S. new-car sales last year, making them central to an effort to revive EV incentives at the state level.",
     "raven-1 is now free on OpenRouter through Dec 31. Go eval all your agent runs",
@@ -6153,6 +6151,8 @@
     "US 🇺🇸 COMMERCE SECRETARY LUTNICK SAYS COMMERCE IS WORKING ON A RULE THAT WOULD REQUIRE CHIP COMPANIES TO BUILD IN SOFTWARE THAT SHUTS A CHIP DOWN IF IT GOES TO 🇨🇳 CHINA",
     "US 🇺🇸 COMMERCE SECRETARY LUTNICK SAYS HE DOESN'T THINK NVIDIA CEO JENSEN HUANG SHOULD BE INDICTED DOESN'T THINK HUANG KNEW MEGASPEED WAS SMUGGLING OR PUT NATIONAL SECURITY AT RISK",
     "BREAKING: In a 415-5 vote, the US House of Representatives has voted to override President Trump's veto of the Epstein Files Transparency Act II.",
-    "FERC 🇺🇸 has approved Energy Transfer’s 17.8-mile Green Chile natural gas pipeline, which will supply Oracle’s $ORCL $165 billion Project Jupiter data center in New Mexico, built for OpenAI."
+    "FERC 🇺🇸 has approved Energy Transfer’s 17.8-mile Green Chile natural gas pipeline, which will supply Oracle’s $ORCL $165 billion Project Jupiter data center in New Mexico, built for OpenAI.",
+    "The U.S. 🇺🇸 House has passed a bill banning Chinese 🇨🇳 cars from the U.S. market. Automakers with more than 25% Chinese ownership would be barred, with the threshold falling to 20% after 2029.",
+    "US 🇺🇸 COMMERCE SECRETARY LUTNICK SAYS A RULE BLOCKING US DATA CENTERS FROM SERVING CHINESE 🇨🇳 CUSTOMERS REMOTELY SHOULD BE PUBLISHED IN THE NEXT COUPLE OF WEEKS"
   ]
 }
