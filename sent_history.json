@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126515129005363529",
     "2126493879423611218",
     "2126494655025942538",
     "2126495819477991508",
@@ -2999,11 +2998,10 @@
     "2133672399379873824",
     "2133673008145498177",
     "2133673603673862497",
-    "2133673854430302414"
+    "2133673854430302414",
+    "2133672576673026071"
   ],
   "title_hashes": [
-    "628819cb46e78264",
-    "87f2ab7ce2a95ad0",
     "860c1366f2fcd675",
     "b3fd832c695d9a6b",
     "bcb2ecd059ffc187",
@@ -6001,10 +5999,11 @@
     "3023fd27543737be",
     "aa10d36262e9f294",
     "35cbbe899939e255",
-    "9f84f91d5e815390"
+    "9f84f91d5e815390",
+    "5eea48c458dbd05e",
+    "66ec5539aa33a290"
   ],
   "recent_titles": [
-    "Could AI servers outpace smartphones in adopting #LPDDR6? #Samsung expects GPU and CPU suppliers to adopt LPDDR6-based SOCAMMs in 2027, but high costs could delay widespread smartphone adoption until late 2028 or 2029. 💡More:",
     "Cleveland Fed President Beth Hammack says she's worrying about \"an inflationary mindset\" taking hold: \"I expect the Committee will need to raise rates a few more times in 2027.\"",
     "The \"end of the world\" trade is very nervous right now. Calls for a stock market collapse and the bursting of the \"AI bubble\" are everywhere. However, this trade appears to be at an increasing risk of an unwind.",
     "$GOOGL co-founder Sergey Brin is reportedly increasingly deciding which AI projects get chips, sometimes without consulting CEO Sundar Pichai, the FT reports. Brin has no formal operating role and controls 25% of Alphabet’s voting power.",
@@ -6153,6 +6152,7 @@
     "MICRON $MU EXPECTS THE GLOBAL MARKET FOR HBM, THE STACKED CHIPS USED WITH AI PROCESSORS, TO TRIPLE FROM A YEAR EARLIER IN 2027 & REACH CLOSE TO $200B",
     "with Managed Agents on the Gemini API, one API call spins up a hosted Linux sandbox where agents can: - write & execute code - manage files & search the web - create triggers & run on schedules now you can manage & observe them in Google AI Studio ht",
     "MICRON $MU EXPECTS NEXT-GENERATION HBM4 SHIPMENTS TO SURPASS HBM3E IN EARLY 2027",
-    "MICRON $MU HAS ABOUT $172B OF CONTRACTED FUTURE REVENUE STILL TO BE BOOKED; UP FROM ABOUT $150B LAST QTR."
+    "MICRON $MU HAS ABOUT $172B OF CONTRACTED FUTURE REVENUE STILL TO BE BOOKED; UP FROM ABOUT $150B LAST QTR.",
+    "We’re publishing our first Public Benefit Impact Report that shows how we’re working toward our mission of ensuring AGI benefits all of humanity."
   ]
 }
