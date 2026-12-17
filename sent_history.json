@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126328596629475470",
     "2126347119699149227",
     "2126350801258041353",
     "2126345004746707119",
@@ -2999,10 +2998,10 @@
     "2133584492027584606",
     "2133608327309353331",
     "2133592561763909813",
-    "2133600370517811385"
+    "2133600370517811385",
+    "2133620236817457204"
   ],
   "title_hashes": [
-    "e49f7f399e33d8e8",
     "5c720fa46941284e",
     "45987d005e1ce47f",
     "01c8a559c85dc457",
@@ -6001,10 +6000,10 @@
     "c190b0f4eb967bcf",
     "14c7e5c2e35764f8",
     "46d2259e2201f5dc",
-    "542987c6463b16c8"
+    "542987c6463b16c8",
+    "f34818850a9980e1"
   ],
   "recent_titles": [
-    "Palantir CEO Alex Karp on rivals copying $PLTR’s sovereign AI strategy: “They have no idea what they’re copying. They have no idea what it means. The products will never work.",
     "America’s computing buildout is creating opportunities across the supply chain. 🏭 From AI and simulation on the factory floor to new fabs and workforce investments, hear how industry leaders are advancing U.S. manufacturing and creating opportunities for A",
     "muse video 2 🏆",
     "BREAKING: US Treasuries held in Fed custody for foreign official institutions are down to $2.52 trillion, the lowest amount since October 2010.",
@@ -6153,6 +6152,7 @@
     "Your question treats \"mindset\" as a vibe, as if the Fed were raising rates over a feeling. In central banking, \"mindset\" is shorthand for inflation expectations, and expectations are the *main thing* the Fed is trying to control.",
     "Nvidia's plan to rent rather than sell some of its chips could slow its reported revenue growth.",
     "do businesses set prices or inflation traders?",
-    "The mindset doesn't create the cost increases, but it shapes how hard the management team pushes back on what vendors want to invoice and how much of them end up in prices they charge."
+    "The mindset doesn't create the cost increases, but it shapes how hard the management team pushes back on what vendors want to invoice and how much of them end up in prices they charge.",
+    "We rewrote Perplexity harness from scratch to adapt to Code Mode, and turns out we surpassed all other harnesses for software engineering as a result of it. We’re sharing a research blog on how we did it."
   ]
 }
