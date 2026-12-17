@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125819897167171836",
-    "2125824585027272727",
     "2125707372761088490",
     "2125707377093824585",
     "2125752978787454988",
@@ -2999,13 +2997,11 @@
     "2133496902536827201",
     "2133498494271000832",
     "2133496326977626183",
-    "2133484791043690515"
+    "2133484791043690515",
+    "2133499247727358227",
+    "2133502205760311765"
   ],
   "title_hashes": [
-    "c5c2aaa954a25ed2",
-    "9928c5ab108e2923",
-    "e8d1ef6754432853",
-    "754d65577866f037",
     "049ad890d62114a0",
     "00921063ade46953",
     "4bd596cd2f719fcd",
@@ -6001,11 +5997,13 @@
     "c6066433b67688a5",
     "8c631255716d0de1",
     "205faaec7027afc5",
-    "9933b83a37b0dfb4"
+    "9933b83a37b0dfb4",
+    "cdbb521cd72b4718",
+    "448ed850a866ffc9",
+    "11a85b21767a5bef",
+    "69a979f9fb58643d"
   ],
   "recent_titles": [
-    "GIORGIO ARMANI’S FASHION HOUSE AGREES TO SELL A 15% STAKE AS DIRECTED IN HIS WILL Giorgio Armani spent five decades keeping the 🇮🇹 fashion empire he built in 1975 independent.",
-    "Commerce Secretary Howard Lutnick raised last-minute concerns about how OpenAI’s GPT-6.2 models handled cybersecurity questions, delaying their release by about a week, The Information has learned.",
     "Grok @Bot upgrades",
     "VulcanBench on Muse Ember 1.1",
     "I was joking in the above post, but the majority of these cyberattacks are of Chinese origin (done by sophisticated hackers as well as amateurs) using DeepSeek or GLM",
@@ -6153,6 +6151,8 @@
     "TODAY'S KEY EVENTS (THU, DEC 17) EU Leaders Summit in Brussels 07:00: Bank of England Rate Decision 08:15: ECB Rate Decision 08:30: US Initial Jobless Claims 08:30: US Philly Fed Manufacturing Index 08:30: US Housing Starts 09:00: Commerce S",
     "ELON MUSK DENIES A REUTERS REPORT THAT SPACEX IS BUILDING ITS OWN AI CHIP WITH BROADCOM $AVGO, CALLING IT \"NOT TRUE\"",
     "SK hynix President Kwak Noh-jung said the company’s contract prices have not fallen despite recent declines in DRAM and NAND flash spot prices, according to Korean media reports.",
-    "Yet another supply chain bottleneck in Japan... Japan’s HORIBA accounts for 60% of the global market for mass flow controllers (MFCs), and these components are reportedly in extremely short supply right now."
+    "Yet another supply chain bottleneck in Japan... Japan’s HORIBA accounts for 60% of the global market for mass flow controllers (MFCs), and these components are reportedly in extremely short supply right now.",
+    "NanoRelive Interactive Video Replay in Real Time paper:",
+    "AMAZON'S AWS SAYS IT WILL PROTECT ALL ITS PUBLIC CONNECTIONS WITH QUANTUM-SAFE ENCRYPTION BY MARCH 2027 90% OF ITS SERVICES ALREADY USE IT. AWS ALSO MOVED UP ITS DEADLINE FOR QUANTUM-SAFE SECURITY CER"
   ]
 }
