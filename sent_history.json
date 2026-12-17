@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125806068374646997",
     "2125763235718541371",
     "2125658710831735267",
     "2125804752512401769",
@@ -2999,11 +2998,10 @@
     "2133528314824528213",
     "2133529903282987127",
     "2133530186721509387",
-    "2133531437433536603"
+    "2133531437433536603",
+    "2133532472042459554"
   ],
   "title_hashes": [
-    "ccdda31059783ddf",
-    "459847a28caa51e4",
     "12bc03e3f8bf276c",
     "e16301151728a4ab",
     "acccffb3f5f8d776",
@@ -6001,10 +5999,11 @@
     "5c1f1e35dc862c28",
     "9163890b8d0f8fd1",
     "a33178182a1744f1",
-    "4f6cde88898fe9ac"
+    "4f6cde88898fe9ac",
+    "11e12853aa3090c1",
+    "d5401e3b10dc94f5"
   ],
   "recent_titles": [
-    "The shortages are clearly not in response to demand. \"It honestly feels like a dead product,\" one Apple retail employee told me. Another: \"In the last three months, I've seen literally one person ask for a demo.\"",
     "Apple has also shrunk its Vision Pro marketing team, which now reports to the head of AirPods marketing rather than the product marketing chief, and its education push has declined.",
     "Apple has turned to social media influencers and YouTube creators to promote the Vision Pro, partly to counter the perception that it was a commercial failure.",
     "Apple is scaling back sales of its $3,699 Vision Pro, Bloomberg reports. Only 3 of its 269 U.S. stores still offer pickup for online orders. Some stores go months without selling a single headset.",
@@ -6153,6 +6152,7 @@
     "$AMZN CEO Andy Jassy says AWS could hit $1 TRILLION in annual revenue in 10 to 20 years and that Amazon will spend “meaningfully more” next year.",
     "Moderna $MRNA and Merck $MRK say their personalized cancer vaccine plus Keytruda met the interim disease-free survival bar for broader testing in a 210-patient Phase 2 trial in high-risk bladder cancer. No new safety signals were reported.",
     "\"Jeff Dean left after Brin tried to cancel an AI chip hardware project he oversaw, then reallocated its compute to Gemini training and RSI\" Discovery Loop has hired a lot of people from the TPU and OpenAI's chip program Looks like the first product from Discove",
-    "Moderna $MRNA & Merck's personalized cancer vaccine, given with Keytruda, MET an early goal on keeping high-risk bladder cancer from coming back in a mid-stage trial. The mRNA shot is built from each patient's own tumor."
+    "Moderna $MRNA & Merck's personalized cancer vaccine, given with Keytruda, MET an early goal on keeping high-risk bladder cancer from coming back in a mid-stage trial. The mRNA shot is built from each patient's own tumor.",
+    "Foxconn says it reported “irregularities” to police and fired staff after Taiwan’s 🇹🇼 TVBS reported that nearly 100 Nvidia chips were stolen from its factory and sold to buyers in Hong Kong and mainland 🇨🇳 China."
   ]
 }
