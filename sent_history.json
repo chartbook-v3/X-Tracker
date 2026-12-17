@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125877031816630636",
     "2125887732035867002",
     "2125884511359807765",
     "2125624951407587588",
@@ -2999,11 +2998,10 @@
     "2133546041534210054",
     "2133547913024569385",
     "2133549730299064398",
-    "2133509570018558463"
+    "2133509570018558463",
+    "2133552436690498043"
   ],
   "title_hashes": [
-    "376cdffed0c0aae5",
-    "700fa820869ddaf8",
     "ed8568c7a3c7c599",
     "4e5863084314c096",
     "cb84dd635548db2e",
@@ -6001,10 +5999,11 @@
     "3f38947c474ae8be",
     "b2012f4fa185c532",
     "5ed9bcf3604825db",
-    "879741e72c3b5921"
+    "879741e72c3b5921",
+    "32697169b10a3b41",
+    "e6216466942d1030"
   ],
   "recent_titles": [
-    "PRINCIPAL FINANCIAL $PFG CEO SAYS A CYBERATTACK CAUSED THE 12-DAY OUTAGE THAT FROZE 401(K) TRANSACTIONS, WITH SIGNS THAT AI WAS INVOLVED: CNBC",
     "BREAKING: The S&P 500 is now on track for its 4th consecutive monthly decline, set to mark its longest monthly losing streak since 2011. This would also be its 3rd-longest losing streak since 2000.",
     "$FICO +8% TD Cowen says FICO could benefit if Bill Pulte becomes U.S. ambassador to the UN. He currently heads the agency that decides which credit scores Fannie Mae and Freddie Mac can use.",
     "The Information | TITV | December 16, 2026",
@@ -6153,6 +6152,7 @@
     "$GOOGL co-founder Sergey Brin is reportedly increasingly deciding which AI projects get chips, sometimes without consulting CEO Sundar Pichai, the FT reports. Brin has no formal operating role and controls 25% of Alphabet’s voting power.",
     "BMO expects $GOOGL to be the best-performing mega-cap stock in 2027, citing its full-stack AI strategy, growing TPU sales and improving foundational AI models.",
     "Cerence $CRNC plans to run its xUI platform on Nvidia’s DRIVE AGX Thor, bringing AI to cars that can see, listen and answer questions about their surroundings. It can work with existing infotainment systems.",
-    "$MU downgrade at Wells Fargo:"
+    "$MU downgrade at Wells Fargo:",
+    "THE ECB 🇪🇺 RAISES ITS DEPOSIT RATE TO 2.75% FROM 2.5%, AS EXPECTED IT SAYS THE ENERGY SHOCK THAT STARTED IN MARCH HAS PROVED MORE PERSISTENT STAFF NOW SEE INFLATION AT 3.1% IN 2026 AND 2027, BACK TO 2% IN 2"
   ]
 }
