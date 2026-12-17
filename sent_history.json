@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126147093488128161",
     "2126310099475956175",
     "2126306994659496399",
     "2126322681234501730",
@@ -2999,10 +2998,10 @@
     "2133616278174925258",
     "2133260789830287421",
     "2133594127938035931",
-    "2133600848714383849"
+    "2133600848714383849",
+    "2133594623931245024"
   ],
   "title_hashes": [
-    "0c28bbd2608253dd",
     "803f6e84acde1b0a",
     "263c2969fdc1fadf",
     "02a569c88baa00f1",
@@ -6001,10 +6000,10 @@
     "29d3077b9bb9c7ab",
     "d62b891c989c7598",
     "a0cb2415760aeb99",
-    "14e4af0d43afb4a5"
+    "14e4af0d43afb4a5",
+    "2db63a56ab193ef3"
   ],
   "recent_titles": [
-    "Interesting analysis. But one should always assume failure is the default outcome, in order to avoid complacency and entitlement.",
     "i am in a holiday mood what would you like",
     "That’s why this is going to take another half a decade IMO",
     "Thank you I.N.! Despite it all—the heartbreaks, the rollercoasters, and the constant tests of loyalty—my deep affection for the Mets somehow always remains intact.",
@@ -6153,6 +6152,7 @@
     "OpenAI is hiring for an investor relations role to build and lead its retail investor program ahead of an expected 2027 IPO, CNBC reports. The role pays $293,000–$325,000 annually, plus equity.",
     "Multi-agent RL for real-world research is still early, and there is a lot left to figure out: dynamic team sizing mid-task, mixing different base models on the same message board, and stronger reference-free verifiers.",
     "Swaps have done a better job of forecasting direction than magnitude. They have generally been very confident, since 2023 or 2024, that the last mile of disinflation would be relatively straightforward.",
-    "I talked to the Richmond Fed president about this a bit last week, and I'll share that part of the conversation below because it speaks to a lot of what we're seeing here."
+    "I talked to the Richmond Fed president about this a bit last week, and I'll share that part of the conversation below because it speaks to a lot of what we're seeing here.",
+    "Start with the cost shocks. Tariffs, oil, memory chips: companies have had actual cost increases to pass along. The question is how much they pass along, how fast, and whether they tack a little extra on top."
   ]
 }
