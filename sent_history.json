@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125797463047258119",
     "2125799278782431401",
     "2125797953965072554",
     "2125488568101736872",
@@ -2999,10 +2998,10 @@
     "2133460178498728431",
     "2133459549306941766",
     "2133457456407970190",
-    "2133481214774567198"
+    "2133481214774567198",
+    "2133442288944869591"
   ],
   "title_hashes": [
-    "3d970f28b9ffac9b",
     "0fea214e83e3ceeb",
     "c23c8ab4a4e3aa0d",
     "3042d8ba30265408",
@@ -6001,10 +6000,10 @@
     "0136c96e26122982",
     "0f28b7c3289caf80",
     "ae5faa61f4f10b29",
-    "31106e10ea382ae3"
+    "31106e10ea382ae3",
+    "55d9092c72197797"
   ],
   "recent_titles": [
-    "Replit acquired open-source coding startup Cline for a price close to its last valuation of $110 million, The Information has learned. That works out to roughly $6.5 million in stock for each of Cline’s 17 engineers and researchers.",
     "As the AI computing race intensifies, global tech giants are securing upstream laser chip capacity.",
     "Exclusive: OpenAI executives have discussed going public in the spring, after Anthropic's shares climbed 56% above their IPO price.",
     "Perplexity Computer creates millions of isolated SPACE sandboxes a day. We are partnering with @CrowdStrike to let our Enterprise customers run SPACE sandboxes with Crowdstrike’s Falcon sensor inside them.",
@@ -6153,6 +6152,7 @@
     "#TSMC announced an additional $22.6 billion investment to establish a new fab campus in #Texas, initially targeting #2nm production, and plans to seek state incentives for the project.",
     "IDEdit IDentity-Preserving Post-Training for Faithful Video Editing paper:",
     "Tour the World Using Internet Photos paper:",
-    "japan is loving muse video 2"
+    "japan is loving muse video 2",
+    "Thank you Grok for being so rational."
   ]
 }
