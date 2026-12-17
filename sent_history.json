@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125743599576867003",
-    "2125743605381792180",
     "2125749523452510647",
     "2125711727761178870",
     "2125743602428956919",
@@ -2999,12 +2997,11 @@
     "2133393801377153249",
     "2133397276068356340",
     "2133392266106720578",
-    "2133401467201687582"
+    "2133401467201687582",
+    "2133366460185755668",
+    "2133407910231490871"
   ],
   "title_hashes": [
-    "258ed87584eca45a",
-    "f6ad364a38b53c42",
-    "99f99b032200d928",
     "6af3699f864a4de2",
     "d2c1ca1ed5c0759c",
     "a1d8da46627faf01",
@@ -6001,11 +5998,12 @@
     "068a9be8447f8647",
     "56938fdaea6ce302",
     "2a9913dc6c3e1efd",
-    "e44ae87100154a68"
+    "e44ae87100154a68",
+    "40433e12a780e485",
+    "c971caf77a2f960b",
+    "828579d93f473dbc"
   ],
   "recent_titles": [
-    "More walled gardens...",
-    "The ExploitBench score is crazzzy Scary model",
     "Apps like docs and sheets will be used inside AIs, not the other way round where AI copilots will live inside docs and sheets. AI is the super app for the enterprise.",
     "Non negotiable now for a frontier model provider to also offer a cybersecurity model. Cyber and AI models is still greenfield opportunity which I still think is largely underestimated.",
     "About Neuralink",
@@ -6153,6 +6151,8 @@
     "secret to my memes is muse video 2 get u and ur muse in a 90s rave:",
     "A massive rotation into defensive stocks is underway: MSCI World cyclical sectors have underperformed defensive sectors by -14.1 percentage points so far in Q4 2026, on track for the largest quarterly underperformance since 2001.",
     "wow this is beautiful muse video 2!",
-    "he who controls the spice controls the timeline (muse video 2 is the spice)"
+    "he who controls the spice controls the timeline (muse video 2 is the spice)",
+    "Watch the full panel with Amkor’s Kevin Kan, Corning’s John McGirr, Micron’s Jessica McBroom, Rockwell’s Jordan Reynolds, and NVIDIA’s Rev Lebaredian.",
+    "At this rate, we may even start seeing 0-Hi No memory only the base die lol"
   ]
 }
