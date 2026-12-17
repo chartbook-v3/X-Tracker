@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2126539857581511160",
-    "2126390754922955210",
-    "2126483289292853680",
     "2126545857373741563",
     "2126564206702899646",
     "2126565291165635039",
@@ -2999,14 +2996,12 @@
     "2133670095876714535",
     "2133671072570712498",
     "2133671609529753791",
-    "2133671879940636770"
+    "2133671879940636770",
+    "2133672499556540527",
+    "2133672094290571607",
+    "2133673127095996834"
   ],
   "title_hashes": [
-    "fa91e481f4e16f1f",
-    "af685aab7e7a7d14",
-    "d9bcba4eb69ee05e",
-    "443784309047bdca",
-    "0861b6c75ae330b7",
     "6d292a45a203a9d3",
     "3262b9501fff0a07",
     "d966c84e3b148626",
@@ -6001,12 +5996,14 @@
     "c6bfcb83be9c4c94",
     "07e7af6994cc4787",
     "8740031fe1b76d20",
-    "28c7e8655bc8c73a"
+    "28c7e8655bc8c73a",
+    "9e0a399a8d19c7fd",
+    "896f360d74cc1554",
+    "c6c08032e11add32",
+    "8cb59fda2924aa40",
+    "f3b55a2c0fc158bb"
   ],
   "recent_titles": [
-    "$IREN has delivered its first managed Kubernetes cluster to a customer at its Mackenzie data center in British Columbia, bringing its first managed AI cloud capacity online. The cluster runs on Nvidia B300 GPUs.",
-    "BREAKING: Moderna stock, $MRNA, surges over +40% after early trial results indicate that its personalized cancer vaccine, with Merck's Keytruda, could delay cancer recurrence in patients with bladder cancer.",
-    "As detailed in earlier posts, this was always going to be a knife-edge Bank of England call—a true 50-50. In the end, rates were held steady at 4%.",
     "\"Brin backed Thomas Kurian's push for more TPUs for Google Cloud\" LOL, so Sergey was responsible for taking away GDM's compute",
     "WELLS FARGO'S 8 TOP CHIP STOCKS FOR 2027: $AMD, $AVGO, $ADI, $MPWR, $ALGM, $ASML, $CDNS, $SNPS SEES CHIP INDUSTRY SALES GROWING 42% TO $2.3 TRILLION NEXT YEAR, THEN SLOWING TO 15% GROWTH IN 2028",
     "FED'S HAMMACK: THE FED WILL NEED TO RAISE RATES \"A FEW MORE TIMES IN 2027\" BRINGING DOWN 🇺🇸 INFLATION IS THE FED'S TOP PRIORITY AND EVERY DAY IT STAYS HIGH, RAISES THE RISK IT BECOMES PART OF HOW PEOPLE SET P",
@@ -6153,6 +6150,9 @@
     "BREAKING: Micron, $MU, reports record quarterly revenue of $63.6 billion, above expectations. This marks over +360% year-over-year revenue growth. The AI Revolution is in full swing.",
     "EVERY ONE OF MICRON'S $MU FOUR BUSINESS UNITS NOW HAS A GROSS MARGIN OF 83% OR HIGHER CORE DATA CENTER 90% MOBILE & CLIENT 90% AUTOMOTIVE & EMBEDDED 85% CLOUD MEMORY 83% A YEAR AGO THE HIGHEST WA",
     "MICRON $MU EXPECTS ABOUT $24B OF CAPEX IN H1, & SAYS H2 SPENDING WILL BE HIGHER IT SPENT $11.7B IN THE QUARTER THAT JUST ENDED",
-    "MICRON $MU SAYS WEAKNESS IN THE CONSUMER MARKET HAS HURT ITS DEMAND OUTLOOK, & IT IS MONITORING EXPORT CONTROL LICENSING & DATA CENTER REGULATIONS & FINANCING"
+    "MICRON $MU SAYS WEAKNESS IN THE CONSUMER MARKET HAS HURT ITS DEMAND OUTLOOK, & IT IS MONITORING EXPORT CONTROL LICENSING & DATA CENTER REGULATIONS & FINANCING",
+    "NIKE $NKE Q2’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $11.02B (Est. $11.09B) 🔴; -11% YoY 🔹 EPS: $0.37 (Est. $0.38) 🔴 🔹 Gross Margin: 40.8% (Est.",
+    "BREAKING: Micron, $MU, increases its share buyback authorization by +$36 billion, crushing expectations of +$15 billion.",
+    "MICRON $MU EXPECTS THE GLOBAL MARKET FOR HBM, THE STACKED CHIPS USED WITH AI PROCESSORS, TO TRIPLE FROM A YEAR EARLIER IN 2027 & REACH CLOSE TO $200B"
   ]
 }
