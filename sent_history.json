@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126401401831985156",
     "2126404709628129388",
     "2126399808550457389",
     "2126413886576590925",
@@ -2999,11 +2998,10 @@
     "2133630480029458566",
     "2133592892363186324",
     "2133630628054827070",
-    "2133631369184157754"
+    "2133631369184157754",
+    "2133631290716881286"
   ],
   "title_hashes": [
-    "b288025a985413d7",
-    "6a5d1dcf56c1b9ec",
     "1ced4cc071d09439",
     "ce3c0ee092f9b065",
     "182e69c8bb069edf",
@@ -6001,10 +5999,11 @@
     "004c849454ce3bcd",
     "d6d14f680067efab",
     "b232dc55baf9d4f2",
-    "adb922a477775e9e"
+    "adb922a477775e9e",
+    "e5a2b6936e5dd9fa",
+    "1f7dcbd60cdbc9aa"
   ],
   "recent_titles": [
-    "A massive rotation into defensive stocks is underway: MSCI World cyclical sectors have underperformed defensive sectors by -14.1 percentage points so far in Q4 2026, on track for the largest quarterly underperformance since 2001.",
     "wow this is beautiful muse video 2!",
     "he who controls the spice controls the timeline (muse video 2 is the spice)",
     "Watch the full panel with Amkor’s Kevin Kan, Corning’s John McGirr, Micron’s Jessica McBroom, Rockwell’s Jordan Reynolds, and NVIDIA’s Rev Lebaredian.",
@@ -6153,6 +6152,7 @@
     "Anthropic just launched Quick Write, letting you use Claude to write and edit text by VOICE in almost any desktop app or website, alongside live translation in 50 languages on iPhone and Android.",
     "have inflation traders done a good job of predicting inflation since 2021?",
     "pretty darn cool",
-    "US STOCKS HAVE ADDED ABOUT $2.6 TRILLION IN MARKET VALUE TODAY; BEST DAY IN MORE THAN 3 WEEKS"
+    "US STOCKS HAVE ADDED ABOUT $2.6 TRILLION IN MARKET VALUE TODAY; BEST DAY IN MORE THAN 3 WEEKS",
+    "BREAKING: The odds of Jensen Huang being removed or resigning as CEO of Nvidia, $NVDA, by the end of 2027 fall to a new low 36% chance. Markets continue to react positively to US Commerce Secretary Lutnick's testimony today."
   ]
 }
