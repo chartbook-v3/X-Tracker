@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125658711829946830",
     "2125661045884899670",
     "2125662496535261522",
     "2125662926958706766",
@@ -2999,11 +2998,10 @@
     "2133344816138510499",
     "2133364329273868349",
     "2133363074325258377",
-    "2133363570566132066"
+    "2133363570566132066",
+    "2133366320821637164"
   ],
   "title_hashes": [
-    "9b1ec7e8ff19fb72",
-    "2affbc1ee330f52f",
     "6ddcd61adc04b2c5",
     "54471638f05d1274",
     "33a2cbfb8c3644ac",
@@ -6001,10 +5999,11 @@
     "51587cd64690b94d",
     "64a689803c77ea49",
     "c2b9330cdd25988f",
-    "5f8ba24d63e18131"
+    "5f8ba24d63e18131",
+    "66ff234a53d21d9a",
+    "e678f4cd27a70dcd"
   ],
   "recent_titles": [
-    "THE BIGGEST US CLOUD COMPANIES ARE EXPECTED TO PUT 67% OF THEIR REVENUE INTO CAPITAL SPENDING NEXT YEAR AS THEY RACE TO BUILD OUT AI, MORGAN STANLEY ESTIMATES",
     "OpenAI says the rate at which the world’s top 1,000 websites blocked ChatGPT agents fell by more than half in just two weeks in November, Bloomberg reports.",
     "US 🇺🇸 HOMEBUILDER CONFIDENCE INDEX FALLS TO A 15-YEAR LOW",
     "NAHB CHIEF ECONOMIST ROBERT DIETZ ON U.S. HOUSING: “HOME BUYER DEMAND HAS FROZEN AMID ELEVATED INTEREST RATES, A HIGH PRICE-TO-INCOME RATIO AND RISING CONSTRUCTION COSTS.” “NAHB FORECASTS A FURTHER D",
@@ -6153,6 +6152,7 @@
     "i am in a holiday mood what would you like",
     "That’s why this is going to take another half a decade IMO",
     "Thank you I.N.! Despite it all—the heartbreaks, the rollercoasters, and the constant tests of loyalty—my deep affection for the Mets somehow always remains intact.",
-    "It would be easy for Apple to say it’s committed to the Vision Pro but they haven’t. They continuously say they’re committed to visionOS, which they are with smart glasses and AR. There’s a difference."
+    "It would be easy for Apple to say it’s committed to the Vision Pro but they haven’t. They continuously say they’re committed to visionOS, which they are with smart glasses and AR. There’s a difference.",
+    "Palantir CEO Alex Karp on rivals copying $PLTR’s sovereign AI strategy: “They have no idea what they’re copying. They have no idea what it means. The products will never work."
   ]
 }
