@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125934443743649871",
-    "2125952715759268130",
     "2125818830199152949",
     "2125946564715971059",
     "2125969190268150086",
@@ -2999,13 +2997,11 @@
     "2133556329264390272",
     "2133555481272529348",
     "2133555829475348788",
-    "2133549014155170144"
+    "2133549014155170144",
+    "2133557012457726115",
+    "2133561810985074817"
   ],
   "title_hashes": [
-    "445e39e656e0cb70",
-    "f8d49d6324768e71",
-    "da8dfd12839d348e",
-    "5090816e72f2c8c1",
     "123d75514884e18c",
     "bfb16e4f195c4b03",
     "cee04b2d822fe49d",
@@ -6001,11 +5997,13 @@
     "9b17217625be0a4d",
     "293e9ede61055d83",
     "f1ab906b126c263b",
-    "7cf7b23ff2a8a03a"
+    "7cf7b23ff2a8a03a",
+    "417e60ea2aca5012",
+    "b4e1d13b9c34b8ed",
+    "0935df4e51254a5b",
+    "e656a122f079a58f"
   ],
   "recent_titles": [
-    "AI performance is about the entire rack. AMD Helios is designed to deliver 15% more AI compute, 50% more memory and 50% more networking bandwidth compared to competing rack-scale solutions.",
-    "WHIRLPOOL LOSES ONE OF AMERICA’S BIGGEST HOMEBUILDERS TO SAMSUNG Starting in 2027, Samsung will be the exclusive supplier of major appliances for every new home built by Meritage Homes, the fifth-largest publicly traded homebuilder in th",
     "They arrested the father of the little girl who was being gangraped when he tried to rescue her",
     "Fun tracking GPU pricing gen on gen and what that may signal about the future value of compute and value of the workload. New report. The Generational Monetization of Compute",
     "U.S. 🇺🇸 Treasury Secretary Scott Bessent says the Fed did a “horrendous job” on inflation under Biden and hopes it doesn’t overtighten now.",
@@ -6153,6 +6151,8 @@
     "CINTAS $CTAS Q2’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $3.07B (Est. $3.03B) 🟢; +9.5% YoY 🔹 Adj. EPS: $1.41 (Est.",
     "As widely expected, the ECB hiked by 25 bps to 2.75%, citing the spreading inflationary impact of the “energy shock.” It stopped short of signaling further hikes.",
     "BREAKING: The European Central Bank raises interest rates by 25 basis points to 2.75%, marking its third rate hike of 2026. The ECB now expects inflation to average 3.1% in both 2026 and 2027, with inflation not returning to its 2% target until 2029.",
-    "🚢 something cool in few hours"
+    "🚢 something cool in few hours",
+    "On US data, weekly initial jobless claims fell even further below 200,000, coming in at 181,000 and beating consensus expectations of 195,000.",
+    "Texas grid operator ERCOT has confirmed 1.63 GW of base-load power capacity for Galaxy Digital’s $GLXY Helios data center campus, reducing uncertainty around its access to power."
   ]
 }
