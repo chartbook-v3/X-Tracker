@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2126022323069419777",
-    "2125998873252605954",
-    "2125984053119836399",
     "2126038741622104256",
     "2126045116624216127",
     "2126050442513961064",
@@ -2999,14 +2996,12 @@
     "2133581978780024970",
     "2133575684760936499",
     "2133584563524046951",
-    "2133584725956554865"
+    "2133584725956554865",
+    "2133588403233145030",
+    "2133588027616178273",
+    "2133588148726763737"
   ],
   "title_hashes": [
-    "5c36401f376aeef1",
-    "3582fd79a96c5acd",
-    "93f30d469c1d8cec",
-    "0aafc5a199017b82",
-    "8b9c33ab153e522e",
     "4e81a4955f9d240f",
     "749022b732a980fa",
     "620a54591e637fe6",
@@ -6001,12 +5996,14 @@
     "2d7f95c882db8c10",
     "78264cf1b7985759",
     "6f962599c08e2301",
-    "5c10a0dc6676fa84"
+    "5c10a0dc6676fa84",
+    "0737d223aa941cd9",
+    "abf6f1eb5193a4fd",
+    "f9509c0292753480",
+    "9f479947877988a9",
+    "6f05631e006ea549"
   ],
   "recent_titles": [
-    "Build with Gemini Live Duplex 1 in @GoogleAIStudio + Live Interactions API. Gemini Live 1 is in @GoogleAIStudio, the Gemini API + Gemini Live in the @GeminiApp. More below.",
-    "$META WILL INTRODUCE MONTHLY AI TOKEN BUDGETS FOR EMPLOYEES STARTING IN JANUARY Earlier this year, some Meta employees were competing on an internal leaderboard to see who could consume the most AI tokens, a practice dubbed “to",
-    "Juice 1 is now on OpenRouter: a small design model that works as a taste layer. Pair it with a frontier LLM through the OpenRouter MCP. See how it compares with frontier models:",
     "TRUMP TELLS REUTERS THE U.S. 🇺🇸 IS WILLING TO COOPERATE WITH CHINA 🇨🇳 ON “NON-ELITE” CHIPS TRUMP & XI JINPING ALSO DISCUSSED THE CONTROVERSY SURROUNDING NVIDIA CEO JENSEN HUANG “THEY FELT IT WAS TOO BAD",
     "U.S. stocks closed higher as chip stocks surged 6%, posting their best day in over 3 weeks. S&P 500: +1.2% Nasdaq: +1.5% Dow: +0.4% Chip Index: +6.0% The Dow snapped a 5-day losing streak.",
     "OPENAI IS STILL STRUGGLING TO FILL ITS $20 BILLION FUNDING ROUND, INVESTORS AND FORMER EMPLOYEES TELL FORTUNE IT'S SEEKING A $1.25 TRILLION VALUATION, DOWN FROM AN EARLIER TARGET OF AT LEAST $1.4 TRILLION",
@@ -6153,6 +6150,9 @@
     "BREAKING: The S&P 500 extends gains to +2.3% on the day, adding +$1.5 trillion worth of market cap in the first 45 minutes of trading.",
     "An interesting exchange yesterday between CNBC's @steveliesman and Fed Vice Chair for Supervision Miki Bowman.",
     "PAYPAL $PYPL IS EXPLORING STRATEGIC ALTERNATIVES FOR ZETTLE, ITS POINT-OF-SALE BUSINESS, PER AXIOS PRO",
-    "Exclusive: Meta will begin capping employees' AI usage in January, according to an internal memo, after its push to get staff using AI led to an explosion in spending."
+    "Exclusive: Meta will begin capping employees' AI usage in January, according to an internal memo, after its push to get staff using AI led to an explosion in spending.",
+    "ok great minds",
+    "NEW Power On Podcast: I sit down with Bloomberg's @chriswelch to discuss the uncertain future of Apple's Vision Pro, Apple's decision to indefinitely delay its Apple Watch audio intelligence features and what that means for its upcoming smart glasses, and m",
+    "On the new Power On Podcast, I share my experience with OpenAI's new Skydive voice-controlled computer use system, why it represents a major shift in how people interact with technology and what Apple needs to do to catch up."
   ]
 }
