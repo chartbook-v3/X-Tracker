@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125624951407587588",
-    "2125906535151006041",
     "2125935491069395008",
     "2125935808930582656",
     "2125938411441930478",
@@ -2999,13 +2997,11 @@
     "2133509570018558463",
     "2133552436690498043",
     "2133553128813605286",
-    "2133553507940876591"
+    "2133553507940876591",
+    "2133555826522833381",
+    "2133555893149278332"
   ],
   "title_hashes": [
-    "cb84dd635548db2e",
-    "4d28151e9b98ff52",
-    "151045564e12787c",
-    "0d7979a825da8cf1",
     "797ad13fd95d915e",
     "714db0e1768bf8b3",
     "c9ddc9597660ca03",
@@ -6001,11 +5997,13 @@
     "32697169b10a3b41",
     "e6216466942d1030",
     "e691abf14fc6adaf",
-    "0448be94d108d8f4"
+    "0448be94d108d8f4",
+    "57968597b7ed2035",
+    "e99588a5d8c98b9c",
+    "e98eb07591be3a62",
+    "4f36fbe2c7004b50"
   ],
   "recent_titles": [
-    "The Information | TITV | December 16, 2026",
-    "Perplexity just launched Guardian 1 Decider, an AI model built for cybersecurity. It assesses threats ranging from phishing emails and suspicious logins to prompt injections and AI agents leaking sensitive data.",
     "INDIA 🇮🇳 & THE EU 🇪🇺 HAVE SIGNED THEIR FREE TRADE DEAL, ALMOST 20 YEARS AFTER TALKS BEGAN INDIA WILL CUT OR SCRAP TARIFFS ON 96.6% OF EU GOODS EXPORTS.",
     "In the Information Age cycle, new technologies typically have diffused then matured over the course of 10-15 years. We are still in pre-diffusion of AI and until more “standardization” of the thing happens we will remain here.",
     "US 🇺🇸 TREASURY SECRETARY BESSENT SAYS THE STOCK MARKET IS VOTING AGAINST THE DEMOCRATIC AGENDA",
@@ -6153,6 +6151,8 @@
     "$MU downgrade at Wells Fargo:",
     "THE ECB 🇪🇺 RAISES ITS DEPOSIT RATE TO 2.75% FROM 2.5%, AS EXPECTED IT SAYS THE ENERGY SHOCK THAT STARTED IN MARCH HAS PROVED MORE PERSISTENT STAFF NOW SEE INFLATION AT 3.1% IN 2026 AND 2027, BACK TO 2% IN 2",
     "BREAKING: President Trump says he will veto the Epstein Files Transparency Act II “again and again” and calls it an “unconstitutional bill.”",
-    "Trump says he’ll veto the Epstein files bill “again and again” if Congress sends it back, warning that the DOJ will be consumed by Epstein again if lawmakers override his veto today."
+    "Trump says he’ll veto the Epstein files bill “again and again” if Congress sends it back, warning that the DOJ will be consumed by Epstein again if lawmakers override his veto today.",
+    "Initial Jobless Claims: 181K (Est. 195K) Continuing Claims: 1.683M (Est. 1.690M) Housing Starts: 1.191M (Est.",
+    "Alibaba, ByteDance and Tencent are seeking to CUT their multiyear DRAM and NAND purchase commitments with Samsung and SK Hynix, The Information reports. Some are also asking for lower prices."
   ]
 }
