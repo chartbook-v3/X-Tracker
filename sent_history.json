@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125649944552046619",
-    "2125656399392690605",
     "2125658709929992604",
     "2125658708357128703",
     "2125658711829946830",
@@ -2999,12 +2997,11 @@
     "2133323354702782664",
     "2133356592628125969",
     "2133353749976613272",
-    "2133363037746966872"
+    "2133363037746966872",
+    "2133344816138510499",
+    "2133364329273868349"
   ],
   "title_hashes": [
-    "55bc8c65f41c8e76",
-    "02a8d2776be42763",
-    "c53df7b59c5d09fc",
     "4fcb121707abb640",
     "00267d3cc5c6fe47",
     "14416ffc5be10578",
@@ -6001,11 +5998,12 @@
     "3e68b3837825c598",
     "6689dd9ecb253a95",
     "27c6aca6907c78e3",
-    "884b60b1b43bbdf9"
+    "884b60b1b43bbdf9",
+    "0c9ba9dc963cd379",
+    "db4a204f0e23e5e0",
+    "51587cd64690b94d"
   ],
   "recent_titles": [
-    "FED'S BOWMAN SAYS IT'S IMPORTANT TO SEE HOW FINANCIAL CONDITIONS REACT TO PAST RATE HIKES BEFORE MAKING THE NEXT MOVE",
-    "BREAKING: Apple, $AAPL, and Micron, $MU, announce an $8.5 billion partnership to produce advanced memory chips in the US. As part of the agreement, Micron will invest over $1 billion to expand its manufacturing capacity in Virginia.",
     "US S&P GLOBAL FLASH PMI DATA (DECEMBER): Services: 51.7 (Est. 54.4, Prior 53.8) Manufacturing: 52.2 (Est.",
     "Trying to turn your expertise into a palatable lesson plan or lecture can be daunting.",
     "THE BIGGEST US CLOUD COMPANIES ARE EXPECTED TO PUT 67% OF THEIR REVENUE INTO CAPITAL SPENDING NEXT YEAR AS THEY RACE TO BUILD OUT AI, MORGAN STANLEY ESTIMATES",
@@ -6153,6 +6151,8 @@
     "3/ the frames are also now more consistent. you can tag reference images for characters, sets and products, and the model keeps them the same across cuts. you can also pin a reference to a timestamp so a specific frame lands exactly where you want it check",
     "A superb read. Robin Wigglesworth brings deep expertise, engaging clarity and brilliant historical sweep to the story of how bonds financed states, wars, trade, and economic development.",
     "Korean media report that hyperscalers including Google and Amazon are pushing to expand the HBM standard to include 4-Hi and 2-Hi configurations.",
-    "Interesting analysis. But one should always assume failure is the default outcome, in order to avoid complacency and entitlement."
+    "Interesting analysis. But one should always assume failure is the default outcome, in order to avoid complacency and entitlement.",
+    "i am in a holiday mood what would you like",
+    "That’s why this is going to take another half a decade IMO"
   ]
 }
