@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125989107121963063",
     "2126045409613385834",
     "2126040550239576118",
     "2126078786936406061",
@@ -2999,10 +2998,10 @@
     "2133591907980997110",
     "2133592942871027869",
     "2133593292998869309",
-    "2133593555310711155"
+    "2133593555310711155",
+    "2133315963189854473"
   ],
   "title_hashes": [
-    "76f33ad602780ca3",
     "3f5eeb45c943e2a8",
     "b75e143d900d4a09",
     "5cb79a8e8ef9baf6",
@@ -6001,10 +6000,10 @@
     "c0972eb812d6ca9f",
     "ccc8aa6694cfa03b",
     "41581a5439c3ccf7",
-    "3b76bdf740c9c6fc"
+    "3b76bdf740c9c6fc",
+    "770279990efc596c"
   ],
   "recent_titles": [
-    "🚨 MODEL LAUNCH 🚨 1/ muse video 2 & muse image 2 are here! the model now generates, extends & edits, with audio made alongside the picture. taking video generation from single clips to whole stories. check out this video that @henrydaubrez made:",
     "The midterms gave Democrats full control of government in 22 states, up from 16. Those states accounted for about half of U.S. new-car sales last year, making them central to an effort to revive EV incentives at the state level.",
     "raven-1 is now free on OpenRouter through Dec 31. Go eval all your agent runs",
     "🚨 MUSE LAUNCH ALERT 🚨 muse video 2 and muse image 2 starting to roll out today in muse! also powering new features across ig, edits, and whatsapp muse is now the ultimate creative partner (and the secret weapon behind my meme game). try it out now",
@@ -6153,6 +6152,7 @@
     "BREAKING: In a 415-5 vote, the US House of Representatives has voted to override President Trump's veto of the Epstein Files Transparency Act II.",
     "FERC 🇺🇸 has approved Energy Transfer’s 17.8-mile Green Chile natural gas pipeline, which will supply Oracle’s $ORCL $165 billion Project Jupiter data center in New Mexico, built for OpenAI.",
     "The U.S. 🇺🇸 House has passed a bill banning Chinese 🇨🇳 cars from the U.S. market. Automakers with more than 25% Chinese ownership would be barred, with the threshold falling to 20% after 2029.",
-    "US 🇺🇸 COMMERCE SECRETARY LUTNICK SAYS A RULE BLOCKING US DATA CENTERS FROM SERVING CHINESE 🇨🇳 CUSTOMERS REMOTELY SHOULD BE PUBLISHED IN THE NEXT COUPLE OF WEEKS"
+    "US 🇺🇸 COMMERCE SECRETARY LUTNICK SAYS A RULE BLOCKING US DATA CENTERS FROM SERVING CHINESE 🇨🇳 CUSTOMERS REMOTELY SHOULD BE PUBLISHED IN THE NEXT COUPLE OF WEEKS",
+    "How do you scale AI within a fixed power budget? Watch how NVIDIA DSX MaxLPS allocates power where workloads need it, and how 800 VDC power delivery and liquid cooling support dense AI infrastructure."
   ]
 }
