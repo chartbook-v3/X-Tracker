@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126474822700208225",
-    "2126474787497066621",
     "2126479727066272164",
     "2126478403876590008",
     "2126481890781892772",
@@ -2999,13 +2997,11 @@
     "2133653537037099196",
     "2133654488141746399",
     "2133648796253040959",
-    "2133655054397952203"
+    "2133655054397952203",
+    "2133623225808806234",
+    "2133655427242201224"
   ],
   "title_hashes": [
-    "19782d65df6ca5ca",
-    "7781873954542d8e",
-    "9bc15ce63e8d21ba",
-    "801c09875fc63619",
     "2f7511851648fef6",
     "1ca26fec20aea9ab",
     "4f0586d5ebf2a25d",
@@ -6001,11 +5997,13 @@
     "ce31df9d1d578084",
     "966c14320d8104a6",
     "35b4c013342310e5",
-    "470c9e07294531ec"
+    "470c9e07294531ec",
+    "cc2623990e928989",
+    "b04a5f5120ce1a20",
+    "07d72e2baebf8946",
+    "c45dab2b9d7090b6"
   ],
   "recent_titles": [
-    "Yet another supply chain bottleneck in Japan... Japan’s HORIBA accounts for 60% of the global market for mass flow controllers (MFCs), and these components are reportedly in extremely short supply right now.",
-    "NanoRelive Interactive Video Replay in Real Time paper:",
     "AMAZON'S AWS SAYS IT WILL PROTECT ALL ITS PUBLIC CONNECTIONS WITH QUANTUM-SAFE ENCRYPTION BY MARCH 2027 90% OF ITS SERVICES ALREADY USE IT. AWS ALSO MOVED UP ITS DEADLINE FOR QUANTUM-SAFE SECURITY CER",
     "Wells Fargo downgraded Micron $MU to Equal Weight from Overweight & CUT its price target to $860 from $1,400.",
     "Citi has CUT its DRAM price forecasts for every quarter of 2027, citing U.S. restrictions on AI chip sales to China.",
@@ -6153,6 +6151,8 @@
     "SpaceX shares will be distributed a few days before Christmas",
     "President Trump just described lower-end chips approved for sale to China as “common,” while saying the U.S. fights “very hard” to keep “elite” chips like Nvidia’s Blackwell under American control.",
     "Great article from Perplexity Cofounder @randomjohnnyh on how he uses Perplexity as a coding agent and his vision for the future of software engineering",
-    "US 🇺🇸 TRUMP SAYS HE WOULD VETO A DEMOCRATIC PROPOSAL FOR HIGHER TAXES"
+    "US 🇺🇸 TRUMP SAYS HE WOULD VETO A DEMOCRATIC PROPOSAL FOR HIGHER TAXES",
+    "Pressed by Bannon to \"tell me what the data is\" on whether tariffs raised prices, Navarro said there is \"no evidence\" tariffs have raised goods prices. \"I haven't seen one that gets it absolutely right because it's such a toxic topic,\" he said.",
+    "TRUMP SAYS HE IS \"DISAPPOINTED SO FAR\" WITH KEVIN WARSH AS FED CHAIRMAN THE US \"SHOULD HAVE THE LOWEST INTEREST RATE\""
   ]
 }
