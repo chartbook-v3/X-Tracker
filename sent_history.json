@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125762207434654042",
     "2125769316427784671",
     "2125763140314882385",
     "2125791910543360088",
@@ -2999,11 +2998,10 @@
     "2133330017950241204",
     "2133401907532378210",
     "2133457275151131074",
-    "2133463713604853814"
+    "2133463713604853814",
+    "2133460178498728431"
   ],
   "title_hashes": [
-    "59c5b7886168bd3a",
-    "df44119a105ad41b",
     "f87b14c43db7a6aa",
     "47c30b3caa02009a",
     "dd401e5547b1c744",
@@ -6001,10 +5999,11 @@
     "97cb1962d881621e",
     "64b2ba8e85cedd9c",
     "d833292b4863b07c",
-    "b4d3d20909ac8d48"
+    "b4d3d20909ac8d48",
+    "18a099df59d43d49",
+    "1fe1399f8bc1049d"
   ],
   "recent_titles": [
-    "Video pod is up!",
     "OPENAI COULD GO PUBLIC THIS SPRING Some executives have discussed making the IPO filing public as early as late February, The Information reports. It would be the third trillion-dollar IPO in less than a year, after SpaceX and Anthropic.",
     "The tools we have at our disposal now can only make research and scholarly work more impactful. AI helps us access and disseminate knowledge, it helps us answer questions and solve problems.",
     "BREAKING: OpenAI executives are discussing a potential spring IPO, potentially filing public IPO paperwork as early as late-February, per The Information.",
@@ -6153,6 +6152,7 @@
     "2/ Muse Image 2 • Generate, edit, or combine up to 10 input images • Up to 4.6MP, in aspect ratios from 1:4 to 4:1 • Up to 10 images per request • Realistic photos, clean lettering, and diagrams $0.01 per image",
     "Unless Jokic threatened to walk I don’t know why they’d trade Cleveland’s first in 31. That’s insane.",
     "Bullish for ARR",
-    "music videos on demand w/muse video 2"
+    "music videos on demand w/muse video 2",
+    "#TSMC announced an additional $22.6 billion investment to establish a new fab campus in #Texas, initially targeting #2nm production, and plans to seek state incentives for the project."
   ]
 }
