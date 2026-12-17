@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126022743519101369",
     "2126022323069419777",
     "2125998873252605954",
     "2125984053119836399",
@@ -2999,11 +2998,10 @@
     "2133577393931698582",
     "2133581978780024970",
     "2133575684760936499",
-    "2133584563524046951"
+    "2133584563524046951",
+    "2133584725956554865"
   ],
   "title_hashes": [
-    "eeef0f927ff354d8",
-    "caa01e59a942e490",
     "5c36401f376aeef1",
     "3582fd79a96c5acd",
     "93f30d469c1d8cec",
@@ -6001,10 +5999,11 @@
     "55468a3a635ea0f3",
     "1d2a20da62f0a13d",
     "2d7f95c882db8c10",
-    "78264cf1b7985759"
+    "78264cf1b7985759",
+    "6f962599c08e2301",
+    "5c10a0dc6676fa84"
   ],
   "recent_titles": [
-    "SpaceX $SPCX IS developing its own AI chip with Broadcom $AVGO, aiming to complete the design as early as 2028, with TSMC set to handle manufacturing, Reuters reports.",
     "Build with Gemini Live Duplex 1 in @GoogleAIStudio + Live Interactions API. Gemini Live 1 is in @GoogleAIStudio, the Gemini API + Gemini Live in the @GeminiApp. More below.",
     "$META WILL INTRODUCE MONTHLY AI TOKEN BUDGETS FOR EMPLOYEES STARTING IN JANUARY Earlier this year, some Meta employees were competing on an internal leaderboard to see who could consume the most AI tokens, a practice dubbed “to",
     "Juice 1 is now on OpenRouter: a small design model that works as a taste layer. Pair it with a frontier LLM through the OpenRouter MCP. See how it compares with frontier models:",
@@ -6153,6 +6152,7 @@
     "LUTNICK SAYS A PLANNED XI VISIT DELAYED THE U.S. VOTE TO ADD MEGASPEED TO THE ENTITY LIST",
     "BREAKING: The S&P 500 extends gains to +2.3% on the day, adding +$1.5 trillion worth of market cap in the first 45 minutes of trading.",
     "An interesting exchange yesterday between CNBC's @steveliesman and Fed Vice Chair for Supervision Miki Bowman.",
-    "PAYPAL $PYPL IS EXPLORING STRATEGIC ALTERNATIVES FOR ZETTLE, ITS POINT-OF-SALE BUSINESS, PER AXIOS PRO"
+    "PAYPAL $PYPL IS EXPLORING STRATEGIC ALTERNATIVES FOR ZETTLE, ITS POINT-OF-SALE BUSINESS, PER AXIOS PRO",
+    "Exclusive: Meta will begin capping employees' AI usage in January, according to an internal memo, after its push to get staff using AI led to an explosion in spending."
   ]
 }
