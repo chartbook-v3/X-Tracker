@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126360829151068191",
-    "2126354952482426910",
     "2126365899410341931",
     "2126366130105377156",
     "2126358533386190905",
@@ -2999,13 +2997,11 @@
     "2133620236817457204",
     "2133585473855480075",
     "2133623953318953172",
-    "2133624835289026594"
+    "2133624835289026594",
+    "2133618590335094924",
+    "2133627496352661822"
   ],
   "title_hashes": [
-    "acbad5df33743deb",
-    "1b0b543e307922f7",
-    "c07794c2303e6448",
-    "5d2a68b92c632bcb",
     "32d0b7999347f605",
     "1504d3e2f58d44b3",
     "a369a52d52237302",
@@ -6001,11 +5997,13 @@
     "3ed4a9d4e0ce2382",
     "d214904564777ee4",
     "ab6357d815d53b20",
-    "0cf833c90986e448"
+    "0cf833c90986e448",
+    "81437bad66015fba",
+    "feb4ce9ae7a4355b",
+    "835511ad02ba5e68",
+    "59c721d860ed71aa"
   ],
   "recent_titles": [
-    "6/ rolling out now in muse and available in the API. huge work from the team, excited to see what y’all make with them! see more on our research blog:",
-    "Duelist far too squishy for hardcore",
     "Bureaucracy is essentially entropy",
     "From security IP to hardware upgrades, #PQC could unlock new opportunities in waves. Here’s how the beneficiaries stack up over time. 👇",
     "SPACEX $SPCX EXPECTS TO PAY $25 TO $38 AN HOUR AT ITS $24 BILLION AI DATA CENTER IN STARBASE, TEXAS SALARIED JOBS: $90,000 TO $150,000 A YEAR THE CITY APPROVED A TAX BREAK FOR IT LAST WEEK.",
@@ -6153,6 +6151,8 @@
     "We rewrote Perplexity harness from scratch to adapt to Code Mode, and turns out we surpassed all other harnesses for software engineering as a result of it. We’re sharing a research blog on how we did it.",
     "So I would be careful here.",
     "Historically, retail investor appetite for stocks has weakened over the next 14 days then rebounds in January.",
-    "Good way to make your presence felt when you start something new"
+    "Good way to make your presence felt when you start something new",
+    "Perplexity is now a coding agent. Our bar to ship was waiting until our engineers moved organically from their existing tools. Everyone says they built an internal coding harness, but few see their engineers actually adopt it.",
+    "Hedra just launched mINT, a tool that fixes errors in AI world models without costly retraining, a process that can take over 1,000 GPU-hours to improve a single skill."
   ]
 }
