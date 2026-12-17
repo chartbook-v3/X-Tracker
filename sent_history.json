@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125997920847847888",
-    "2126007068456854006",
     "2125998092696891471",
     "2125999995501576465",
     "2125999332386349209",
@@ -2999,12 +2997,11 @@
     "2133572463921627611",
     "2133573280980418615",
     "2133572603977629964",
-    "2133573807235584093"
+    "2133573807235584093",
+    "2133575144576856272",
+    "2133574707848831224"
   ],
   "title_hashes": [
-    "58faa1252d34cfeb",
-    "13efd2578550fa78",
-    "0ecdc13ee177fcd1",
     "7985e67a4b12affa",
     "e4d0e5c0a8f8b7cb",
     "15b515c64fe5ba71",
@@ -6001,11 +5998,12 @@
     "ed2687fce6b2439f",
     "d5e1af593bc17cf6",
     "ef6c6e0b57cf7c2c",
-    "1816aed29a30eb40"
+    "1816aed29a30eb40",
+    "59cb7dcba2578f9a",
+    "798197d7bd4f5139",
+    "239a3a675063e72f"
   ],
   "recent_titles": [
-    "Google just launched Gemini Live Duplex 1, and it can see, listen and talk at the same time. It's really good too, ranked #1 for voice AI by Artificial Analysis. Now imagine this in smart glasses.",
-    "Volatility across semiconductor stocks is intensifying: The Semiconductor Index, SOX, has seen an average 4.1% daily move, either up or down, over the last 20 trading sessions, near the highest reading since April 2020.",
     "Perplexity Guardian, the best cyber detection model, is available on OpenRouter.",
     "U.S.",
     "Even the Mormon birthrate is low these days",
@@ -6153,6 +6151,8 @@
     "Commerce Secretary Lutnick defends Nvidia’s June 2025 cutoff of Megaspeed, arguing it had the same effect as the later Entity List designation. “They did the right thing, and they blocked sales to Megaspeed.” Sen.",
     "Nvidia $NVDA shares extend their bounce off the 200-week moving average, up another 8.5% today.",
     "BREAKING: Nvidia stock, $NVDA, surges nearly +9% as US Commerce Secretary Lutnick testifies before the Senate Banking Committee. The stock has now added +$300 billion in market cap today.",
-    "US 🇺🇸 LUTNICK SAYS NVIDIA CUTTING OFF MEGASPEED WAS WHY COMMERCE DIDN'T PUT IT ON THE EXPORT BLACKLIST"
+    "US 🇺🇸 LUTNICK SAYS NVIDIA CUTTING OFF MEGASPEED WAS WHY COMMERCE DIDN'T PUT IT ON THE EXPORT BLACKLIST",
+    "U.S. 🇺🇸 Commerce Secretary Lutnick says tighter export controls have made chip smuggling harder, with restricted Nvidia chips priced at $40,000 now trading at 6x (~$240,000) in China, up from 3x (~$120,000) when he took office.",
+    "BREAKING: US Commerce Secretary Lutnick says it is \"unlikely\" that Nvidia's, $NVDA, chips went directly from Nvidia to Megaspeed."
   ]
 }
