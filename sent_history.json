@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125818830199152949",
     "2125946564715971059",
     "2125969190268150086",
     "2125707366989742468",
@@ -2999,11 +2998,10 @@
     "2133555829475348788",
     "2133549014155170144",
     "2133557012457726115",
-    "2133561810985074817"
+    "2133561810985074817",
+    "2133562869837148592"
   ],
   "title_hashes": [
-    "123d75514884e18c",
-    "bfb16e4f195c4b03",
     "cee04b2d822fe49d",
     "9a918dba59fef649",
     "e38b0e17e9094807",
@@ -6001,10 +5999,11 @@
     "417e60ea2aca5012",
     "b4e1d13b9c34b8ed",
     "0935df4e51254a5b",
-    "e656a122f079a58f"
+    "e656a122f079a58f",
+    "1fa2ea8dd5f80f26",
+    "fcb749bd520e7dc6"
   ],
   "recent_titles": [
-    "They arrested the father of the little girl who was being gangraped when he tried to rescue her",
     "Fun tracking GPU pricing gen on gen and what that may signal about the future value of compute and value of the workload. New report. The Generational Monetization of Compute",
     "U.S. 🇺🇸 Treasury Secretary Scott Bessent says the Fed did a “horrendous job” on inflation under Biden and hopes it doesn’t overtighten now.",
     "U.S. 🇺🇸 Treasury Secretary Scott Bessent says a slowdown in AI spending “could have even been healthy.” “You get rid of some of the froth.” He says he’s not worried about debt or financial stability given the profitability of companies like Microsoft, Meta, Goog",
@@ -6153,6 +6152,7 @@
     "BREAKING: The European Central Bank raises interest rates by 25 basis points to 2.75%, marking its third rate hike of 2026. The ECB now expects inflation to average 3.1% in both 2026 and 2027, with inflation not returning to its 2% target until 2029.",
     "🚢 something cool in few hours",
     "On US data, weekly initial jobless claims fell even further below 200,000, coming in at 181,000 and beating consensus expectations of 195,000.",
-    "Texas grid operator ERCOT has confirmed 1.63 GW of base-load power capacity for Galaxy Digital’s $GLXY Helios data center campus, reducing uncertainty around its access to power."
+    "Texas grid operator ERCOT has confirmed 1.63 GW of base-load power capacity for Galaxy Digital’s $GLXY Helios data center campus, reducing uncertainty around its access to power.",
+    "Build it before you build it. ✈️ Aircraft engineers test designs virtually long before a plane takes flight."
   ]
 }
