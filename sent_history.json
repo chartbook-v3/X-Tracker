@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126494655025942538",
     "2126495819477991508",
     "2126563155157344530",
     "2126572259896623544",
@@ -2999,11 +2998,10 @@
     "2133673603673862497",
     "2133673854430302414",
     "2133672576673026071",
-    "2133674888447848764"
+    "2133674888447848764",
+    "2133624836899717201"
   ],
   "title_hashes": [
-    "bcb2ecd059ffc187",
-    "01a0515c7d03b2c1",
     "2bc9e415aae17e0f",
     "3522ef4ba2989696",
     "402b7e2822cca20d",
@@ -6001,10 +5999,11 @@
     "5eea48c458dbd05e",
     "66ec5539aa33a290",
     "a50911b20fbb8b53",
-    "380552e4f095455f"
+    "380552e4f095455f",
+    "b625734483a0e512",
+    "2f81684c7a3d6770"
   ],
   "recent_titles": [
-    "The \"end of the world\" trade is very nervous right now. Calls for a stock market collapse and the bursting of the \"AI bubble\" are everywhere. However, this trade appears to be at an increasing risk of an unwind.",
     "$GOOGL co-founder Sergey Brin is reportedly increasingly deciding which AI projects get chips, sometimes without consulting CEO Sundar Pichai, the FT reports. Brin has no formal operating role and controls 25% of Alphabet’s voting power.",
     "BMO expects $GOOGL to be the best-performing mega-cap stock in 2027, citing its full-stack AI strategy, growing TPU sales and improving foundational AI models.",
     "Cerence $CRNC plans to run its xUI platform on Nvidia’s DRIVE AGX Thor, bringing AI to cars that can see, listen and answer questions about their surroundings. It can work with existing infotainment systems.",
@@ -6153,6 +6152,7 @@
     "MICRON $MU EXPECTS NEXT-GENERATION HBM4 SHIPMENTS TO SURPASS HBM3E IN EARLY 2027",
     "MICRON $MU HAS ABOUT $172B OF CONTRACTED FUTURE REVENUE STILL TO BE BOOKED; UP FROM ABOUT $150B LAST QTR.",
     "We’re publishing our first Public Benefit Impact Report that shows how we’re working toward our mission of ensuring AGI benefits all of humanity.",
-    "Micron expects industry DRAM shipment growth to slow from the high 20% range in 2026 to the low 20% range in 2027 and 2028, with NAND growth in the low-to-mid 20% range both years."
+    "Micron expects industry DRAM shipment growth to slow from the high 20% range in 2026 to the low 20% range in 2027 and 2028, with NAND growth in the low-to-mid 20% range both years.",
+    "4/ this model already powers millions of conversations in muse. huge amount of work from teams across meta on this one. more here →"
   ]
 }
