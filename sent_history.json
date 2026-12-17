@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126399808550457389",
-    "2126413886576590925",
     "2126413161607692773",
     "2126412288320213496",
     "2126417919219286283",
@@ -2999,13 +2997,11 @@
     "2133630628054827070",
     "2133631369184157754",
     "2133631290716881286",
-    "2133610805426065764"
+    "2133610805426065764",
+    "2133632982149661030",
+    "2133634536802287896"
   ],
   "title_hashes": [
-    "ce3c0ee092f9b065",
-    "182e69c8bb069edf",
-    "ec1ea487443fc73b",
-    "a2a401d3c2eb765c",
     "1950c3d49592f505",
     "742940eb4fec547b",
     "01f390a1839ed4cd",
@@ -6001,11 +5997,13 @@
     "adb922a477775e9e",
     "e5a2b6936e5dd9fa",
     "1f7dcbd60cdbc9aa",
-    "a4b3e99454808182"
+    "a4b3e99454808182",
+    "77ced758d1082e31",
+    "ea59b3cd16129b7e",
+    "1ef4521758300513",
+    "16667d04eeec733f"
   ],
   "recent_titles": [
-    "he who controls the spice controls the timeline (muse video 2 is the spice)",
-    "Watch the full panel with Amkor’s Kevin Kan, Corning’s John McGirr, Micron’s Jessica McBroom, Rockwell’s Jordan Reynolds, and NVIDIA’s Rev Lebaredian.",
     "At this rate, we may even start seeing 0-Hi No memory only the base die lol",
     "The next phase of U.S. chipmaking is taking shape. Here’s how #Samsung, #TSMC, #Intel and #Terafab stack up in fab expansion and production timelines. 👇",
     "Looks like @USTreasury will most likely distribute the shares on Tuesday",
@@ -6153,6 +6151,8 @@
     "pretty darn cool",
     "US STOCKS HAVE ADDED ABOUT $2.6 TRILLION IN MARKET VALUE TODAY; BEST DAY IN MORE THAN 3 WEEKS",
     "BREAKING: The odds of Jensen Huang being removed or resigning as CEO of Nvidia, $NVDA, by the end of 2027 fall to a new low 36% chance. Markets continue to react positively to US Commerce Secretary Lutnick's testimony today.",
-    "My highest alpha signal. The show continues."
+    "My highest alpha signal. The show continues.",
+    "Treasury Secretary Scott Bessent says the Fed is \"looking too much in the rearview mirror.\" \"I hope the Fed doesn’t over-tighten,\" he said at a conference Wednesday in Miami.",
+    "Nvidia is proposing revenue-sharing deals with cloud providers under a new model in which it retains ownership of chips deployed overseas, Bloomberg reports. $NVDA CEO Jensen Huang already announced the shift on Dec. 10 to curb chip smuggling."
   ]
 }
