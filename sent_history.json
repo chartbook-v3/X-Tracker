@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126085690572378242",
     "2126093418690658381",
     "2126110344120762593",
     "2126114568061538638",
@@ -2999,10 +2998,10 @@
     "2133593743634870667",
     "2133596986620428309",
     "2133593183816761504",
-    "2133594946867540164"
+    "2133594946867540164",
+    "2133580922738159797"
   ],
   "title_hashes": [
-    "eb4fb4acabbaf420",
     "91378c9aa36e8742",
     "6ec2fa00c522bd5c",
     "caef2d8c7e437dbf",
@@ -6001,10 +6000,10 @@
     "478befd3c908d543",
     "0ba3d2e67cb86de7",
     "b359e16699282730",
-    "1d1f418b873ad268"
+    "1d1f418b873ad268",
+    "b36ddc5409e5bbc8"
   ],
   "recent_titles": [
-    "Exclusive: OpenAI's IPO could come sooner than you think. Some OpenAI executives have discussed making the company's IPO filing public as early as February, which could set up a listing this spring.",
     "Anthropic will cover roughly one-sixth of the interest on the $5.25 billion TeraWulf is borrowing to build a Kentucky data center campus. At 10.25%, annual interest totals nearly $540 million.",
     "muse video 2 🥇",
     "Global investors remain heavily invested: Global managers’ cash allocation fell -0.1 percentage point MoM, to 3.6%, its lowest since August 2026, according to a BofA survey from December 4th to 10th, covering 161 participants overseeing $464 billion in asset",
@@ -6153,6 +6152,7 @@
     "🚨 MUSE LAUNCH ALERT🚨 you can now use uber eats in muse. order all the food you want, muse won’t judge [video by muse video 2]",
     "OpenRouter has processed 3.2 QUADRILLION AI tokens in 2026, 27x last year’s volume. That usage spans 956 AI models and 128 providers. It just launched its own version of Spotify Wrapped, letting users see how their AI usage ranks.",
     "AMD + @Dell. Building for the rack customers expect. AMD EPYC 9006 Series Server CPUs support Dell’s flexible 18G designs.",
-    "Good @stratechery discussion with @ajassy As I said, coming off our meetings at re:Invent. The customer telemetry Amazon gets from AWS is unlike any other cloud. If they see it, the opportunity is there."
+    "Good @stratechery discussion with @ajassy As I said, coming off our meetings at re:Invent. The customer telemetry Amazon gets from AWS is unlike any other cloud. If they see it, the opportunity is there.",
+    "What a headache. Too many crap providers out there which is why the backlog at top tier neoclouds and, of course, the hypers is so big and growing."
   ]
 }
