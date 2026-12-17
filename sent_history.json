@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125658709929992604",
-    "2125658708357128703",
     "2125658711829946830",
     "2125661045884899670",
     "2125662496535261522",
@@ -2999,12 +2997,11 @@
     "2133353749976613272",
     "2133363037746966872",
     "2133344816138510499",
-    "2133364329273868349"
+    "2133364329273868349",
+    "2133363074325258377",
+    "2133363570566132066"
   ],
   "title_hashes": [
-    "4fcb121707abb640",
-    "00267d3cc5c6fe47",
-    "14416ffc5be10578",
     "9b1ec7e8ff19fb72",
     "2affbc1ee330f52f",
     "6ddcd61adc04b2c5",
@@ -6001,11 +5998,12 @@
     "884b60b1b43bbdf9",
     "0c9ba9dc963cd379",
     "db4a204f0e23e5e0",
-    "51587cd64690b94d"
+    "51587cd64690b94d",
+    "64a689803c77ea49",
+    "c2b9330cdd25988f",
+    "5f8ba24d63e18131"
   ],
   "recent_titles": [
-    "US S&P GLOBAL FLASH PMI DATA (DECEMBER): Services: 51.7 (Est. 54.4, Prior 53.8) Manufacturing: 52.2 (Est.",
-    "Trying to turn your expertise into a palatable lesson plan or lecture can be daunting.",
     "THE BIGGEST US CLOUD COMPANIES ARE EXPECTED TO PUT 67% OF THEIR REVENUE INTO CAPITAL SPENDING NEXT YEAR AS THEY RACE TO BUILD OUT AI, MORGAN STANLEY ESTIMATES",
     "OpenAI says the rate at which the world’s top 1,000 websites blocked ChatGPT agents fell by more than half in just two weeks in November, Bloomberg reports.",
     "US 🇺🇸 HOMEBUILDER CONFIDENCE INDEX FALLS TO A 15-YEAR LOW",
@@ -6153,6 +6151,8 @@
     "Korean media report that hyperscalers including Google and Amazon are pushing to expand the HBM standard to include 4-Hi and 2-Hi configurations.",
     "Interesting analysis. But one should always assume failure is the default outcome, in order to avoid complacency and entitlement.",
     "i am in a holiday mood what would you like",
-    "That’s why this is going to take another half a decade IMO"
+    "That’s why this is going to take another half a decade IMO",
+    "Thank you I.N.! Despite it all—the heartbreaks, the rollercoasters, and the constant tests of loyalty—my deep affection for the Mets somehow always remains intact.",
+    "It would be easy for Apple to say it’s committed to the Vision Pro but they haven’t. They continuously say they’re committed to visionOS, which they are with smart glasses and AR. There’s a difference."
   ]
 }
