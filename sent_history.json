@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126350801258041353",
-    "2126345004746707119",
     "2126360829151068191",
     "2126354952482426910",
     "2126365899410341931",
@@ -2999,12 +2997,11 @@
     "2133592561763909813",
     "2133600370517811385",
     "2133620236817457204",
-    "2133585473855480075"
+    "2133585473855480075",
+    "2133623953318953172",
+    "2133624835289026594"
   ],
   "title_hashes": [
-    "01c8a559c85dc457",
-    "347bbc59b1885de4",
-    "b717e60a2ace923a",
     "acbad5df33743deb",
     "1b0b543e307922f7",
     "c07794c2303e6448",
@@ -6001,11 +5998,12 @@
     "542987c6463b16c8",
     "f34818850a9980e1",
     "e269e28b9a27cb83",
-    "3ed4a9d4e0ce2382"
+    "3ed4a9d4e0ce2382",
+    "d214904564777ee4",
+    "ab6357d815d53b20",
+    "0cf833c90986e448"
   ],
   "recent_titles": [
-    "muse video 2 🏆",
-    "BREAKING: US Treasuries held in Fed custody for foreign official institutions are down to $2.52 trillion, the lowest amount since October 2010.",
     "6/ rolling out now in muse and available in the API. huge work from the team, excited to see what y’all make with them! see more on our research blog:",
     "Duelist far too squishy for hardcore",
     "Bureaucracy is essentially entropy",
@@ -6153,6 +6151,8 @@
     "do businesses set prices or inflation traders?",
     "The mindset doesn't create the cost increases, but it shapes how hard the management team pushes back on what vendors want to invoice and how much of them end up in prices they charge.",
     "We rewrote Perplexity harness from scratch to adapt to Code Mode, and turns out we surpassed all other harnesses for software engineering as a result of it. We’re sharing a research blog on how we did it.",
-    "So I would be careful here."
+    "So I would be careful here.",
+    "Historically, retail investor appetite for stocks has weakened over the next 14 days then rebounds in January.",
+    "Good way to make your presence felt when you start something new"
   ]
 }
