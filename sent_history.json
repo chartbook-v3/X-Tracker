@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125639418849714280",
-    "2125640216530882666",
     "2125640464863056148",
     "2125641084617503065",
     "2125586869203202386",
@@ -2999,13 +2997,11 @@
     "2133349742088466617",
     "2133350180275863985",
     "2133323626653069321",
-    "2133327904079528104"
+    "2133327904079528104",
+    "2133330006155935985",
+    "2133352206648672577"
   ],
   "title_hashes": [
-    "9571679390709c5d",
-    "a522124d09d02560",
-    "e0990b878641b1fc",
-    "c30cc2e7cddcf481",
     "6ec5d76b5037e548",
     "816782340be11c0e",
     "024a3e742b66a380",
@@ -6001,11 +5997,13 @@
     "d5fea00c947a7e5b",
     "51c6ec6d7ba01b49",
     "26e53f468b84adc4",
-    "568d9a04b9ccaad5"
+    "568d9a04b9ccaad5",
+    "8b9fe39a3cde5012",
+    "0f5eeb65c1d18ccd",
+    "54d1512979fc7e51",
+    "876eb0ae3f82776d"
   ],
   "recent_titles": [
-    "BREAKING: AMD stock, $AMD, surges +7% on reports that President Trump is willing to expand US semiconductor exports to China.",
-    "UNITEDHEALTH $UNH SAYS IT HAS DROPPED NEARLY TWO-THIRDS OF ITS INSURANCE APPROVAL REQUIREMENTS FOR CHILDREN UNDER 18",
     "Jabil says major cloud providers are giving it a bigger share of their AI hardware business, with demand still far outpacing supply. $JBL AI revenue is on track to more than triple in just two years.",
     "U.S. Commerce Secretary Howard Lutnick delayed OpenAI’s GPT-6.2 launch by about a week over concerns about the models’ safeguards and responses to cybersecurity questions, The Information reports. OpenAI launched GPT-6.2 on Nov.",
     "The Fed’s Michelle Bowman WARNS of risks to financial stability from the way AI data centers are being financed.",
@@ -6153,6 +6151,8 @@
     "LOUISIANA REGULATORS APPROVE 7 NEW GAS POWER PLANTS TO SERVE $META’S BIGGEST DATA CENTER, A $50 BILLION PROJECT THE PLANTS WILL SUPPLY MORE THAN 5.2 GW OF ELECTRICITY, OVER FOUR TIMES THE PEAK POWER D",
     "TRUMP SAYS AMAZON & MICROSOFT WILL SIGN THE WHITE HOUSE'S VOLUNTARY AI SAFETY PLEDGE COMPANIES THAT SIGN AGREE TO SAFETY CONTROLS & OUTSIDE AUDITS OF THEIR AI GOOGLE, META, NVIDIA, OPENAI, ANTHROPIC & S",
     "4/ it can also keep a scene going. extension picks up from the last frame of any video and carries the motion, lighting, audio and dialogue forward, so you can chain videos together into a longer film. check out this video from @Unca",
-    ".@reidhoffman on why we need to keep open-weight models out of the hands of bad actors: \"...rogue actors, rogue states, criminal organizations, terrorists, etc. can't then pull it to then go, okay, now I'm going to remodel this myself for doing attacks on, Western"
+    ".@reidhoffman on why we need to keep open-weight models out of the hands of bad actors: \"...rogue actors, rogue states, criminal organizations, terrorists, etc. can't then pull it to then go, okay, now I'm going to remodel this myself for doing attacks on, Western",
+    "1/ Muse Image 2 and Muse Video 2 from @AIatMeta are live on OpenRouter Generate and edit an image, then use it as a reference for a video with sound.",
+    "BREAKING: President Trump announces that Amazon, $AMZN, and Microsoft, $MSFT, will be permitted to sign the “White House Accord on Super Intelligence.” The agreement, originally signed in September, includes Anthropic, Google, Meta, Nvidia, OpenAI,"
   ]
 }
