@@ -1,9 +1,5 @@
 {
   "status_ids": [
-    "2125983454097543386",
-    "2125983591389974980",
-    "2125977040574959852",
-    "2125990371897557278",
     "2125997920847847888",
     "2126007068456854006",
     "2125998092696891471",
@@ -2999,15 +2995,13 @@
     "2133569665897210100",
     "2133570206199115819",
     "2133571772985536591",
-    "2133571523403546862"
+    "2133571523403546862",
+    "2133572463921627611",
+    "2133573280980418615",
+    "2133572603977629964",
+    "2133573807235584093"
   ],
   "title_hashes": [
-    "d483bf74f375b5c0",
-    "5941cd1c917d987b",
-    "b69438dbda897f1d",
-    "9e3edcc82a95be12",
-    "d7848406250e266a",
-    "6812244e7c167e6c",
     "58faa1252d34cfeb",
     "13efd2578550fa78",
     "0ecdc13ee177fcd1",
@@ -6001,13 +5995,15 @@
     "8d91115cfc01cbef",
     "f6b7e265d67c8b02",
     "058f2b66bab899de",
-    "8395c30e714b9563"
+    "8395c30e714b9563",
+    "c67d62baf622fafb",
+    "0e8caf46432556b4",
+    "ed2687fce6b2439f",
+    "d5e1af593bc17cf6",
+    "ef6c6e0b57cf7c2c",
+    "1816aed29a30eb40"
   ],
   "recent_titles": [
-    "Another very interesting thing we have been hearing from enterprises is them running Mythos in parallel to their code development to make sure all software/products, etc., are hardened in real time.",
-    "Despite their reliance on advanced 5nm and 7nm nodes, China’s major intelligent driving chips appear to be weathering the latest U.S. export curbs, with several already securing regulatory clearance.",
-    "Broadcom invested $5 million in Hyperlight, people familiar with the deal told The Information. The startup makes chips that use light to move large amounts of data at high speeds inside AI data centers.",
-    "A lot of directional signals for who is best positioned in semis (vendors) over time but just knowing who is wafer allocation rich and who is wafer allocation poor.",
     "Google just launched Gemini Live Duplex 1, and it can see, listen and talk at the same time. It's really good too, ranked #1 for voice AI by Artificial Analysis. Now imagine this in smart glasses.",
     "Volatility across semiconductor stocks is intensifying: The Semiconductor Index, SOX, has seen an average 4.1% daily move, either up or down, over the last 20 trading sessions, near the highest reading since April 2020.",
     "Perplexity Guardian, the best cyber detection model, is available on OpenRouter.",
@@ -6153,6 +6149,10 @@
     "US 🇺🇸 COMMERCE SECRETARY LUTNICK SAYS HE EXPECTS ALICE HUANG, THE FORMER MEGASPEED EXECUTIVE, TO BE INDICTED \"VERY SOON\"",
     "Here’s Howard Lutnick’s full opening statement at today’s Senate hearing on export controls. He says the U.S. is on track to produce 40–50% of the advanced chips it needs.",
     "U.S. 🇺🇸 Commerce Secretary Lutnick says Jensen Huang texted him that H200 export licenses for China cost Nvidia $40 billion in sales.",
-    "BREAKING: The S&P 500 extends gains to over +1.5% on the day as US Commerce Secretary Lutnick's Senate testimony begins."
+    "BREAKING: The S&P 500 extends gains to over +1.5% on the day as US Commerce Secretary Lutnick's Senate testimony begins.",
+    "Commerce Secretary Lutnick defends Nvidia’s June 2025 cutoff of Megaspeed, arguing it had the same effect as the later Entity List designation. “They did the right thing, and they blocked sales to Megaspeed.” Sen.",
+    "Nvidia $NVDA shares extend their bounce off the 200-week moving average, up another 8.5% today.",
+    "BREAKING: Nvidia stock, $NVDA, surges nearly +9% as US Commerce Secretary Lutnick testifies before the Senate Banking Committee. The stock has now added +$300 billion in market cap today.",
+    "US 🇺🇸 LUTNICK SAYS NVIDIA CUTTING OFF MEGASPEED WAS WHY COMMERCE DIDN'T PUT IT ON THE EXPORT BLACKLIST"
   ]
 }
