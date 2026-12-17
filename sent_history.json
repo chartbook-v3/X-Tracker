@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126524058565214495",
-    "2126529117466345619",
     "2126538472508801049",
     "2126383370091556884",
     "2126539857581511160",
@@ -2999,13 +2997,11 @@
     "2133669360623321162",
     "2133669747346768114",
     "2133668659297919336",
-    "2133670192257643000"
+    "2133670192257643000",
+    "2133670095876714535",
+    "2133671072570712498"
   ],
   "title_hashes": [
-    "57196d6a7c81b58a",
-    "c8cd9b562dbf2a17",
-    "c69952937293f544",
-    "a19ac30f22e06c21",
     "57291ee20d432377",
     "ce98c956bca4a8b1",
     "9e837539caa1699b",
@@ -6001,11 +5997,13 @@
     "5aa26988e0f8efd1",
     "70a07bb7df29a0e7",
     "42539cd5a30c3bae",
-    "6280eece7fc3b043"
+    "6280eece7fc3b043",
+    "67d5ab9187953ebe",
+    "e3a86eea062d43f2",
+    "5fb9e11b93b0466a",
+    "c6bfcb83be9c4c94"
   ],
   "recent_titles": [
-    "Foxconn says it reported “irregularities” to police and fired staff after Taiwan’s 🇹🇼 TVBS reported that nearly 100 Nvidia chips were stolen from its factory and sold to buyers in Hong Kong and mainland 🇨🇳 China.",
-    "FACTSET $FDS Q1’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $643.8M (Est. $643M) 🟡; +6% YoY 🔹 Organic Revenue: +6.1% 🔹 Adj. EPS: $5.25 (Est.",
     "GENERAL MILLS $GIS Q2’27 EARNINGS HIGHLIGHTS 🔹 Net Sales: $4.7B (Est. $4.71B) 🔴; -4% YoY 🔹 Adj. EPS: $1.06 (Est.",
     "THE BANK OF ENGLAND 🇬🇧 UNEXPECTEDLY HOLDS RATES AT 4% IN A 5-4 VOTE. MARKETS & ECONOMISTS HAD EXPECTED A HIKE TO 4.25%",
     "$IREN has delivered its first managed Kubernetes cluster to a customer at its Mackenzie data center in British Columbia, bringing its first managed AI cloud capacity online. The cluster runs on Nvidia B300 GPUs.",
@@ -6153,6 +6151,8 @@
     "BREAKING: The S&P 500 closes the day up +3.2%, officially adding over +$2 trillion in market cap today. This marks the S&P 500’s largest daily gain since November 23rd.",
     "MICRON $MU RAISES ITS SHARE BUYBACK AUTHORIZATION BY $36B CITI HAD EXPECTED AN INCREASE OF ABOUT $15B",
     "Microsoft left its paid Copilot seat count out of its October earnings report after disclosing it in each of the previous three quarters.",
-    "US STOCKS CLOSE SHARPLY HIGHER S&P 500 +3.07% NASDAQ +4.12% DOW +2.1%"
+    "US STOCKS CLOSE SHARPLY HIGHER S&P 500 +3.07% NASDAQ +4.12% DOW +2.1%",
+    "BREAKING: Micron, $MU, reports record quarterly revenue of $63.6 billion, above expectations. This marks over +360% year-over-year revenue growth. The AI Revolution is in full swing.",
+    "EVERY ONE OF MICRON'S $MU FOUR BUSINESS UNITS NOW HAS A GROSS MARGIN OF 83% OR HIGHER CORE DATA CENTER 90% MOBILE & CLIENT 90% AUTOMOTIVE & EMBEDDED 85% CLOUD MEMORY 83% A YEAR AGO THE HIGHEST WA"
   ]
 }
