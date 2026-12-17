@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126290807204585611",
-    "2126304264553144509",
     "2126311579918405919",
     "2126147093488128161",
     "2126310099475956175",
@@ -2999,12 +2997,11 @@
     "2133585758409895978",
     "2133595159870714042",
     "2133615943045833047",
-    "2133616278174925258"
+    "2133616278174925258",
+    "2133260789830287421",
+    "2133594127938035931"
   ],
   "title_hashes": [
-    "bf88353d54b2e3f7",
-    "725dc1730987c9b8",
-    "f172dad4b5ae88b7",
     "8dd8c9c1f59c93b6",
     "df604c3f8270a3d2",
     "0c28bbd2608253dd",
@@ -6001,11 +5998,12 @@
     "cc61474a02d94e7e",
     "7916d8c9ca055ae3",
     "6b6c0cf78db96735",
-    "0bf55e639a68b0e2"
+    "0bf55e639a68b0e2",
+    "a4f55278d892d464",
+    "29d3077b9bb9c7ab",
+    "d62b891c989c7598"
   ],
   "recent_titles": [
-    "3/ the frames are also now more consistent. you can tag reference images for characters, sets and products, and the model keeps them the same across cuts. you can also pin a reference to a timestamp so a specific frame lands exactly where you want it check",
-    "A superb read. Robin Wigglesworth brings deep expertise, engaging clarity and brilliant historical sweep to the story of how bonds financed states, wars, trade, and economic development.",
     "Korean media report that hyperscalers including Google and Amazon are pushing to expand the HBM standard to include 4-Hi and 2-Hi configurations.",
     "Interesting analysis. But one should always assume failure is the default outcome, in order to avoid complacency and entitlement.",
     "i am in a holiday mood what would you like",
@@ -6153,6 +6151,8 @@
     "This isn't a new idea. I wrote about it here, almost five years ago. The thing about expectations is that by the time they show up in the inflation data, you've already lost.",
     "Before the pandemic, the default was to eat it. You were afraid your competitors wouldn't follow and you'd lose customers. Now the default is to pass it through, because companies have learned two things.",
     "Great work from Anthropic They have open sourced thousands of conjectures produced by Claude that anyone can pursue further",
-    "OpenAI is hiring for an investor relations role to build and lead its retail investor program ahead of an expected 2027 IPO, CNBC reports. The role pays $293,000–$325,000 annually, plus equity."
+    "OpenAI is hiring for an investor relations role to build and lead its retail investor program ahead of an expected 2027 IPO, CNBC reports. The role pays $293,000–$325,000 annually, plus equity.",
+    "Multi-agent RL for real-world research is still early, and there is a lot left to figure out: dynamic team sizing mid-task, mixing different base models on the same message board, and stronger reference-free verifiers.",
+    "Swaps have done a better job of forecasting direction than magnitude. They have generally been very confident, since 2023 or 2024, that the last mile of disinflation would be relatively straightforward."
   ]
 }
