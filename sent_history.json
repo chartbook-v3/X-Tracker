@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126511824388714587",
-    "2126515518274404508",
     "2126524058565214495",
     "2126529117466345619",
     "2126538472508801049",
@@ -2999,13 +2997,11 @@
     "2133655154817986775",
     "2133668712972763486",
     "2133669360623321162",
-    "2133669747346768114"
+    "2133669747346768114",
+    "2133668659297919336",
+    "2133670192257643000"
   ],
   "title_hashes": [
-    "cfd65e3471e7aa09",
-    "6f21d3cde053b6dc",
-    "269c7e550641f1fb",
-    "eb791bb8818cafff",
     "57196d6a7c81b58a",
     "c8cd9b562dbf2a17",
     "c69952937293f544",
@@ -6001,11 +5997,13 @@
     "f6e649cfe5a1fe06",
     "06f0bf77a45953be",
     "ac628841f557b00c",
-    "5bd15433d89cfd90"
+    "5bd15433d89cfd90",
+    "5aa26988e0f8efd1",
+    "70a07bb7df29a0e7",
+    "42539cd5a30c3bae",
+    "6280eece7fc3b043"
   ],
   "recent_titles": [
-    "\"Jeff Dean left after Brin tried to cancel an AI chip hardware project he oversaw, then reallocated its compute to Gemini training and RSI\" Discovery Loop has hired a lot of people from the TPU and OpenAI's chip program Looks like the first product from Discove",
-    "Moderna $MRNA & Merck's personalized cancer vaccine, given with Keytruda, MET an early goal on keeping high-risk bladder cancer from coming back in a mid-stage trial. The mRNA shot is built from each patient's own tumor.",
     "Foxconn says it reported “irregularities” to police and fired staff after Taiwan’s 🇹🇼 TVBS reported that nearly 100 Nvidia chips were stolen from its factory and sold to buyers in Hong Kong and mainland 🇨🇳 China.",
     "FACTSET $FDS Q1’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $643.8M (Est. $643M) 🟡; +6% YoY 🔹 Organic Revenue: +6.1% 🔹 Adj. EPS: $5.25 (Est.",
     "GENERAL MILLS $GIS Q2’27 EARNINGS HIGHLIGHTS 🔹 Net Sales: $4.7B (Est. $4.71B) 🔴; -4% YoY 🔹 Adj. EPS: $1.06 (Est.",
@@ -6153,6 +6151,8 @@
     "Perplexity just launched a NEW coding harness that pairs Google’s Gemini 4 Carbon with Anthropic’s Claude Opus 5.5, taking the #1 spot on Artificial Analysis’ Coding Agent Index with a score of 60.2. Gemini writes the code. Claude reviews it.",
     "There are 12 times more deliberate burnings of churches than mosques",
     "BREAKING: The S&P 500 closes the day up +3.2%, officially adding over +$2 trillion in market cap today. This marks the S&P 500’s largest daily gain since November 23rd.",
-    "MICRON $MU RAISES ITS SHARE BUYBACK AUTHORIZATION BY $36B CITI HAD EXPECTED AN INCREASE OF ABOUT $15B"
+    "MICRON $MU RAISES ITS SHARE BUYBACK AUTHORIZATION BY $36B CITI HAD EXPECTED AN INCREASE OF ABOUT $15B",
+    "Microsoft left its paid Copilot seat count out of its October earnings report after disclosing it in each of the previous three quarters.",
+    "US STOCKS CLOSE SHARPLY HIGHER S&P 500 +3.07% NASDAQ +4.12% DOW +2.1%"
   ]
 }
