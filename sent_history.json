@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126110344120762593",
     "2126114568061538638",
     "2126139969484075275",
     "2126142028060795261",
@@ -2999,11 +2998,10 @@
     "2133593183816761504",
     "2133594946867540164",
     "2133580922738159797",
-    "2133593528752107844"
+    "2133593528752107844",
+    "2133596871092265385"
   ],
   "title_hashes": [
-    "6ec2fa00c522bd5c",
-    "caef2d8c7e437dbf",
     "d7615b8d7af13bc6",
     "e1ea3d5e23939b1f",
     "05d9aaf37793e163",
@@ -6001,10 +5999,11 @@
     "b359e16699282730",
     "1d1f418b873ad268",
     "b36ddc5409e5bbc8",
-    "ecef0bb9ef641bb4"
+    "ecef0bb9ef641bb4",
+    "aedc796874b8b2b2",
+    "ed6a570c347b1de9"
   ],
   "recent_titles": [
-    "muse video 2 🥇",
     "Global investors remain heavily invested: Global managers’ cash allocation fell -0.1 percentage point MoM, to 3.6%, its lowest since August 2026, according to a BofA survey from December 4th to 10th, covering 161 participants overseeing $464 billion in asset",
     "We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt.",
     "2/ edit videos you already have. describe a change like the character or camera angle or physics and the model will only change that, keeping the rest of the scene intact down to the length and timing check out this video from @voxelplot",
@@ -6153,6 +6152,7 @@
     "AMD + @Dell. Building for the rack customers expect. AMD EPYC 9006 Series Server CPUs support Dell’s flexible 18G designs.",
     "Good @stratechery discussion with @ajassy As I said, coming off our meetings at re:Invent. The customer telemetry Amazon gets from AWS is unlike any other cloud. If they see it, the opportunity is there.",
     "What a headache. Too many crap providers out there which is why the backlog at top tier neoclouds and, of course, the hypers is so big and growing.",
-    "A weak peak season for smartphones! #Apple led 3Q26 production with nearly 59 million units, but QoQ growth slowed to 12%. #Samsung’s output fell to 58 million. 💡More analysis from #TrendForce: 🔗"
+    "A weak peak season for smartphones! #Apple led 3Q26 production with nearly 59 million units, but QoQ growth slowed to 12%. #Samsung’s output fell to 58 million. 💡More analysis from #TrendForce: 🔗",
+    "Exclusive: OpenAI's first AI device, a screenless speaker from Jony Ive's team, has been delayed, and the company now wants it to offer at least one use for business customers."
   ]
 }
