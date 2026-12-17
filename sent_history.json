@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126710317384433711",
     "2126724116174565884",
     "2126723447929618586",
     "2126726509285294148",
@@ -2999,10 +2998,10 @@
     "2133673813762355231",
     "2133674335630172526",
     "2133697638121816251",
-    "2133699885652447513"
+    "2133699885652447513",
+    "2133693321231130996"
   ],
   "title_hashes": [
-    "e45ad7c7dd82aeb8",
     "02a152dce1216e40",
     "3049177f8f7a93ac",
     "9ad590b36e08a979",
@@ -6001,10 +6000,10 @@
     "af71e1559f2aad29",
     "8d35e3887062c3d4",
     "730431ae147a296d",
-    "14360d374c52a6da"
+    "14360d374c52a6da",
+    "318f8b5381a06774"
   ],
   "recent_titles": [
-    "BREAKING: The S&P 500 extends gains to over +1.5% on the day as US Commerce Secretary Lutnick's Senate testimony begins.",
     "Commerce Secretary Lutnick defends Nvidia’s June 2025 cutoff of Megaspeed, arguing it had the same effect as the later Entity List designation. “They did the right thing, and they blocked sales to Megaspeed.” Sen.",
     "Nvidia $NVDA shares extend their bounce off the 200-week moving average, up another 8.5% today.",
     "BREAKING: Nvidia stock, $NVDA, surges nearly +9% as US Commerce Secretary Lutnick testifies before the Senate Banking Committee. The stock has now added +$300 billion in market cap today.",
@@ -6153,6 +6152,7 @@
     "It was never in doubt. But the question people want about durability past 2028 will not be answered but is the catalyst for sentiment at the moment.",
     "Most memory LTAs are two years, which is why confidence seems baked for at least into 2028. Past that we will see but a growing consensus of those in procurment we talk to think specific parts of memory, namely HBM, continue to see price increases.",
     "This is interesting: The 26-week correlation between the US Dollar Index and the Semiconductor Index, SOX, is up to +0.28, its highest since March 2020. This marks a sharp reversal from the negative 26-week correlation of -0.45 recorded in June.",
-    "Congratulations, Tesla Megapack team!"
+    "Congratulations, Tesla Megapack team!",
+    "I don’t remember where I heard it but the nugget that many vendors buy HBM from their RND budget is good knowledge."
   ]
 }
