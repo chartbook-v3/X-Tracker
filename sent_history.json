@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126495819477991508",
-    "2126563155157344530",
     "2126572259896623544",
     "2126569877221621795",
     "2126573369726578946",
@@ -2999,13 +2997,11 @@
     "2133673854430302414",
     "2133672576673026071",
     "2133674888447848764",
-    "2133624836899717201"
+    "2133624836899717201",
+    "2133674846479589546",
+    "2133676046763606430"
   ],
   "title_hashes": [
-    "2bc9e415aae17e0f",
-    "3522ef4ba2989696",
-    "402b7e2822cca20d",
-    "4a454298e92882fe",
     "a59cc6fcda6bec02",
     "7c1002dbcc724aa8",
     "fc69881e1c61d5ad",
@@ -6001,11 +5997,13 @@
     "a50911b20fbb8b53",
     "380552e4f095455f",
     "b625734483a0e512",
-    "2f81684c7a3d6770"
+    "2f81684c7a3d6770",
+    "1a063495960a5910",
+    "6da15e3fa1d275e7",
+    "737b91564c5f0236",
+    "8c47bb04e317a798"
   ],
   "recent_titles": [
-    "$GOOGL co-founder Sergey Brin is reportedly increasingly deciding which AI projects get chips, sometimes without consulting CEO Sundar Pichai, the FT reports. Brin has no formal operating role and controls 25% of Alphabet’s voting power.",
-    "BMO expects $GOOGL to be the best-performing mega-cap stock in 2027, citing its full-stack AI strategy, growing TPU sales and improving foundational AI models.",
     "Cerence $CRNC plans to run its xUI platform on Nvidia’s DRIVE AGX Thor, bringing AI to cars that can see, listen and answer questions about their surroundings. It can work with existing infotainment systems.",
     "$MU downgrade at Wells Fargo:",
     "THE ECB 🇪🇺 RAISES ITS DEPOSIT RATE TO 2.75% FROM 2.5%, AS EXPECTED IT SAYS THE ENERGY SHOCK THAT STARTED IN MARCH HAS PROVED MORE PERSISTENT STAFF NOW SEE INFLATION AT 3.1% IN 2026 AND 2027, BACK TO 2% IN 2",
@@ -6153,6 +6151,8 @@
     "MICRON $MU HAS ABOUT $172B OF CONTRACTED FUTURE REVENUE STILL TO BE BOOKED; UP FROM ABOUT $150B LAST QTR.",
     "We’re publishing our first Public Benefit Impact Report that shows how we’re working toward our mission of ensuring AGI benefits all of humanity.",
     "Micron expects industry DRAM shipment growth to slow from the high 20% range in 2026 to the low 20% range in 2027 and 2028, with NAND growth in the low-to-mid 20% range both years.",
-    "4/ this model already powers millions of conversations in muse. huge amount of work from teams across meta on this one. more here →"
+    "4/ this model already powers millions of conversations in muse. huge amount of work from teams across meta on this one. more here →",
+    "BREAKING: Nike stock, $NKE, falls after the company reports an -8% decline in North America revenue and a -29% decline in Greater China sales. Nike says sales declined in all of its major geographic markets.",
+    "$MU is sold out of high-bandwidth memory for 2027, with pricing & volumes finalized. Announced its first custom HBM5 program."
   ]
 }
