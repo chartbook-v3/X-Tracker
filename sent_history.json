@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126425607185834037",
     "2126438008748384711",
     "2126438463520350588",
     "2126426068466749513",
@@ -2999,10 +2998,10 @@
     "2133639107259793412",
     "2133641022077059165",
     "2133330029681774624",
-    "2133640601602297905"
+    "2133640601602297905",
+    "2133624796722405447"
   ],
   "title_hashes": [
-    "4121096e00adcb83",
     "480fcf1327af181f",
     "33393b6cc8a0e1ff",
     "009f7be513169baf",
@@ -6001,10 +6000,10 @@
     "85d0ca8829c3eb93",
     "4fd8c5937366a025",
     "1415a313db662ff6",
-    "b6155c4519efb8b9"
+    "b6155c4519efb8b9",
+    "905ef5449aa8445d"
   ],
   "recent_titles": [
-    "Tour the World Using Internet Photos paper:",
     "japan is loving muse video 2",
     "Thank you Grok for being so rational.",
     "The end goal is current Vision Pro functionality in something the size and shape of glasses with less immersion",
@@ -6153,6 +6152,7 @@
     "On CNBC, @steveliesman asks @Austan_Goolsbee to react to Bessent's comment and concern about the Fed.",
     "Major US 🇺🇸 banks including JPMorgan, Bank of America, Wells Fargo and Citi have reportedly detected AI agents inside customer accounts taking actions independently, the Fed has warned.",
     "3/ Muse Video 2 • 4-30s clips with audio, 720p at 24 fps • 16:9, 9:16, 4:3, 3:4, 1:1, and 21:9 • Up to 20 reference images, 5 videos, and voice or music clips • Continue from the final frame or edit existing clips $0.08 per second See more:",
-    "It's hard to really view AI as a commodity (nor the ecosystem around it) when you see such clear benefits around one single thing whose value is hard to assess - time."
+    "It's hard to really view AI as a commodity (nor the ecosystem around it) when you see such clear benefits around one single thing whose value is hard to assess - time.",
+    "2/ the model can talk while it thinks. when a request needs tools or deeper reasoning, it delegates to a muse model or your own agent, all while keeping the conversation with you going. results come in between turns, so it doesn’t talk over you"
   ]
 }
