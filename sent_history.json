@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125865347802956231",
     "2125867631546712066",
     "2125867835050111357",
     "2125867208358105441",
@@ -2999,11 +2998,10 @@
     "2133534154096525592",
     "2133529390428619228",
     "2133540595692183886",
-    "2133542257676742729"
+    "2133542257676742729",
+    "2133532879724413301"
   ],
   "title_hashes": [
-    "c04b1717e6383507",
-    "4cfd855a3dbab887",
     "901a29c67665dff8",
     "48a2a844fc50b05c",
     "3c05e45d677407ae",
@@ -6001,10 +5999,11 @@
     "7fc6d9bcbec009e2",
     "6d181ca1933bb7f1",
     "9dac44564a236f9e",
-    "497e10d030b1b733"
+    "497e10d030b1b733",
+    "0cc9be8ab421b8b4",
+    "bed70718d83b6ead"
   ],
   "recent_titles": [
-    "The world in 2027 will be even wilder",
     "A Chinese researcher says it took just 10 hours using OpenAI’s GPT-6.3 Astra to develop a new method of attacking the cryptography behind Bitcoin and much of the internet, the FT reports.",
     "The main finding is that open-ended research scales cleanly along three axes: RL training compute, test-time reasoning effort, and team size. Across 200B+ trained tokens, held-out reward on WANDR climbs from 29.8% to 63.6% with no sign of saturation.",
     "Every robot, camera and sensor works differently, so connecting them to AI can take months. $ARM helped build the fix with Anthropic and HHMI Janelia: one standard that lets an AI agent find and run them all, from one device to a whole fleet.",
@@ -6153,6 +6152,7 @@
     "As detailed in earlier posts, this was always going to be a knife-edge Bank of England call—a true 50-50. In the end, rates were held steady at 4%.",
     "\"Brin backed Thomas Kurian's push for more TPUs for Google Cloud\" LOL, so Sergey was responsible for taking away GDM's compute",
     "WELLS FARGO'S 8 TOP CHIP STOCKS FOR 2027: $AMD, $AVGO, $ADI, $MPWR, $ALGM, $ASML, $CDNS, $SNPS SEES CHIP INDUSTRY SALES GROWING 42% TO $2.3 TRILLION NEXT YEAR, THEN SLOWING TO 15% GROWTH IN 2028",
-    "FED'S HAMMACK: THE FED WILL NEED TO RAISE RATES \"A FEW MORE TIMES IN 2027\" BRINGING DOWN 🇺🇸 INFLATION IS THE FED'S TOP PRIORITY AND EVERY DAY IT STAYS HIGH, RAISES THE RISK IT BECOMES PART OF HOW PEOPLE SET P"
+    "FED'S HAMMACK: THE FED WILL NEED TO RAISE RATES \"A FEW MORE TIMES IN 2027\" BRINGING DOWN 🇺🇸 INFLATION IS THE FED'S TOP PRIORITY AND EVERY DAY IT STAYS HIGH, RAISES THE RISK IT BECOMES PART OF HOW PEOPLE SET P",
+    "Could AI servers outpace smartphones in adopting #LPDDR6? #Samsung expects GPU and CPU suppliers to adopt LPDDR6-based SOCAMMs in 2027, but high costs could delay widespread smartphone adoption until late 2028 or 2029. 💡More:"
   ]
 }
