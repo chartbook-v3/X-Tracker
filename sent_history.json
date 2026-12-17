@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125831567981297892",
-    "2125804503823765979",
     "2125806068374646997",
     "2125763235718541371",
     "2125658710831735267",
@@ -2999,13 +2997,11 @@
     "2133527563163013292",
     "2133526100265373782",
     "2133528314824528213",
-    "2133529903282987127"
+    "2133529903282987127",
+    "2133530186721509387",
+    "2133531437433536603"
   ],
   "title_hashes": [
-    "73bc3bc7d12bbf9e",
-    "3188e577f440576c",
-    "b8ddc54be04656af",
-    "939cd885f9105378",
     "ccdda31059783ddf",
     "459847a28caa51e4",
     "12bc03e3f8bf276c",
@@ -6001,11 +5997,13 @@
     "9c8dcbeed53dcdfb",
     "5fba2ab8e4512ab1",
     "66b1249fd4a3148b",
-    "e7b2be533cdb5900"
+    "e7b2be533cdb5900",
+    "5c1f1e35dc862c28",
+    "9163890b8d0f8fd1",
+    "a33178182a1744f1",
+    "4f6cde88898fe9ac"
   ],
   "recent_titles": [
-    "Ahead of the Mac Pro being discontinued last year, the pricey Mac followed the same pattern. Dwindling inventory, no more in-store pickup via online orders, delayed deliveries -- and then Apple eventually shifted to \"while supplies last.\"",
-    "New Apple CEO John Ternus hasn't been a fan of the product from the beginning and is more interested in glasses, which Apple is pivoting to next year.",
     "The shortages are clearly not in response to demand. \"It honestly feels like a dead product,\" one Apple retail employee told me. Another: \"In the last three months, I've seen literally one person ask for a demo.\"",
     "Apple has also shrunk its Vision Pro marketing team, which now reports to the head of AirPods marketing rather than the product marketing chief, and its education push has declined.",
     "Apple has turned to social media influencers and YouTube creators to promote the Vision Pro, partly to counter the perception that it was a commercial failure.",
@@ -6153,6 +6151,8 @@
     "ACCENTURE $ACN Q1’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $19.4B (Est. $19.33B) 🟢; +4% YoY 🔹 EPS: $4.06 (Est.",
     "From @jmackin2's @wsj article, \"The Search for Value in the Stock Market Has Become Really Weird -- This is one of those moments that makes Wall Street pay attention: It is only the second time that value has been recorded as more expensive than growth.\"",
     "$AMZN CEO Andy Jassy says AWS could hit $1 TRILLION in annual revenue in 10 to 20 years and that Amazon will spend “meaningfully more” next year.",
-    "Moderna $MRNA and Merck $MRK say their personalized cancer vaccine plus Keytruda met the interim disease-free survival bar for broader testing in a 210-patient Phase 2 trial in high-risk bladder cancer. No new safety signals were reported."
+    "Moderna $MRNA and Merck $MRK say their personalized cancer vaccine plus Keytruda met the interim disease-free survival bar for broader testing in a 210-patient Phase 2 trial in high-risk bladder cancer. No new safety signals were reported.",
+    "\"Jeff Dean left after Brin tried to cancel an AI chip hardware project he oversaw, then reallocated its compute to Gemini training and RSI\" Discovery Loop has hired a lot of people from the TPU and OpenAI's chip program Looks like the first product from Discove",
+    "Moderna $MRNA & Merck's personalized cancer vaccine, given with Keytruda, MET an early goal on keeping high-risk bladder cancer from coming back in a mid-stage trial. The mRNA shot is built from each patient's own tumor."
   ]
 }
