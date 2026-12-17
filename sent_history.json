@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126666775706169620",
     "2126667572921704701",
     "2126671201086869527",
     "2126671711286579298",
@@ -2999,11 +2998,10 @@
     "2133666417740300761",
     "2133678620308848873",
     "2133680217034293467",
-    "2133680684166512859"
+    "2133680684166512859",
+    "2133681165274149311"
   ],
   "title_hashes": [
-    "e4f414d5f1a0a6fb",
-    "be78b1be0b296221",
     "cbe156b6922f0300",
     "0783a8f00d71e8f2",
     "a8f1ee29487e022c",
@@ -6001,10 +5999,11 @@
     "3ff8e8b0274ae72b",
     "eadb8e83426721ad",
     "e7605ff31bb09f69",
-    "18dd0b713b216a26"
+    "18dd0b713b216a26",
+    "888b2d31a9994650",
+    "b7ce9f8c26f71a64"
   ],
   "recent_titles": [
-    "CINTAS $CTAS Q2’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $3.07B (Est. $3.03B) 🟢; +9.5% YoY 🔹 Adj. EPS: $1.41 (Est.",
     "As widely expected, the ECB hiked by 25 bps to 2.75%, citing the spreading inflationary impact of the “energy shock.” It stopped short of signaling further hikes.",
     "BREAKING: The European Central Bank raises interest rates by 25 basis points to 2.75%, marking its third rate hike of 2026. The ECB now expects inflation to average 3.1% in both 2026 and 2027, with inflation not returning to its 2% target until 2029.",
     "🚢 something cool in few hours",
@@ -6153,6 +6152,7 @@
     "One of the best blogs we’ve written about our harness and why it beats other harnesses even with the exact same model",
     "Micron $MU CEO says HBM5 will require more than 5x as many wafers as standard DRAM to produce the same amount of memory, up from roughly 3x for HBM3E and nearly 4x for HBM4E.",
     "Micron $MU’s outlook for smartphone and PC shipments Smartphones • 2026: Down high teens, worse than expected • 2027: Down mid-single digits PCs • 2026: Down low double digits • 2027: Down low double digits Both markets are expected to return to gr",
-    "NYC COUNCIL PASSES MAMDANI-BACKED BILL TIGHTENING LICENSING & SAFETY RULES FOR MAJOR DELIVERY COMPANIES IN A 41-8 VOTE AMAZON WARNS THE BILL COULD ADD UP TO $5 IN FEES PER PACKAGE"
+    "NYC COUNCIL PASSES MAMDANI-BACKED BILL TIGHTENING LICENSING & SAFETY RULES FOR MAJOR DELIVERY COMPANIES IN A 41-8 VOTE AMAZON WARNS THE BILL COULD ADD UP TO $5 IN FEES PER PACKAGE",
+    "Micron says a single high-end humanoid robot needs over 100 GB of DRAM and multiple terabytes of storage."
   ]
 }
