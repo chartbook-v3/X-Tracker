@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125763140314882385",
     "2125791910543360088",
     "2125797463047258119",
     "2125799278782431401",
@@ -2999,11 +2998,10 @@
     "2133457275151131074",
     "2133463713604853814",
     "2133460178498728431",
-    "2133459549306941766"
+    "2133459549306941766",
+    "2133457456407970190"
   ],
   "title_hashes": [
-    "dd401e5547b1c744",
-    "e60af2e97c5c694c",
     "f8fab14922160f5f",
     "3d970f28b9ffac9b",
     "0fea214e83e3ceeb",
@@ -6001,10 +5999,11 @@
     "18a099df59d43d49",
     "1fe1399f8bc1049d",
     "31f9d1535fa2dcfb",
-    "0136c96e26122982"
+    "0136c96e26122982",
+    "0f28b7c3289caf80",
+    "ae5faa61f4f10b29"
   ],
   "recent_titles": [
-    "The tools we have at our disposal now can only make research and scholarly work more impactful. AI helps us access and disseminate knowledge, it helps us answer questions and solve problems.",
     "BREAKING: OpenAI executives are discussing a potential spring IPO, potentially filing public IPO paperwork as early as late-February, per The Information.",
     "Replit acquired open-source coding startup Cline for a price close to its last valuation of $110 million, The Information has learned. That works out to roughly $6.5 million in stock for each of Cline’s 17 engineers and researchers.",
     "As the AI computing race intensifies, global tech giants are securing upstream laser chip capacity.",
@@ -6153,6 +6152,7 @@
     "Bullish for ARR",
     "music videos on demand w/muse video 2",
     "#TSMC announced an additional $22.6 billion investment to establish a new fab campus in #Texas, initially targeting #2nm production, and plans to seek state incentives for the project.",
-    "IDEdit IDentity-Preserving Post-Training for Faithful Video Editing paper:"
+    "IDEdit IDentity-Preserving Post-Training for Faithful Video Editing paper:",
+    "Tour the World Using Internet Photos paper:"
   ]
 }
