@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125715464945012828",
     "2125831326389694484",
     "2125814113641071008",
     "2125835333288038619",
@@ -2999,11 +2998,10 @@
     "2133514664940036554",
     "2133519221061796104",
     "2133523009457758574",
-    "2133525543475933292"
+    "2133525543475933292",
+    "2133527563163013292"
   ],
   "title_hashes": [
-    "6e37efaf61858bf3",
-    "74fd8561b425f175",
     "df4923ae4f2519e2",
     "28c9dae69d81f9ff",
     "ec3dd78aea9e757e",
@@ -6001,10 +5999,11 @@
     "d211511faa5cab80",
     "9bcd45ab37681433",
     "e5100502c3ba29ca",
-    "2c05cf0dcf4ed340"
+    "2c05cf0dcf4ed340",
+    "9706f74063a2fb67",
+    "77ee53e78949a6ba"
   ],
   "recent_titles": [
-    "BREAKING: MicroStrategy stock, $MSTR, extends losses to -9% on the day, now trading at its lowest level since February 2024. The stock is now down -65% this year and -90% from its record high.",
     "Introducing Hydra 1 Flash, an open-weight research model we trained at Perplexity using large-scale asynchronous multi-agent RL.",
     "NEW: Apple scales back Vision Pro sales with demand virtually non-existent. The product is unavailable for in-store pickup at 99% of US Apple Stores and new online home delivery orders are postponed until February.",
     "Apple retail stores still have walk-in inventory and sales have continued, but they haven't seen replacement units in weeks or months.",
@@ -6153,6 +6152,7 @@
     "U.S. 🇺🇸 stock futures extend their rally, led by chipmakers.",
     "BTIG SEES THE S&P 500 FALLING ANOTHER 7% TO AROUND 6,600 BEFORE FINDING A LASTING BOTTOM",
     "The EU fined TikTok €1.91 Billion over “addictive design,” the biggest fine under its digital rules It ordered TikTok to disable infinite scroll, add screen-time breaks & block kids access at night TikTok has until May 2027 to submit a plan & says it’ll fight the fine in",
-    "Lynx Equity raised its Micron price target to $1,575 from $1,325 ahead of earnings, implying about 100% upside. It says $MU trades at a “ridiculously low valuation” relative to its earnings potential."
+    "Lynx Equity raised its Micron price target to $1,575 from $1,325 ahead of earnings, implying about 100% upside. It says $MU trades at a “ridiculously low valuation” relative to its earnings potential.",
+    "ACCENTURE $ACN Q1’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $19.4B (Est. $19.33B) 🟢; +4% YoY 🔹 EPS: $4.06 (Est."
   ]
 }
