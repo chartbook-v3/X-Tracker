@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126438463520350588",
-    "2126426068466749513",
     "2126412600816943385",
     "2126425604614681050",
     "2126439722746785869",
@@ -2999,11 +2997,11 @@
     "2133330029681774624",
     "2133640601602297905",
     "2133624796722405447",
-    "2133648348980883496"
+    "2133648348980883496",
+    "2133648758344925234",
+    "2133650133304922564"
   ],
   "title_hashes": [
-    "33393b6cc8a0e1ff",
-    "009f7be513169baf",
     "f3287a2851bfa509",
     "2513d26d2b15b293",
     "44795880626978a6",
@@ -6001,10 +5999,11 @@
     "1415a313db662ff6",
     "b6155c4519efb8b9",
     "905ef5449aa8445d",
-    "a1e85a7aac68e3f5"
+    "a1e85a7aac68e3f5",
+    "ec4cd4a8300e5c9f",
+    "296327b5b830831d"
   ],
   "recent_titles": [
-    "Thank you Grok for being so rational.",
     "The end goal is current Vision Pro functionality in something the size and shape of glasses with less immersion",
     "lofi muse video 2 to study to/relax",
     "muse video 2 train buddy",
@@ -6153,6 +6152,7 @@
     "3/ Muse Video 2 • 4-30s clips with audio, 720p at 24 fps • 16:9, 9:16, 4:3, 3:4, 1:1, and 21:9 • Up to 20 reference images, 5 videos, and voice or music clips • Continue from the final frame or edit existing clips $0.08 per second See more:",
     "It's hard to really view AI as a commodity (nor the ecosystem around it) when you see such clear benefits around one single thing whose value is hard to assess - time.",
     "2/ the model can talk while it thinks. when a request needs tools or deeper reasoning, it delegates to a muse model or your own agent, all while keeping the conversation with you going. results come in between turns, so it doesn’t talk over you",
-    "$META wants Threads to overtake Elon Musk’s X as the go-to platform for breaking news and real-time discussions, according to an internal memo seen by The Information."
+    "$META wants Threads to overtake Elon Musk’s X as the go-to platform for breaking news and real-time discussions, according to an internal memo seen by The Information.",
+    "You can now turn Claude or ChatGPT into a 3D design and game development studio."
   ]
 }
