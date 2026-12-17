@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126651808328396947",
     "2126644063525089628",
     "2126666775706169620",
     "2126667572921704701",
@@ -2999,11 +2998,10 @@
     "2133677528049234393",
     "2133676853844148399",
     "2133666417740300761",
-    "2133678620308848873"
+    "2133678620308848873",
+    "2133680217034293467"
   ],
   "title_hashes": [
-    "3ff0af92d8e5fe81",
-    "ddbbff2235f4d9ec",
     "1f0e4565e1470ac6",
     "b5e976267ee8511e",
     "e4f414d5f1a0a6fb",
@@ -6001,10 +5999,11 @@
     "a5733115a5f524e3",
     "34b154768149cdb2",
     "afde69fbf98b526a",
-    "945ccb4e146fe2e3"
+    "945ccb4e146fe2e3",
+    "3ff8e8b0274ae72b",
+    "eadb8e83426721ad"
   ],
   "recent_titles": [
-    "Initial Jobless Claims: 181K (Est. 195K) Continuing Claims: 1.683M (Est. 1.690M) Housing Starts: 1.191M (Est.",
     "Alibaba, ByteDance and Tencent are seeking to CUT their multiyear DRAM and NAND purchase commitments with Samsung and SK Hynix, The Information reports. Some are also asking for lower prices.",
     "CINTAS $CTAS Q2’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $3.07B (Est. $3.03B) 🟢; +9.5% YoY 🔹 Adj. EPS: $1.41 (Est.",
     "As widely expected, the ECB hiked by 25 bps to 2.75%, citing the spreading inflationary impact of the “energy shock.” It stopped short of signaling further hikes.",
@@ -6153,6 +6152,7 @@
     "Micron $MU CEO: \"In calendar 2026, we expect total DRAM and NAND industry revenue to be approximately $1 TRILLION, which is projected to be more than 50% of the semiconductor industry.\"",
     "Perhaps the most interesting data point from Micron's earnings is that customers who have already signed multiyear, take-or-pay supply agreements are increasingly coming back asking for MORE DRAM for 2028.",
     "One of the best blogs we’ve written about our harness and why it beats other harnesses even with the exact same model",
-    "Micron $MU CEO says HBM5 will require more than 5x as many wafers as standard DRAM to produce the same amount of memory, up from roughly 3x for HBM3E and nearly 4x for HBM4E."
+    "Micron $MU CEO says HBM5 will require more than 5x as many wafers as standard DRAM to produce the same amount of memory, up from roughly 3x for HBM3E and nearly 4x for HBM4E.",
+    "Micron $MU’s outlook for smartphone and PC shipments Smartphones • 2026: Down high teens, worse than expected • 2027: Down mid-single digits PCs • 2026: Down low double digits • 2027: Down low double digits Both markets are expected to return to gr"
   ]
 }
