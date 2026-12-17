@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125831416491692310",
     "2125832205301878841",
     "2125715464945012828",
     "2125831326389694484",
@@ -2999,11 +2998,10 @@
     "2133508340307374584",
     "2133511717552374094",
     "2133514664940036554",
-    "2133519221061796104"
+    "2133519221061796104",
+    "2133523009457758574"
   ],
   "title_hashes": [
-    "3236f484b7a0a502",
-    "0b32ee3600fba01a",
     "e81d75a3f99a1961",
     "070337107de9bf0b",
     "6e37efaf61858bf3",
@@ -6001,10 +5999,11 @@
     "c679f9df866594e7",
     "a09d98033b2479de",
     "6c4184c6bfc20632",
-    "bdb74eff96bd9f43"
+    "bdb74eff96bd9f43",
+    "d211511faa5cab80",
+    "9bcd45ab37681433"
   ],
   "recent_titles": [
-    "$AAPL JUST LAUNCHED ITS NEW SMART HOME COLLECTION The first devices, made by LG in collaboration with Apple, are now available in the U.S. • Smart deadbolt lock — $349.95 • Video doorbell — $249.95 • Indoor camera — $199.95 • Outdoor cam",
     "The SNL sketch that never happened 😂",
     "BREAKING: MicroStrategy stock, $MSTR, extends losses to -9% on the day, now trading at its lowest level since February 2024. The stock is now down -65% this year and -90% from its record high.",
     "Introducing Hydra 1 Flash, an open-weight research model we trained at Perplexity using large-scale asynchronous multi-agent RL.",
@@ -6153,6 +6152,7 @@
     "Citi has CUT its DRAM price forecasts for every quarter of 2027, citing U.S. restrictions on AI chip sales to China.",
     "BREAKING: Nvidia, $NVDA, extends gains to over +5% in premarket trading ahead of US Commerce Secretary Lutnick’s Senate testimony.",
     "U.S. 🇺🇸 stock futures extend their rally, led by chipmakers.",
-    "BTIG SEES THE S&P 500 FALLING ANOTHER 7% TO AROUND 6,600 BEFORE FINDING A LASTING BOTTOM"
+    "BTIG SEES THE S&P 500 FALLING ANOTHER 7% TO AROUND 6,600 BEFORE FINDING A LASTING BOTTOM",
+    "The EU fined TikTok €1.91 Billion over “addictive design,” the biggest fine under its digital rules It ordered TikTok to disable infinite scroll, add screen-time breaks & block kids access at night TikTok has until May 2027 to submit a plan & says it’ll fight the fine in"
   ]
 }
