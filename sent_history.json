@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125935808930582656",
-    "2125938411441930478",
     "2125822730566267135",
     "2125934443743649871",
     "2125952715759268130",
@@ -2999,13 +2997,11 @@
     "2133553507940876591",
     "2133555826522833381",
     "2133555893149278332",
-    "2133556329264390272"
+    "2133556329264390272",
+    "2133555481272529348",
+    "2133555829475348788"
   ],
   "title_hashes": [
-    "c9ddc9597660ca03",
-    "24fd67375fb4c506",
-    "03e8aa446bc253b6",
-    "3b128ef802047194",
     "8f2b952da0d02c01",
     "445e39e656e0cb70",
     "f8d49d6324768e71",
@@ -6001,11 +5997,13 @@
     "e98eb07591be3a62",
     "4f36fbe2c7004b50",
     "e12ccaa01179fe83",
-    "6e355c601437a7b1"
+    "6e355c601437a7b1",
+    "14de966f19159236",
+    "9b17217625be0a4d",
+    "293e9ede61055d83",
+    "f1ab906b126c263b"
   ],
   "recent_titles": [
-    "In the Information Age cycle, new technologies typically have diffused then matured over the course of 10-15 years. We are still in pre-diffusion of AI and until more “standardization” of the thing happens we will remain here.",
-    "US 🇺🇸 TREASURY SECRETARY BESSENT SAYS THE STOCK MARKET IS VOTING AGAINST THE DEMOCRATIC AGENDA",
     "Just-in-Time Worlds An Agentic World Model That Grows Where You Go paper:",
     "AI performance is about the entire rack. AMD Helios is designed to deliver 15% more AI compute, 50% more memory and 50% more networking bandwidth compared to competing rack-scale solutions.",
     "WHIRLPOOL LOSES ONE OF AMERICA’S BIGGEST HOMEBUILDERS TO SAMSUNG Starting in 2027, Samsung will be the exclusive supplier of major appliances for every new home built by Meritage Homes, the fifth-largest publicly traded homebuilder in th",
@@ -6153,6 +6151,8 @@
     "Trump says he’ll veto the Epstein files bill “again and again” if Congress sends it back, warning that the DOJ will be consumed by Epstein again if lawmakers override his veto today.",
     "Initial Jobless Claims: 181K (Est. 195K) Continuing Claims: 1.683M (Est. 1.690M) Housing Starts: 1.191M (Est.",
     "Alibaba, ByteDance and Tencent are seeking to CUT their multiyear DRAM and NAND purchase commitments with Samsung and SK Hynix, The Information reports. Some are also asking for lower prices.",
-    "CINTAS $CTAS Q2’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $3.07B (Est. $3.03B) 🟢; +9.5% YoY 🔹 Adj. EPS: $1.41 (Est."
+    "CINTAS $CTAS Q2’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $3.07B (Est. $3.03B) 🟢; +9.5% YoY 🔹 Adj. EPS: $1.41 (Est.",
+    "As widely expected, the ECB hiked by 25 bps to 2.75%, citing the spreading inflationary impact of the “energy shock.” It stopped short of signaling further hikes.",
+    "BREAKING: The European Central Bank raises interest rates by 25 basis points to 2.75%, marking its third rate hike of 2026. The ECB now expects inflation to average 3.1% in both 2026 and 2027, with inflation not returning to its 2% target until 2029."
   ]
 }
