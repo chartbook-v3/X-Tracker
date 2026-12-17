@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126538472508801049",
-    "2126383370091556884",
     "2126539857581511160",
     "2126390754922955210",
     "2126483289292853680",
@@ -2999,12 +2997,11 @@
     "2133668659297919336",
     "2133670192257643000",
     "2133670095876714535",
-    "2133671072570712498"
+    "2133671072570712498",
+    "2133671609529753791",
+    "2133671879940636770"
   ],
   "title_hashes": [
-    "57291ee20d432377",
-    "ce98c956bca4a8b1",
-    "9e837539caa1699b",
     "fa91e481f4e16f1f",
     "af685aab7e7a7d14",
     "d9bcba4eb69ee05e",
@@ -6001,11 +5998,12 @@
     "67d5ab9187953ebe",
     "e3a86eea062d43f2",
     "5fb9e11b93b0466a",
-    "c6bfcb83be9c4c94"
+    "c6bfcb83be9c4c94",
+    "07e7af6994cc4787",
+    "8740031fe1b76d20",
+    "28c7e8655bc8c73a"
   ],
   "recent_titles": [
-    "GENERAL MILLS $GIS Q2’27 EARNINGS HIGHLIGHTS 🔹 Net Sales: $4.7B (Est. $4.71B) 🔴; -4% YoY 🔹 Adj. EPS: $1.06 (Est.",
-    "THE BANK OF ENGLAND 🇬🇧 UNEXPECTEDLY HOLDS RATES AT 4% IN A 5-4 VOTE. MARKETS & ECONOMISTS HAD EXPECTED A HIKE TO 4.25%",
     "$IREN has delivered its first managed Kubernetes cluster to a customer at its Mackenzie data center in British Columbia, bringing its first managed AI cloud capacity online. The cluster runs on Nvidia B300 GPUs.",
     "BREAKING: Moderna stock, $MRNA, surges over +40% after early trial results indicate that its personalized cancer vaccine, with Merck's Keytruda, could delay cancer recurrence in patients with bladder cancer.",
     "As detailed in earlier posts, this was always going to be a knife-edge Bank of England call—a true 50-50. In the end, rates were held steady at 4%.",
@@ -6153,6 +6151,8 @@
     "Microsoft left its paid Copilot seat count out of its October earnings report after disclosing it in each of the previous three quarters.",
     "US STOCKS CLOSE SHARPLY HIGHER S&P 500 +3.07% NASDAQ +4.12% DOW +2.1%",
     "BREAKING: Micron, $MU, reports record quarterly revenue of $63.6 billion, above expectations. This marks over +360% year-over-year revenue growth. The AI Revolution is in full swing.",
-    "EVERY ONE OF MICRON'S $MU FOUR BUSINESS UNITS NOW HAS A GROSS MARGIN OF 83% OR HIGHER CORE DATA CENTER 90% MOBILE & CLIENT 90% AUTOMOTIVE & EMBEDDED 85% CLOUD MEMORY 83% A YEAR AGO THE HIGHEST WA"
+    "EVERY ONE OF MICRON'S $MU FOUR BUSINESS UNITS NOW HAS A GROSS MARGIN OF 83% OR HIGHER CORE DATA CENTER 90% MOBILE & CLIENT 90% AUTOMOTIVE & EMBEDDED 85% CLOUD MEMORY 83% A YEAR AGO THE HIGHEST WA",
+    "MICRON $MU EXPECTS ABOUT $24B OF CAPEX IN H1, & SAYS H2 SPENDING WILL BE HIGHER IT SPENT $11.7B IN THE QUARTER THAT JUST ENDED",
+    "MICRON $MU SAYS WEAKNESS IN THE CONSUMER MARKET HAS HURT ITS DEMAND OUTLOOK, & IT IS MONITORING EXPORT CONTROL LICENSING & DATA CENTER REGULATIONS & FINANCING"
   ]
 }
