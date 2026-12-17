@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126723447929618586",
     "2126726509285294148",
     "2126725397379268657",
     "2126379252665004391",
@@ -2999,11 +2998,10 @@
     "2133697638121816251",
     "2133699885652447513",
     "2133693321231130996",
-    "2133706354372051113"
+    "2133706354372051113",
+    "2133711507943026747"
   ],
   "title_hashes": [
-    "9ad590b36e08a979",
-    "f93593943642c904",
     "85fca3afe2593d72",
     "95a35730d9a4fdd5",
     "4bbc2ca466254dd7",
@@ -6001,10 +5999,11 @@
     "14360d374c52a6da",
     "318f8b5381a06774",
     "964b43f21d84b090",
-    "fa63058a365a2bb0"
+    "fa63058a365a2bb0",
+    "def20171f9f39612",
+    "3344364b00361cf4"
   ],
   "recent_titles": [
-    "Nvidia $NVDA shares extend their bounce off the 200-week moving average, up another 8.5% today.",
     "BREAKING: Nvidia stock, $NVDA, surges nearly +9% as US Commerce Secretary Lutnick testifies before the Senate Banking Committee. The stock has now added +$300 billion in market cap today.",
     "US 🇺🇸 LUTNICK SAYS NVIDIA CUTTING OFF MEGASPEED WAS WHY COMMERCE DIDN'T PUT IT ON THE EXPORT BLACKLIST",
     "U.S. 🇺🇸 Commerce Secretary Lutnick says tighter export controls have made chip smuggling harder, with restricted Nvidia chips priced at $40,000 now trading at 6x (~$240,000) in China, up from 3x (~$120,000) when he took office.",
@@ -6153,6 +6152,7 @@
     "This is interesting: The 26-week correlation between the US Dollar Index and the Semiconductor Index, SOX, is up to +0.28, its highest since March 2020. This marks a sharp reversal from the negative 26-week correlation of -0.45 recorded in June.",
     "Congratulations, Tesla Megapack team!",
     "I don’t remember where I heard it but the nugget that many vendors buy HBM from their RND budget is good knowledge.",
-    "OpenAI’s first device will be a screenless, donut-shaped gadget."
+    "OpenAI’s first device will be a screenless, donut-shaped gadget.",
+    "Honestly, I have no idea what makes Micron think the PC and smartphone markets will recover in 2H27. There’s no way lower NAND prices alone will revive demand for PCs and smartphones."
   ]
 }
