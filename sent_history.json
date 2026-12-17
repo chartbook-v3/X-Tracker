@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126478403876590008",
-    "2126481890781892772",
     "2126483722639925546",
     "2126485536177045967",
     "2126491449722302494",
@@ -2999,12 +2997,11 @@
     "2133655054397952203",
     "2133623225808806234",
     "2133655427242201224",
-    "2133656209714753861"
+    "2133656209714753861",
+    "2133657272140329125",
+    "2133656852638634030"
   ],
   "title_hashes": [
-    "1ca26fec20aea9ab",
-    "4f0586d5ebf2a25d",
-    "e2b96ed992d7b46e",
     "97865ef17e42756a",
     "87165d5f5adff5a6",
     "b80b4f433d726d8f",
@@ -6001,11 +5998,12 @@
     "b04a5f5120ce1a20",
     "07d72e2baebf8946",
     "c45dab2b9d7090b6",
-    "ad2a3447d0df635d"
+    "ad2a3447d0df635d",
+    "997f853f6a57f4c7",
+    "85bf1657f5ce106f",
+    "e0c2153d285a3fea"
   ],
   "recent_titles": [
-    "Wells Fargo downgraded Micron $MU to Equal Weight from Overweight & CUT its price target to $860 from $1,400.",
-    "Citi has CUT its DRAM price forecasts for every quarter of 2027, citing U.S. restrictions on AI chip sales to China.",
     "BREAKING: Nvidia, $NVDA, extends gains to over +5% in premarket trading ahead of US Commerce Secretary Lutnick’s Senate testimony.",
     "U.S. 🇺🇸 stock futures extend their rally, led by chipmakers.",
     "BTIG SEES THE S&P 500 FALLING ANOTHER 7% TO AROUND 6,600 BEFORE FINDING A LASTING BOTTOM",
@@ -6153,6 +6151,8 @@
     "US 🇺🇸 TRUMP SAYS HE WOULD VETO A DEMOCRATIC PROPOSAL FOR HIGHER TAXES",
     "Pressed by Bannon to \"tell me what the data is\" on whether tariffs raised prices, Navarro said there is \"no evidence\" tariffs have raised goods prices. \"I haven't seen one that gets it absolutely right because it's such a toxic topic,\" he said.",
     "TRUMP SAYS HE IS \"DISAPPOINTED SO FAR\" WITH KEVIN WARSH AS FED CHAIRMAN THE US \"SHOULD HAVE THE LOWEST INTEREST RATE\"",
-    "TRUMP SAYS HE DOESN'T THINK HE WILL HAVE TO ISSUE A PARDON FOR COMMERCE SECRETARY LUTNICK; HEARD HE DID WELL; WILL NOT NEED A PARDON"
+    "TRUMP SAYS HE DOESN'T THINK HE WILL HAVE TO ISSUE A PARDON FOR COMMERCE SECRETARY LUTNICK; HEARD HE DID WELL; WILL NOT NEED A PARDON",
+    "Defense tech startup Anduril could be valued at $105 billion to $120 billion in a funding round it aims to close in Q1 2027, up from $90 billion in last month’s tender offer, Business Insider reports.",
+    "In my past career in biology, I was struck by how much more progress we could make if only we were better at spotting patterns in the vast amount of biological data that scientists have collected."
   ]
 }
