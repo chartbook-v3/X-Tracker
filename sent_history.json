@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126679634452545752",
-    "2126584216477671438",
     "2126687262406512870",
     "2126662347158618213",
     "2126702405157060997",
@@ -2999,12 +2997,11 @@
     "2133681165274149311",
     "2133680384911249897",
     "2133681948728143978",
-    "2133687022154080575"
+    "2133687022154080575",
+    "2133687983366922636",
+    "2133688292361326755"
   ],
   "title_hashes": [
-    "f7ec372cce441885",
-    "ddca96eefeb99a6f",
-    "7924d7e8bf1cbf65",
     "827b5d8a2269c245",
     "0b256db9720887b2",
     "ea1aebdf38d9b531",
@@ -6001,11 +5998,12 @@
     "4d7acfd354c82138",
     "de89cb0e91e1b93a",
     "02b2a2706d59df9f",
-    "2470554cc98731ea"
+    "2470554cc98731ea",
+    "1596c522ef61da75",
+    "1a0d9e0dcf0d7a24",
+    "12e2ec15732c441a"
   ],
   "recent_titles": [
-    "On US data, weekly initial jobless claims fell even further below 200,000, coming in at 181,000 and beating consensus expectations of 195,000.",
-    "Texas grid operator ERCOT has confirmed 1.63 GW of base-load power capacity for Galaxy Digital’s $GLXY Helios data center campus, reducing uncertainty around its access to power.",
     "Build it before you build it. ✈️ Aircraft engineers test designs virtually long before a plane takes flight.",
     "Broken LTAs...",
     "BREAKING: US House Speaker Mike Johnson says Congress is likely to override President Trump's veto of the Epstein files bill, setting up the potential first presidential veto override since January 2021.",
@@ -6153,6 +6151,8 @@
     "Micron says a single high-end humanoid robot needs over 100 GB of DRAM and multiple terabytes of storage.",
     "BREAKING: The New York City Council has passed the “Delivery Protection Act,” imposing new safety and operational requirements on third-party companies that deliver packages for Amazon, $AMZN.",
     "Micron $MU says it has secured DUV and EUV chipmaking machines from $ASML through the end of the decade, making advance payments to lock in EUV capacity. Micron says strong demand is pushing out delivery times for chipmaking equipment.",
-    "Anthropic co-founder Jack Clark: “Get some sleep over Christmas. I’m going to do the same.”"
+    "Anthropic co-founder Jack Clark: “Get some sleep over Christmas. I’m going to do the same.”",
+    "THE FDA HAS APPROVED NOVO'S $NVO NEW OBESITY DRUG GLEMWAY (CAGRISEMA), A WEEKLY SHOT COMBINING SEMAGLUTIDE, THE DRUG IN WEGOVY, WITH A NEW AMYLIN DRUG PATIENTS LOST 22.7% OF THEIR WEIGHT ON AVERAGE",
+    "MICRON $MU EXPECTS GROSS MARGINS TO STAY NEAR 87% FOR THE REST OF FISCAL 2027, CFO MARK MURPHY SAID"
   ]
 }
