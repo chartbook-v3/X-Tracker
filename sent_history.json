@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2126365899410341931",
-    "2126366130105377156",
-    "2126358533386190905",
     "2126375863121834116",
     "2126376500584702103",
     "2126388636325499201",
@@ -2999,13 +2996,12 @@
     "2133623953318953172",
     "2133624835289026594",
     "2133618590335094924",
-    "2133627496352661822"
+    "2133627496352661822",
+    "2133608691312329059",
+    "2133623280338657624",
+    "2133624759003001014"
   ],
   "title_hashes": [
-    "32d0b7999347f605",
-    "1504d3e2f58d44b3",
-    "a369a52d52237302",
-    "740b653767ddd577",
     "d3d384123d48dfac",
     "a96ed3e029c87330",
     "8d6d43580c0d8f49",
@@ -6001,12 +5997,13 @@
     "81437bad66015fba",
     "feb4ce9ae7a4355b",
     "835511ad02ba5e68",
-    "59c721d860ed71aa"
+    "59c721d860ed71aa",
+    "2b74096c013fd91a",
+    "f9e20c60ef56b530",
+    "dd1f25057fbbeeb1",
+    "a3a5ce0789dce0f7"
   ],
   "recent_titles": [
-    "Bureaucracy is essentially entropy",
-    "From security IP to hardware upgrades, #PQC could unlock new opportunities in waves. Here’s how the beneficiaries stack up over time. 👇",
-    "SPACEX $SPCX EXPECTS TO PAY $25 TO $38 AN HOUR AT ITS $24 BILLION AI DATA CENTER IN STARBASE, TEXAS SALARIED JOBS: $90,000 TO $150,000 A YEAR THE CITY APPROVED A TAX BREAK FOR IT LAST WEEK.",
     "gotta be well versed in refresh cycles when it happens.",
     "there was a time where we typed the code by hand, imagining every character and using our actual fingers",
     "Elon denied a Reuters report that Broadcom and SpaceX are jointly developing an ASIC.",
@@ -6153,6 +6150,9 @@
     "Historically, retail investor appetite for stocks has weakened over the next 14 days then rebounds in January.",
     "Good way to make your presence felt when you start something new",
     "Perplexity is now a coding agent. Our bar to ship was waiting until our engineers moved organically from their existing tools. Everyone says they built an internal coding harness, but few see their engineers actually adopt it.",
-    "Hedra just launched mINT, a tool that fixes errors in AI world models without costly retraining, a process that can take over 1,000 GPU-hours to improve a single skill."
+    "Hedra just launched mINT, a tool that fixes errors in AI world models without costly retraining, a process that can take over 1,000 GPU-hours to improve a single skill.",
+    "I don't know if China will ever be able to match US semi companies across accelerators, CPUs, and networking, (all required to actually compete) but I don't see them ever stop trying.",
+    "The Information | TITV | December 17, 2026",
+    "🚨 MODEL LAUNCH ALERT🚨 1/ we’re bringing muse realtime voice, the model powering voice in muse, to the api! it’s a conversational speech model on the pareto frontier that delegates to reasoning and agentic text backends, to deliver top-tier performance"
   ]
 }
