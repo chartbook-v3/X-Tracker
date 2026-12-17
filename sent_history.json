@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126104137138106602",
     "2126099761803760093",
     "2126044241709412791",
     "2126206413068480876",
@@ -2999,10 +2998,10 @@
     "2133601552443318725",
     "2133609362879025334",
     "2133608346590867865",
-    "2133608343839400353"
+    "2133608343839400353",
+    "2133612382375247968"
   ],
   "title_hashes": [
-    "1b2fa163e599c120",
     "01d5c33fc0f0e4af",
     "f894dacd2fcaea79",
     "c6adfa10cfb720ec",
@@ -6001,10 +6000,10 @@
     "bb006bcde2c01d21",
     "fea08a2e0bb95cfc",
     "b0023b62314c4aba",
-    "7a13dc94abb2ccf7"
+    "7a13dc94abb2ccf7",
+    "567c6953e695af8c"
   ],
   "recent_titles": [
-    "LOUISIANA REGULATORS APPROVE 7 NEW GAS POWER PLANTS TO SERVE $META’S BIGGEST DATA CENTER, A $50 BILLION PROJECT THE PLANTS WILL SUPPLY MORE THAN 5.2 GW OF ELECTRICITY, OVER FOUR TIMES THE PEAK POWER D",
     "TRUMP SAYS AMAZON & MICROSOFT WILL SIGN THE WHITE HOUSE'S VOLUNTARY AI SAFETY PLEDGE COMPANIES THAT SIGN AGREE TO SAFETY CONTROLS & OUTSIDE AUDITS OF THEIR AI GOOGLE, META, NVIDIA, OPENAI, ANTHROPIC & S",
     "4/ it can also keep a scene going. extension picks up from the last frame of any video and carries the motion, lighting, audio and dialogue forward, so you can chain videos together into a longer film. check out this video from @Unca",
     ".@reidhoffman on why we need to keep open-weight models out of the hands of bad actors: \"...rogue actors, rogue states, criminal organizations, terrorists, etc. can't then pull it to then go, okay, now I'm going to remodel this myself for doing attacks on, Western",
@@ -6153,6 +6152,7 @@
     "Yep and anyone who has studied the China grey market knew this already.",
     "$BOX & ANTHROPIC EXPAND THEIR PARTNERSHIP TO POWER AI AGENTS THAT WORK SECURELY ACROSS COMPANIES' STORED FILES AND CONTENT",
     "Available today on Hugging Face, the Gemini platform, and Kaggle, with on-device versions via LiteRT-LM. Read more:",
-    "EmbeddingGemma for Biomedicine is our open, lightweight, multimodal embedding model for biomedical developers."
+    "EmbeddingGemma for Biomedicine is our open, lightweight, multimodal embedding model for biomedical developers.",
+    "ABOUT $7.6 TRILLION IN NOTIONAL VALUE OF STOCK, INDEX & ETF OPTIONS EXPIRES FRIDAY, CITIGROUP ESTIMATES"
   ]
 }
