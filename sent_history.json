@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126142028060795261",
     "2126147641423937581",
     "2126143734735577552",
     "2126153788407136277",
@@ -2999,11 +2998,10 @@
     "2133593528752107844",
     "2133596871092265385",
     "2133587860359888955",
-    "2133594146409775551"
+    "2133594146409775551",
+    "2133604407409262798"
   ],
   "title_hashes": [
-    "737eb0e7b51b2edd",
-    "cbc5615e00c7f864",
     "6cd8f9b08c844157",
     "4639709e1398aa60",
     "059cb1d77c8e36f4",
@@ -6001,10 +5999,11 @@
     "ed6a570c347b1de9",
     "4a8657a172be6290",
     "2be20213dd018856",
-    "57b7972ca758495f"
+    "57b7972ca758495f",
+    "ac8ce620a7e7c075",
+    "8acbeb5a44022b9f"
   ],
   "recent_titles": [
-    "2/ edit videos you already have. describe a change like the character or camera angle or physics and the model will only change that, keeping the rest of the scene intact down to the length and timing check out this video from @voxelplot",
     "thoughtful review of muse video 2!",
     "But, we did get that flying car (the Tesla Roadster)",
     "Here’s how $META’s new Muse Video 2 stacks up against its rivals on Arena. Ranks #1 in all 3 categories, including text-to-video, image-to-video and video editing.",
@@ -6153,6 +6152,7 @@
     "A weak peak season for smartphones! #Apple led 3Q26 production with nearly 59 million units, but QoQ growth slowed to 12%. #Samsung’s output fell to 58 million. 💡More analysis from #TrendForce: 🔗",
     "Exclusive: OpenAI's first AI device, a screenless speaker from Jony Ive's team, has been delayed, and the company now wants it to offer at least one use for business customers.",
     "Exclusive: Alibaba, ByteDance and Tencent are pushing to shrink their long-term memory chip contracts with Samsung and SK Hynix as U.S. restrictions cut their supply of AI chips.",
-    "we’re rolling out muse to the glasses! just ask your muse to try it!"
+    "we’re rolling out muse to the glasses! just ask your muse to try it!",
+    "Exclusive: Models from Anthropic, Google and Meta agents struggle with honesty, memory and social cues. According to a new Scale AI benchmark, even the top model solved just 51.8% of everyday general tasks."
   ]
 }
