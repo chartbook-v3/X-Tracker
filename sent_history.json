@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125707364053680383",
     "2125726029121720436",
     "2125731816225304767",
     "2125743598587003170",
@@ -2999,11 +2998,10 @@
     "2133388226903843134",
     "2133392880056369573",
     "2133391495193559145",
-    "2133391776602104139"
+    "2133391776602104139",
+    "2133393801377153249"
   ],
   "title_hashes": [
-    "b0d56beba78c07eb",
-    "1a123df4ba691a4d",
     "40ba07a9b4a75ee6",
     "a41156e3f7c1d88b",
     "1e67b6fd65b99309",
@@ -6001,10 +5999,11 @@
     "20c61939c645ecee",
     "63ca69c0b8f63702",
     "2f4f3784b6bc2e86",
-    "c5a20335a873775c"
+    "c5a20335a873775c",
+    "d6528f680c09ab42",
+    "89c06bb7c4ffdbf7"
   ],
   "recent_titles": [
-    "Gemini Titanium is our new frontier cybersecurity model with state-of-the-art performance built for the hardest security tasks.",
     "$GOOGL JUST LAUNCHED GEMINI TITANIUM, ITS NEW CYBERSECURITY AI MODEL Titanium topped all 8 cyber benchmarks in its comparison, outperforming OpenAI’s GPT Astra models in all 6 direct comparisons and Claude models in all 3.",
     "We've started rolling out Titanium to teams inside Google, leading security researchers and Fairwind Beacon partners like CrowdStrike, Snowflake, and Zscaler with strong early results. More here:",
     "I first met Charlie Munger around 2009, when he invited me to lunch at in LA with two other CEOs. At the time, I really admired Charlie. He spent the whole lunch telling me that Tesla would fail and it was a dumb idea.",
@@ -6153,6 +6152,7 @@
     "there was a time where we typed the code by hand, imagining every character and using our actual fingers",
     "Elon denied a Reuters report that Broadcom and SpaceX are jointly developing an ASIC.",
     "try out muse video 2! worth the hype imo",
-    "great cinema"
+    "great cinema",
+    "secret to my memes is muse video 2 get u and ur muse in a 90s rave:"
   ]
 }
