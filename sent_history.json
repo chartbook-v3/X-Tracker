@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126667572921704701",
-    "2126671201086869527",
     "2126671711286579298",
     "2126679634452545752",
     "2126584216477671438",
@@ -2999,13 +2997,11 @@
     "2133678620308848873",
     "2133680217034293467",
     "2133680684166512859",
-    "2133681165274149311"
+    "2133681165274149311",
+    "2133680384911249897",
+    "2133681948728143978"
   ],
   "title_hashes": [
-    "cbe156b6922f0300",
-    "0783a8f00d71e8f2",
-    "a8f1ee29487e022c",
-    "8182e103514e2a5b",
     "81b8d9fe4b3574a7",
     "90aea292ba6d11a5",
     "f7ec372cce441885",
@@ -6001,11 +5997,13 @@
     "e7605ff31bb09f69",
     "18dd0b713b216a26",
     "888b2d31a9994650",
-    "b7ce9f8c26f71a64"
+    "b7ce9f8c26f71a64",
+    "b6e67bbfb3504ad4",
+    "4d6a28808166ed24",
+    "4d7acfd354c82138",
+    "de89cb0e91e1b93a"
   ],
   "recent_titles": [
-    "As widely expected, the ECB hiked by 25 bps to 2.75%, citing the spreading inflationary impact of the “energy shock.” It stopped short of signaling further hikes.",
-    "BREAKING: The European Central Bank raises interest rates by 25 basis points to 2.75%, marking its third rate hike of 2026. The ECB now expects inflation to average 3.1% in both 2026 and 2027, with inflation not returning to its 2% target until 2029.",
     "🚢 something cool in few hours",
     "On US data, weekly initial jobless claims fell even further below 200,000, coming in at 181,000 and beating consensus expectations of 195,000.",
     "Texas grid operator ERCOT has confirmed 1.63 GW of base-load power capacity for Galaxy Digital’s $GLXY Helios data center campus, reducing uncertainty around its access to power.",
@@ -6153,6 +6151,8 @@
     "Micron $MU CEO says HBM5 will require more than 5x as many wafers as standard DRAM to produce the same amount of memory, up from roughly 3x for HBM3E and nearly 4x for HBM4E.",
     "Micron $MU’s outlook for smartphone and PC shipments Smartphones • 2026: Down high teens, worse than expected • 2027: Down mid-single digits PCs • 2026: Down low double digits • 2027: Down low double digits Both markets are expected to return to gr",
     "NYC COUNCIL PASSES MAMDANI-BACKED BILL TIGHTENING LICENSING & SAFETY RULES FOR MAJOR DELIVERY COMPANIES IN A 41-8 VOTE AMAZON WARNS THE BILL COULD ADD UP TO $5 IN FEES PER PACKAGE",
-    "Micron says a single high-end humanoid robot needs over 100 GB of DRAM and multiple terabytes of storage."
+    "Micron says a single high-end humanoid robot needs over 100 GB of DRAM and multiple terabytes of storage.",
+    "BREAKING: The New York City Council has passed the “Delivery Protection Act,” imposing new safety and operational requirements on third-party companies that deliver packages for Amazon, $AMZN.",
+    "Micron $MU says it has secured DUV and EUV chipmaking machines from $ASML through the end of the decade, making advance payments to lock in EUV capacity. Micron says strong demand is pushing out delivery times for chipmaking equipment."
   ]
 }
