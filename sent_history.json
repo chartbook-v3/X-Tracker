@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126412600816943385",
-    "2126425604614681050",
     "2126439722746785869",
     "2126453063091110355",
     "2126462588766527593",
@@ -2999,13 +2997,11 @@
     "2133624796722405447",
     "2133648348980883496",
     "2133648758344925234",
-    "2133650133304922564"
+    "2133650133304922564",
+    "2133645934017794228",
+    "2133651947408282035"
   ],
   "title_hashes": [
-    "f3287a2851bfa509",
-    "2513d26d2b15b293",
-    "44795880626978a6",
-    "86c31dcf05badf9e",
     "f436adde049953d9",
     "1fc27aac12a0b0cd",
     "2e15cc57d93901e0",
@@ -6001,11 +5997,13 @@
     "905ef5449aa8445d",
     "a1e85a7aac68e3f5",
     "ec4cd4a8300e5c9f",
-    "296327b5b830831d"
+    "296327b5b830831d",
+    "ba71c855918307a8",
+    "ecba2e7dd0778fc1",
+    "8b62bd554fb75b7e",
+    "c9b37e6bc76f6f63"
   ],
   "recent_titles": [
-    "The end goal is current Vision Pro functionality in something the size and shape of glasses with less immersion",
-    "lofi muse video 2 to study to/relax",
     "muse video 2 train buddy",
     "TODAY'S KEY EVENTS (THU, DEC 17) EU Leaders Summit in Brussels 07:00: Bank of England Rate Decision 08:15: ECB Rate Decision 08:30: US Initial Jobless Claims 08:30: US Philly Fed Manufacturing Index 08:30: US Housing Starts 09:00: Commerce S",
     "ELON MUSK DENIES A REUTERS REPORT THAT SPACEX IS BUILDING ITS OWN AI CHIP WITH BROADCOM $AVGO, CALLING IT \"NOT TRUE\"",
@@ -6153,6 +6151,8 @@
     "It's hard to really view AI as a commodity (nor the ecosystem around it) when you see such clear benefits around one single thing whose value is hard to assess - time.",
     "2/ the model can talk while it thinks. when a request needs tools or deeper reasoning, it delegates to a muse model or your own agent, all while keeping the conversation with you going. results come in between turns, so it doesn’t talk over you",
     "$META wants Threads to overtake Elon Musk’s X as the go-to platform for breaking news and real-time discussions, according to an internal memo seen by The Information.",
-    "You can now turn Claude or ChatGPT into a 3D design and game development studio."
+    "You can now turn Claude or ChatGPT into a 3D design and game development studio.",
+    "Exclusive: Trump killed the federal EV tax credit, but a former Republican strategist is working to bring it back state by state.",
+    "Once again, the \"doomer\" trade is looking very nervous today. This is an incredibly dangerous market to have long-term short exposure to."
   ]
 }
