@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125673700032905321",
-    "2125708508024975657",
     "2125709603275243636",
     "2125690108279926929",
     "2125961876597252376",
@@ -2999,13 +2997,11 @@
     "2133564307506106717",
     "2133564370517110906",
     "2133564903776829756",
-    "2133566489513144685"
+    "2133566489513144685",
+    "2133565713986306222",
+    "2133569199071265210"
   ],
   "title_hashes": [
-    "94712b8fb7184c94",
-    "9c43d080dd144ada",
-    "5df99f23e6f34011",
-    "c1af8da83689c4d2",
     "caad7a7c55e646ee",
     "7e729d580e89f17e",
     "f470edb0b916ae5d",
@@ -6001,11 +5997,13 @@
     "55554ddcc18d497d",
     "efcf82daf819d8fe",
     "7dae339fa789ca20",
-    "eb34f0fed44f3fbe"
+    "eb34f0fed44f3fbe",
+    "db46625ead049b00",
+    "cc61c1f962ea6c2d",
+    "f2f4103bcb7dd123",
+    "66ad0afbe2666a82"
   ],
   "recent_titles": [
-    "Introducing Perplexity Guardian - a new family of cyber models, starting with Guardian 1 Decider, a simple yet effective detection model that can screen live logs and agent sessions. Outperforms anything else out there at a fraction of the cost.",
-    "Some more major upgrades with two new live models out today: Gemini Live Duplex 1 and Gemini Live 1. These models are advancing both the frontier of natural, real-time conversation and the production voice agents developers build at scale.",
     "introducing two Gemini Live models in AI Studio & the API: Gemini Live Duplex 1: full-duplex collaborator that sees, chimes in & talks at once Gemini Live 1: for your production voice agents in 70+ languages, warmer voice & tools https://",
     "Robinhood $HOOD has applied for a U.S. national trust bank charter, according to a filing made public today. If approved, the bank would provide crypto custody services and execute transactions at customers’ request.",
     "Google just launched Gemini Live Duplex 1, an experimental AI model that can see, listen and speak simultaneously. It debuted at #1 on the Artificial Analysis Speech-to-Speech Index with a score of 90.9.",
@@ -6153,6 +6151,8 @@
     "Broken LTAs...",
     "BREAKING: US House Speaker Mike Johnson says Congress is likely to override President Trump's veto of the Epstein files bill, setting up the potential first presidential veto override since January 2021.",
     "Micron $MU and Wolfspeed $WOLF announced a $600 million strategic partnership, including a $200 million equity investment by Micron at a 20% premium.",
-    "ALLSTATE $ALL APPROVES A NEW $5 BILLION SHARE BUYBACK"
+    "ALLSTATE $ALL APPROVES A NEW $5 BILLION SHARE BUYBACK",
+    "The Chinese hyperscalers are just playing hardball by demanding price cuts here. There’s no way the Big Three memory makers will give in. What worries me is how long it’ll take U.S. hyperscalers to absorb the volumes originally earmarked for China.",
+    "MICRON PLANS $25 BILLION HBM PACKAGING PLANT IN NEW YORK The Marcy facility will be Micron’s $MU first U.S. advanced packaging site for HBM, the high-speed memory used in AI chips."
   ]
 }
