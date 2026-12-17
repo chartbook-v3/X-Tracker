@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125867835050111357",
     "2125867208358105441",
     "2125747783764431046",
     "2125870759243620650",
@@ -2999,11 +2998,10 @@
     "2133540595692183886",
     "2133542257676742729",
     "2133532879724413301",
-    "2133542656269865385"
+    "2133542656269865385",
+    "2133545512531787780"
   ],
   "title_hashes": [
-    "48a2a844fc50b05c",
-    "3c05e45d677407ae",
     "2e99bff015cb9d47",
     "8cad9c26406aa801",
     "406744251df9ef45",
@@ -6001,10 +5999,11 @@
     "497e10d030b1b733",
     "0cc9be8ab421b8b4",
     "bed70718d83b6ead",
-    "dd8b414863a7abfe"
+    "dd8b414863a7abfe",
+    "81827f5109dd11f6",
+    "3ea7dae47ab2bd1d"
   ],
   "recent_titles": [
-    "The main finding is that open-ended research scales cleanly along three axes: RL training compute, test-time reasoning effort, and team size. Across 200B+ trained tokens, held-out reward on WANDR climbs from 29.8% to 63.6% with no sign of saturation.",
     "Every robot, camera and sensor works differently, so connecting them to AI can take months. $ARM helped build the fix with Anthropic and HHMI Janelia: one standard that lets an AI agent find and run them all, from one device to a whole fleet.",
     "STOCKS ARE SURGING TO THEIR HIGHS OF THE DAY S&P 500: +1.3% NASDAQ 100: +2.1% CHIP STOCKS $SMH: +5.7% $AMD IS UP 9.7%, MICRON 7.5% & $NVDA 3%",
     "Private equity firms are buying AI consultancies to build custom tools for the companies they own.",
@@ -6153,6 +6152,7 @@
     "WELLS FARGO'S 8 TOP CHIP STOCKS FOR 2027: $AMD, $AVGO, $ADI, $MPWR, $ALGM, $ASML, $CDNS, $SNPS SEES CHIP INDUSTRY SALES GROWING 42% TO $2.3 TRILLION NEXT YEAR, THEN SLOWING TO 15% GROWTH IN 2028",
     "FED'S HAMMACK: THE FED WILL NEED TO RAISE RATES \"A FEW MORE TIMES IN 2027\" BRINGING DOWN 🇺🇸 INFLATION IS THE FED'S TOP PRIORITY AND EVERY DAY IT STAYS HIGH, RAISES THE RISK IT BECOMES PART OF HOW PEOPLE SET P",
     "Could AI servers outpace smartphones in adopting #LPDDR6? #Samsung expects GPU and CPU suppliers to adopt LPDDR6-based SOCAMMs in 2027, but high costs could delay widespread smartphone adoption until late 2028 or 2029. 💡More:",
-    "Cleveland Fed President Beth Hammack says she's worrying about \"an inflationary mindset\" taking hold: \"I expect the Committee will need to raise rates a few more times in 2027.\""
+    "Cleveland Fed President Beth Hammack says she's worrying about \"an inflationary mindset\" taking hold: \"I expect the Committee will need to raise rates a few more times in 2027.\"",
+    "The \"end of the world\" trade is very nervous right now. Calls for a stock market collapse and the bursting of the \"AI bubble\" are everywhere. However, this trade appears to be at an increasing risk of an unwind."
   ]
 }
