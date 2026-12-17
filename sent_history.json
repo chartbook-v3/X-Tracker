@@ -1,9 +1,5 @@
 {
   "status_ids": [
-    "2126545857373741563",
-    "2126564206702899646",
-    "2126565291165635039",
-    "2126493497473536154",
     "2126515129005363529",
     "2126493879423611218",
     "2126494655025942538",
@@ -2999,13 +2995,13 @@
     "2133671879940636770",
     "2133672499556540527",
     "2133672094290571607",
-    "2133673127095996834"
+    "2133673127095996834",
+    "2133672399379873824",
+    "2133673008145498177",
+    "2133673603673862497",
+    "2133673854430302414"
   ],
   "title_hashes": [
-    "6d292a45a203a9d3",
-    "3262b9501fff0a07",
-    "d966c84e3b148626",
-    "37de2d41adb490ea",
     "628819cb46e78264",
     "87f2ab7ce2a95ad0",
     "860c1366f2fcd675",
@@ -6001,12 +5997,13 @@
     "896f360d74cc1554",
     "c6c08032e11add32",
     "8cb59fda2924aa40",
-    "f3b55a2c0fc158bb"
+    "f3b55a2c0fc158bb",
+    "3023fd27543737be",
+    "aa10d36262e9f294",
+    "35cbbe899939e255",
+    "9f84f91d5e815390"
   ],
   "recent_titles": [
-    "\"Brin backed Thomas Kurian's push for more TPUs for Google Cloud\" LOL, so Sergey was responsible for taking away GDM's compute",
-    "WELLS FARGO'S 8 TOP CHIP STOCKS FOR 2027: $AMD, $AVGO, $ADI, $MPWR, $ALGM, $ASML, $CDNS, $SNPS SEES CHIP INDUSTRY SALES GROWING 42% TO $2.3 TRILLION NEXT YEAR, THEN SLOWING TO 15% GROWTH IN 2028",
-    "FED'S HAMMACK: THE FED WILL NEED TO RAISE RATES \"A FEW MORE TIMES IN 2027\" BRINGING DOWN 🇺🇸 INFLATION IS THE FED'S TOP PRIORITY AND EVERY DAY IT STAYS HIGH, RAISES THE RISK IT BECOMES PART OF HOW PEOPLE SET P",
     "Could AI servers outpace smartphones in adopting #LPDDR6? #Samsung expects GPU and CPU suppliers to adopt LPDDR6-based SOCAMMs in 2027, but high costs could delay widespread smartphone adoption until late 2028 or 2029. 💡More:",
     "Cleveland Fed President Beth Hammack says she's worrying about \"an inflationary mindset\" taking hold: \"I expect the Committee will need to raise rates a few more times in 2027.\"",
     "The \"end of the world\" trade is very nervous right now. Calls for a stock market collapse and the bursting of the \"AI bubble\" are everywhere. However, this trade appears to be at an increasing risk of an unwind.",
@@ -6153,6 +6150,9 @@
     "MICRON $MU SAYS WEAKNESS IN THE CONSUMER MARKET HAS HURT ITS DEMAND OUTLOOK, & IT IS MONITORING EXPORT CONTROL LICENSING & DATA CENTER REGULATIONS & FINANCING",
     "NIKE $NKE Q2’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $11.02B (Est. $11.09B) 🔴; -11% YoY 🔹 EPS: $0.37 (Est. $0.38) 🔴 🔹 Gross Margin: 40.8% (Est.",
     "BREAKING: Micron, $MU, increases its share buyback authorization by +$36 billion, crushing expectations of +$15 billion.",
-    "MICRON $MU EXPECTS THE GLOBAL MARKET FOR HBM, THE STACKED CHIPS USED WITH AI PROCESSORS, TO TRIPLE FROM A YEAR EARLIER IN 2027 & REACH CLOSE TO $200B"
+    "MICRON $MU EXPECTS THE GLOBAL MARKET FOR HBM, THE STACKED CHIPS USED WITH AI PROCESSORS, TO TRIPLE FROM A YEAR EARLIER IN 2027 & REACH CLOSE TO $200B",
+    "with Managed Agents on the Gemini API, one API call spins up a hosted Linux sandbox where agents can: - write & execute code - manage files & search the web - create triggers & run on schedules now you can manage & observe them in Google AI Studio ht",
+    "MICRON $MU EXPECTS NEXT-GENERATION HBM4 SHIPMENTS TO SURPASS HBM3E IN EARLY 2027",
+    "MICRON $MU HAS ABOUT $172B OF CONTRACTED FUTURE REVENUE STILL TO BE BOOKED; UP FROM ABOUT $150B LAST QTR."
   ]
 }
