@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126099761803760093",
-    "2126044241709412791",
     "2126206413068480876",
     "2126216169623535632",
     "2126228720918687794",
@@ -2999,12 +2997,11 @@
     "2133609362879025334",
     "2133608346590867865",
     "2133608343839400353",
-    "2133612382375247968"
+    "2133612382375247968",
+    "2133612954365075909",
+    "2133611218472673452"
   ],
   "title_hashes": [
-    "01d5c33fc0f0e4af",
-    "f894dacd2fcaea79",
-    "c6adfa10cfb720ec",
     "d730281172a1b349",
     "df237c62869d3498",
     "dde1e4d42a12cd03",
@@ -6001,11 +5998,12 @@
     "fea08a2e0bb95cfc",
     "b0023b62314c4aba",
     "7a13dc94abb2ccf7",
-    "567c6953e695af8c"
+    "567c6953e695af8c",
+    "d87c3228fe7d7fba",
+    "ae53a4bf2060dcb1",
+    "9626f4d25819bf3d"
   ],
   "recent_titles": [
-    "TRUMP SAYS AMAZON & MICROSOFT WILL SIGN THE WHITE HOUSE'S VOLUNTARY AI SAFETY PLEDGE COMPANIES THAT SIGN AGREE TO SAFETY CONTROLS & OUTSIDE AUDITS OF THEIR AI GOOGLE, META, NVIDIA, OPENAI, ANTHROPIC & S",
-    "4/ it can also keep a scene going. extension picks up from the last frame of any video and carries the motion, lighting, audio and dialogue forward, so you can chain videos together into a longer film. check out this video from @Unca",
     ".@reidhoffman on why we need to keep open-weight models out of the hands of bad actors: \"...rogue actors, rogue states, criminal organizations, terrorists, etc. can't then pull it to then go, okay, now I'm going to remodel this myself for doing attacks on, Western",
     "1/ Muse Image 2 and Muse Video 2 from @AIatMeta are live on OpenRouter Generate and edit an image, then use it as a reference for a video with sound.",
     "BREAKING: President Trump announces that Amazon, $AMZN, and Microsoft, $MSFT, will be permitted to sign the “White House Accord on Super Intelligence.” The agreement, originally signed in September, includes Anthropic, Google, Meta, Nvidia, OpenAI,",
@@ -6153,6 +6151,8 @@
     "$BOX & ANTHROPIC EXPAND THEIR PARTNERSHIP TO POWER AI AGENTS THAT WORK SECURELY ACROSS COMPANIES' STORED FILES AND CONTENT",
     "Available today on Hugging Face, the Gemini platform, and Kaggle, with on-device versions via LiteRT-LM. Read more:",
     "EmbeddingGemma for Biomedicine is our open, lightweight, multimodal embedding model for biomedical developers.",
-    "ABOUT $7.6 TRILLION IN NOTIONAL VALUE OF STOCK, INDEX & ETF OPTIONS EXPIRES FRIDAY, CITIGROUP ESTIMATES"
+    "ABOUT $7.6 TRILLION IN NOTIONAL VALUE OF STOCK, INDEX & ETF OPTIONS EXPIRES FRIDAY, CITIGROUP ESTIMATES",
+    "Landbase’s new Landmark AI extracts data from documents without generating text Here it checks 6 AI claims in 1.61s, flags 2 as unsupported & cites 4 50x faster than frontier LLMs in landbase’s benchmark & up to 190x cheaper on input tokens @danielsaks",
+    "2027 peak capex seems full consensus now."
   ]
 }
