@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126087266863120688",
-    "2126079367029891331",
     "2126085690572378242",
     "2126093418690658381",
     "2126110344120762593",
@@ -2999,13 +2997,11 @@
     "2133585066919965166",
     "2133594268275216750",
     "2133593743634870667",
-    "2133596986620428309"
+    "2133596986620428309",
+    "2133593183816761504",
+    "2133594946867540164"
   ],
   "title_hashes": [
-    "56571aa179d68bdb",
-    "a63e2d1047d8451a",
-    "d09655433ec185bc",
-    "608bf7786f71283b",
     "eb4fb4acabbaf420",
     "91378c9aa36e8742",
     "6ec2fa00c522bd5c",
@@ -6001,11 +5997,13 @@
     "5c3ee2254567ea40",
     "509c624afc04ff2a",
     "4dc5357caa448334",
-    "e4deec15e3d6900e"
+    "e4deec15e3d6900e",
+    "478befd3c908d543",
+    "0ba3d2e67cb86de7",
+    "b359e16699282730",
+    "1d1f418b873ad268"
   ],
   "recent_titles": [
-    "you wanna know the secret behind my memes? muse video 2 and muse image 2 💥 try it out yourself on muse:",
-    "$META JUST TOOK THE #1 SPOT IN AI VIDEO Meta launched Muse Video 2 today, debuting at #1 on Arena’s Text-to-Video leaderboard.",
     "Exclusive: OpenAI's IPO could come sooner than you think. Some OpenAI executives have discussed making the company's IPO filing public as early as February, which could set up a listing this spring.",
     "Anthropic will cover roughly one-sixth of the interest on the $5.25 billion TeraWulf is borrowing to build a Kentucky data center campus. At 10.25%, annual interest totals nearly $540 million.",
     "muse video 2 🥇",
@@ -6153,6 +6151,8 @@
     "If businesses think their costs are going up, they raise prices before they even see the bills. If workers think everything's getting more expensive, they ask for bigger raises. Everybody acts on the expectation, and the expectation comes true.",
     "You all built some incredible things with OpenRouter this year. Together, you sent 3.2 quadrillion tokens across 956 models and 128 providers. That’s 27x last year’s volume. 🤯 To celebrate, we built you your own universe.",
     "🚨 MUSE LAUNCH ALERT🚨 you can now use uber eats in muse. order all the food you want, muse won’t judge [video by muse video 2]",
-    "OpenRouter has processed 3.2 QUADRILLION AI tokens in 2026, 27x last year’s volume. That usage spans 956 AI models and 128 providers. It just launched its own version of Spotify Wrapped, letting users see how their AI usage ranks."
+    "OpenRouter has processed 3.2 QUADRILLION AI tokens in 2026, 27x last year’s volume. That usage spans 956 AI models and 128 providers. It just launched its own version of Spotify Wrapped, letting users see how their AI usage ranks.",
+    "AMD + @Dell. Building for the rack customers expect. AMD EPYC 9006 Series Server CPUs support Dell’s flexible 18G designs.",
+    "Good @stratechery discussion with @ajassy As I said, coming off our meetings at re:Invent. The customer telemetry Amazon gets from AWS is unlike any other cloud. If they see it, the opportunity is there."
   ]
 }
