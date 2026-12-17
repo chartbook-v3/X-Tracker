@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126662347158618213",
-    "2126702405157060997",
     "2126663227782115770",
     "2126706571535433753",
     "2126695666068169000",
@@ -2999,12 +2997,11 @@
     "2133687022154080575",
     "2133687983366922636",
     "2133688292361326755",
-    "2133689069465178276"
+    "2133689069465178276",
+    "2133690971611435469",
+    "2133691179099435134"
   ],
   "title_hashes": [
-    "ea1aebdf38d9b531",
-    "0e5ef8ffd4853928",
-    "63ebc481f9ca41f5",
     "c66fb716609188dc",
     "df476097625f14d8",
     "077732a9011f75d3",
@@ -6001,11 +5998,12 @@
     "1a0d9e0dcf0d7a24",
     "12e2ec15732c441a",
     "cc8231e6b5934176",
-    "ba75dbe6b4945a14"
+    "ba75dbe6b4945a14",
+    "d3329959b731a0b1",
+    "6e0973de9b9671fe",
+    "e01cc589887b72a2"
   ],
   "recent_titles": [
-    "Broken LTAs...",
-    "BREAKING: US House Speaker Mike Johnson says Congress is likely to override President Trump's veto of the Epstein files bill, setting up the potential first presidential veto override since January 2021.",
     "Micron $MU and Wolfspeed $WOLF announced a $600 million strategic partnership, including a $200 million equity investment by Micron at a 20% premium.",
     "ALLSTATE $ALL APPROVES A NEW $5 BILLION SHARE BUYBACK",
     "The Chinese hyperscalers are just playing hardball by demanding price cuts here. There’s no way the Big Three memory makers will give in. What worries me is how long it’ll take U.S. hyperscalers to absorb the volumes originally earmarked for China.",
@@ -6153,6 +6151,8 @@
     "Anthropic co-founder Jack Clark: “Get some sleep over Christmas. I’m going to do the same.”",
     "THE FDA HAS APPROVED NOVO'S $NVO NEW OBESITY DRUG GLEMWAY (CAGRISEMA), A WEEKLY SHOT COMBINING SEMAGLUTIDE, THE DRUG IN WEGOVY, WITH A NEW AMYLIN DRUG PATIENTS LOST 22.7% OF THEIR WEIGHT ON AVERAGE",
     "MICRON $MU EXPECTS GROSS MARGINS TO STAY NEAR 87% FOR THE REST OF FISCAL 2027, CFO MARK MURPHY SAID",
-    "MICRON $MU SAID IT HAS NO LONG-TERM SUPPLY DEALS WITH CHINA-BASED CUSTOMERS CHINA 🇨🇳 IS A SINGLE-DIGIT % OF ITS FY27 REVENUE, DOWN FROM DOUBLE DIGITS A YEAR EARLIER CEO SAID WEAK CHINA CONSUMER DEMAN"
+    "MICRON $MU SAID IT HAS NO LONG-TERM SUPPLY DEALS WITH CHINA-BASED CUSTOMERS CHINA 🇨🇳 IS A SINGLE-DIGIT % OF ITS FY27 REVENUE, DOWN FROM DOUBLE DIGITS A YEAR EARLIER CEO SAID WEAK CHINA CONSUMER DEMAN",
+    "Micron CEO says export controls, licensing restrictions & weak consumer demand in China are hitting NAND harder than DRAM. Note: NAND accounts for nearly 100% of $SNDK’s revenue and 26% of $MU’s revenue.",
+    "MICRON $MU SAYS ABOUT 80% OF ITS FISCAL 2027 VOLUME IS ALREADY COMMITTED UNDER CUSTOMER CONTRACTS, AND IT IS A SIMILAR STORY FOR 2028"
   ]
 }
