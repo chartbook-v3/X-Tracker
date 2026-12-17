@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126417919219286283",
-    "2126415158033658224",
     "2126426934431404067",
     "2126421138461061563",
     "2126424139175252276",
@@ -2999,12 +2997,11 @@
     "2133632982149661030",
     "2133634536802287896",
     "2133622359152021705",
-    "2133634176046014569"
+    "2133634176046014569",
+    "2133606155511611797",
+    "2133636012090028214"
   ],
   "title_hashes": [
-    "ad8a461615e8edc9",
-    "3d3db5c6fc43855f",
-    "9690c430f8ed82cf",
     "a847136847481767",
     "7edbd37d62acd7c7",
     "26013c360d1f7dc5",
@@ -6001,11 +5998,12 @@
     "ab56c833798de656",
     "776bc80614d467b3",
     "dcabe1db075bd445",
-    "fd1ea93f3c4cb768"
+    "fd1ea93f3c4cb768",
+    "db221d776d387c5a",
+    "eafef215d7d8008b",
+    "729034c25e4ef3f1"
   ],
   "recent_titles": [
-    "Looks like @USTreasury will most likely distribute the shares on Tuesday",
-    "2/ Muse Image 2 • Generate, edit, or combine up to 10 input images • Up to 4.6MP, in aspect ratios from 1:4 to 4:1 • Up to 10 images per request • Realistic photos, clean lettering, and diagrams $0.01 per image",
     "Unless Jokic threatened to walk I don’t know why they’d trade Cleveland’s first in 31. That’s insane.",
     "Bullish for ARR",
     "music videos on demand w/muse video 2",
@@ -6153,6 +6151,8 @@
     "Treasury Secretary Scott Bessent says the Fed is \"looking too much in the rearview mirror.\" \"I hope the Fed doesn’t over-tighten,\" he said at a conference Wednesday in Miami.",
     "Nvidia is proposing revenue-sharing deals with cloud providers under a new model in which it retains ownership of chips deployed overseas, Bloomberg reports. $NVDA CEO Jensen Huang already announced the shift on Dec. 10 to curb chip smuggling.",
     "White House trade adviser Peter Navarro, on Steve Bannon's War Room, says the Fed's Dec.",
-    "Intelligence is for everyone to build on."
+    "Intelligence is for everyone to build on.",
+    "Pretty good performance from Mistral",
+    "$NVDA is proposing multiyear revenue-sharing deals with cloud providers for its Vera Rubin 200 chips, while retaining ownership of the servers overseas."
   ]
 }
