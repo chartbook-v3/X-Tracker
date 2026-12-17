@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126439722746785869",
-    "2126453063091110355",
     "2126462588766527593",
     "2126465135434748034",
     "2126474822700208225",
@@ -2999,11 +2997,11 @@
     "2133648758344925234",
     "2133650133304922564",
     "2133645934017794228",
-    "2133651947408282035"
+    "2133651947408282035",
+    "2133653537037099196",
+    "2133654488141746399"
   ],
   "title_hashes": [
-    "f436adde049953d9",
-    "1fc27aac12a0b0cd",
     "2e15cc57d93901e0",
     "f62e1d99e94b496f",
     "19782d65df6ca5ca",
@@ -6001,11 +5999,11 @@
     "ba71c855918307a8",
     "ecba2e7dd0778fc1",
     "8b62bd554fb75b7e",
-    "c9b37e6bc76f6f63"
+    "c9b37e6bc76f6f63",
+    "ce31df9d1d578084",
+    "966c14320d8104a6"
   ],
   "recent_titles": [
-    "muse video 2 train buddy",
-    "TODAY'S KEY EVENTS (THU, DEC 17) EU Leaders Summit in Brussels 07:00: Bank of England Rate Decision 08:15: ECB Rate Decision 08:30: US Initial Jobless Claims 08:30: US Philly Fed Manufacturing Index 08:30: US Housing Starts 09:00: Commerce S",
     "ELON MUSK DENIES A REUTERS REPORT THAT SPACEX IS BUILDING ITS OWN AI CHIP WITH BROADCOM $AVGO, CALLING IT \"NOT TRUE\"",
     "SK hynix President Kwak Noh-jung said the company’s contract prices have not fallen despite recent declines in DRAM and NAND flash spot prices, according to Korean media reports.",
     "Yet another supply chain bottleneck in Japan... Japan’s HORIBA accounts for 60% of the global market for mass flow controllers (MFCs), and these components are reportedly in extremely short supply right now.",
@@ -6153,6 +6151,8 @@
     "$META wants Threads to overtake Elon Musk’s X as the go-to platform for breaking news and real-time discussions, according to an internal memo seen by The Information.",
     "You can now turn Claude or ChatGPT into a 3D design and game development studio.",
     "Exclusive: Trump killed the federal EV tax credit, but a former Republican strategist is working to bring it back state by state.",
-    "Once again, the \"doomer\" trade is looking very nervous today. This is an incredibly dangerous market to have long-term short exposure to."
+    "Once again, the \"doomer\" trade is looking very nervous today. This is an incredibly dangerous market to have long-term short exposure to.",
+    "SpaceX shares will be distributed a few days before Christmas",
+    "President Trump just described lower-end chips approved for sale to China as “common,” while saying the U.S. fights “very hard” to keep “elite” chips like Nvidia’s Blackwell under American control."
   ]
 }
