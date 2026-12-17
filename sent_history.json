@@ -1,9 +1,5 @@
 {
   "status_ids": [
-    "2126504475208864154",
-    "2126513022080631259",
-    "2126514496781025710",
-    "2126176806885884184",
     "2126511824388714587",
     "2126515518274404508",
     "2126524058565214495",
@@ -2999,14 +2995,13 @@
     "2133664030149767197",
     "2133651296666448309",
     "2133639930987585805",
-    "2133665165807886847"
+    "2133665165807886847",
+    "2133655154817986775",
+    "2133668712972763486",
+    "2133669360623321162",
+    "2133669747346768114"
   ],
   "title_hashes": [
-    "c56f87aef7b38ca7",
-    "a5b8b848d73cdeeb",
-    "b7a0ba9c9f05af58",
-    "b78bab878e541cce",
-    "647c4e26bad422a3",
     "cfd65e3471e7aa09",
     "6f21d3cde053b6dc",
     "269c7e550641f1fb",
@@ -6001,12 +5996,14 @@
     "2eedfd5b5fdda17e",
     "14f2adcd1373b110",
     "0b24887f95024c4a",
-    "e9fec5bffb169550"
+    "e9fec5bffb169550",
+    "07afd3792942b05b",
+    "f6e649cfe5a1fe06",
+    "06f0bf77a45953be",
+    "ac628841f557b00c",
+    "5bd15433d89cfd90"
   ],
   "recent_titles": [
-    "From @jmackin2's @wsj article, \"The Search for Value in the Stock Market Has Become Really Weird -- This is one of those moments that makes Wall Street pay attention: It is only the second time that value has been recorded as more expensive than growth.\"",
-    "$AMZN CEO Andy Jassy says AWS could hit $1 TRILLION in annual revenue in 10 to 20 years and that Amazon will spend “meaningfully more” next year.",
-    "Moderna $MRNA and Merck $MRK say their personalized cancer vaccine plus Keytruda met the interim disease-free survival bar for broader testing in a 210-patient Phase 2 trial in high-risk bladder cancer. No new safety signals were reported.",
     "\"Jeff Dean left after Brin tried to cancel an AI chip hardware project he oversaw, then reallocated its compute to Gemini training and RSI\" Discovery Loop has hired a lot of people from the TPU and OpenAI's chip program Looks like the first product from Discove",
     "Moderna $MRNA & Merck's personalized cancer vaccine, given with Keytruda, MET an early goal on keeping high-risk bladder cancer from coming back in a mid-stage trial. The mRNA shot is built from each patient's own tumor.",
     "Foxconn says it reported “irregularities” to police and fired staff after Taiwan’s 🇹🇼 TVBS reported that nearly 100 Nvidia chips were stolen from its factory and sold to buyers in Hong Kong and mainland 🇨🇳 China.",
@@ -6153,6 +6150,9 @@
     "BLOCK AGREES TO PAY $964M & ADMITS CRIMINAL VIOLATIONS OVER CASH APP MONEY LAUNDERING CONTROLS The US Justice Department charged Jack Dorsey's payments company Block $XYZ with violating the Bank Secrecy Act by failing to m",
     "I was constantly told on this platform it was dead money.",
     "Perhaps hardware as a service was always the end goal.",
-    "Perplexity just launched a NEW coding harness that pairs Google’s Gemini 4 Carbon with Anthropic’s Claude Opus 5.5, taking the #1 spot on Artificial Analysis’ Coding Agent Index with a score of 60.2. Gemini writes the code. Claude reviews it."
+    "Perplexity just launched a NEW coding harness that pairs Google’s Gemini 4 Carbon with Anthropic’s Claude Opus 5.5, taking the #1 spot on Artificial Analysis’ Coding Agent Index with a score of 60.2. Gemini writes the code. Claude reviews it.",
+    "There are 12 times more deliberate burnings of churches than mosques",
+    "BREAKING: The S&P 500 closes the day up +3.2%, officially adding over +$2 trillion in market cap today. This marks the S&P 500’s largest daily gain since November 23rd.",
+    "MICRON $MU RAISES ITS SHARE BUYBACK AUTHORIZATION BY $36B CITI HAD EXPECTED AN INCREASE OF ABOUT $15B"
   ]
 }
