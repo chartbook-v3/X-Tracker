@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126139969484075275",
     "2126142028060795261",
     "2126147641423937581",
     "2126143734735577552",
@@ -2999,10 +2998,10 @@
     "2133580922738159797",
     "2133593528752107844",
     "2133596871092265385",
-    "2133587860359888955"
+    "2133587860359888955",
+    "2133594146409775551"
   ],
   "title_hashes": [
-    "05d9aaf37793e163",
     "737eb0e7b51b2edd",
     "cbc5615e00c7f864",
     "6cd8f9b08c844157",
@@ -6001,10 +6000,10 @@
     "aedc796874b8b2b2",
     "ed6a570c347b1de9",
     "4a8657a172be6290",
-    "2be20213dd018856"
+    "2be20213dd018856",
+    "57b7972ca758495f"
   ],
   "recent_titles": [
-    "We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt.",
     "2/ edit videos you already have. describe a change like the character or camera angle or physics and the model will only change that, keeping the rest of the scene intact down to the length and timing check out this video from @voxelplot",
     "thoughtful review of muse video 2!",
     "But, we did get that flying car (the Tesla Roadster)",
@@ -6153,6 +6152,7 @@
     "What a headache. Too many crap providers out there which is why the backlog at top tier neoclouds and, of course, the hypers is so big and growing.",
     "A weak peak season for smartphones! #Apple led 3Q26 production with nearly 59 million units, but QoQ growth slowed to 12%. #Samsung’s output fell to 58 million. 💡More analysis from #TrendForce: 🔗",
     "Exclusive: OpenAI's first AI device, a screenless speaker from Jony Ive's team, has been delayed, and the company now wants it to offer at least one use for business customers.",
-    "Exclusive: Alibaba, ByteDance and Tencent are pushing to shrink their long-term memory chip contracts with Samsung and SK Hynix as U.S. restrictions cut their supply of AI chips."
+    "Exclusive: Alibaba, ByteDance and Tencent are pushing to shrink their long-term memory chip contracts with Samsung and SK Hynix as U.S. restrictions cut their supply of AI chips.",
+    "we’re rolling out muse to the glasses! just ask your muse to try it!"
   ]
 }
