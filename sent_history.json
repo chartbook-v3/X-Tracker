@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2125709603275243636",
-    "2125690108279926929",
     "2125961876597252376",
     "2125980206053708183",
     "2125983454097543386",
@@ -2999,12 +2997,11 @@
     "2133564903776829756",
     "2133566489513144685",
     "2133565713986306222",
-    "2133569199071265210"
+    "2133569199071265210",
+    "2133569665897210100",
+    "2133570206199115819"
   ],
   "title_hashes": [
-    "caad7a7c55e646ee",
-    "7e729d580e89f17e",
-    "f470edb0b916ae5d",
     "33d97bc96a3851f7",
     "c01de96af1a4aeb6",
     "d483bf74f375b5c0",
@@ -6001,11 +5998,12 @@
     "db46625ead049b00",
     "cc61c1f962ea6c2d",
     "f2f4103bcb7dd123",
-    "66ad0afbe2666a82"
+    "66ad0afbe2666a82",
+    "94179a6c285c951b",
+    "8d91115cfc01cbef",
+    "f6b7e265d67c8b02"
   ],
   "recent_titles": [
-    "introducing two Gemini Live models in AI Studio & the API: Gemini Live Duplex 1: full-duplex collaborator that sees, chimes in & talks at once Gemini Live 1: for your production voice agents in 70+ languages, warmer voice & tools https://",
-    "Robinhood $HOOD has applied for a U.S. national trust bank charter, according to a filing made public today. If approved, the bank would provide crypto custody services and execute transactions at customers’ request.",
     "Google just launched Gemini Live Duplex 1, an experimental AI model that can see, listen and speak simultaneously. It debuted at #1 on the Artificial Analysis Speech-to-Speech Index with a score of 90.9.",
     "Here are the benchmark results for Google’s Gemini Live Duplex 1:",
     "Another very interesting thing we have been hearing from enterprises is them running Mythos in parallel to their code development to make sure all software/products, etc., are hardened in real time.",
@@ -6153,6 +6151,8 @@
     "Micron $MU and Wolfspeed $WOLF announced a $600 million strategic partnership, including a $200 million equity investment by Micron at a 20% premium.",
     "ALLSTATE $ALL APPROVES A NEW $5 BILLION SHARE BUYBACK",
     "The Chinese hyperscalers are just playing hardball by demanding price cuts here. There’s no way the Big Three memory makers will give in. What worries me is how long it’ll take U.S. hyperscalers to absorb the volumes originally earmarked for China.",
-    "MICRON PLANS $25 BILLION HBM PACKAGING PLANT IN NEW YORK The Marcy facility will be Micron’s $MU first U.S. advanced packaging site for HBM, the high-speed memory used in AI chips."
+    "MICRON PLANS $25 BILLION HBM PACKAGING PLANT IN NEW YORK The Marcy facility will be Micron’s $MU first U.S. advanced packaging site for HBM, the high-speed memory used in AI chips.",
+    "US 🇺🇸 COMMERCE SECRETARY LUTNICK SAYS HE EXPECTS ALICE HUANG, THE FORMER MEGASPEED EXECUTIVE, TO BE INDICTED \"VERY SOON\"",
+    "Here’s Howard Lutnick’s full opening statement at today’s Senate hearing on export controls. He says the U.S. is on track to produce 40–50% of the advanced chips it needs."
   ]
 }
