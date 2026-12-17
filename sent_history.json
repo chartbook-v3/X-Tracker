@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2125763235718541371",
-    "2125658710831735267",
-    "2125804752512401769",
     "2125858270296285463",
     "2125851320997605562",
     "2125763056059777481",
@@ -2999,14 +2996,12 @@
     "2133529903282987127",
     "2133530186721509387",
     "2133531437433536603",
-    "2133532472042459554"
+    "2133532472042459554",
+    "2133532880869486765",
+    "2133532785948156219",
+    "2133533089506922949"
   ],
   "title_hashes": [
-    "12bc03e3f8bf276c",
-    "e16301151728a4ab",
-    "acccffb3f5f8d776",
-    "ec06113ab84158a5",
-    "c206a0a8ece8ded8",
     "2da9a8c03b7fd8f3",
     "2c4e635da4a9c73e",
     "baa09af108301c61",
@@ -6001,12 +5996,14 @@
     "a33178182a1744f1",
     "4f6cde88898fe9ac",
     "11e12853aa3090c1",
-    "d5401e3b10dc94f5"
+    "d5401e3b10dc94f5",
+    "6eea31e3416f47d0",
+    "8f0bef8453da1269",
+    "c4d3a48e824607ff",
+    "9593f2d8fa634ebf",
+    "779bd6914b777277"
   ],
   "recent_titles": [
-    "Apple has also shrunk its Vision Pro marketing team, which now reports to the head of AirPods marketing rather than the product marketing chief, and its education push has declined.",
-    "Apple has turned to social media influencers and YouTube creators to promote the Vision Pro, partly to counter the perception that it was a commercial failure.",
-    "Apple is scaling back sales of its $3,699 Vision Pro, Bloomberg reports. Only 3 of its 269 U.S. stores still offer pickup for online orders. Some stores go months without selling a single headset.",
     "We’re liking every angle of AMD Ryzen AI Halo. 😎 • Angle 1: Power-on to AI tokens in minutes. • Angle 2: Preconfigured software + AI Playbooks for real AI workloads. • Angle 3: Built for open frameworks. • Angle 4: Windows or Linux. Your call.",
     "A few things I want to highlight here: 1. @denisyarats and @andrewgwils are building a great research team at Perplexity and have an exciting roadmap for multi-agent RL. This is the start of more papers and releases. 2.",
     "Cognition, the startup behind AI coding agent Devin, has acquired crypto auditor Zellic in its second cybersecurity deal in under two months. Zellic has worked with Polymarket and the Solana Foundation.",
@@ -6153,6 +6150,9 @@
     "Moderna $MRNA and Merck $MRK say their personalized cancer vaccine plus Keytruda met the interim disease-free survival bar for broader testing in a 210-patient Phase 2 trial in high-risk bladder cancer. No new safety signals were reported.",
     "\"Jeff Dean left after Brin tried to cancel an AI chip hardware project he oversaw, then reallocated its compute to Gemini training and RSI\" Discovery Loop has hired a lot of people from the TPU and OpenAI's chip program Looks like the first product from Discove",
     "Moderna $MRNA & Merck's personalized cancer vaccine, given with Keytruda, MET an early goal on keeping high-risk bladder cancer from coming back in a mid-stage trial. The mRNA shot is built from each patient's own tumor.",
-    "Foxconn says it reported “irregularities” to police and fired staff after Taiwan’s 🇹🇼 TVBS reported that nearly 100 Nvidia chips were stolen from its factory and sold to buyers in Hong Kong and mainland 🇨🇳 China."
+    "Foxconn says it reported “irregularities” to police and fired staff after Taiwan’s 🇹🇼 TVBS reported that nearly 100 Nvidia chips were stolen from its factory and sold to buyers in Hong Kong and mainland 🇨🇳 China.",
+    "FACTSET $FDS Q1’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $643.8M (Est. $643M) 🟡; +6% YoY 🔹 Organic Revenue: +6.1% 🔹 Adj. EPS: $5.25 (Est.",
+    "GENERAL MILLS $GIS Q2’27 EARNINGS HIGHLIGHTS 🔹 Net Sales: $4.7B (Est. $4.71B) 🔴; -4% YoY 🔹 Adj. EPS: $1.06 (Est.",
+    "THE BANK OF ENGLAND 🇬🇧 UNEXPECTEDLY HOLDS RATES AT 4% IN A 5-4 VOTE. MARKETS & ECONOMISTS HAD EXPECTED A HIKE TO 4.25%"
   ]
 }
