@@ -1,10 +1,5 @@
 {
   "status_ids": [
-    "2126206413068480876",
-    "2126216169623535632",
-    "2126228720918687794",
-    "2126275511076708534",
-    "2126290561548370202",
     "2126290807204585611",
     "2126304264553144509",
     "2126311579918405919",
@@ -2999,16 +2994,14 @@
     "2133608343839400353",
     "2133612382375247968",
     "2133612954365075909",
-    "2133611218472673452"
+    "2133611218472673452",
+    "2133614310748524933",
+    "2133585758409895978",
+    "2133595159870714042",
+    "2133615943045833047",
+    "2133616278174925258"
   ],
   "title_hashes": [
-    "d730281172a1b349",
-    "df237c62869d3498",
-    "dde1e4d42a12cd03",
-    "8fc70fd600274f67",
-    "abaf7c4a8f935267",
-    "0939802f4d6f74c4",
-    "f29df23f603c156a",
     "bf88353d54b2e3f7",
     "725dc1730987c9b8",
     "f172dad4b5ae88b7",
@@ -6001,13 +5994,16 @@
     "567c6953e695af8c",
     "d87c3228fe7d7fba",
     "ae53a4bf2060dcb1",
-    "9626f4d25819bf3d"
+    "9626f4d25819bf3d",
+    "7d6faff8bf7ae199",
+    "ae643bd100256cf7",
+    "91846b254d401ade",
+    "cc61474a02d94e7e",
+    "7916d8c9ca055ae3",
+    "6b6c0cf78db96735",
+    "0bf55e639a68b0e2"
   ],
   "recent_titles": [
-    ".@reidhoffman on why we need to keep open-weight models out of the hands of bad actors: \"...rogue actors, rogue states, criminal organizations, terrorists, etc. can't then pull it to then go, okay, now I'm going to remodel this myself for doing attacks on, Western",
-    "1/ Muse Image 2 and Muse Video 2 from @AIatMeta are live on OpenRouter Generate and edit an image, then use it as a reference for a video with sound.",
-    "BREAKING: President Trump announces that Amazon, $AMZN, and Microsoft, $MSFT, will be permitted to sign the “White House Accord on Super Intelligence.” The agreement, originally signed in September, includes Anthropic, Google, Meta, Nvidia, OpenAI,",
-    "5/ you can also combine both models, muse image 2 can make rich character sheets or reference frames, and muse video 2 can animate them in any style you want. we updated muse image 2 with better realism,",
     "3/ the frames are also now more consistent. you can tag reference images for characters, sets and products, and the model keeps them the same across cuts. you can also pin a reference to a timestamp so a specific frame lands exactly where you want it check",
     "A superb read. Robin Wigglesworth brings deep expertise, engaging clarity and brilliant historical sweep to the story of how bonds financed states, wars, trade, and economic development.",
     "Korean media report that hyperscalers including Google and Amazon are pushing to expand the HBM standard to include 4-Hi and 2-Hi configurations.",
@@ -6153,6 +6149,10 @@
     "EmbeddingGemma for Biomedicine is our open, lightweight, multimodal embedding model for biomedical developers.",
     "ABOUT $7.6 TRILLION IN NOTIONAL VALUE OF STOCK, INDEX & ETF OPTIONS EXPIRES FRIDAY, CITIGROUP ESTIMATES",
     "Landbase’s new Landmark AI extracts data from documents without generating text Here it checks 6 AI claims in 1.61s, flags 2 as unsupported & cites 4 50x faster than frontier LLMs in landbase’s benchmark & up to 190x cheaper on input tokens @danielsaks",
-    "2027 peak capex seems full consensus now."
+    "2027 peak capex seems full consensus now.",
+    "This isn't a new idea. I wrote about it here, almost five years ago. The thing about expectations is that by the time they show up in the inflation data, you've already lost.",
+    "Before the pandemic, the default was to eat it. You were afraid your competitors wouldn't follow and you'd lose customers. Now the default is to pass it through, because companies have learned two things.",
+    "Great work from Anthropic They have open sourced thousands of conjectures produced by Claude that anyone can pursue further",
+    "OpenAI is hiring for an investor relations role to build and lead its retail investor program ahead of an expected 2027 IPO, CNBC reports. The role pays $293,000–$325,000 annually, plus equity."
   ]
 }
