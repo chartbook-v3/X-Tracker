@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2125835333288038619",
     "2125831567981297892",
     "2125804503823765979",
     "2125806068374646997",
@@ -2999,11 +2998,10 @@
     "2133525543475933292",
     "2133527563163013292",
     "2133526100265373782",
-    "2133528314824528213"
+    "2133528314824528213",
+    "2133529903282987127"
   ],
   "title_hashes": [
-    "eb08ed1c7ab99a22",
-    "0aa0f48e4229a5b1",
     "73bc3bc7d12bbf9e",
     "3188e577f440576c",
     "b8ddc54be04656af",
@@ -6001,10 +5999,11 @@
     "77ee53e78949a6ba",
     "c59dd584b62d5973",
     "9c8dcbeed53dcdfb",
-    "5fba2ab8e4512ab1"
+    "5fba2ab8e4512ab1",
+    "66b1249fd4a3148b",
+    "e7b2be533cdb5900"
   ],
   "recent_titles": [
-    "Apple retail stores still have walk-in inventory and sales have continued, but they haven't seen replacement units in weeks or months.",
     "Ahead of the Mac Pro being discontinued last year, the pricey Mac followed the same pattern. Dwindling inventory, no more in-store pickup via online orders, delayed deliveries -- and then Apple eventually shifted to \"while supplies last.\"",
     "New Apple CEO John Ternus hasn't been a fan of the product from the beginning and is more interested in glasses, which Apple is pivoting to next year.",
     "The shortages are clearly not in response to demand. \"It honestly feels like a dead product,\" one Apple retail employee told me. Another: \"In the last three months, I've seen literally one person ask for a demo.\"",
@@ -6153,6 +6152,7 @@
     "Lynx Equity raised its Micron price target to $1,575 from $1,325 ahead of earnings, implying about 100% upside. It says $MU trades at a “ridiculously low valuation” relative to its earnings potential.",
     "ACCENTURE $ACN Q1’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $19.4B (Est. $19.33B) 🟢; +4% YoY 🔹 EPS: $4.06 (Est.",
     "From @jmackin2's @wsj article, \"The Search for Value in the Stock Market Has Become Really Weird -- This is one of those moments that makes Wall Street pay attention: It is only the second time that value has been recorded as more expensive than growth.\"",
-    "$AMZN CEO Andy Jassy says AWS could hit $1 TRILLION in annual revenue in 10 to 20 years and that Amazon will spend “meaningfully more” next year."
+    "$AMZN CEO Andy Jassy says AWS could hit $1 TRILLION in annual revenue in 10 to 20 years and that Amazon will spend “meaningfully more” next year.",
+    "Moderna $MRNA and Merck $MRK say their personalized cancer vaccine plus Keytruda met the interim disease-free survival bar for broader testing in a 210-patient Phase 2 trial in high-risk bladder cancer. No new safety signals were reported."
   ]
 }
