@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126481900277755941",
-    "2126507616243437898",
     "2126504475208864154",
     "2126513022080631259",
     "2126514496781025710",
@@ -2999,12 +2997,11 @@
     "2133658616570020174",
     "2133640872604631326",
     "2133664030149767197",
-    "2133651296666448309"
+    "2133651296666448309",
+    "2133639930987585805",
+    "2133665165807886847"
   ],
   "title_hashes": [
-    "13e66fedefe31a39",
-    "ef3c2b328ac25de7",
-    "b81a64cd7c38240a",
     "c56f87aef7b38ca7",
     "a5b8b848d73cdeeb",
     "b7a0ba9c9f05af58",
@@ -6001,11 +5998,12 @@
     "f23ee37e3a1291c5",
     "b12818460c0d2aaf",
     "e0009f8da3d6d986",
-    "2eedfd5b5fdda17e"
+    "2eedfd5b5fdda17e",
+    "14f2adcd1373b110",
+    "0b24887f95024c4a",
+    "e9fec5bffb169550"
   ],
   "recent_titles": [
-    "Lynx Equity raised its Micron price target to $1,575 from $1,325 ahead of earnings, implying about 100% upside. It says $MU trades at a “ridiculously low valuation” relative to its earnings potential.",
-    "ACCENTURE $ACN Q1’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $19.4B (Est. $19.33B) 🟢; +4% YoY 🔹 EPS: $4.06 (Est.",
     "From @jmackin2's @wsj article, \"The Search for Value in the Stock Market Has Become Really Weird -- This is one of those moments that makes Wall Street pay attention: It is only the second time that value has been recorded as more expensive than growth.\"",
     "$AMZN CEO Andy Jassy says AWS could hit $1 TRILLION in annual revenue in 10 to 20 years and that Amazon will spend “meaningfully more” next year.",
     "Moderna $MRNA and Merck $MRK say their personalized cancer vaccine plus Keytruda met the interim disease-free survival bar for broader testing in a 210-patient Phase 2 trial in high-risk bladder cancer. No new safety signals were reported.",
@@ -6153,6 +6151,8 @@
     "Anthropic’s internal “Model 7” identified about 10x as many top-rated biology research leads per billion tokens as its predecessor, “Model 4,” during a three-month discovery campaign.",
     "And I say this not just for me but from what I have observed with my wife and her teaching group about the kind of time its saving for teachers (who are vastly over worked and under compensated) but who are getting true useful value to the benefit of them and t",
     "BLOCK AGREES TO PAY $964M & ADMITS CRIMINAL VIOLATIONS OVER CASH APP MONEY LAUNDERING CONTROLS The US Justice Department charged Jack Dorsey's payments company Block $XYZ with violating the Bank Secrecy Act by failing to m",
-    "I was constantly told on this platform it was dead money."
+    "I was constantly told on this platform it was dead money.",
+    "Perhaps hardware as a service was always the end goal.",
+    "Perplexity just launched a NEW coding harness that pairs Google’s Gemini 4 Carbon with Anthropic’s Claude Opus 5.5, taking the #1 spot on Artificial Analysis’ Coding Agent Index with a score of 60.2. Gemini writes the code. Claude reviews it."
   ]
 }
