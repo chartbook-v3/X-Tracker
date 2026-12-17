@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126310099475956175",
-    "2126306994659496399",
     "2126322681234501730",
     "2126327729712968167",
     "2126328596629475470",
@@ -2999,12 +2997,11 @@
     "2133260789830287421",
     "2133594127938035931",
     "2133600848714383849",
-    "2133594623931245024"
+    "2133594623931245024",
+    "2133584492027584606",
+    "2133608327309353331"
   ],
   "title_hashes": [
-    "803f6e84acde1b0a",
-    "263c2969fdc1fadf",
-    "02a569c88baa00f1",
     "78409ea0708b8a87",
     "4398780acba32081",
     "e49f7f399e33d8e8",
@@ -6001,11 +5998,12 @@
     "d62b891c989c7598",
     "a0cb2415760aeb99",
     "14e4af0d43afb4a5",
-    "2db63a56ab193ef3"
+    "2db63a56ab193ef3",
+    "5b92ed6fa7cc5e76",
+    "c190b0f4eb967bcf",
+    "14c7e5c2e35764f8"
   ],
   "recent_titles": [
-    "i am in a holiday mood what would you like",
-    "That’s why this is going to take another half a decade IMO",
     "Thank you I.N.! Despite it all—the heartbreaks, the rollercoasters, and the constant tests of loyalty—my deep affection for the Mets somehow always remains intact.",
     "It would be easy for Apple to say it’s committed to the Vision Pro but they haven’t. They continuously say they’re committed to visionOS, which they are with smart glasses and AR. There’s a difference.",
     "Palantir CEO Alex Karp on rivals copying $PLTR’s sovereign AI strategy: “They have no idea what they’re copying. They have no idea what it means. The products will never work.",
@@ -6153,6 +6151,8 @@
     "Multi-agent RL for real-world research is still early, and there is a lot left to figure out: dynamic team sizing mid-task, mixing different base models on the same message board, and stronger reference-free verifiers.",
     "Swaps have done a better job of forecasting direction than magnitude. They have generally been very confident, since 2023 or 2024, that the last mile of disinflation would be relatively straightforward.",
     "I talked to the Richmond Fed president about this a bit last week, and I'll share that part of the conversation below because it speaks to a lot of what we're seeing here.",
-    "Start with the cost shocks. Tariffs, oil, memory chips: companies have had actual cost increases to pass along. The question is how much they pass along, how fast, and whether they tack a little extra on top."
+    "Start with the cost shocks. Tariffs, oil, memory chips: companies have had actual cost increases to pass along. The question is how much they pass along, how fast, and whether they tack a little extra on top.",
+    "Your question treats \"mindset\" as a vibe, as if the Fed were raising rates over a feeling. In central banking, \"mindset\" is shorthand for inflation expectations, and expectations are the *main thing* the Fed is trying to control.",
+    "Nvidia's plan to rent rather than sell some of its chips could slow its reported revenue growth."
   ]
 }
