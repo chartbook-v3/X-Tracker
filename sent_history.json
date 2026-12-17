@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126160576342901213",
-    "2126141182619050140",
     "2126177226869928121",
     "2126104137138106602",
     "2126099761803760093",
@@ -2999,11 +2997,11 @@
     "2133604407409262798",
     "2133540215243346208",
     "2133607194734239842",
-    "2133601552443318725"
+    "2133601552443318725",
+    "2133609362879025334",
+    "2133608346590867865"
   ],
   "title_hashes": [
-    "ca6410553266c555",
-    "f642424abc4fad07",
     "e9d582e3b01f0e20",
     "7caae1d2e912ec04",
     "1b2fa163e599c120",
@@ -6001,11 +5999,11 @@
     "1e88c25a58099fea",
     "a6ce0734377b18c4",
     "8d4896e8040b6fad",
-    "5beb65176c057765"
+    "5beb65176c057765",
+    "bb006bcde2c01d21",
+    "fea08a2e0bb95cfc"
   ],
   "recent_titles": [
-    "(And several hundred dollars of spend authorization on your credit card for parts, motors, etc.)",
-    "TEXAS GRID OPERATOR ERCOT DELAYS DATA CENTER REVIEWS UNTIL APRIL 2027, BLOOMBERG REPORTS. NEW DATA CENTERS NEED THESE REVIEWS TO CONNECT TO THE POWER GRID. ERCOT NOW EXPECTS TO FINISH REVIEWS BY",
     "Perplexity is well liked by regulatory and litigation teams in law firms. We are actively signing new law firms as customers and existing law firms are expanding their enterprise Perplexity commitment.",
     "LOUISIANA REGULATORS APPROVE 7 NEW GAS POWER PLANTS TO SERVE $META’S BIGGEST DATA CENTER, A $50 BILLION PROJECT THE PLANTS WILL SUPPLY MORE THAN 5.2 GW OF ELECTRICITY, OVER FOUR TIMES THE PEAK POWER D",
     "TRUMP SAYS AMAZON & MICROSOFT WILL SIGN THE WHITE HOUSE'S VOLUNTARY AI SAFETY PLEDGE COMPANIES THAT SIGN AGREE TO SAFETY CONTROLS & OUTSIDE AUDITS OF THEIR AI GOOGLE, META, NVIDIA, OPENAI, ANTHROPIC & S",
@@ -6153,6 +6151,8 @@
     "Exclusive: Models from Anthropic, Google and Meta agents struggle with honesty, memory and social cues. According to a new Scale AI benchmark, even the top model solved just 51.8% of everyday general tasks.",
     "The revised FY2027 NDAA has stalled three times in the House, but its MATCH Act provisions could be reintroduced in 2027. If enacted, the controls could constrain China’s fab expansion in the near term.",
     "GTE has launched Edge, an AI agent for financial research and trading. It can analyze market data, track trader positioning, send market alerts and build custom dashboards from a single prompt.",
-    "Yep and anyone who has studied the China grey market knew this already."
+    "Yep and anyone who has studied the China grey market knew this already.",
+    "$BOX & ANTHROPIC EXPAND THEIR PARTNERSHIP TO POWER AI AGENTS THAT WORK SECURELY ACROSS COMPANIES' STORED FILES AND CONTENT",
+    "Available today on Hugging Face, the Gemini platform, and Kaggle, with on-device versions via LiteRT-LM. Read more:"
   ]
 }
