@@ -1,10 +1,5 @@
 {
   "status_ids": [
-    "2127441848339988867",
-    "2127434377940648139",
-    "2127434199640793456",
-    "2127435993674641499",
-    "2127445477880979782",
     "2127445057125155237",
     "2127446558535028880",
     "2127449897418809430",
@@ -2999,18 +2994,14 @@
     "2134054864523051380",
     "2134055186016645414",
     "2133984023924048240",
-    "2134043463872389563"
+    "2134043463872389563",
+    "2134038422780035093",
+    "2133993424911282209",
+    "2134009740258652189",
+    "2134034491010134394",
+    "2134033548860620803"
   ],
   "title_hashes": [
-    "b05ceaf33596e0cb",
-    "db79d15219f7e84a",
-    "c54bf3878a9788f3",
-    "2440d5e9585acb9f",
-    "a3b5a5e142b332cd",
-    "09c551385acab0a7",
-    "a59bcf7f907181ff",
-    "f3c7b61c7194d031",
-    "0afa274be37ac7ea",
     "432d249b785b042f",
     "65f0929092feadf3",
     "46db58889ffc2f03",
@@ -6001,14 +5992,18 @@
     "bc7ce3e85ec81288",
     "ceac319aacf75d85",
     "d83d5e660d571172",
-    "bbecc9fadf5751c7"
+    "bbecc9fadf5751c7",
+    "94c8fb706dadf740",
+    "39ec47bcb3f968bf",
+    "003c58b42614ec5a",
+    "cf005df9740099ca",
+    "d16fd5b6f84109f4",
+    "86b2d2cd515c413f",
+    "2e26264142a84dda",
+    "b901f55f54fc5f51",
+    "b25524d064d94d73"
   ],
   "recent_titles": [
-    "try muse video 2 in muse!",
-    "Exactly. Physicists also have a theoretical tool for certain types of coarse-graining called Renormalization Group Theory.",
-    "Winter wonderland mode in the Christmas release",
-    "Cybercab is something special",
-    "As of tonight, ChatGPT has its own Apple Watch app and integrates with Contacts, HomeKit, Reminders and Alarms on the iPhone. OpenAI is systematically eliminating the reasons to use Siri on Apple’s own devices.",
     "Huawei aims to produce 2 million AI chips in 2027, but an HBM shortage has cast doubt on whether it can meet that target, Reuters reports.",
     "JPM cut CoWoS forecasts on slower $NVDA Rubin ramp, adjusted $AMZN demand, and TPU constraints. Offsets include upward revisions for MediaTek & $AVGO while $MSFT/ $META tempered on newer internal ASIC ramps slower.",
     "tbh giving alysa liu a run for her money",
@@ -6153,6 +6148,11 @@
     "Starlink Mini V2 with integrated battery is awesome for any travel or hiking around the world",
     "Trump said Friday that he would “like to” fire Fed governor Lisa Cook, days after a White House committee held a closed-door hearing on mortgage-fraud allegations against her that she declined to attend.",
     "Love that this started on the OpenRouter leaderboards. It’s been so fun watching @cline grow. Congrats to everyone at @cline and @Replit!",
-    "Celeris 1.1 Decision is now on OpenRouter. It's built for quick decisions, so when your agent needs to choose which tool to use or whether to approve an action, it can get an answer in about 61 ms, based on Artificial Analysis's testing."
+    "Celeris 1.1 Decision is now on OpenRouter. It's built for quick decisions, so when your agent needs to choose which tool to use or whether to approve an action, it can get an answer in about 61 ms, based on Artificial Analysis's testing.",
+    "ever wonder what your muse is up to while you're away? just ask your muse to make a video of what it's up to!",
+    "it's really magical being able to talk with your AI over realtime video, try it in chatgpt:",
+    "muse video 2 has been an overnight success, 18 months in the making when we were founding msl in june 2025 and thinking through what we wanted to build, @_tim_brooks was one of my first calls. we had known each other for a few years, and i knew i wan",
+    "muse glimmer 1.5 can really save you in a pickle [made with muse video 2]",
+    "3/ dflash-2 speeds up generation, and we built muse-inference to make glimmer easier to run locally. weights are on and hugging face under apache 2.0. huge thanks to the teams across meta who built this! more on our research →"
   ]
 }
