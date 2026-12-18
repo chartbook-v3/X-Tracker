@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126959524456079404",
     "2126960710957814163",
     "2126991502719225886",
     "2127021869346013222",
@@ -2999,11 +2998,10 @@
     "2133890428097433892",
     "2133889062662820270",
     "2133892539849826435",
-    "2133893584881598670"
+    "2133893584881598670",
+    "2133895124572651994"
   ],
   "title_hashes": [
-    "064bc0b1dc814d4e",
-    "2c6e8dcf7f2e5846",
     "4b7988be9fd5791d",
     "c8388b7bd141c5d6",
     "7ee8a9ff42767dd5",
@@ -6001,10 +5999,11 @@
     "fde5b981db37da7c",
     "067e323e695f36f7",
     "3edf32213b13a63d",
-    "2c3000694ac52d67"
+    "2c3000694ac52d67",
+    "2cb8852e7db82a56",
+    "d3092370be66262a"
   ],
   "recent_titles": [
-    "The mindset doesn't create the cost increases, but it shapes how hard the management team pushes back on what vendors want to invoice and how much of them end up in prices they charge.",
     "We rewrote Perplexity harness from scratch to adapt to Code Mode, and turns out we surpassed all other harnesses for software engineering as a result of it. We’re sharing a research blog on how we did it.",
     "So I would be careful here.",
     "Historically, retail investor appetite for stocks has weakened over the next 14 days then rebounds in January.",
@@ -6153,6 +6152,7 @@
     "Jefferies sees “compelling upside” in $GOOGL after a 30% drop from its May high, saying fears of AI disrupting Google Search are overdone.",
     "They will finally open source their crown jewel Their KV cache offloading system (to SSDs)",
     "JPMORGAN SETS JULY 2027 TARGET TO BE QUANTUM-READY, YEARS AHEAD OF BANKS' 2030+ TIMELINES",
-    "Marsh just received nearly 11 weeks’ worth of U.S. cyber insurance claims in 7 days. The world’s largest insurance broker received a record 141 claims last week vs. a weekly average of 13 last year as AI-powered attacks surge, per the FT."
+    "Marsh just received nearly 11 weeks’ worth of U.S. cyber insurance claims in 7 days. The world’s largest insurance broker received a record 141 claims last week vs. a weekly average of 13 last year as AI-powered attacks surge, per the FT.",
+    "Raymond James reiterates its Strong Buy rating & $350 price target on Nvidia, saying the fundamentals of the AI market remain intact."
   ]
 }
