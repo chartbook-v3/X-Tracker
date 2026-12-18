@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127065492393431175",
     "2127068635894030460",
     "2127070083205767418",
     "2127073097614598340",
@@ -2999,11 +2998,10 @@
     "2133904257699221883",
     "2133907224070443010",
     "2133909870705537208",
-    "2133911230851235888"
+    "2133911230851235888",
+    "2133902682868089196"
   ],
   "title_hashes": [
-    "766d863a1ce0b5c6",
-    "3261cbe494da7147",
     "22c063d4bb59c79f",
     "f89100138bb91c9f",
     "ebcd461d084e7c48",
@@ -6001,10 +5999,11 @@
     "6d6d8d85bfec087d",
     "0c1572f483c5c2af",
     "240e7043eff7f08a",
-    "6704f5840012e84f"
+    "6704f5840012e84f",
+    "940050b6bbb1848d",
+    "721fa4e544bf84bd"
   ],
   "recent_titles": [
-    "thanks to the ~1,500 of you for celebrating Gemini 4 with us last week from 3D on Neon and agentic video evals to a 3D-printed robot dog running Gemini on a Raspberry Pi we asked founders at Gemini 4 Night in San Francisco what changed when Gemini 4",
     "Anthropic just launched Quick Write, letting you use Claude to write and edit text by VOICE in almost any desktop app or website, alongside live translation in 50 languages on iPhone and Android.",
     "have inflation traders done a good job of predicting inflation since 2021?",
     "pretty darn cool",
@@ -6153,6 +6152,7 @@
     "BofA resumes cybersecurity coverage, ranked by upside: Buy $AKAM $145 (+29%) $S $40 (+25%) $NET $450 (+23%) $CRWD $295 (+22%) $PANW $560 (+20%) $CHKP $200 (+20%) $OKTA $250 (+17%) Neutral: $FTNT, $SAIL Underperform: $FSLY (-9%)",
     "Morgan Stanley cuts its price target on Applied Digital $APLD to $22, saying that while its new 150MW lease offers better economics (14.2% estimated yield on capex vs.",
     "BofA’s Hartnett says a contrarian “BUY SIGNAL” has triggered. 91% of global stock indexes are trading below both their 50- and 200-day moving averages.",
-    "General Motors $GM will make Tomahawk cruise missile components for Raytheon, supporting a seven-year, $22.9 billion contract to accelerate Tomahawk production."
+    "General Motors $GM will make Tomahawk cruise missile components for Raytheon, supporting a seven-year, $22.9 billion contract to accelerate Tomahawk production.",
+    "Within the OpenAI model family, GPT-6.3 Astra has captured spend share much more quickly than 6.2 Astra or 6.2 Sol did. It has a strong chance to be the top model by spend across OpenAI in the coming days. 4/4"
   ]
 }
