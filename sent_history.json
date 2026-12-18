@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126778590050066450",
     "2126780887912403438",
     "2126776926606131382",
     "2126777728988840212",
@@ -2999,11 +2998,10 @@
     "2133735278481383932",
     "2133738239676837996",
     "2133742305073090587",
-    "2133588088114782265"
+    "2133588088114782265",
+    "2133743338071212488"
   ],
   "title_hashes": [
-    "b977a4fa01489f8d",
-    "90650c12f534baf8",
     "c5df64a4da6422a3",
     "f3968d8af0a79e5c",
     "3e44e8f69763ad0a",
@@ -6001,10 +5999,11 @@
     "6880e63b3c20c336",
     "93295f1ebd24b9e1",
     "bdcf66a928e7c95e",
-    "3d39b3ccaf1c2749"
+    "3d39b3ccaf1c2749",
+    "a8857c9c3d08658c",
+    "a1f8a40f7954cd04"
   ],
   "recent_titles": [
-    "Go back to Milton Friedman and Ned Phelps in the late 1960s. Their big insight, and it's basically the foundation of how central banks have operated for the last 50 years, was that inflation runs on what people expect it to be.",
     "Another US housing miss: Housing starts fell 7.1% in November to a multi-year low of 1.19 million (Bloomberg chart below), worse than the -4.0% consensus forecast.",
     "US 🇺🇸 COMMERCE SECRETARY LUTNICK SAYS COMMERCE IS WORKING ON A RULE THAT WOULD REQUIRE CHIP COMPANIES TO BUILD IN SOFTWARE THAT SHUTS A CHIP DOWN IF IT GOES TO 🇨🇳 CHINA",
     "US 🇺🇸 COMMERCE SECRETARY LUTNICK SAYS HE DOESN'T THINK NVIDIA CEO JENSEN HUANG SHOULD BE INDICTED DOESN'T THINK HUANG KNEW MEGASPEED WAS SMUGGLING OR PUT NATIONAL SECURITY AT RISK",
@@ -6153,6 +6152,7 @@
     "honestly great",
     "CHINA'S CATL, THE WORLD'S BIGGEST BATTERY MAKER, SUES THE 🇺🇸 PENTAGON OVER ITS DESIGNATION AS A \"CHINESE MILITARY COMPANY\" SAYS IT MAKES BATTERIES FOR CIVILIAN USE & ISN'T OWNED OR CONTROLLED BY CHINA'S G",
     "NVIDIA-BACKED THINKING MACHINES RELEASES ITS FIRST REAL-TIME AI MODEL, BEATING GOOGLE, OPENAI & XAI ON A CONVERSATIONAL AI BENCHMARK Mira Murati’s Thinking Machines Lab has released Inkling Interaction, a 410B-parameter",
-    "Also on the new Power On Podcast: Apple's decision to indefinitely delay its controversial Apple Watch audio intelligence features, what that means for its upcoming smart glasses and the privacy challenges facing AI wearables."
+    "Also on the new Power On Podcast: Apple's decision to indefinitely delay its controversial Apple Watch audio intelligence features, what that means for its upcoming smart glasses and the privacy challenges facing AI wearables.",
+    "Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model."
   ]
 }
