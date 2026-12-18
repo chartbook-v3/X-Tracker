@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126924681093554195",
     "2126923989050380676",
     "2126852659995083214",
     "2126853394497409252",
@@ -2999,11 +2998,10 @@
     "2133860591869833295",
     "2133866899113193680",
     "2133867426001641589",
-    "2133873315160928613"
+    "2133873315160928613",
+    "2133873292130107728"
   ],
   "title_hashes": [
-    "427ba65007011e68",
-    "0d020c419abd5f0f",
     "204dccb442cdf5e1",
     "63e5cbbf4f018a07",
     "cb937c08a47fc028",
@@ -6001,10 +5999,11 @@
     "fb2c72df054ea8e9",
     "dc05063570352941",
     "4f9b24fbf525cc53",
-    "c8008ab460caa067"
+    "c8008ab460caa067",
+    "0d6cbde1b66ba325",
+    "9bc2723b7855ae55"
   ],
   "recent_titles": [
-    "Before the pandemic, the default was to eat it. You were afraid your competitors wouldn't follow and you'd lose customers. Now the default is to pass it through, because companies have learned two things.",
     "Great work from Anthropic They have open sourced thousands of conjectures produced by Claude that anyone can pursue further",
     "OpenAI is hiring for an investor relations role to build and lead its retail investor program ahead of an expected 2027 IPO, CNBC reports. The role pays $293,000–$325,000 annually, plus equity.",
     "Multi-agent RL for real-world research is still early, and there is a lot left to figure out: dynamic team sizing mid-task, mixing different base models on the same message board, and stronger reference-free verifiers.",
@@ -6153,6 +6152,7 @@
     "Stifel on $NKE: Sales of Nike’s classic sneaker lines, including Hoops Classics and Chuck Taylor, are expected to fall from $13 billion at their peak to about $6 billion in FY27. That explains most of Nike’s revenue decline.",
     "A quick heads-up for anyone who’s been wanting to try TrendSpider. They’re offering 7 days of free access to any plan as part of their Holiday Sale. If you decide to stick with it, you can save up to 72%.",
     "TRUMP TO HOST SOUTH KOREAN 🇰🇷 PRESIDENT LEE AT MAR-A-LAGO ON FRIDAY AFTERNOON",
-    "ChatGPT is now on track to end 2026 with the top-ranked AI model, following the launch of GPT-6.3 Astra."
+    "ChatGPT is now on track to end 2026 with the top-ranked AI model, following the launch of GPT-6.3 Astra.",
+    "GFHK: “The recent rebound in Micron shares is a selling opportunity.” Jeff Pu downgraded Micron."
   ]
 }
