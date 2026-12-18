@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2127073518177423860",
-    "2127089203590856748",
-    "2127098052616016315",
     "2127099655733563424",
     "2127100782973702443",
     "2127106820049121445",
@@ -2999,15 +2996,12 @@
     "2133921690547544286",
     "2133924585007731135",
     "2133930581557973460",
-    "2133932635906834751"
+    "2133932635906834751",
+    "2133902648931926363",
+    "2133936454657016289",
+    "2133936825379020867"
   ],
   "title_hashes": [
-    "5c1f99414e10af9d",
-    "0996f3c808c0b61e",
-    "e6a76997b55b8177",
-    "8fad10a33bb5a4d6",
-    "46054c7c1c400623",
-    "4e28530a2379fde1",
     "17c92c5804089b57",
     "829756820781acab",
     "6c14b8482855203f",
@@ -6001,12 +5995,15 @@
     "04467ea9dc2b3b22",
     "f45b861f3bf8574e",
     "a1f1719a2e249c44",
-    "835ef259c9d4baa3"
+    "835ef259c9d4baa3",
+    "49c52e9027129f68",
+    "0f1a3024757fa4b2",
+    "ec691977f1a14f4a",
+    "9aab6bc109d7c323",
+    "fc21379815b9ff6c",
+    "aca0d469506d5143"
   ],
   "recent_titles": [
-    "Major US 🇺🇸 banks including JPMorgan, Bank of America, Wells Fargo and Citi have reportedly detected AI agents inside customer accounts taking actions independently, the Fed has warned.",
-    "3/ Muse Video 2 • 4-30s clips with audio, 720p at 24 fps • 16:9, 9:16, 4:3, 3:4, 1:1, and 21:9 • Up to 20 reference images, 5 videos, and voice or music clips • Continue from the final frame or edit existing clips $0.08 per second See more:",
-    "It's hard to really view AI as a commodity (nor the ecosystem around it) when you see such clear benefits around one single thing whose value is hard to assess - time.",
     "2/ the model can talk while it thinks. when a request needs tools or deeper reasoning, it delegates to a muse model or your own agent, all while keeping the conversation with you going. results come in between turns, so it doesn’t talk over you",
     "$META wants Threads to overtake Elon Musk’s X as the go-to platform for breaking news and real-time discussions, according to an internal memo seen by The Information.",
     "You can now turn Claude or ChatGPT into a 3D design and game development studio.",
@@ -6153,6 +6150,9 @@
     "Crypto is under pressure again today, with Bitcoins rent trading below $44,000. (CNBC chart below.) #crypto #bitcoin #markets",
     "BREAKING: Bitcoin falls below $44,000 and ETH nears $1,400 as selling pressure returns to crypto.",
     "Tether just released an open-source AI inference engine that can generate AI responses up to 2.6x as fast using the same Nvidia GPUs.",
-    "These are board rules, not laws or some other code, and the board created them, so the board can change them however they want. It's highly unusual to see a Fed process dispute play out in public to the extent this is playing out now."
+    "These are board rules, not laws or some other code, and the board created them, so the board can change them however they want. It's highly unusual to see a Fed process dispute play out in public to the extent this is playing out now.",
+    "Model spend can take more than a week to ramp up. When comparing the first 7 days of each flagship model, 6.3 Astra is a clear second. 2/4",
+    "AMAZON IS DEVELOPING A $50,000 HUMANOID ROBOT FOR HOUSEHOLD CHORES The robot is called Sprout and is being developed by Fauna Robotics, a startup $AMZN acquired earlier this year.",
+    "BREAKING: US new building permits dropped -106,000 units in November, to an annualized rate of 1.19 million units, the lowest since April 2020. Excluding April 2020, this is the lowest level since April 2016."
   ]
 }
