@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127041918647361866",
-    "2127042240770191471",
     "2127055985529475092",
     "2127065674820260048",
     "2127039481198887373",
@@ -2999,13 +2997,11 @@
     "2133896821927977318",
     "2133898228978663489",
     "2133898828336304365",
-    "2133895618863181995"
+    "2133895618863181995",
+    "2133902631903039833",
+    "2133904257699221883"
   ],
   "title_hashes": [
-    "5200ee58016f2e77",
-    "fe540b2d452598b9",
-    "21f202abd4206b42",
-    "5d6f59696f1921fa",
     "abedc427424346e5",
     "46404ed8a31f70d9",
     "ac2aa2f3d3b50d73",
@@ -6001,11 +5997,13 @@
     "f93d4823969a15d7",
     "98d4f7f31306752e",
     "3ded3f9d32318b71",
-    "0e96a3bbfe6fd4cf"
+    "0e96a3bbfe6fd4cf",
+    "5015160da6b45660",
+    "6d8f1705810ba2b1",
+    "657ed4ed970080bd",
+    "3d8f4343248998e2"
   ],
   "recent_titles": [
-    "Hedra just launched mINT, a tool that fixes errors in AI world models without costly retraining, a process that can take over 1,000 GPU-hours to improve a single skill.",
-    "I don't know if China will ever be able to match US semi companies across accelerators, CPUs, and networking, (all required to actually compete) but I don't see them ever stop trying.",
     "The Information | TITV | December 17, 2026",
     "🚨 MODEL LAUNCH ALERT🚨 1/ we’re bringing muse realtime voice, the model powering voice in muse, to the api! it’s a conversational speech model on the pareto frontier that delegates to reasoning and agentic text backends, to deliver top-tier performance",
     "Powell made this point in 2022. Someone asked him what he'd look for to see whether expectations were coming unglued, and his answer was essentially that the point is not to see it, because by then it's too late.",
@@ -6153,6 +6151,8 @@
     "$UBER Eats will become the exclusive delivery marketplace for Darden’s restaurant brands in the U.S. under a long-term deal, starting with Olive Garden in early 2027.",
     "Sharon AI secures $400 million in financing from Brookfield to help fund the deployment of over 68,000 Nvidia GPUs through 2027.",
     "$ONDS UNIT DZYNE TECHNOLOGIES HAS WON A $500 MILLION U.S. ARMY CONTRACT FOR COUNTER-DRONE SYSTEMS",
-    "V4.1 1214 is already at 77T"
+    "V4.1 1214 is already at 77T",
+    "How has GPT-6.3 Astra performed in its first week? We looked at all spend on Anthropic, Google, and OpenAI models across OpenRouter. 6.3 Astra is approaching Gemini 4 Neon but is well behind Opus 5.5.",
+    "BofA resumes cybersecurity coverage, ranked by upside: Buy $AKAM $145 (+29%) $S $40 (+25%) $NET $450 (+23%) $CRWD $295 (+22%) $PANW $560 (+20%) $CHKP $200 (+20%) $OKTA $250 (+17%) Neutral: $FTNT, $SAIL Underperform: $FSLY (-9%)"
   ]
 }
