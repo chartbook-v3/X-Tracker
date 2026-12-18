@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127365929419903247",
     "2127363852488851801",
     "2127375856767250460",
     "2127378887458132447",
@@ -2999,10 +2998,10 @@
     "2134024202399432719",
     "2134024501260333249",
     "2134008238320283663",
-    "2134025396416901307"
+    "2134025396416901307",
+    "2134011543713091896"
   ],
   "title_hashes": [
-    "aff9cdea2e55e0ea",
     "1e96b6fc5d5ba3da",
     "f11e8eb69576836f",
     "bb70ef12371dc620",
@@ -6001,10 +6000,10 @@
     "7127a229af285055",
     "29f1f88917d659f0",
     "3fa346812b533d3c",
-    "5b5228aef24ca64a"
+    "5b5228aef24ca64a",
+    "9794fa93d40f81b4"
   ],
   "recent_titles": [
-    "🌍 U.S.-China Tech War Turns Two-Way. The U.S. uses BIS export rules to restrict China's access to advanced computing, chip tools, EDA and cloud.",
     "The US Dollar trade is becoming increasingly crowded: 25% of global fund managers identified \"long US Dollar\" as the market's most crowded trade, according to a BofA survey of 161 fund managers overseeing $464 billion in assets between December 4th a",
     "Global Central Bank Update: -The ECB hiked rates for the 3rd time this year, 25 bps move up to 2.75%. -Denmark hiked rates for the 3rd time this year, 25 bps move up to 2.35%.",
     "Exteme - a first-person downhill cycling game built by Perplexity Computer, set in Valparaíso, Chile, with Astra 6.3 orchestrating a swarm of Astra 6.3 agents that wrote a custom bicycle physics engine running at 180 Hz.",
@@ -6153,6 +6152,7 @@
     "The Trump administration has agreed to start processing tariff refunds for smaller importers, who could recover as much as $30 billion in duties the Supreme Court ruled were illegal.",
     "Investors now credit AI with a third of their returns: In an HSBC survey of 9,993 wealthy investors, 90% said AI tools influenced their portfolio returns over the last 12 months. On average, they attribute 33% of their returns to AI.",
     "Yesterday, we passed 200K Perplexity Teammates created and 2M automations performed by Teammates. In the next two to three years, the world will have 10-100x more AI Teammates than human knowledge workers, so we're just getting started.",
-    "excited to partner with @microsoft on this one. go build!"
+    "excited to partner with @microsoft on this one. go build!",
+    "Mostly consist with our enterprise adoption survey with the exception of which clouds large production inference workloads will land."
   ]
 }
