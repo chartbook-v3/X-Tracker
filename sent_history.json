@@ -1,9 +1,5 @@
 {
   "status_ids": [
-    "2127188426923331619",
-    "2127100998711972297",
-    "2127200261739618540",
-    "2126884319733977283",
     "2127205101341442452",
     "2127213959359201431",
     "2127217018826789314",
@@ -2999,14 +2995,13 @@
     "2133959673988681911",
     "2133966959637397889",
     "2133967319386730779",
-    "2133975468919673150"
+    "2133975468919673150",
+    "2133975968280899874",
+    "2133976209784766717",
+    "2133976424419852688",
+    "2133976754314420238"
   ],
   "title_hashes": [
-    "ee88fb2284f98c68",
-    "7195b60d26f82705",
-    "dea2ec8784ada927",
-    "54a935da46ca3439",
-    "4b61162bafc33174",
     "902079c96e1497e0",
     "26b76675323be3aa",
     "927e615e668c1b03",
@@ -6001,13 +5996,14 @@
     "f6f9aab997daa0bc",
     "9eff65381a6ddd10",
     "b93a4c99d38a9382",
-    "b793007f3aec06b7"
+    "b793007f3aec06b7",
+    "1887be6426dba55a",
+    "5ba6eb5a318a66e4",
+    "2f154bf5515d998d",
+    "add3fe2dad595411",
+    "80ae7ad88d66f0e7"
   ],
   "recent_titles": [
-    "Micron expects industry DRAM shipment growth to slow from the high 20% range in 2026 to the low 20% range in 2027 and 2028, with NAND growth in the low-to-mid 20% range both years.",
-    "4/ this model already powers millions of conversations in muse. huge amount of work from teams across meta on this one. more here →",
-    "BREAKING: Nike stock, $NKE, falls after the company reports an -8% decline in North America revenue and a -29% decline in Greater China sales. Nike says sales declined in all of its major geographic markets.",
-    "$MU is sold out of high-bandwidth memory for 2027, with pricing & volumes finalized. Announced its first custom HBM5 program.",
     "Meta plans to launch Muse for Enterprise in the first half of 2027, according to an internal memo.",
     "Micron $MU CEO: \"In calendar 2026, we expect total DRAM and NAND industry revenue to be approximately $1 TRILLION, which is projected to be more than 50% of the semiconductor industry.\"",
     "Perhaps the most interesting data point from Micron's earnings is that customers who have already signed multiyear, take-or-pay supply agreements are increasingly coming back asking for MORE DRAM for 2028.",
@@ -6153,6 +6149,10 @@
     "I like $intc’s prospects in the upcoming transition to silicon photonics.",
     "“Training”, not “pretraining”. “Pretraining” is such a dumb word.",
     "Very impressive model production line!",
-    "Capy unveils Swarms, letting 100s of AI coding agents across multiple models work on a single goal - 400+ agent runs per human input - Shared state 400x faster than Git - 1000s of cloud VMs - Verified 1,000 security flaws across 100s of open-source repos"
+    "Capy unveils Swarms, letting 100s of AI coding agents across multiple models work on a single goal - 400+ agent runs per human input - Shared state 400x faster than Git - 1000s of cloud VMs - Verified 1,000 security flaws across 100s of open-source repos",
+    "Gemini Helium from @GoogleDeepMind is live on OpenRouter! Google reports up to 2x faster coding turns than Hydrogen at xhigh, at the same price per token.",
+    "This is the right way to view it",
+    "China is the biggest and toughest market in the world",
+    "Microsoft $MSFT to transition its critical products and services to post-quantum encryption by year-end 2027, two years ahead of its original 2029 deadline."
   ]
 }
