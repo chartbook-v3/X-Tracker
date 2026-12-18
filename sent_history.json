@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127100782973702443",
     "2127106820049121445",
     "2127108500866126131",
     "2127103635465064899",
@@ -2999,11 +2998,10 @@
     "2133902648931926363",
     "2133936454657016289",
     "2133936825379020867",
-    "2133938222455759022"
+    "2133938222455759022",
+    "2133941125622943978"
   ],
   "title_hashes": [
-    "829756820781acab",
-    "6c14b8482855203f",
     "1d3497beb8b48298",
     "a95f2961f4078f87",
     "cade91892100346b",
@@ -6001,10 +5999,11 @@
     "9aab6bc109d7c323",
     "fc21379815b9ff6c",
     "aca0d469506d5143",
-    "1f57c55e9cf8fcb2"
+    "1f57c55e9cf8fcb2",
+    "ad925fc43462345f",
+    "30638943b1584d7b"
   ],
   "recent_titles": [
-    "$META wants Threads to overtake Elon Musk’s X as the go-to platform for breaking news and real-time discussions, according to an internal memo seen by The Information.",
     "You can now turn Claude or ChatGPT into a 3D design and game development studio.",
     "Exclusive: Trump killed the federal EV tax credit, but a former Republican strategist is working to bring it back state by state.",
     "Once again, the \"doomer\" trade is looking very nervous today. This is an incredibly dangerous market to have long-term short exposure to.",
@@ -6153,6 +6152,7 @@
     "Model spend can take more than a week to ramp up. When comparing the first 7 days of each flagship model, 6.3 Astra is a clear second. 2/4",
     "AMAZON IS DEVELOPING A $50,000 HUMANOID ROBOT FOR HOUSEHOLD CHORES The robot is called Sprout and is being developed by Fauna Robotics, a startup $AMZN acquired earlier this year.",
     "BREAKING: US new building permits dropped -106,000 units in November, to an annualized rate of 1.19 million units, the lowest since April 2020. Excluding April 2020, this is the lowest level since April 2016.",
-    "Tesla $TSLA shares are now up 13% for the week."
+    "Tesla $TSLA shares are now up 13% for the week.",
+    "UMICH CONSUMER SENTIMENT (DEC FINAL): 56.4 VS 55.7 EXPECTED 1-YEAR 🇺🇸 INFLATION EXPECTATIONS: 3.5% 5-YEAR 🇺🇸 INFLATION EXPECTATIONS: 3.2%"
   ]
 }
