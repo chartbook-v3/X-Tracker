@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126852659995083214",
     "2126853394497409252",
     "2126931585404486025",
     "2126932015484432756",
@@ -2999,11 +2998,10 @@
     "2133867426001641589",
     "2133873315160928613",
     "2133873292130107728",
-    "2133877377918972281"
+    "2133877377918972281",
+    "2133881470125330896"
   ],
   "title_hashes": [
-    "cb937c08a47fc028",
-    "97447ebe2f86cc00",
     "f093b4288490acd9",
     "36587e3d268511f7",
     "715597b6504874eb",
@@ -6001,10 +5999,11 @@
     "0d6cbde1b66ba325",
     "9bc2723b7855ae55",
     "be67a0c90a7e9378",
-    "f5eaeacad60ffb0a"
+    "f5eaeacad60ffb0a",
+    "7ce86b955d6bb9d7",
+    "16fdaef0c8e6cd6e"
   ],
   "recent_titles": [
-    "OpenAI is hiring for an investor relations role to build and lead its retail investor program ahead of an expected 2027 IPO, CNBC reports. The role pays $293,000–$325,000 annually, plus equity.",
     "Multi-agent RL for real-world research is still early, and there is a lot left to figure out: dynamic team sizing mid-task, mixing different base models on the same message board, and stronger reference-free verifiers.",
     "Swaps have done a better job of forecasting direction than magnitude. They have generally been very confident, since 2023 or 2024, that the last mile of disinflation would be relatively straightforward.",
     "I talked to the Richmond Fed president about this a bit last week, and I'll share that part of the conversation below because it speaks to a lot of what we're seeing here.",
@@ -6153,6 +6152,7 @@
     "TRUMP TO HOST SOUTH KOREAN 🇰🇷 PRESIDENT LEE AT MAR-A-LAGO ON FRIDAY AFTERNOON",
     "ChatGPT is now on track to end 2026 with the top-ranked AI model, following the launch of GPT-6.3 Astra.",
     "GFHK: “The recent rebound in Micron shares is a selling opportunity.” Jeff Pu downgraded Micron.",
-    "Micron $MU bought back 25M shares for $19 Billion in 7 trading days at an avg. $765/share. That’s 2% of the company & over 2x its buyback spending in the prior 8 fiscal years combined."
+    "Micron $MU bought back 25M shares for $19 Billion in 7 trading days at an avg. $765/share. That’s 2% of the company & over 2x its buyback spending in the prior 8 fiscal years combined.",
+    "Japan 🇯🇵 unveiled its first data center action plan amid local pushback, targeting 20+ GW of new capacity by FY2035. 1. Clearer data center building classifications 2."
   ]
 }
