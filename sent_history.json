@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127357153082310817",
-    "2127363424577372310",
     "2127365929419903247",
     "2127363852488851801",
     "2127375856767250460",
@@ -2999,11 +2997,11 @@
     "2134020160017309732",
     "2133995797197078987",
     "2134024202399432719",
-    "2134024501260333249"
+    "2134024501260333249",
+    "2134008238320283663",
+    "2134025396416901307"
   ],
   "title_hashes": [
-    "9b48021e1ab2e295",
-    "e76806384a108ffd",
     "aff9cdea2e55e0ea",
     "1e96b6fc5d5ba3da",
     "f11e8eb69576836f",
@@ -6001,11 +5999,11 @@
     "5b92e2b0f01c9f4d",
     "8421d25c93917f0c",
     "7127a229af285055",
-    "29f1f88917d659f0"
+    "29f1f88917d659f0",
+    "3fa346812b533d3c",
+    "5b5228aef24ca64a"
   ],
   "recent_titles": [
-    "Thanks for sharing! What did you enjoy building most with DeepSeek?",
-    "The companies spending the most on AI are making the deepest cuts to IT services, according to Zip’s head of research, as businesses reassess which work they can handle in-house. Read more:",
     "🌍 U.S.-China Tech War Turns Two-Way. The U.S. uses BIS export rules to restrict China's access to advanced computing, chip tools, EDA and cloud.",
     "The US Dollar trade is becoming increasingly crowded: 25% of global fund managers identified \"long US Dollar\" as the market's most crowded trade, according to a BofA survey of 161 fund managers overseeing $464 billion in assets between December 4th a",
     "Global Central Bank Update: -The ECB hiked rates for the 3rd time this year, 25 bps move up to 2.75%. -Denmark hiked rates for the 3rd time this year, 25 bps move up to 2.35%.",
@@ -6153,6 +6151,8 @@
     "BREAKING: Nvidia stock, $NVDA, extends gains to trade above $140/share, now up +20% from Tuesday’s low. That’s +$670 billion in market cap since Tuesday’s low.",
     "Apple presents Flint Benchmarking Embodied Fluid Intelligence paper:",
     "The Trump administration has agreed to start processing tariff refunds for smaller importers, who could recover as much as $30 billion in duties the Supreme Court ruled were illegal.",
-    "Investors now credit AI with a third of their returns: In an HSBC survey of 9,993 wealthy investors, 90% said AI tools influenced their portfolio returns over the last 12 months. On average, they attribute 33% of their returns to AI."
+    "Investors now credit AI with a third of their returns: In an HSBC survey of 9,993 wealthy investors, 90% said AI tools influenced their portfolio returns over the last 12 months. On average, they attribute 33% of their returns to AI.",
+    "Yesterday, we passed 200K Perplexity Teammates created and 2M automations performed by Teammates. In the next two to three years, the world will have 10-100x more AI Teammates than human knowledge workers, so we're just getting started.",
+    "excited to partner with @microsoft on this one. go build!"
   ]
 }
