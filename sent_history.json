@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126893723170795966",
     "2126898366047297669",
     "2126854041284264021",
     "2126900633471246499",
@@ -2999,10 +2998,10 @@
     "2133817998431662473",
     "2133838966403309776",
     "2133851955281965554",
-    "2133855151320674375"
+    "2133855151320674375",
+    "2133855416308355453"
   ],
   "title_hashes": [
-    "5af27cb8bea3323a",
     "cc3c64eeda2f4e41",
     "d61f15848d9b3ffb",
     "069e2cde5b2bb03e",
@@ -6001,10 +6000,10 @@
     "39f430d7cdce1e11",
     "016ef5b529c7d2f8",
     "135050987d955124",
-    "b407a4cceab52acd"
+    "b407a4cceab52acd",
+    "4c80b5760569163e"
   ],
   "recent_titles": [
-    "EmbeddingGemma for Biomedicine is our open, lightweight, multimodal embedding model for biomedical developers.",
     "ABOUT $7.6 TRILLION IN NOTIONAL VALUE OF STOCK, INDEX & ETF OPTIONS EXPIRES FRIDAY, CITIGROUP ESTIMATES",
     "Landbase’s new Landmark AI extracts data from documents without generating text Here it checks 6 AI claims in 1.61s, flags 2 as unsupported & cites 4 50x faster than frontier LLMs in landbase’s benchmark & up to 190x cheaper on input tokens @danielsaks",
     "2027 peak capex seems full consensus now.",
@@ -6153,6 +6152,7 @@
     "“Fully blown away. This is my new favorite model.”",
     "uh *looks around* it wasn’t us [made with muse video 2]",
     "China’s Huawei aims to double its AI chip shipments to over 2 million units in 2027, per Reuters. However, limited chipmaking capacity and HBM shortages could constrain production.",
-    "BOJ 🇯🇵 GOVERNOR UEDA SAYS THE BANK WILL CONTINUE RAISING RATES, BUT HAS NO SET PACE HE SAYS CURRENCY MOVES NOW HAVE A GREATER IMPACT ON INFLATION"
+    "BOJ 🇯🇵 GOVERNOR UEDA SAYS THE BANK WILL CONTINUE RAISING RATES, BUT HAS NO SET PACE HE SAYS CURRENCY MOVES NOW HAVE A GREATER IMPACT ON INFLATION",
+    "CITI SAYS CRYPTO ETFS ARE UNLIKELY TO SEE MEANINGFUL INFLOWS IN 2027 AS QUANTUM & AI-DRIVEN THREATS TO ENCRYPTION CLOUD THE OUTLOOK"
   ]
 }
