@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127266074580426900",
     "2127271209138352194",
     "2127272006941073468",
     "2127258023735459870",
@@ -2999,11 +2998,10 @@
     "2133931295147516128",
     "2133963021521486278",
     "2133977888965664911",
-    "2133992022289912180"
+    "2133992022289912180",
+    "2133993071616438339"
   ],
   "title_hashes": [
-    "3300c2fd26f7c993",
-    "ec9cf007e220db09",
     "63e806292df11692",
     "8f75d229bd01b6a2",
     "1f67708885646e30",
@@ -6001,10 +5999,11 @@
     "981af126b68bfca1",
     "888ff3505a5c2316",
     "84d2db15611887f5",
-    "f8a59c1907250f37"
+    "f8a59c1907250f37",
+    "954f293056c0b48b",
+    "e8b3769839467163"
   ],
   "recent_titles": [
-    "BREAKING: The New York City Council has passed the “Delivery Protection Act,” imposing new safety and operational requirements on third-party companies that deliver packages for Amazon, $AMZN.",
     "Micron $MU says it has secured DUV and EUV chipmaking machines from $ASML through the end of the decade, making advance payments to lock in EUV capacity. Micron says strong demand is pushing out delivery times for chipmaking equipment.",
     "Anthropic co-founder Jack Clark: “Get some sleep over Christmas. I’m going to do the same.”",
     "THE FDA HAS APPROVED NOVO'S $NVO NEW OBESITY DRUG GLEMWAY (CAGRISEMA), A WEEKLY SHOT COMBINING SEMAGLUTIDE, THE DRUG IN WEGOVY, WITH A NEW AMYLIN DRUG PATIENTS LOST 22.7% OF THEIR WEIGHT ON AVERAGE",
@@ -6153,6 +6152,7 @@
     "Yes, we are basically asking \"How will the current leadership of the FRBoG interpret Section 2-070 of the FRAM [Federal Reserve Administrative Manual]\" which are rules first issued in 1987 and last revised in 2006, according to a copy of th",
     "Some of this is just the shift to new packaging. So the cut models the transition. Still think there is more demand than any 2028 wafer amount can account for especially as server CPUs keep ramping.",
     "Starting now! Join AMD Chair and CEO Dr. @LisaSu alongside leaders from @ORNL, @ENERGY and @HPE as they celebrate the official deployment of the Lux supercomputer. Watch live:",
-    "Nvidia could make about TWICE as much money renting out its AI chips for 5 years as it would selling them outright, under base-case assumptions. Take a 1GW data center with about 256,000 Vera Rubin GPUs. Here's how it plays out."
+    "Nvidia could make about TWICE as much money renting out its AI chips for 5 years as it would selling them outright, under base-case assumptions. Take a 1GW data center with about 256,000 Vera Rubin GPUs. Here's how it plays out.",
+    "BREAKING: Nike, $NKE, is freezing hiring and cutting back on employee travel as the company struggles with declining sales, per Bloomberg."
   ]
 }
