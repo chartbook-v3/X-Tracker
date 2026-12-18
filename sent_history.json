@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126813465587138885",
     "2126780885681013159",
     "2126818696706355487",
     "2126824634473734381",
@@ -2999,11 +2998,10 @@
     "2133746372407071091",
     "2133775738968891690",
     "2133792828463489118",
-    "2133592232959885341"
+    "2133592232959885341",
+    "2133669923964833979"
   ],
   "title_hashes": [
-    "b5343bfb528725e8",
-    "98b1013ac57e0fe8",
     "968b478e815eee6b",
     "acda316883986e50",
     "939eab98342392df",
@@ -6001,10 +5999,11 @@
     "18cd70e176fd7b65",
     "c1a30e57509f4ce8",
     "e8646891add55fbe",
-    "9d15d6f973dc1f78"
+    "9d15d6f973dc1f78",
+    "b5aad99a863f61be",
+    "f9956c63738b3463"
   ],
   "recent_titles": [
-    "AMD + @Dell. Building for the rack customers expect. AMD EPYC 9006 Series Server CPUs support Dell’s flexible 18G designs.",
     "Good @stratechery discussion with @ajassy As I said, coming off our meetings at re:Invent. The customer telemetry Amazon gets from AWS is unlike any other cloud. If they see it, the opportunity is there.",
     "What a headache. Too many crap providers out there which is why the backlog at top tier neoclouds and, of course, the hypers is so big and growing.",
     "A weak peak season for smartphones! #Apple led 3Q26 production with nearly 59 million units, but QoQ growth slowed to 12%. #Samsung’s output fell to 58 million. 💡More analysis from #TrendForce: 🔗",
@@ -6153,6 +6152,7 @@
     "BREAKING: The US Military is currently planning for a potential military operation in Cuba, per CNN. Senior US military officials reportedly met this week to discuss the operation.",
     "Grog3D 3D Grounded Generation of Complete Scenes from Sparse Views paper: app:",
     "Tesla Reality View turns any scene into a winter wonderland",
-    "try muse video 2 in muse!"
+    "try muse video 2 in muse!",
+    "Exactly. Physicists also have a theoretical tool for certain types of coarse-graining called Renormalization Group Theory."
   ]
 }
