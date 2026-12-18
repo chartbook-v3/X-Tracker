@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126803467662426393",
     "2126799446789034399",
     "2126801761520238718",
     "2126813848846123230",
@@ -2999,11 +2998,10 @@
     "2133761313339834412",
     "2133762006020915417",
     "2133758369416527951",
-    "2133766137359806804"
+    "2133766137359806804",
+    "2133746372407071091"
   ],
   "title_hashes": [
-    "f6c3f1301f5068ec",
-    "8932f106cc64bb6d",
     "193a611fca6d0613",
     "f7d87803dd0a92a9",
     "b5343bfb528725e8",
@@ -6001,10 +5999,11 @@
     "df5a37464d96ac85",
     "090ef9d43a0c144a",
     "1819969cccc11387",
-    "b5ff4bb2045030e4"
+    "b5ff4bb2045030e4",
+    "18cd70e176fd7b65",
+    "c1a30e57509f4ce8"
   ],
   "recent_titles": [
-    "You all built some incredible things with OpenRouter this year. Together, you sent 3.2 quadrillion tokens across 956 models and 128 providers. That’s 27x last year’s volume. 🤯 To celebrate, we built you your own universe.",
     "🚨 MUSE LAUNCH ALERT🚨 you can now use uber eats in muse. order all the food you want, muse won’t judge [video by muse video 2]",
     "OpenRouter has processed 3.2 QUADRILLION AI tokens in 2026, 27x last year’s volume. That usage spans 956 AI models and 128 providers. It just launched its own version of Spotify Wrapped, letting users see how their AI usage ranks.",
     "AMD + @Dell. Building for the rack customers expect. AMD EPYC 9006 Series Server CPUs support Dell’s flexible 18G designs.",
@@ -6153,6 +6152,7 @@
     "Global Central Bank Update: -The Bank of Japan hiked rates for the 7th time in the cycle with a 25 bps increase to 1.50%. This is their highest policy rate since 1995 but they remain far behind the curve.",
     "Further to the last post, the Bank of Japan hiked interest rates by 25 bps to their highest level in 31 years. #economy #markets #japan #boj",
     "Higher inflation just ahead of the Bank of Japan's policy meeting: Japan's core inflation came in at 2.2%, with headline inflation at 2.5%, highlighting the risk of an adverse currency-price loop.",
-    "BREAKING: The US Military is currently planning for a potential military operation in Cuba, per CNN. Senior US military officials reportedly met this week to discuss the operation."
+    "BREAKING: The US Military is currently planning for a potential military operation in Cuba, per CNN. Senior US military officials reportedly met this week to discuss the operation.",
+    "Grog3D 3D Grounded Generation of Complete Scenes from Sparse Views paper: app:"
   ]
 }
