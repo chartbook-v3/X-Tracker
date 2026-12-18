@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126737401070698739",
     "2126731775644672191",
     "2126735062469370191",
     "2126745766383284573",
@@ -2999,11 +2998,10 @@
     "2133688353044267231",
     "2133719066926104801",
     "2133683723367280858",
-    "2133564007764136035"
+    "2133564007764136035",
+    "2133724010353676338"
   ],
   "title_hashes": [
-    "487632b6d8cd790e",
-    "e0735b0fd79c1b4a",
     "b360b76553e6ef93",
     "a2b9ebfd8af9d650",
     "3f266ff609216ca6",
@@ -6001,10 +5999,11 @@
     "06f188e98362f695",
     "9371d8a80b527938",
     "3234bf4664d5b8f1",
-    "6a8b55d1b4ed4f07"
+    "6a8b55d1b4ed4f07",
+    "e1fd991a339cd3e6",
+    "f3a425943c190922"
   ],
   "recent_titles": [
-    "BREAKING: US Commerce Secretary Lutnick says it is \"unlikely\" that Nvidia's, $NVDA, chips went directly from Nvidia to Megaspeed.",
     "There has been a complete tone shift between US Commerce Secretary Lutnick's testimony so far and that of Jensen Huang. During Jensen Huang's testimony, it felt like he was on the defensive the entire time. Today feels different.",
     "LUTNICK SAYS A PLANNED XI VISIT DELAYED THE U.S. VOTE TO ADD MEGASPEED TO THE ENTITY LIST",
     "BREAKING: The S&P 500 extends gains to +2.3% on the day, adding +$1.5 trillion worth of market cap in the first 45 minutes of trading.",
@@ -6153,6 +6152,7 @@
     "Honestly, I have no idea what makes Micron think the PC and smartphone markets will recover in 2H27. There’s no way lower NAND prices alone will revive demand for PCs and smartphones.",
     "Thanks for sharing! What did you enjoy building most with DeepSeek?",
     "The companies spending the most on AI are making the deepest cuts to IT services, according to Zip’s head of research, as businesses reassess which work they can handle in-house. Read more:",
-    "🌍 U.S.-China Tech War Turns Two-Way. The U.S. uses BIS export rules to restrict China's access to advanced computing, chip tools, EDA and cloud."
+    "🌍 U.S.-China Tech War Turns Two-Way. The U.S. uses BIS export rules to restrict China's access to advanced computing, chip tools, EDA and cloud.",
+    "The US Dollar trade is becoming increasingly crowded: 25% of global fund managers identified \"long US Dollar\" as the market's most crowded trade, according to a BofA survey of 161 fund managers overseeing $464 billion in assets between December 4th a"
   ]
 }
