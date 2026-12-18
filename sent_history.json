@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127413922735247699",
     "2127427450988892245",
     "2127428108407939165",
     "2127426767254426043",
@@ -2999,10 +2998,10 @@
     "2134037953722937352",
     "2134033545391681651",
     "2134039051460075812",
-    "2134042361693143042"
+    "2134042361693143042",
+    "2134042874048078155"
   ],
   "title_hashes": [
-    "12207332263d5132",
     "5e06c116352078d4",
     "cf74bfde1fd9c4e0",
     "3a3ac6cd4805d23e",
@@ -6001,10 +6000,10 @@
     "44e14577e9786b82",
     "90c51bb855b15872",
     "5cb87e6d4b863dda",
-    "48cc38ce25ac48d0"
+    "48cc38ce25ac48d0",
+    "9df2eb1433727e53"
   ],
   "recent_titles": [
-    "SpaceX and I will donate incremental shares every month as more parents activate their kids’ accounts",
     "Perplexity Decider is the best decision model in the industry",
     "How much could these headwinds dent memory demand? #Micron reportedly estimates that export controls, China’s consumer weakness, and data center regulations could collectively dent the industry’s TAM by a single-digit percentage in 2027 and 2028.",
     "BANK OF JAPAN 🇯🇵 RAISES ITS POLICY RATE TO 1.5% FROM 1.25%, ITS HIGHEST SINCE 1995 THE VOTE WAS 7-2. IT IS THE BOJ'S THIRD RATE HIKE THIS YEAR",
@@ -6153,6 +6152,7 @@
     "$META just released Muse Glimmer 1.5, a 30B open-weight AI model that can handle 1 million tokens offline on a supported Mac or PC with just 32GB of memory.",
     "2/ it uses shorter reasoning traces and makes fewer tool calls. with 4-bit weights and a compressed kv cache, it fits 1m+ tokens of context in 32 gb on supported hardware. that gives it room for a big repo and a long tool history.",
     "if only SF could be like this (japan)",
-    "Prices for used Teslas are rising fast. My guess is that a Model S or X with AI4, since they are no longer in production, will ultimately exceed their original price when they were new."
+    "Prices for used Teslas are rising fast. My guess is that a Model S or X with AI4, since they are no longer in production, will ultimately exceed their original price when they were new.",
+    "now this movie i would actually watch"
   ]
 }
