@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127105289426202915",
     "2127122927053410454",
     "2127122775810949552",
     "2127136515436491151",
@@ -2999,11 +2998,10 @@
     "2133949119270166577",
     "2133949359884787914",
     "2133951488066228291",
-    "2133952269184053309"
+    "2133952269184053309",
+    "2133954119610269725"
   ],
   "title_hashes": [
-    "1c1e567edab246c7",
-    "319beb723361f7f1",
     "440ddd450be342d2",
     "1000e150b0f0e844",
     "053e32b72ee6b12a",
@@ -6001,10 +5999,11 @@
     "040981ab72ae28e8",
     "7116b0ec4fd5c6ba",
     "f3e2aa4a536ddec5",
-    "85b95374b45157ff"
+    "85b95374b45157ff",
+    "f2a3339933732302",
+    "4bcbccc2a904fa6d"
   ],
   "recent_titles": [
-    "TRUMP SAYS HE DOESN'T THINK HE WILL HAVE TO ISSUE A PARDON FOR COMMERCE SECRETARY LUTNICK; HEARD HE DID WELL; WILL NOT NEED A PARDON",
     "Defense tech startup Anduril could be valued at $105 billion to $120 billion in a funding round it aims to close in Q1 2027, up from $90 billion in last month’s tender offer, Business Insider reports.",
     "In my past career in biology, I was struck by how much more progress we could make if only we were better at spotting patterns in the vast amount of biological data that scientists have collected.",
     "Anthropic’s internal “Model 7” identified about 10x as many top-rated biology research leads per billion tokens as its predecessor, “Model 4,” during a three-month discovery campaign.",
@@ -6153,6 +6152,7 @@
     "Anthropic says it’s investigating elevated error rates on its Claude Fable 5.2 and Claude Mythos 5.2 models, affecting Claude .ai, the Claude API, Claude Code and Claude Cowork, per its status page.",
     "BREAKING: The S&P 500 rises above 7,250, now up +5.3% from its low seen on Wednedsay. The S&P 500 has added +$3.3 trillion in market cap over the last 48 hours.",
     "Cybersecurity stocks extend their rally: Netskope $NTSK +9.2% Fortinet $FTNT +8.7% Zscaler $ZS +8.5% CrowdStrike $CRWD +8.4% SentinelOne $S +7.8% Palo Alto Networks $PANW +7.7% Rubrik $RBRK +7.3% Cloudflare $NET +5.7% Okta $OKTA +5.6",
-    "TREASURY SECRETARY BESSENT SAID HE'S UPSET THAT COMMERCE SECRETARY LUTNICK BLAMED HIM YESTERDAY, THE WSJ REPORTS"
+    "TREASURY SECRETARY BESSENT SAID HE'S UPSET THAT COMMERCE SECRETARY LUTNICK BLAMED HIM YESTERDAY, THE WSJ REPORTS",
+    "The Senate passes the first new farm bill since 2018, sending the five-year bill to Trump’s desk. > Allows year-round E15 gasoline sales nationwide > Delays new state SNAP cost-sharing rules by 2 years > Lets SNAP recipients buy rotisserie chickens"
   ]
 }
