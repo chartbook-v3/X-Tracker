@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127213959359201431",
     "2127217018826789314",
     "2127226483097874438",
     "2127238162686833106",
@@ -2999,11 +2998,10 @@
     "2133976209784766717",
     "2133976424419852688",
     "2133976754314420238",
-    "2133979606419972300"
+    "2133979606419972300",
+    "2133984030081380563"
   ],
   "title_hashes": [
-    "927e615e668c1b03",
-    "6df8ba231e6e58df",
     "fca39ffd70799fdf",
     "be9c8eb31f936213",
     "b9be295ab98edc11",
@@ -6001,10 +5999,11 @@
     "add3fe2dad595411",
     "80ae7ad88d66f0e7",
     "054630c7c806763b",
-    "9b84ca3d63ead674"
+    "9b84ca3d63ead674",
+    "2e59e6b89eb6eeb6",
+    "0e5fe919911fa136"
   ],
   "recent_titles": [
-    "Micron $MU CEO: \"In calendar 2026, we expect total DRAM and NAND industry revenue to be approximately $1 TRILLION, which is projected to be more than 50% of the semiconductor industry.\"",
     "Perhaps the most interesting data point from Micron's earnings is that customers who have already signed multiyear, take-or-pay supply agreements are increasingly coming back asking for MORE DRAM for 2028.",
     "One of the best blogs we’ve written about our harness and why it beats other harnesses even with the exact same model",
     "Micron $MU CEO says HBM5 will require more than 5x as many wafers as standard DRAM to produce the same amount of memory, up from roughly 3x for HBM3E and nearly 4x for HBM4E.",
@@ -6153,6 +6152,7 @@
     "This is the right way to view it",
     "China is the biggest and toughest market in the world",
     "Microsoft $MSFT to transition its critical products and services to post-quantum encryption by year-end 2027, two years ahead of its original 2029 deadline.",
-    "BREAKING: China’s 10Y Government Bond Yield is down to 1.48%, its lowest on record. This figure has declined -40 basis points since the start of 2026."
+    "BREAKING: China’s 10Y Government Bond Yield is down to 1.48%, its lowest on record. This figure has declined -40 basis points since the start of 2026.",
+    "Amazon has signed an agreement with Zipline to expand 30-minute drone delivery across the U.S. starting in 2027. Zipline will operate primarily from smaller Amazon Now sites."
   ]
 }
