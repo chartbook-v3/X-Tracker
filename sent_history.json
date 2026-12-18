@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2127386290718994748",
-    "2127390493516722512",
-    "2127393458579267996",
     "2127395811915145423",
     "2127396223631913255",
     "2127407093317575099",
@@ -2999,14 +2996,12 @@
     "2134011543713091896",
     "2134031414014136726",
     "2134032599127650531",
-    "2134033411128095088"
+    "2134033411128095088",
+    "2134033542409601057",
+    "2134034045109784760",
+    "2134034759554945353"
   ],
   "title_hashes": [
-    "2c4097b5a3913e70",
-    "fe2d71d2e2217388",
-    "438a9f5ddda38246",
-    "b0ac78110c3f3346",
-    "762e4d534a3c8823",
     "cbf91486287ca830",
     "27fe5a2d84a0c552",
     "df14e2644aed0e67",
@@ -6001,12 +5996,14 @@
     "9794fa93d40f81b4",
     "353fae26348bbe64",
     "3c1a8bee2bdf07a4",
-    "dfd1ae258c9aff2f"
+    "dfd1ae258c9aff2f",
+    "58d65b55568a7d6d",
+    "9ee14227b015c73d",
+    "2abb40f4e6fb3157",
+    "dbe09c8c857fb543",
+    "4d0891b661c8c559"
   ],
   "recent_titles": [
-    "Perplexity is now considering a 2027 IPO, a year earlier than CEO Aravind Srinivas had originally envisioned, given the company’s rapid growth and what he describes as “5x lower burn than Anthropic.”",
-    "📚 Your 2026 in reading is here. The Information's Subscriber Recap is live. Our top readers can now see what they read this year and discover their unique reader profile: To every subscriber, thank you so much for reading with us.",
-    "3/ it’s built for natural conversation so it waits through brief pauses, and if you cut it off, it picks up from what you actually heard.",
     "honestly great",
     "CHINA'S CATL, THE WORLD'S BIGGEST BATTERY MAKER, SUES THE 🇺🇸 PENTAGON OVER ITS DESIGNATION AS A \"CHINESE MILITARY COMPANY\" SAYS IT MAKES BATTERIES FOR CIVILIAN USE & ISN'T OWNED OR CONTROLLED BY CHINA'S G",
     "NVIDIA-BACKED THINKING MACHINES RELEASES ITS FIRST REAL-TIME AI MODEL, BEATING GOOGLE, OPENAI & XAI ON A CONVERSATIONAL AI BENCHMARK Mira Murati’s Thinking Machines Lab has released Inkling Interaction, a 410B-parameter",
@@ -6153,6 +6150,9 @@
     "Mostly consist with our enterprise adoption survey with the exception of which clouds large production inference workloads will land.",
     "BREAKING: The S&P 500 officially closes the day up +1.5%, adding +$1 trillion worth of market cap.",
     "Anthropic $ANT shares are up nearly 100% from their lows three weeks ago, and the company is now worth over $2 trillion, about as much as SpaceXAI $SPCX.",
-    "Quest Diagnostics $DGX disclosed that an October cyberattack affected 2.45 million people, potentially exposing Social Security numbers, medical test results, diagnosis codes and health insurance information."
+    "Quest Diagnostics $DGX disclosed that an October cyberattack affected 2.45 million people, potentially exposing Social Security numbers, medical test results, diagnosis codes and health insurance information.",
+    "🚨 OPEN MODEL ALERT 🚨 1/ muse glimmer 1.5 is here as our next open model! same 30b architecture as glimmer 1.0, but with a massive leap in performance. it can take on bigger coding jobs and still run locally on a supported mac or a pc with a single cons",
+    "BREAKING: Anthropic’s, $ANT, market cap officially surpasses $2 trillion, now up +112% from its November 25th low. Anthropic is now just $20 billion away from surpassing SpaceX as the 6th largest public company in the world.",
+    "THE S&P 500 RALLIED 5.9% IN THREE DAYS, ITS BIGGEST THREE-DAY GAIN SINCE APRIL 2025."
   ]
 }
