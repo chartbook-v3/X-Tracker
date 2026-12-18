@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126772253396242942",
     "2126775898376675646",
     "2126778590050066450",
     "2126780887912403438",
@@ -2999,11 +2998,10 @@
     "2133721712348774471",
     "2133624834731216907",
     "2133735278481383932",
-    "2133738239676837996"
+    "2133738239676837996",
+    "2133742305073090587"
   ],
   "title_hashes": [
-    "4c062505c5cef514",
-    "8c4f74eb712d2624",
     "b47cf8de89bfdb53",
     "2054b256ed1a0f5c",
     "b977a4fa01489f8d",
@@ -6001,10 +5999,11 @@
     "b0fa7694b01701d8",
     "37b619bd1b617dae",
     "f123193273ab261d",
-    "b52d7c1b58db5e67"
+    "b52d7c1b58db5e67",
+    "6880e63b3c20c336",
+    "93295f1ebd24b9e1"
   ],
   "recent_titles": [
-    "NEW Power On Podcast: I sit down with Bloomberg's @chriswelch to discuss the uncertain future of Apple's Vision Pro, Apple's decision to indefinitely delay its Apple Watch audio intelligence features and what that means for its upcoming smart glasses, and m",
     "On the new Power On Podcast, I share my experience with OpenAI's new Skydive voice-controlled computer use system, why it represents a major shift in how people interact with technology and what Apple needs to do to catch up.",
     "Go back to Milton Friedman and Ned Phelps in the late 1960s. Their big insight, and it's basically the foundation of how central banks have operated for the last 50 years, was that inflation runs on what people expect it to be.",
     "Another US housing miss: Housing starts fell 7.1% in November to a multi-year low of 1.19 million (Bloomberg chart below), worse than the -4.0% consensus forecast.",
@@ -6153,6 +6152,7 @@
     "📚 Your 2026 in reading is here. The Information's Subscriber Recap is live. Our top readers can now see what they read this year and discover their unique reader profile: To every subscriber, thank you so much for reading with us.",
     "3/ it’s built for natural conversation so it waits through brief pauses, and if you cut it off, it picks up from what you actually heard.",
     "honestly great",
-    "CHINA'S CATL, THE WORLD'S BIGGEST BATTERY MAKER, SUES THE 🇺🇸 PENTAGON OVER ITS DESIGNATION AS A \"CHINESE MILITARY COMPANY\" SAYS IT MAKES BATTERIES FOR CIVILIAN USE & ISN'T OWNED OR CONTROLLED BY CHINA'S G"
+    "CHINA'S CATL, THE WORLD'S BIGGEST BATTERY MAKER, SUES THE 🇺🇸 PENTAGON OVER ITS DESIGNATION AS A \"CHINESE MILITARY COMPANY\" SAYS IT MAKES BATTERIES FOR CIVILIAN USE & ISN'T OWNED OR CONTROLLED BY CHINA'S G",
+    "NVIDIA-BACKED THINKING MACHINES RELEASES ITS FIRST REAL-TIME AI MODEL, BEATING GOOGLE, OPENAI & XAI ON A CONVERSATIONAL AI BENCHMARK Mira Murati’s Thinking Machines Lab has released Inkling Interaction, a 410B-parameter"
   ]
 }
