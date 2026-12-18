@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126914506026582279",
-    "2126951238776336564",
     "2126858603210617207",
     "2126959524456079404",
     "2126960710957814163",
@@ -2999,12 +2997,11 @@
     "2133884641912516953",
     "2133887233543586050",
     "2133888397819466069",
-    "2133890428097433892"
+    "2133890428097433892",
+    "2133889062662820270",
+    "2133892539849826435"
   ],
   "title_hashes": [
-    "30da369907bed659",
-    "b8e304bbf7a00736",
-    "dc20719de1daa0c3",
     "3b54745eb442f06a",
     "418b1a4bfc1572a4",
     "064bc0b1dc814d4e",
@@ -6001,11 +5998,12 @@
     "5eded3cbc25d6e66",
     "022df5463cc26811",
     "3772e24222a88dc1",
-    "d2728514d4f0cbb1"
+    "d2728514d4f0cbb1",
+    "d22c9743e605f23f",
+    "fde5b981db37da7c",
+    "067e323e695f36f7"
   ],
   "recent_titles": [
-    "Your question treats \"mindset\" as a vibe, as if the Fed were raising rates over a feeling. In central banking, \"mindset\" is shorthand for inflation expectations, and expectations are the *main thing* the Fed is trying to control.",
-    "Nvidia's plan to rent rather than sell some of its chips could slow its reported revenue growth.",
     "do businesses set prices or inflation traders?",
     "The mindset doesn't create the cost increases, but it shapes how hard the management team pushes back on what vendors want to invoice and how much of them end up in prices they charge.",
     "We rewrote Perplexity harness from scratch to adapt to Code Mode, and turns out we surpassed all other harnesses for software engineering as a result of it. We’re sharing a research blog on how we did it.",
@@ -6153,6 +6151,8 @@
     "UBS GLOBAL WEALTH MANAGEMENT CUTS ITS END-2027 S&P 500 TARGET TO 7,700 FROM 8,200, CITING AI SPENDING WORRIES, CYBER RISKS AND A HAWKISH FED",
     "The EU 🇪🇺 is considering making it harder for Netflix, Amazon and Disney to meet their European content quotas using Hollywood movies produced in Britain, the FT reports.",
     "MICHAEL BURRY's $NVDA CALLS ARE OUT-OF-THE-MONEY LEAPS THAT EXPIRE IN 2028 & 2029, PER BUSINESS INSIDER",
-    "Jefferies sees “compelling upside” in $GOOGL after a 30% drop from its May high, saying fears of AI disrupting Google Search are overdone."
+    "Jefferies sees “compelling upside” in $GOOGL after a 30% drop from its May high, saying fears of AI disrupting Google Search are overdone.",
+    "They will finally open source their crown jewel Their KV cache offloading system (to SSDs)",
+    "JPMORGAN SETS JULY 2027 TARGET TO BE QUANTUM-READY, YEARS AHEAD OF BANKS' 2030+ TIMELINES"
   ]
 }
