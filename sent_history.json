@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127460125287866480",
     "2127465612691566949",
     "2127454284304535704",
     "2127474022829216009",
@@ -2999,11 +2998,10 @@
     "2133982427290984929",
     "2134049878493782407",
     "2134064967015928063",
-    "2134065118967398830"
+    "2134065118967398830",
+    "2134070641183654300"
   ],
   "title_hashes": [
-    "f2f5e77dfadf7b74",
-    "aeaa7bb0bf90c40f",
     "4d911a59cd48a3a4",
     "f5662a15935fb062",
     "3ee1e9c7c0bb12db",
@@ -6001,10 +5999,11 @@
     "d6131689733d0f8a",
     "6c525cffb24206da",
     "3135754612caeef1",
-    "b0282fc85413fd50"
+    "b0282fc85413fd50",
+    "664dee6845d8f194",
+    "fcee1e290f433f23"
   ],
   "recent_titles": [
-    "uh *looks around* it wasn’t us [made with muse video 2]",
     "China’s Huawei aims to double its AI chip shipments to over 2 million units in 2027, per Reuters. However, limited chipmaking capacity and HBM shortages could constrain production.",
     "BOJ 🇯🇵 GOVERNOR UEDA SAYS THE BANK WILL CONTINUE RAISING RATES, BUT HAS NO SET PACE HE SAYS CURRENCY MOVES NOW HAVE A GREATER IMPACT ON INFLATION",
     "CITI SAYS CRYPTO ETFS ARE UNLIKELY TO SEE MEANINGFUL INFLOWS IN 2027 AS QUANTUM & AI-DRIVEN THREATS TO ENCRYPTION CLOUD THE OUTLOOK",
@@ -6153,6 +6152,7 @@
     "Happy to partner with Vantage on this. LLM Token Allocation for OpenRouter is now live!",
     "Is OpenAI’s IPO a matter of when, not if? An Anthropic investor weighs in.",
     "A milestone for the future of scientific discovery. AMD Chair and CEO Dr. @LisaSu celebrates Lux, the first system to come online as part of the Genesis Mission, and the collaboration helping bring this vision to life.",
-    "We're in a realtime model renaissance."
+    "We're in a realtime model renaissance.",
+    "BREAKING: China's wholesale gold demand surged +71% YoY in November, to 144 tonnes, the highest November reading since 2021. This also marks the 3rd consecutive monthly increase, and is slightly above its 10-year average."
   ]
 }
