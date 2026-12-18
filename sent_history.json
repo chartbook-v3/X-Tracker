@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127395811915145423",
     "2127396223631913255",
     "2127407093317575099",
     "2127390106583511513",
@@ -2999,11 +2998,10 @@
     "2134033411128095088",
     "2134033542409601057",
     "2134034045109784760",
-    "2134034759554945353"
+    "2134034759554945353",
+    "2134023425110806783"
   ],
   "title_hashes": [
-    "cbf91486287ca830",
-    "27fe5a2d84a0c552",
     "df14e2644aed0e67",
     "29bc1468619b6014",
     "6219b1213505ce57",
@@ -6001,10 +5999,11 @@
     "9ee14227b015c73d",
     "2abb40f4e6fb3157",
     "dbe09c8c857fb543",
-    "4d0891b661c8c559"
+    "4d0891b661c8c559",
+    "3e4db7b520723d5e",
+    "9d4aec4297067332"
   ],
   "recent_titles": [
-    "honestly great",
     "CHINA'S CATL, THE WORLD'S BIGGEST BATTERY MAKER, SUES THE 🇺🇸 PENTAGON OVER ITS DESIGNATION AS A \"CHINESE MILITARY COMPANY\" SAYS IT MAKES BATTERIES FOR CIVILIAN USE & ISN'T OWNED OR CONTROLLED BY CHINA'S G",
     "NVIDIA-BACKED THINKING MACHINES RELEASES ITS FIRST REAL-TIME AI MODEL, BEATING GOOGLE, OPENAI & XAI ON A CONVERSATIONAL AI BENCHMARK Mira Murati’s Thinking Machines Lab has released Inkling Interaction, a 410B-parameter",
     "Also on the new Power On Podcast: Apple's decision to indefinitely delay its controversial Apple Watch audio intelligence features, what that means for its upcoming smart glasses and the privacy challenges facing AI wearables.",
@@ -6153,6 +6152,7 @@
     "Quest Diagnostics $DGX disclosed that an October cyberattack affected 2.45 million people, potentially exposing Social Security numbers, medical test results, diagnosis codes and health insurance information.",
     "🚨 OPEN MODEL ALERT 🚨 1/ muse glimmer 1.5 is here as our next open model! same 30b architecture as glimmer 1.0, but with a massive leap in performance. it can take on bigger coding jobs and still run locally on a supported mac or a pc with a single cons",
     "BREAKING: Anthropic’s, $ANT, market cap officially surpasses $2 trillion, now up +112% from its November 25th low. Anthropic is now just $20 billion away from surpassing SpaceX as the 6th largest public company in the world.",
-    "THE S&P 500 RALLIED 5.9% IN THREE DAYS, ITS BIGGEST THREE-DAY GAIN SINCE APRIL 2025."
+    "THE S&P 500 RALLIED 5.9% IN THREE DAYS, ITS BIGGEST THREE-DAY GAIN SINCE APRIL 2025.",
+    "New U.S. rules target Chinese companies’ remote access to advanced AI chips and require licenses to ship those chips to five countries, including Indonesia."
   ]
 }
