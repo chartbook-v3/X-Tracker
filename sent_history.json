@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127378887458132447",
     "2127386290718994748",
     "2127390493516722512",
     "2127393458579267996",
@@ -2999,10 +2998,10 @@
     "2134025396416901307",
     "2134011543713091896",
     "2134031414014136726",
-    "2134032599127650531"
+    "2134032599127650531",
+    "2134033411128095088"
   ],
   "title_hashes": [
-    "bb70ef12371dc620",
     "2c4097b5a3913e70",
     "fe2d71d2e2217388",
     "438a9f5ddda38246",
@@ -6001,10 +6000,10 @@
     "5b5228aef24ca64a",
     "9794fa93d40f81b4",
     "353fae26348bbe64",
-    "3c1a8bee2bdf07a4"
+    "3c1a8bee2bdf07a4",
+    "dfd1ae258c9aff2f"
   ],
   "recent_titles": [
-    "Exteme - a first-person downhill cycling game built by Perplexity Computer, set in Valparaíso, Chile, with Astra 6.3 orchestrating a swarm of Astra 6.3 agents that wrote a custom bicycle physics engine running at 180 Hz.",
     "Perplexity is now considering a 2027 IPO, a year earlier than CEO Aravind Srinivas had originally envisioned, given the company’s rapid growth and what he describes as “5x lower burn than Anthropic.”",
     "📚 Your 2026 in reading is here. The Information's Subscriber Recap is live. Our top readers can now see what they read this year and discover their unique reader profile: To every subscriber, thank you so much for reading with us.",
     "3/ it’s built for natural conversation so it waits through brief pauses, and if you cut it off, it picks up from what you actually heard.",
@@ -6153,6 +6152,7 @@
     "excited to partner with @microsoft on this one. go build!",
     "Mostly consist with our enterprise adoption survey with the exception of which clouds large production inference workloads will land.",
     "BREAKING: The S&P 500 officially closes the day up +1.5%, adding +$1 trillion worth of market cap.",
-    "Anthropic $ANT shares are up nearly 100% from their lows three weeks ago, and the company is now worth over $2 trillion, about as much as SpaceXAI $SPCX."
+    "Anthropic $ANT shares are up nearly 100% from their lows three weeks ago, and the company is now worth over $2 trillion, about as much as SpaceXAI $SPCX.",
+    "Quest Diagnostics $DGX disclosed that an October cyberattack affected 2.45 million people, potentially exposing Social Security numbers, medical test results, diagnosis codes and health insurance information."
   ]
 }
