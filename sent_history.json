@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126780885681013159",
-    "2126818696706355487",
     "2126824634473734381",
     "2126829451233444025",
     "2126777058831577387",
@@ -2999,11 +2997,11 @@
     "2133775738968891690",
     "2133792828463489118",
     "2133592232959885341",
-    "2133669923964833979"
+    "2133669923964833979",
+    "2133804453341868472",
+    "2133805106453770650"
   ],
   "title_hashes": [
-    "968b478e815eee6b",
-    "acda316883986e50",
     "939eab98342392df",
     "a0dd11abd35e6a89",
     "1ffd9478d3edc553",
@@ -6001,11 +5999,11 @@
     "e8646891add55fbe",
     "9d15d6f973dc1f78",
     "b5aad99a863f61be",
-    "f9956c63738b3463"
+    "f9956c63738b3463",
+    "a372d2a02e3dd104",
+    "d81028b70667572c"
   ],
   "recent_titles": [
-    "Good @stratechery discussion with @ajassy As I said, coming off our meetings at re:Invent. The customer telemetry Amazon gets from AWS is unlike any other cloud. If they see it, the opportunity is there.",
-    "What a headache. Too many crap providers out there which is why the backlog at top tier neoclouds and, of course, the hypers is so big and growing.",
     "A weak peak season for smartphones! #Apple led 3Q26 production with nearly 59 million units, but QoQ growth slowed to 12%. #Samsung’s output fell to 58 million. 💡More analysis from #TrendForce: 🔗",
     "Exclusive: OpenAI's first AI device, a screenless speaker from Jony Ive's team, has been delayed, and the company now wants it to offer at least one use for business customers.",
     "Exclusive: Alibaba, ByteDance and Tencent are pushing to shrink their long-term memory chip contracts with Samsung and SK Hynix as U.S. restrictions cut their supply of AI chips.",
@@ -6153,6 +6151,8 @@
     "Grog3D 3D Grounded Generation of Complete Scenes from Sparse Views paper: app:",
     "Tesla Reality View turns any scene into a winter wonderland",
     "try muse video 2 in muse!",
-    "Exactly. Physicists also have a theoretical tool for certain types of coarse-graining called Renormalization Group Theory."
+    "Exactly. Physicists also have a theoretical tool for certain types of coarse-graining called Renormalization Group Theory.",
+    "Winter wonderland mode in the Christmas release",
+    "Cybercab is something special"
   ]
 }
