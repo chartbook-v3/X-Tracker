@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127181854499602799",
     "2127184989695451228",
     "2127185225281335538",
     "2127173725556805850",
@@ -2999,10 +2998,10 @@
     "2133966975332483583",
     "2133960982728946135",
     "2133960985832759588",
-    "2133902666170572842"
+    "2133902666170572842",
+    "2133959673988681911"
   ],
   "title_hashes": [
-    "dd535e5d5448c3cb",
     "2b3b8c467ee7e678",
     "63b57632d83492d5",
     "4c90d1f3d9ca1bee",
@@ -6001,10 +6000,10 @@
     "33440e611a3567dd",
     "ead9218631a10488",
     "0be2bd5b88b0b814",
-    "1820f5b10bd9ed76"
+    "1820f5b10bd9ed76",
+    "68a30d914cf96fef"
   ],
   "recent_titles": [
-    "with Managed Agents on the Gemini API, one API call spins up a hosted Linux sandbox where agents can: - write & execute code - manage files & search the web - create triggers & run on schedules now you can manage & observe them in Google AI Studio ht",
     "MICRON $MU EXPECTS NEXT-GENERATION HBM4 SHIPMENTS TO SURPASS HBM3E IN EARLY 2027",
     "MICRON $MU HAS ABOUT $172B OF CONTRACTED FUTURE REVENUE STILL TO BE BOOKED; UP FROM ABOUT $150B LAST QTR.",
     "We’re publishing our first Public Benefit Impact Report that shows how we’re working toward our mission of ensuring AGI benefits all of humanity.",
@@ -6153,6 +6152,7 @@
     "Whale not even showing the CoT I wonder how it will perform on ExploitBench",
     "GPT-Live-1.2 is also better at reasoning through what you say and following spoken instructions—including how much detail you want and when it should chime in.",
     "To use live video, start a voice conversation in ChatGPT on iOS or Android and tap the video icon in the top right. Once the session has started, you can have a conversation with ChatGPT about anything your camera sees.",
-    "If you limit the analysis to US developers, the new Astra model briefly overtook Opus 5.5 as the model with the most spend among these top labs. Developer spend tends to be more reactive to new model launches."
+    "If you limit the analysis to US developers, the new Astra model briefly overtook Opus 5.5 as the model with the most spend among these top labs. Developer spend tends to be more reactive to new model launches.",
+    "I like $intc’s prospects in the upcoming transition to silicon photonics."
   ]
 }
