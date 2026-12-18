@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127073097614598340",
-    "2127075637693182425",
     "2127038647958429726",
     "2127081053617889479",
     "2127082747734704311",
@@ -2999,13 +2997,11 @@
     "2133911230851235888",
     "2133902682868089196",
     "2133916231334015160",
-    "2133917294199783888"
+    "2133917294199783888",
+    "2133917828671496401",
+    "2133918940208493032"
   ],
   "title_hashes": [
-    "d90508a6e6063eb8",
-    "1dd65b5c6220018d",
-    "5cdf36ddd6198cd5",
-    "adc303009d4a1908",
     "ea38cf31bbff68eb",
     "d43b1e806f48f5e6",
     "4097d3c243145913",
@@ -6001,11 +5997,13 @@
     "d2cffec63e3a3c72",
     "dac282c6b61e4426",
     "f52a2adc2a4b050f",
-    "6e97c911bdffd551"
+    "6e97c911bdffd551",
+    "62eee4f459f133bd",
+    "5ad0ba4a329049de",
+    "5c7c1d5b627f6bc5",
+    "ad4694474ffeeb62"
   ],
   "recent_titles": [
-    "pretty darn cool",
-    "US STOCKS HAVE ADDED ABOUT $2.6 TRILLION IN MARKET VALUE TODAY; BEST DAY IN MORE THAN 3 WEEKS",
     "BREAKING: The odds of Jensen Huang being removed or resigning as CEO of Nvidia, $NVDA, by the end of 2027 fall to a new low 36% chance. Markets continue to react positively to US Commerce Secretary Lutnick's testimony today.",
     "My highest alpha signal. The show continues.",
     "Treasury Secretary Scott Bessent says the Fed is \"looking too much in the rearview mirror.\" \"I hope the Fed doesn’t over-tighten,\" he said at a conference Wednesday in Miami.",
@@ -6153,6 +6151,8 @@
     "General Motors $GM will make Tomahawk cruise missile components for Raytheon, supporting a seven-year, $22.9 billion contract to accelerate Tomahawk production.",
     "Within the OpenAI model family, GPT-6.3 Astra has captured spend share much more quickly than 6.2 Astra or 6.2 Sol did. It has a strong chance to be the top model by spend across OpenAI in the coming days. 4/4",
     "White House adviser Hassett: - Trailing 6-month headline CPI was only 1.9% - “Lots of good news” on forward inflation - Job market is close to full employment - Natural for growth to slow somewhat at full employment - There’s an argument for the Fed to hold, c",
-    "Nvidia has rarely been this volatile: Nvidia’s, $NVDA, 30-day realized volatility is up to 117, its highest since April 2020. This figure has more than quadrupled since October."
+    "Nvidia has rarely been this volatile: Nvidia’s, $NVDA, 30-day realized volatility is up to 117, its highest since April 2020. This figure has more than quadrupled since October.",
+    "Good morning. This week’s US data suggest the widely discussed “K-shaped economy” is not just a demand-side story (strong high-income consumption versus fragile low-income spending).",
+    "Nvidia is asking neoclouds to vet their customers’ customers, per CNBC. 1. Report known or suspected U.S. export control violations to $NVDA 2."
   ]
 }
