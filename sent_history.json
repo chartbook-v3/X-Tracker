@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2127061487541952868",
-    "2127088448892710961",
-    "2127092753850925069",
     "2127094606915379304",
     "2127092116786733280",
     "2127098385580630403",
@@ -2999,15 +2996,12 @@
     "2133918940208493032",
     "2133919432418480233",
     "2133920098352283660",
-    "2133919119452094768"
+    "2133919119452094768",
+    "2133906555452223532",
+    "2133921260107444702",
+    "2133921509202690236"
   ],
   "title_hashes": [
-    "f9b31c3cf4368efc",
-    "ce259f56d0eaaac8",
-    "f98c2b3008791bdd",
-    "b2dcf27651c23514",
-    "cec49e3ad3d83227",
-    "71b8683770b719d6",
     "553d856a2559f902",
     "6642c3c1210bf0d3",
     "6985ad7b9fc30836",
@@ -6001,12 +5995,15 @@
     "8dca64dc08037f56",
     "886fb9143789dd3d",
     "c949d6d11eaea662",
-    "149b7d4e6f66eee9"
+    "149b7d4e6f66eee9",
+    "b775f10e19c9af80",
+    "11afec8b6a49014d",
+    "2fbe2d5066caaee8",
+    "567b1352a66fb922",
+    "72bf071f24a91ef1",
+    "3fa0657f635972af"
   ],
   "recent_titles": [
-    "Nvidia is proposing revenue-sharing deals with cloud providers under a new model in which it retains ownership of chips deployed overseas, Bloomberg reports. $NVDA CEO Jensen Huang already announced the shift on Dec. 10 to curb chip smuggling.",
-    "White House trade adviser Peter Navarro, on Steve Bannon's War Room, says the Fed's Dec.",
-    "Intelligence is for everyone to build on.",
     "Pretty good performance from Mistral",
     "$NVDA is proposing multiyear revenue-sharing deals with cloud providers for its Vera Rubin 200 chips, while retaining ownership of the servers overseas.",
     "It's a fair question, and not rude at all. The short answer is no, businesses can't just will higher margins into existence. But they don't need wage pressure to keep inflation going, either.",
@@ -6153,6 +6150,9 @@
     "Nvidia is asking neoclouds to vet their customers’ customers, per CNBC. 1. Report known or suspected U.S. export control violations to $NVDA 2.",
     "US 🇺🇸 Q3 CURRENT ACCOUNT DEFICIT: $361.4 BILLION EST. $320 BILLION PRIOR $260 BILLION (REVISED UP FROM $246.0 BILLION)",
     "FED'S WILLIAMS: THE CURRENT OUTLOOK DOES IMPLY HIGHER RATES, & POLICY NEEDS TO BE MORE RESTRICTIVE TO BALANCE ACTIVITY",
-    "From Bloomberg. #markets #stocks #investing #investors"
+    "From Bloomberg. #markets #stocks #investing #investors",
+    "\"In our production LLM serving deployment, a dedicated 300-node 3FS instance stores ~100 PiB of KVCache.",
+    "Fed’s Williams: AI spending is pushing up consumer and business prices “QUITE A BIT,” but expects near-term AI investment to remain strong despite longer-term uncertainty. AI is boosting productivity and lifting the neutral rate.",
+    "On CNBC, NY Fed President John Williams says he had expected to be able to serve 10 years as the bank's CEO."
   ]
 }
