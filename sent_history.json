@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127136515436491151",
-    "2127137766521647351",
     "2127138886363279411",
     "2127137074759217313",
     "2127141539117703175",
@@ -2999,12 +2997,11 @@
     "2133952269184053309",
     "2133954119610269725",
     "2133955861773004978",
-    "2133958913246827002"
+    "2133958913246827002",
+    "2133958521683399000",
+    "2133959365501866361"
   ],
   "title_hashes": [
-    "e61caeead312c417",
-    "5bc47d96ea1930d9",
-    "db429b264e80d153",
     "91cb46ee496cfb36",
     "989218ce0cc16cc1",
     "43b7c50c50b47814",
@@ -6001,11 +5998,12 @@
     "2ea0a23571c80f58",
     "a1c8600a5ca8160f",
     "4bbdac1c22e08329",
-    "14dbb1102e2a1e13"
+    "14dbb1102e2a1e13",
+    "80fc0812873881f9",
+    "2c2bb8239c64f747",
+    "343880c649fdcbee"
   ],
   "recent_titles": [
-    "Anthropic’s internal “Model 7” identified about 10x as many top-rated biology research leads per billion tokens as its predecessor, “Model 4,” during a three-month discovery campaign.",
-    "And I say this not just for me but from what I have observed with my wife and her teaching group about the kind of time its saving for teachers (who are vastly over worked and under compensated) but who are getting true useful value to the benefit of them and t",
     "BLOCK AGREES TO PAY $964M & ADMITS CRIMINAL VIOLATIONS OVER CASH APP MONEY LAUNDERING CONTROLS The US Justice Department charged Jack Dorsey's payments company Block $XYZ with violating the Bank Secrecy Act by failing to m",
     "I was constantly told on this platform it was dead money.",
     "Perhaps hardware as a service was always the end goal.",
@@ -6153,6 +6151,8 @@
     "TREASURY SECRETARY BESSENT SAID HE'S UPSET THAT COMMERCE SECRETARY LUTNICK BLAMED HIM YESTERDAY, THE WSJ REPORTS",
     "The Senate passes the first new farm bill since 2018, sending the five-year bill to Trump’s desk. > Allows year-round E15 gasoline sales nationwide > Delays new state SNAP cost-sharing rules by 2 years > Lets SNAP recipients buy rotisserie chickens",
     "Glean pioneered AI-powered search for the workplace. Now Anthropic, OpenAI and major software companies offer similar tools, while the companies that control much of the data Glean searches are tightening access.",
-    "ChatGPT can now see what you see. OpenAI launched GPT-Live-1.2, letting users video chat with ChatGPT through their phone camera or by sharing their screen. It's now the default voice model for paid users."
+    "ChatGPT can now see what you see. OpenAI launched GPT-Live-1.2, letting users video chat with ChatGPT through their phone camera or by sharing their screen. It's now the default voice model for paid users.",
+    "BREAKING: Anthropic, $ANT, surges to a fresh record high, now up +73% from its IPO price and +97% from its November 25th low. The company is now worth a record $1.9 trillion.",
+    "Here's the official blog:"
   ]
 }
