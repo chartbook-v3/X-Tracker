@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126776926606131382",
-    "2126777728988840212",
     "2126780881729957894",
     "2126787897961648383",
     "2126790680169112061",
@@ -2999,11 +2997,11 @@
     "2133742305073090587",
     "2133588088114782265",
     "2133743338071212488",
-    "2133743674165182500"
+    "2133743674165182500",
+    "2133749787044540649",
+    "2133744873744560211"
   ],
   "title_hashes": [
-    "f3968d8af0a79e5c",
-    "3e44e8f69763ad0a",
     "c4aae1aa38a98382",
     "0d53ca68c2d117c9",
     "b4d12307c0ed5b58",
@@ -6001,11 +5999,11 @@
     "3d39b3ccaf1c2749",
     "a8857c9c3d08658c",
     "a1f8a40f7954cd04",
-    "57e434fa7e3a3faf"
+    "57e434fa7e3a3faf",
+    "507a28d3342a2327",
+    "f632bde1ffb27890"
   ],
   "recent_titles": [
-    "US 🇺🇸 COMMERCE SECRETARY LUTNICK SAYS COMMERCE IS WORKING ON A RULE THAT WOULD REQUIRE CHIP COMPANIES TO BUILD IN SOFTWARE THAT SHUTS A CHIP DOWN IF IT GOES TO 🇨🇳 CHINA",
-    "US 🇺🇸 COMMERCE SECRETARY LUTNICK SAYS HE DOESN'T THINK NVIDIA CEO JENSEN HUANG SHOULD BE INDICTED DOESN'T THINK HUANG KNEW MEGASPEED WAS SMUGGLING OR PUT NATIONAL SECURITY AT RISK",
     "BREAKING: In a 415-5 vote, the US House of Representatives has voted to override President Trump's veto of the Epstein Files Transparency Act II.",
     "FERC 🇺🇸 has approved Energy Transfer’s 17.8-mile Green Chile natural gas pipeline, which will supply Oracle’s $ORCL $165 billion Project Jupiter data center in New Mexico, built for OpenAI.",
     "The U.S. 🇺🇸 House has passed a bill banning Chinese 🇨🇳 cars from the U.S. market. Automakers with more than 25% Chinese ownership would be barred, with the threshold falling to 20% after 2029.",
@@ -6153,6 +6151,8 @@
     "NVIDIA-BACKED THINKING MACHINES RELEASES ITS FIRST REAL-TIME AI MODEL, BEATING GOOGLE, OPENAI & XAI ON A CONVERSATIONAL AI BENCHMARK Mira Murati’s Thinking Machines Lab has released Inkling Interaction, a 410B-parameter",
     "Also on the new Power On Podcast: Apple's decision to indefinitely delay its controversial Apple Watch audio intelligence features, what that means for its upcoming smart glasses and the privacy challenges facing AI wearables.",
     "Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model.",
-    "Starship Super Heavy on the new launchpad at the Cape in Florida"
+    "Starship Super Heavy on the new launchpad at the Cape in Florida",
+    "SpaceX and I will donate incremental shares every month as more parents activate their kids’ accounts",
+    "Perplexity Decider is the best decision model in the industry"
   ]
 }
