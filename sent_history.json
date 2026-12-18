@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127026085837889994",
     "2127041918647361866",
     "2127042240770191471",
     "2127055985529475092",
@@ -2999,10 +2998,10 @@
     "2133896463981961509",
     "2133896821927977318",
     "2133898228978663489",
-    "2133898828336304365"
+    "2133898828336304365",
+    "2133895618863181995"
   ],
   "title_hashes": [
-    "a51bdebacad1f78d",
     "5200ee58016f2e77",
     "fe540b2d452598b9",
     "21f202abd4206b42",
@@ -6001,10 +6000,10 @@
     "a13512b5d5f73b54",
     "f93d4823969a15d7",
     "98d4f7f31306752e",
-    "3ded3f9d32318b71"
+    "3ded3f9d32318b71",
+    "0e96a3bbfe6fd4cf"
   ],
   "recent_titles": [
-    "Perplexity is now a coding agent. Our bar to ship was waiting until our engineers moved organically from their existing tools. Everyone says they built an internal coding harness, but few see their engineers actually adopt it.",
     "Hedra just launched mINT, a tool that fixes errors in AI world models without costly retraining, a process that can take over 1,000 GPU-hours to improve a single skill.",
     "I don't know if China will ever be able to match US semi companies across accelerators, CPUs, and networking, (all required to actually compete) but I don't see them ever stop trying.",
     "The Information | TITV | December 17, 2026",
@@ -6153,6 +6152,7 @@
     "$IREN confirms 3.2 GW of its Texas data center projects are included in ERCOT’s Batch Zero Base Load, including a previously unannounced 600 MW project in Roscoe.",
     "$UBER Eats will become the exclusive delivery marketplace for Darden’s restaurant brands in the U.S. under a long-term deal, starting with Olive Garden in early 2027.",
     "Sharon AI secures $400 million in financing from Brookfield to help fund the deployment of over 68,000 Nvidia GPUs through 2027.",
-    "$ONDS UNIT DZYNE TECHNOLOGIES HAS WON A $500 MILLION U.S. ARMY CONTRACT FOR COUNTER-DRONE SYSTEMS"
+    "$ONDS UNIT DZYNE TECHNOLOGIES HAS WON A $500 MILLION U.S. ARMY CONTRACT FOR COUNTER-DRONE SYSTEMS",
+    "V4.1 1214 is already at 77T"
   ]
 }
