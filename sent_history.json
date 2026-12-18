@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126775898376675646",
     "2126778590050066450",
     "2126780887912403438",
     "2126776926606131382",
@@ -2999,11 +2998,10 @@
     "2133624834731216907",
     "2133735278481383932",
     "2133738239676837996",
-    "2133742305073090587"
+    "2133742305073090587",
+    "2133588088114782265"
   ],
   "title_hashes": [
-    "b47cf8de89bfdb53",
-    "2054b256ed1a0f5c",
     "b977a4fa01489f8d",
     "90650c12f534baf8",
     "c5df64a4da6422a3",
@@ -6001,10 +5999,11 @@
     "f123193273ab261d",
     "b52d7c1b58db5e67",
     "6880e63b3c20c336",
-    "93295f1ebd24b9e1"
+    "93295f1ebd24b9e1",
+    "bdcf66a928e7c95e",
+    "3d39b3ccaf1c2749"
   ],
   "recent_titles": [
-    "On the new Power On Podcast, I share my experience with OpenAI's new Skydive voice-controlled computer use system, why it represents a major shift in how people interact with technology and what Apple needs to do to catch up.",
     "Go back to Milton Friedman and Ned Phelps in the late 1960s. Their big insight, and it's basically the foundation of how central banks have operated for the last 50 years, was that inflation runs on what people expect it to be.",
     "Another US housing miss: Housing starts fell 7.1% in November to a multi-year low of 1.19 million (Bloomberg chart below), worse than the -4.0% consensus forecast.",
     "US 🇺🇸 COMMERCE SECRETARY LUTNICK SAYS COMMERCE IS WORKING ON A RULE THAT WOULD REQUIRE CHIP COMPANIES TO BUILD IN SOFTWARE THAT SHUTS A CHIP DOWN IF IT GOES TO 🇨🇳 CHINA",
@@ -6153,6 +6152,7 @@
     "3/ it’s built for natural conversation so it waits through brief pauses, and if you cut it off, it picks up from what you actually heard.",
     "honestly great",
     "CHINA'S CATL, THE WORLD'S BIGGEST BATTERY MAKER, SUES THE 🇺🇸 PENTAGON OVER ITS DESIGNATION AS A \"CHINESE MILITARY COMPANY\" SAYS IT MAKES BATTERIES FOR CIVILIAN USE & ISN'T OWNED OR CONTROLLED BY CHINA'S G",
-    "NVIDIA-BACKED THINKING MACHINES RELEASES ITS FIRST REAL-TIME AI MODEL, BEATING GOOGLE, OPENAI & XAI ON A CONVERSATIONAL AI BENCHMARK Mira Murati’s Thinking Machines Lab has released Inkling Interaction, a 410B-parameter"
+    "NVIDIA-BACKED THINKING MACHINES RELEASES ITS FIRST REAL-TIME AI MODEL, BEATING GOOGLE, OPENAI & XAI ON A CONVERSATIONAL AI BENCHMARK Mira Murati’s Thinking Machines Lab has released Inkling Interaction, a 410B-parameter",
+    "Also on the new Power On Podcast: Apple's decision to indefinitely delay its controversial Apple Watch audio intelligence features, what that means for its upcoming smart glasses and the privacy challenges facing AI wearables."
   ]
 }
