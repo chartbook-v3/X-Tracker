@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126745766383284573",
     "2126746894944854059",
     "2126754788880867450",
     "2126762789419294878",
@@ -2999,10 +2998,10 @@
     "2133564007764136035",
     "2133724010353676338",
     "2133708704528933279",
-    "2133729004075303268"
+    "2133729004075303268",
+    "2133731133842194915"
   ],
   "title_hashes": [
-    "15b4ea57d34477be",
     "e6d05ab74de79322",
     "6f13c13996c91fe0",
     "7b31dcc3093f49fb",
@@ -6001,10 +6000,10 @@
     "f3a425943c190922",
     "839d254e39bfc1e5",
     "194b00ff003ad47e",
-    "6d43a5f7ffd5bace"
+    "6d43a5f7ffd5bace",
+    "ca42bf3cef45bdc8"
   ],
   "recent_titles": [
-    "BREAKING: The S&P 500 extends gains to +2.3% on the day, adding +$1.5 trillion worth of market cap in the first 45 minutes of trading.",
     "An interesting exchange yesterday between CNBC's @steveliesman and Fed Vice Chair for Supervision Miki Bowman.",
     "PAYPAL $PYPL IS EXPLORING STRATEGIC ALTERNATIVES FOR ZETTLE, ITS POINT-OF-SALE BUSINESS, PER AXIOS PRO",
     "Exclusive: Meta will begin capping employees' AI usage in January, according to an internal memo, after its push to get staff using AI led to an explosion in spending.",
@@ -6153,6 +6152,7 @@
     "🌍 U.S.-China Tech War Turns Two-Way. The U.S. uses BIS export rules to restrict China's access to advanced computing, chip tools, EDA and cloud.",
     "The US Dollar trade is becoming increasingly crowded: 25% of global fund managers identified \"long US Dollar\" as the market's most crowded trade, according to a BofA survey of 161 fund managers overseeing $464 billion in assets between December 4th a",
     "Global Central Bank Update: -The ECB hiked rates for the 3rd time this year, 25 bps move up to 2.75%. -Denmark hiked rates for the 3rd time this year, 25 bps move up to 2.35%.",
-    "Exteme - a first-person downhill cycling game built by Perplexity Computer, set in Valparaíso, Chile, with Astra 6.3 orchestrating a swarm of Astra 6.3 agents that wrote a custom bicycle physics engine running at 180 Hz."
+    "Exteme - a first-person downhill cycling game built by Perplexity Computer, set in Valparaíso, Chile, with Astra 6.3 orchestrating a swarm of Astra 6.3 agents that wrote a custom bicycle physics engine running at 180 Hz.",
+    "Perplexity is now considering a 2027 IPO, a year earlier than CEO Aravind Srinivas had originally envisioned, given the company’s rapid growth and what he describes as “5x lower burn than Anthropic.”"
   ]
 }
