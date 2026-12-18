@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127165008266318202",
-    "2127165184905273754",
     "2127131211093229797",
     "2127181854499602799",
     "2127184989695451228",
@@ -2999,13 +2997,11 @@
     "2133947927210897654",
     "2133967746602037676",
     "2133967275057418604",
-    "2133966975332483583"
+    "2133966975332483583",
+    "2133960982728946135",
+    "2133960985832759588"
   ],
   "title_hashes": [
-    "a57611077a9b4d62",
-    "cd4d291cfe5a6090",
-    "bd2dfd4c45892419",
-    "e15b10ad5d33b7cd",
     "b9058df30ae36f9d",
     "49634a8629699c77",
     "dd535e5d5448c3cb",
@@ -6001,11 +5997,13 @@
     "d26857351d6289e6",
     "a028a06df34b574e",
     "1a16b0880391529b",
-    "f68c441d1475a967"
+    "f68c441d1475a967",
+    "cfa28f15c0988c47",
+    "af51853751d21874",
+    "33440e611a3567dd",
+    "ead9218631a10488"
   ],
   "recent_titles": [
-    "NIKE $NKE Q2’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $11.02B (Est. $11.09B) 🔴; -11% YoY 🔹 EPS: $0.37 (Est. $0.38) 🔴 🔹 Gross Margin: 40.8% (Est.",
-    "BREAKING: Micron, $MU, increases its share buyback authorization by +$36 billion, crushing expectations of +$15 billion.",
     "MICRON $MU EXPECTS THE GLOBAL MARKET FOR HBM, THE STACKED CHIPS USED WITH AI PROCESSORS, TO TRIPLE FROM A YEAR EARLIER IN 2027 & REACH CLOSE TO $200B",
     "with Managed Agents on the Gemini API, one API call spins up a hosted Linux sandbox where agents can: - write & execute code - manage files & search the web - create triggers & run on schedules now you can manage & observe them in Google AI Studio ht",
     "MICRON $MU EXPECTS NEXT-GENERATION HBM4 SHIPMENTS TO SURPASS HBM3E IN EARLY 2027",
@@ -6153,6 +6151,8 @@
     "Stripe is testing a way for AI shopping agents to earn commissions on purchases they bring to retailers. The feature is still in preview, and merchants have to opt in and agree to the fees upfront. Read more:",
     "NIKE $NKE IS PLANNING A HIRING FREEZE AMID MARKET SHARE LOSSES: BLOOMBERG",
     "BREAKING: The S&P 500 rises above 7,300 for the first time since December 4th, now up +1.4% today. The Nasdaq 100 extends gains to +7% from its low seen 48 hours ago.",
-    "Whale not even showing the CoT I wonder how it will perform on ExploitBench"
+    "Whale not even showing the CoT I wonder how it will perform on ExploitBench",
+    "GPT-Live-1.2 is also better at reasoning through what you say and following spoken instructions—including how much detail you want and when it should chime in.",
+    "To use live video, start a voice conversation in ChatGPT on iOS or Android and tap the video icon in the top right. Once the session has started, you can have a conversation with ChatGPT about anything your camera sees."
   ]
 }
