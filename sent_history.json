@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127363852488851801",
-    "2127375856767250460",
     "2127378887458132447",
     "2127386290718994748",
     "2127390493516722512",
@@ -2999,11 +2997,11 @@
     "2134024501260333249",
     "2134008238320283663",
     "2134025396416901307",
-    "2134011543713091896"
+    "2134011543713091896",
+    "2134031414014136726",
+    "2134032599127650531"
   ],
   "title_hashes": [
-    "1e96b6fc5d5ba3da",
-    "f11e8eb69576836f",
     "bb70ef12371dc620",
     "2c4097b5a3913e70",
     "fe2d71d2e2217388",
@@ -6001,11 +5999,11 @@
     "29f1f88917d659f0",
     "3fa346812b533d3c",
     "5b5228aef24ca64a",
-    "9794fa93d40f81b4"
+    "9794fa93d40f81b4",
+    "353fae26348bbe64",
+    "3c1a8bee2bdf07a4"
   ],
   "recent_titles": [
-    "The US Dollar trade is becoming increasingly crowded: 25% of global fund managers identified \"long US Dollar\" as the market's most crowded trade, according to a BofA survey of 161 fund managers overseeing $464 billion in assets between December 4th a",
-    "Global Central Bank Update: -The ECB hiked rates for the 3rd time this year, 25 bps move up to 2.75%. -Denmark hiked rates for the 3rd time this year, 25 bps move up to 2.35%.",
     "Exteme - a first-person downhill cycling game built by Perplexity Computer, set in Valparaíso, Chile, with Astra 6.3 orchestrating a swarm of Astra 6.3 agents that wrote a custom bicycle physics engine running at 180 Hz.",
     "Perplexity is now considering a 2027 IPO, a year earlier than CEO Aravind Srinivas had originally envisioned, given the company’s rapid growth and what he describes as “5x lower burn than Anthropic.”",
     "📚 Your 2026 in reading is here. The Information's Subscriber Recap is live. Our top readers can now see what they read this year and discover their unique reader profile: To every subscriber, thank you so much for reading with us.",
@@ -6153,6 +6151,8 @@
     "Investors now credit AI with a third of their returns: In an HSBC survey of 9,993 wealthy investors, 90% said AI tools influenced their portfolio returns over the last 12 months. On average, they attribute 33% of their returns to AI.",
     "Yesterday, we passed 200K Perplexity Teammates created and 2M automations performed by Teammates. In the next two to three years, the world will have 10-100x more AI Teammates than human knowledge workers, so we're just getting started.",
     "excited to partner with @microsoft on this one. go build!",
-    "Mostly consist with our enterprise adoption survey with the exception of which clouds large production inference workloads will land."
+    "Mostly consist with our enterprise adoption survey with the exception of which clouds large production inference workloads will land.",
+    "BREAKING: The S&P 500 officially closes the day up +1.5%, adding +$1 trillion worth of market cap.",
+    "Anthropic $ANT shares are up nearly 100% from their lows three weeks ago, and the company is now worth over $2 trillion, about as much as SpaceXAI $SPCX."
   ]
 }
