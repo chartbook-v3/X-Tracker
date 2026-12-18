@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127116118363873360",
     "2127105289426202915",
     "2127122927053410454",
     "2127122775810949552",
@@ -2999,10 +2998,10 @@
     "2133933307653963813",
     "2133949119270166577",
     "2133949359884787914",
-    "2133951488066228291"
+    "2133951488066228291",
+    "2133952269184053309"
   ],
   "title_hashes": [
-    "1ab6ed921926335f",
     "1c1e567edab246c7",
     "319beb723361f7f1",
     "440ddd450be342d2",
@@ -6001,10 +6000,10 @@
     "6844a5f59b736b49",
     "040981ab72ae28e8",
     "7116b0ec4fd5c6ba",
-    "f3e2aa4a536ddec5"
+    "f3e2aa4a536ddec5",
+    "85b95374b45157ff"
   ],
   "recent_titles": [
-    "TRUMP SAYS HE IS \"DISAPPOINTED SO FAR\" WITH KEVIN WARSH AS FED CHAIRMAN THE US \"SHOULD HAVE THE LOWEST INTEREST RATE\"",
     "TRUMP SAYS HE DOESN'T THINK HE WILL HAVE TO ISSUE A PARDON FOR COMMERCE SECRETARY LUTNICK; HEARD HE DID WELL; WILL NOT NEED A PARDON",
     "Defense tech startup Anduril could be valued at $105 billion to $120 billion in a funding round it aims to close in Q1 2027, up from $90 billion in last month’s tender offer, Business Insider reports.",
     "In my past career in biology, I was struck by how much more progress we could make if only we were better at spotting patterns in the vast amount of biological data that scientists have collected.",
@@ -6153,6 +6152,7 @@
     "Meta expects to spend up to $145 billion on capital expenditures in 2026, roughly double what it spent in 2025.",
     "Anthropic says it’s investigating elevated error rates on its Claude Fable 5.2 and Claude Mythos 5.2 models, affecting Claude .ai, the Claude API, Claude Code and Claude Cowork, per its status page.",
     "BREAKING: The S&P 500 rises above 7,250, now up +5.3% from its low seen on Wednedsay. The S&P 500 has added +$3.3 trillion in market cap over the last 48 hours.",
-    "Cybersecurity stocks extend their rally: Netskope $NTSK +9.2% Fortinet $FTNT +8.7% Zscaler $ZS +8.5% CrowdStrike $CRWD +8.4% SentinelOne $S +7.8% Palo Alto Networks $PANW +7.7% Rubrik $RBRK +7.3% Cloudflare $NET +5.7% Okta $OKTA +5.6"
+    "Cybersecurity stocks extend their rally: Netskope $NTSK +9.2% Fortinet $FTNT +8.7% Zscaler $ZS +8.5% CrowdStrike $CRWD +8.4% SentinelOne $S +7.8% Palo Alto Networks $PANW +7.7% Rubrik $RBRK +7.3% Cloudflare $NET +5.7% Okta $OKTA +5.6",
+    "TREASURY SECRETARY BESSENT SAID HE'S UPSET THAT COMMERCE SECRETARY LUTNICK BLAMED HIM YESTERDAY, THE WSJ REPORTS"
   ]
 }
