@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127431063932948988",
     "2127441848339988867",
     "2127434377940648139",
     "2127434199640793456",
@@ -2999,11 +2998,10 @@
     "2134053666172940345",
     "2134054864523051380",
     "2134055186016645414",
-    "2133984023924048240"
+    "2133984023924048240",
+    "2134043463872389563"
   ],
   "title_hashes": [
-    "559efbd1cf9d686b",
-    "e22ca3619733d839",
     "b05ceaf33596e0cb",
     "db79d15219f7e84a",
     "c54bf3878a9788f3",
@@ -6001,10 +5999,11 @@
     "64d6635751c6c7e5",
     "a21b4e5ef9bb4ec9",
     "bc7ce3e85ec81288",
-    "ceac319aacf75d85"
+    "ceac319aacf75d85",
+    "d83d5e660d571172",
+    "bbecc9fadf5751c7"
   ],
   "recent_titles": [
-    "Tesla Reality View turns any scene into a winter wonderland",
     "try muse video 2 in muse!",
     "Exactly. Physicists also have a theoretical tool for certain types of coarse-graining called Renormalization Group Theory.",
     "Winter wonderland mode in the Christmas release",
@@ -6153,6 +6152,7 @@
     "Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours, on their custom chip architecture, which was outside our training data.",
     "Starlink Mini V2 with integrated battery is awesome for any travel or hiking around the world",
     "Trump said Friday that he would “like to” fire Fed governor Lisa Cook, days after a White House committee held a closed-door hearing on mortgage-fraud allegations against her that she declined to attend.",
-    "Love that this started on the OpenRouter leaderboards. It’s been so fun watching @cline grow. Congrats to everyone at @cline and @Replit!"
+    "Love that this started on the OpenRouter leaderboards. It’s been so fun watching @cline grow. Congrats to everyone at @cline and @Replit!",
+    "Celeris 1.1 Decision is now on OpenRouter. It's built for quick decisions, so when your agent needs to choose which tool to use or whether to approve an action, it can get an answer in about 61 ms, based on Artificial Analysis's testing."
   ]
 }
