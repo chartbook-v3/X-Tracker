@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127396223631913255",
-    "2127407093317575099",
     "2127390106583511513",
     "2127405738754732271",
     "2127410230162255966",
@@ -2999,12 +2997,11 @@
     "2134033542409601057",
     "2134034045109784760",
     "2134034759554945353",
-    "2134023425110806783"
+    "2134023425110806783",
+    "2134038316177592654",
+    "2134037953722937352"
   ],
   "title_hashes": [
-    "df14e2644aed0e67",
-    "29bc1468619b6014",
-    "6219b1213505ce57",
     "dce979fe955344c3",
     "ac9ef841589d9174",
     "e863cb181434a025",
@@ -6001,11 +5998,12 @@
     "dbe09c8c857fb543",
     "4d0891b661c8c559",
     "3e4db7b520723d5e",
-    "9d4aec4297067332"
+    "9d4aec4297067332",
+    "15b66f3c072fb153",
+    "37914c2d29d3145b",
+    "c1c74446a46c23d3"
   ],
   "recent_titles": [
-    "CHINA'S CATL, THE WORLD'S BIGGEST BATTERY MAKER, SUES THE 🇺🇸 PENTAGON OVER ITS DESIGNATION AS A \"CHINESE MILITARY COMPANY\" SAYS IT MAKES BATTERIES FOR CIVILIAN USE & ISN'T OWNED OR CONTROLLED BY CHINA'S G",
-    "NVIDIA-BACKED THINKING MACHINES RELEASES ITS FIRST REAL-TIME AI MODEL, BEATING GOOGLE, OPENAI & XAI ON A CONVERSATIONAL AI BENCHMARK Mira Murati’s Thinking Machines Lab has released Inkling Interaction, a 410B-parameter",
     "Also on the new Power On Podcast: Apple's decision to indefinitely delay its controversial Apple Watch audio intelligence features, what that means for its upcoming smart glasses and the privacy challenges facing AI wearables.",
     "Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model.",
     "Starship Super Heavy on the new launchpad at the Cape in Florida",
@@ -6153,6 +6151,8 @@
     "🚨 OPEN MODEL ALERT 🚨 1/ muse glimmer 1.5 is here as our next open model! same 30b architecture as glimmer 1.0, but with a massive leap in performance. it can take on bigger coding jobs and still run locally on a supported mac or a pc with a single cons",
     "BREAKING: Anthropic’s, $ANT, market cap officially surpasses $2 trillion, now up +112% from its November 25th low. Anthropic is now just $20 billion away from surpassing SpaceX as the 6th largest public company in the world.",
     "THE S&P 500 RALLIED 5.9% IN THREE DAYS, ITS BIGGEST THREE-DAY GAIN SINCE APRIL 2025.",
-    "New U.S. rules target Chinese companies’ remote access to advanced AI chips and require licenses to ship those chips to five countries, including Indonesia."
+    "New U.S. rules target Chinese companies’ remote access to advanced AI chips and require licenses to ship those chips to five countries, including Indonesia.",
+    "BREAKING: Luigi Mangione, the man who killed UnitedHealthcare, $UNH, CEO Brian Thompson, has been sentenced to 35.4 years in federal prison.",
+    "$META just released Muse Glimmer 1.5, a 30B open-weight AI model that can handle 1 million tokens offline on a supported Mac or PC with just 32GB of memory."
   ]
 }
