@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127101001484443720",
-    "2127117166172377465",
     "2127114570179162172",
     "2127112175215136807",
     "2127116118363873360",
@@ -2999,12 +2997,11 @@
     "2133942980813975690",
     "2133942286216024200",
     "2133943700505886933",
-    "2133945532037185836"
+    "2133945532037185836",
+    "2133933307653963813",
+    "2133949119270166577"
   ],
   "title_hashes": [
-    "d0e4d6b22528c636",
-    "6498c9f687efde00",
-    "2265a9d96cb1d4a7",
     "2804fa6473bae209",
     "f2f753e2315188df",
     "c1e8cb0f3f05d642",
@@ -6001,11 +5998,12 @@
     "37972bc0b74a6623",
     "43bd02717e90c081",
     "46755dfb8731a99f",
-    "56ea080c27864864"
+    "56ea080c27864864",
+    "2bc28df49a927130",
+    "cfa49b571dfc21d8",
+    "9ecd15f6647342c1"
   ],
   "recent_titles": [
-    "President Trump just described lower-end chips approved for sale to China as “common,” while saying the U.S. fights “very hard” to keep “elite” chips like Nvidia’s Blackwell under American control.",
-    "Great article from Perplexity Cofounder @randomjohnnyh on how he uses Perplexity as a coding agent and his vision for the future of software engineering",
     "US 🇺🇸 TRUMP SAYS HE WOULD VETO A DEMOCRATIC PROPOSAL FOR HIGHER TAXES",
     "Pressed by Bannon to \"tell me what the data is\" on whether tariffs raised prices, Navarro said there is \"no evidence\" tariffs have raised goods prices. \"I haven't seen one that gets it absolutely right because it's such a toxic topic,\" he said.",
     "TRUMP SAYS HE IS \"DISAPPOINTED SO FAR\" WITH KEVIN WARSH AS FED CHAIRMAN THE US \"SHOULD HAVE THE LOWEST INTEREST RATE\"",
@@ -6153,6 +6151,8 @@
     "Sandisk $SNDK -10% Following $MU’s earnings call, where it said export controls, data center regulations & financing and weak consumer demand are hitting NAND demand harder than DRAM.",
     "Happy holidays from all of us at NVIDIA. 💚",
     "Thanks to our friends at @pollenrobotics for joining in. 🦆🎄 Want a Microduck of your own?",
-    "Anthropic co-founder and President Daniela Amodei is now the RICHEST self-made woman in the U.S., with a net worth of more than $33 billion."
+    "Anthropic co-founder and President Daniela Amodei is now the RICHEST self-made woman in the U.S., with a net worth of more than $33 billion.",
+    "Meta expects to spend up to $145 billion on capital expenditures in 2026, roughly double what it spent in 2025.",
+    "Anthropic says it’s investigating elevated error rates on its Claude Fable 5.2 and Claude Mythos 5.2 models, affecting Claude .ai, the Claude API, Claude Code and Claude Cowork, per its status page."
   ]
 }
