@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127426767254426043",
     "2127426025919565908",
     "2127418814602358878",
     "2127401689627898230",
@@ -2999,11 +2998,10 @@
     "2134042361693143042",
     "2134042874048078155",
     "2134042873641267223",
-    "2134042561472049573"
+    "2134042561472049573",
+    "2134034763140735462"
   ],
   "title_hashes": [
-    "599c00f794e228c1",
-    "00b86440d9b92557",
     "f2d55b5e18fd09f1",
     "ba004453e382db7a",
     "25bd088e3b8a3b15",
@@ -6001,10 +5999,11 @@
     "9df2eb1433727e53",
     "4d560799bfbd0d93",
     "e6303a7da1b9b320",
-    "8d8e2d15afe76338"
+    "8d8e2d15afe76338",
+    "ed30abd76888e7b7",
+    "30494cba5e9a23eb"
   ],
   "recent_titles": [
-    "BANK OF JAPAN 🇯🇵 RAISES ITS POLICY RATE TO 1.5% FROM 1.25%, ITS HIGHEST SINCE 1995 THE VOTE WAS 7-2. IT IS THE BOJ'S THIRD RATE HIKE THIS YEAR",
     "The 3.6T will train from the beginning with double the context length of the 1.8T and hopefully almost double the unique tokens",
     "Global Central Bank Update: -The Bank of Japan hiked rates for the 7th time in the cycle with a 25 bps increase to 1.50%. This is their highest policy rate since 1995 but they remain far behind the curve.",
     "Further to the last post, the Bank of Japan hiked interest rates by 25 bps to their highest level in 31 years. #economy #markets #japan #boj",
@@ -6153,6 +6152,7 @@
     "Prices for used Teslas are rising fast. My guess is that a Model S or X with AI4, since they are no longer in production, will ultimately exceed their original price when they were new.",
     "now this movie i would actually watch",
     "Microsoft sold $30 Copilot seats for as little as $1 a month to land hundred-thousand-seat deals.",
-    "muse glimmer 1.5. heavy lifting. light footprint."
+    "muse glimmer 1.5. heavy lifting. light footprint.",
+    "AI-powered attacks are surging, and the firms companies call for help are running out of people."
   ]
 }
