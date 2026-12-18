@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127446558535028880",
     "2127449897418809430",
     "2127453205235642465",
     "2127430672633717186",
@@ -2999,11 +2998,10 @@
     "2134009740258652189",
     "2134034491010134394",
     "2134033548860620803",
-    "2134060384978186638"
+    "2134060384978186638",
+    "2133940891924545756"
   ],
   "title_hashes": [
-    "65f0929092feadf3",
-    "46db58889ffc2f03",
     "882aaff63d4fee62",
     "3eb551f62bc17076",
     "03dfca8e4088dcb5",
@@ -6001,10 +5999,11 @@
     "2e26264142a84dda",
     "b901f55f54fc5f51",
     "b25524d064d94d73",
-    "dc37f474ad5bbc86"
+    "dc37f474ad5bbc86",
+    "23a5e012ffa97492",
+    "0f1f87f0650a3ce2"
   ],
   "recent_titles": [
-    "JPM cut CoWoS forecasts on slower $NVDA Rubin ramp, adjusted $AMZN demand, and TPU constraints. Offsets include upward revisions for MediaTek & $AVGO while $MSFT/ $META tempered on newer internal ASIC ramps slower.",
     "tbh giving alysa liu a run for her money",
     "Today's Key Events (All EST) — 12/18/2026 10:00: University Michigan Sentiment Final 13:00: US Baker Hughes Total Rig Count 16:00: Monthly OPEX (Triple Witch) Before Open 👇 07:00: Darden Restaurants (DRI) 07:00: Winnebago Industries (WGO) 09:15:",
     "spoonful of sugar",
@@ -6153,6 +6152,7 @@
     "muse video 2 has been an overnight success, 18 months in the making when we were founding msl in june 2025 and thinking through what we wanted to build, @_tim_brooks was one of my first calls. we had known each other for a few years, and i knew i wan",
     "muse glimmer 1.5 can really save you in a pickle [made with muse video 2]",
     "3/ dflash-2 speeds up generation, and we built muse-inference to make glimmer easier to run locally. weights are on and hugging face under apache 2.0. huge thanks to the teams across meta who built this! more on our research →",
-    "Neuralink is helping people who have lost the connection from their mind to their body"
+    "Neuralink is helping people who have lost the connection from their mind to their body",
+    "Global #ARglasses shipments are projected to reach 1.31M units in 2026, with Chinese brands shipping 1.02M units, up 85% YoY and capturing a 78% share.💡#TrendForce on the global near-eye display market size and competitive landscape:"
   ]
 }
