@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2127141539117703175",
-    "2127141042663076324",
-    "2127139055314051269",
     "2127147791193342189",
     "2127148881305567318",
     "2127152129769160885",
@@ -2999,15 +2996,12 @@
     "2133958521683399000",
     "2133959365501866361",
     "2133960979360985268",
-    "2133961606082290015"
+    "2133961606082290015",
+    "2133952653269069911",
+    "2133960980988342624",
+    "2133963018396406133"
   ],
   "title_hashes": [
-    "ea1fb03c627c10a2",
-    "794f3ace7eaf8de9",
-    "9a0a0bbc1721cde2",
-    "5e0366bef7669b59",
-    "368ab6e1e8ac0d92",
-    "b2529a65b62dcec1",
     "e3461568c14f572a",
     "bae3feb425cd2899",
     "623e481ed2eb3919",
@@ -6001,12 +5995,15 @@
     "3aac7a8742a3d6da",
     "d1771d70255dce09",
     "27a3bfe8a94fa4d6",
-    "2da76025e200d04e"
+    "2da76025e200d04e",
+    "2f0bf1882fdeab10",
+    "5a624c8c3f0815b0",
+    "78929d2658862d6d",
+    "63a11bda75214516",
+    "153920fc4a80ba2e",
+    "9b042868ab0105ee"
   ],
   "recent_titles": [
-    "Perhaps hardware as a service was always the end goal.",
-    "Perplexity just launched a NEW coding harness that pairs Google’s Gemini 4 Carbon with Anthropic’s Claude Opus 5.5, taking the #1 spot on Artificial Analysis’ Coding Agent Index with a score of 60.2. Gemini writes the code. Claude reviews it.",
-    "There are 12 times more deliberate burnings of churches than mosques",
     "BREAKING: The S&P 500 closes the day up +3.2%, officially adding over +$2 trillion in market cap today. This marks the S&P 500’s largest daily gain since November 23rd.",
     "MICRON $MU RAISES ITS SHARE BUYBACK AUTHORIZATION BY $36B CITI HAD EXPECTED AN INCREASE OF ABOUT $15B",
     "Microsoft left its paid Copilot seat count out of its October earnings report after disclosing it in each of the previous three quarters.",
@@ -6153,6 +6150,9 @@
     "BREAKING: Anthropic, $ANT, surges to a fresh record high, now up +73% from its IPO price and +97% from its November 25th low. The company is now worth a record $1.9 trillion.",
     "Here's the official blog:",
     "A voice model that can listen, speak, and see—all at the same time.",
-    "$GOOGL LAUNCHED GEMINI HELIUM, PRICED 25% BELOW COMPARABLE MODELS FROM OPENAI & ANTHROPIC Google’s internal tests vs."
+    "$GOOGL LAUNCHED GEMINI HELIUM, PRICED 25% BELOW COMPARABLE MODELS FROM OPENAI & ANTHROPIC Google’s internal tests vs.",
+    "I’ve concluded memory is too hard for the average investor to model in order to get conviction. You have to have very detailed assumptions of sku volume, price, margins, XB growth, etc.",
+    "GPT-Live-1.2 extends our full-duplex architecture to video. It continuously processes your speech and video while deciding when to speak, and can delegate more complex reasoning to our frontier models.",
+    "Exclusive: Apollo and Goldman Sachs are designing an unusual debt structure to help Nvidia's $500 billion chip financing plan win over investors."
   ]
 }
