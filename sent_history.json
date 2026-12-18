@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126829451233444025",
     "2126777058831577387",
     "2126863167833907710",
     "2126871221103133124",
@@ -2999,11 +2998,10 @@
     "2133669923964833979",
     "2133804453341868472",
     "2133805106453770650",
-    "2133806261200433660"
+    "2133806261200433660",
+    "2133799718363037751"
   ],
   "title_hashes": [
-    "1ffd9478d3edc553",
-    "2e4135651d9756ab",
     "4a168581479321eb",
     "3a5188d98d16ec55",
     "74f30f28fa71f479",
@@ -6001,10 +5999,11 @@
     "a372d2a02e3dd104",
     "d81028b70667572c",
     "7f12fba9861042e9",
-    "0176c8d71a7e304d"
+    "0176c8d71a7e304d",
+    "f45fa569894b0b10",
+    "0fd9c4378db7aee9"
   ],
   "recent_titles": [
-    "Exclusive: OpenAI's first AI device, a screenless speaker from Jony Ive's team, has been delayed, and the company now wants it to offer at least one use for business customers.",
     "Exclusive: Alibaba, ByteDance and Tencent are pushing to shrink their long-term memory chip contracts with Samsung and SK Hynix as U.S. restrictions cut their supply of AI chips.",
     "we’re rolling out muse to the glasses! just ask your muse to try it!",
     "Exclusive: Models from Anthropic, Google and Meta agents struggle with honesty, memory and social cues. According to a new Scale AI benchmark, even the top model solved just 51.8% of everyday general tasks.",
@@ -6153,6 +6152,7 @@
     "Exactly. Physicists also have a theoretical tool for certain types of coarse-graining called Renormalization Group Theory.",
     "Winter wonderland mode in the Christmas release",
     "Cybercab is something special",
-    "As of tonight, ChatGPT has its own Apple Watch app and integrates with Contacts, HomeKit, Reminders and Alarms on the iPhone. OpenAI is systematically eliminating the reasons to use Siri on Apple’s own devices."
+    "As of tonight, ChatGPT has its own Apple Watch app and integrates with Contacts, HomeKit, Reminders and Alarms on the iPhone. OpenAI is systematically eliminating the reasons to use Siri on Apple’s own devices.",
+    "Huawei aims to produce 2 million AI chips in 2027, but an HBM shortage has cast doubt on whether it can meet that target, Reuters reports."
   ]
 }
