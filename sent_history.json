@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126858603210617207",
     "2126959524456079404",
     "2126960710957814163",
     "2126991502719225886",
@@ -2999,11 +2998,10 @@
     "2133888397819466069",
     "2133890428097433892",
     "2133889062662820270",
-    "2133892539849826435"
+    "2133892539849826435",
+    "2133893584881598670"
   ],
   "title_hashes": [
-    "3b54745eb442f06a",
-    "418b1a4bfc1572a4",
     "064bc0b1dc814d4e",
     "2c6e8dcf7f2e5846",
     "4b7988be9fd5791d",
@@ -6001,10 +5999,11 @@
     "d2728514d4f0cbb1",
     "d22c9743e605f23f",
     "fde5b981db37da7c",
-    "067e323e695f36f7"
+    "067e323e695f36f7",
+    "3edf32213b13a63d",
+    "2c3000694ac52d67"
   ],
   "recent_titles": [
-    "do businesses set prices or inflation traders?",
     "The mindset doesn't create the cost increases, but it shapes how hard the management team pushes back on what vendors want to invoice and how much of them end up in prices they charge.",
     "We rewrote Perplexity harness from scratch to adapt to Code Mode, and turns out we surpassed all other harnesses for software engineering as a result of it. We’re sharing a research blog on how we did it.",
     "So I would be careful here.",
@@ -6153,6 +6152,7 @@
     "MICHAEL BURRY's $NVDA CALLS ARE OUT-OF-THE-MONEY LEAPS THAT EXPIRE IN 2028 & 2029, PER BUSINESS INSIDER",
     "Jefferies sees “compelling upside” in $GOOGL after a 30% drop from its May high, saying fears of AI disrupting Google Search are overdone.",
     "They will finally open source their crown jewel Their KV cache offloading system (to SSDs)",
-    "JPMORGAN SETS JULY 2027 TARGET TO BE QUANTUM-READY, YEARS AHEAD OF BANKS' 2030+ TIMELINES"
+    "JPMORGAN SETS JULY 2027 TARGET TO BE QUANTUM-READY, YEARS AHEAD OF BANKS' 2030+ TIMELINES",
+    "Marsh just received nearly 11 weeks’ worth of U.S. cyber insurance claims in 7 days. The world’s largest insurance broker received a record 141 claims last week vs. a weekly average of 13 last year as AI-powered attacks surge, per the FT."
   ]
 }
