@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127156067075608708",
-    "2127137090274197907",
     "2127161122004643917",
     "2127160325669621890",
     "2127160858908217393",
@@ -2999,13 +2997,11 @@
     "2133963505602855414",
     "2133964555923718517",
     "2133963942745776573",
-    "2133964528694030813"
+    "2133964528694030813",
+    "2133964878956187721",
+    "2133947927210897654"
   ],
   "title_hashes": [
-    "d5f1c361c26340b2",
-    "3b25c9fef7618aed",
-    "a2f34fd3bf3910ff",
-    "9c06159f3ca7981b",
     "2890a3c443175ea0",
     "995d1c8f89485656",
     "a31bc4b79562cd98",
@@ -6001,11 +5997,13 @@
     "2dae084efd03a46e",
     "eb8c135aeb7e326a",
     "41043ff502fbff73",
-    "396d93f71cbdd74b"
+    "396d93f71cbdd74b",
+    "879f0f9188a6830b",
+    "15afb20200bf681c",
+    "b7d77cdbe9fb9e2c",
+    "7020fef65bb34593"
   ],
   "recent_titles": [
-    "US STOCKS CLOSE SHARPLY HIGHER S&P 500 +3.07% NASDAQ +4.12% DOW +2.1%",
-    "BREAKING: Micron, $MU, reports record quarterly revenue of $63.6 billion, above expectations. This marks over +360% year-over-year revenue growth. The AI Revolution is in full swing.",
     "EVERY ONE OF MICRON'S $MU FOUR BUSINESS UNITS NOW HAS A GROSS MARGIN OF 83% OR HIGHER CORE DATA CENTER 90% MOBILE & CLIENT 90% AUTOMOTIVE & EMBEDDED 85% CLOUD MEMORY 83% A YEAR AGO THE HIGHEST WA",
     "MICRON $MU EXPECTS ABOUT $24B OF CAPEX IN H1, & SAYS H2 SPENDING WILL BE HIGHER IT SPENT $11.7B IN THE QUARTER THAT JUST ENDED",
     "MICRON $MU SAYS WEAKNESS IN THE CONSUMER MARKET HAS HURT ITS DEMAND OUTLOOK, & IT IS MONITORING EXPORT CONTROL LICENSING & DATA CENTER REGULATIONS & FINANCING",
@@ -6153,6 +6151,8 @@
     "Exclusive: Apollo and Goldman Sachs are designing an unusual debt structure to help Nvidia's $500 billion chip financing plan win over investors.",
     "Google DeepMind just dropped the benchmarks for Gemini Helium.",
     "Gemini Helium combines best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks. It scores 55 at xhigh on the updated @ArtificialAnlys Intelligence Index (v5.1), leading its class.",
-    "The market is finding its confidence again. Yesterday's Senate testimony by Commerce Secretary Lutnick was a major hurdle for markets. However, we believe the best possible outcome was achieved from a market perspective."
+    "The market is finding its confidence again. Yesterday's Senate testimony by Commerce Secretary Lutnick was a major hurdle for markets. However, we believe the best possible outcome was achieved from a market perspective.",
+    "meet Gemini Helium, rolling out today in AI Studio & the Gemini API built for high-volume workloads, parallel subagents, and complex everyday tasks fewer tokens, faster turns, and minimal thinking is back",
+    "Stripe is testing a way for AI shopping agents to earn commissions on purchases they bring to retailers. The feature is still in preview, and merchants have to opt in and agree to the fees upfront. Read more:"
   ]
 }
