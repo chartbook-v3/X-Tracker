@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126893489006797243",
     "2126853776158106052",
     "2126893723170795966",
     "2126898366047297669",
@@ -2999,11 +2998,10 @@
     "2133819638429462672",
     "2133818288644001849",
     "2133817998431662473",
-    "2133838966403309776"
+    "2133838966403309776",
+    "2133851955281965554"
   ],
   "title_hashes": [
-    "e9dfc88bfea05fe5",
-    "decb2b7ef50c9c24",
     "2f212db3cbd82fab",
     "b5c4a2b47351f032",
     "5af27cb8bea3323a",
@@ -6001,10 +5999,11 @@
     "3c9c45efbc3fe1ca",
     "71963088ac919f5f",
     "890821e6cd76fd7d",
-    "d62ecd2caeec6d4c"
+    "d62ecd2caeec6d4c",
+    "39f430d7cdce1e11",
+    "016ef5b529c7d2f8"
   ],
   "recent_titles": [
-    "$BOX & ANTHROPIC EXPAND THEIR PARTNERSHIP TO POWER AI AGENTS THAT WORK SECURELY ACROSS COMPANIES' STORED FILES AND CONTENT",
     "Available today on Hugging Face, the Gemini platform, and Kaggle, with on-device versions via LiteRT-LM. Read more:",
     "EmbeddingGemma for Biomedicine is our open, lightweight, multimodal embedding model for biomedical developers.",
     "ABOUT $7.6 TRILLION IN NOTIONAL VALUE OF STOCK, INDEX & ETF OPTIONS EXPIRES FRIDAY, CITIGROUP ESTIMATES",
@@ -6153,6 +6152,7 @@
     "Today's Key Events (All EST) — 12/18/2026 10:00: University Michigan Sentiment Final 13:00: US Baker Hughes Total Rig Count 16:00: Monthly OPEX (Triple Witch) Before Open 👇 07:00: Darden Restaurants (DRI) 07:00: Winnebago Industries (WGO) 09:15:",
     "spoonful of sugar",
     "“Fully blown away. This is my new favorite model.”",
-    "uh *looks around* it wasn’t us [made with muse video 2]"
+    "uh *looks around* it wasn’t us [made with muse video 2]",
+    "China’s Huawei aims to double its AI chip shipments to over 2 million units in 2027, per Reuters. However, limited chipmaking capacity and HBM shortages could constrain production."
   ]
 }
