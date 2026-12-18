@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127343225924902936",
     "2127341257668112433",
     "2127351967353889103",
     "2127357153082310817",
@@ -2999,11 +2998,10 @@
     "2134016302587035725",
     "2134018394286665976",
     "2134018805148028936",
-    "2134020160017309732"
+    "2134020160017309732",
+    "2133995797197078987"
   ],
   "title_hashes": [
-    "a65a8d4504a55cef",
-    "e32569a5a544769a",
     "b0cfdc6546d0d7b0",
     "9c3e3aa622bd2c83",
     "9a7d30bd8f610d81",
@@ -6001,10 +5999,11 @@
     "8f9401ab55fdcf74",
     "6771e074b7cbb94a",
     "4bd574c130e445d3",
-    "5a0b9223e3232529"
+    "5a0b9223e3232529",
+    "ac357251cb4d6bea",
+    "5b92e2b0f01c9f4d"
   ],
   "recent_titles": [
-    "I don’t remember where I heard it but the nugget that many vendors buy HBM from their RND budget is good knowledge.",
     "OpenAI’s first device will be a screenless, donut-shaped gadget.",
     "Honestly, I have no idea what makes Micron think the PC and smartphone markets will recover in 2H27. There’s no way lower NAND prices alone will revive demand for PCs and smartphones.",
     "Thanks for sharing! What did you enjoy building most with DeepSeek?",
@@ -6153,6 +6152,7 @@
     "We believe in the importance of preserving human understanding as we develop frontier AI. Even today, it's not always easy for researchers to determine what choices Codex made.",
     "Proud to power the next chapter of American science 🇺🇸",
     "Put this bad boy in glasses asap.",
-    "BREAKING: Nvidia stock, $NVDA, extends gains to trade above $140/share, now up +20% from Tuesday’s low. That’s +$670 billion in market cap since Tuesday’s low."
+    "BREAKING: Nvidia stock, $NVDA, extends gains to trade above $140/share, now up +20% from Tuesday’s low. That’s +$670 billion in market cap since Tuesday’s low.",
+    "Apple presents Flint Benchmarking Embodied Fluid Intelligence paper:"
   ]
 }
