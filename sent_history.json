@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2127147791193342189",
-    "2127148881305567318",
-    "2127152129769160885",
     "2127123883446681774",
     "2127156067075608708",
     "2127137090274197907",
@@ -2999,12 +2996,12 @@
     "2133961606082290015",
     "2133952653269069911",
     "2133960980988342624",
-    "2133963018396406133"
+    "2133963018396406133",
+    "2133963505602855414",
+    "2133964555923718517",
+    "2133963942745776573"
   ],
   "title_hashes": [
-    "e3461568c14f572a",
-    "bae3feb425cd2899",
-    "623e481ed2eb3919",
     "d254e94b2ec4d761",
     "a5102b3152854280",
     "d5f1c361c26340b2",
@@ -6001,11 +5998,12 @@
     "78929d2658862d6d",
     "63a11bda75214516",
     "153920fc4a80ba2e",
-    "9b042868ab0105ee"
+    "9b042868ab0105ee",
+    "0fd5e76685869dc0",
+    "2dae084efd03a46e",
+    "eb8c135aeb7e326a"
   ],
   "recent_titles": [
-    "BREAKING: The S&P 500 closes the day up +3.2%, officially adding over +$2 trillion in market cap today. This marks the S&P 500’s largest daily gain since November 23rd.",
-    "MICRON $MU RAISES ITS SHARE BUYBACK AUTHORIZATION BY $36B CITI HAD EXPECTED AN INCREASE OF ABOUT $15B",
     "Microsoft left its paid Copilot seat count out of its October earnings report after disclosing it in each of the previous three quarters.",
     "US STOCKS CLOSE SHARPLY HIGHER S&P 500 +3.07% NASDAQ +4.12% DOW +2.1%",
     "BREAKING: Micron, $MU, reports record quarterly revenue of $63.6 billion, above expectations. This marks over +360% year-over-year revenue growth. The AI Revolution is in full swing.",
@@ -6153,6 +6151,8 @@
     "$GOOGL LAUNCHED GEMINI HELIUM, PRICED 25% BELOW COMPARABLE MODELS FROM OPENAI & ANTHROPIC Google’s internal tests vs.",
     "I’ve concluded memory is too hard for the average investor to model in order to get conviction. You have to have very detailed assumptions of sku volume, price, margins, XB growth, etc.",
     "GPT-Live-1.2 extends our full-duplex architecture to video. It continuously processes your speech and video while deciding when to speak, and can delegate more complex reasoning to our frontier models.",
-    "Exclusive: Apollo and Goldman Sachs are designing an unusual debt structure to help Nvidia's $500 billion chip financing plan win over investors."
+    "Exclusive: Apollo and Goldman Sachs are designing an unusual debt structure to help Nvidia's $500 billion chip financing plan win over investors.",
+    "Google DeepMind just dropped the benchmarks for Gemini Helium.",
+    "Gemini Helium combines best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks. It scores 55 at xhigh on the updated @ArtificialAnlys Intelligence Index (v5.1), leading its class."
   ]
 }
