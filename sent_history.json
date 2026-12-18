@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127339964656754785",
     "2127343225924902936",
     "2127341257668112433",
     "2127351967353889103",
@@ -2999,11 +2998,10 @@
     "2133970639220314262",
     "2134016302587035725",
     "2134018394286665976",
-    "2134018805148028936"
+    "2134018805148028936",
+    "2134020160017309732"
   ],
   "title_hashes": [
-    "3fcb947f5e65b14f",
-    "a8deb494ba546988",
     "a65a8d4504a55cef",
     "e32569a5a544769a",
     "b0cfdc6546d0d7b0",
@@ -6001,10 +5999,11 @@
     "f791df69d78964bb",
     "1199c72e693d48a9",
     "8f9401ab55fdcf74",
-    "6771e074b7cbb94a"
+    "6771e074b7cbb94a",
+    "4bd574c130e445d3",
+    "5a0b9223e3232529"
   ],
   "recent_titles": [
-    "Congratulations, Tesla Megapack team!",
     "I don’t remember where I heard it but the nugget that many vendors buy HBM from their RND budget is good knowledge.",
     "OpenAI’s first device will be a screenless, donut-shaped gadget.",
     "Honestly, I have no idea what makes Micron think the PC and smartphone markets will recover in 2H27. There’s no way lower NAND prices alone will revive demand for PCs and smartphones.",
@@ -6153,6 +6152,7 @@
     "Monday/Tuesday’s AI news covered here if you want to catch up on the whole week:",
     "We believe in the importance of preserving human understanding as we develop frontier AI. Even today, it's not always easy for researchers to determine what choices Codex made.",
     "Proud to power the next chapter of American science 🇺🇸",
-    "Put this bad boy in glasses asap."
+    "Put this bad boy in glasses asap.",
+    "BREAKING: Nvidia stock, $NVDA, extends gains to trade above $140/share, now up +20% from Tuesday’s low. That’s +$670 billion in market cap since Tuesday’s low."
   ]
 }
