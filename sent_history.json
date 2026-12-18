@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2126785312546275631",
-    "2126786091231391871",
     "2126786762378977454",
     "2126801264889487423",
     "2126803467662426393",
@@ -2999,13 +2997,11 @@
     "2133744873744560211",
     "2133751587084628213",
     "2133757642254262695",
-    "2133751013802668205"
+    "2133751013802668205",
+    "2133761313339834412",
+    "2133762006020915417"
   ],
   "title_hashes": [
-    "065eaf1f5cd0a258",
-    "02bd961ae18e79f2",
-    "0d94603da4247fc0",
-    "64747894e0a46923",
     "2a145562a5013b68",
     "1f98717f9a2b5631",
     "ce8c793c70089d62",
@@ -6001,11 +5997,13 @@
     "3fb34604ce788715",
     "84d2e3b1ab158ead",
     "1faf9ec1866ec121",
-    "b0cc74b2b1c7f627"
+    "b0cc74b2b1c7f627",
+    "0f7e7d6fd93097dc",
+    "3831f1502e4f9f98",
+    "7264c0f21a45d6cc",
+    "57d0599670a901cf"
   ],
   "recent_titles": [
-    "US 🇺🇸 COMMERCE SECRETARY LUTNICK SAYS A RULE BLOCKING US DATA CENTERS FROM SERVING CHINESE 🇨🇳 CUSTOMERS REMOTELY SHOULD BE PUBLISHED IN THE NEXT COUPLE OF WEEKS",
-    "How do you scale AI within a fixed power budget? Watch how NVIDIA DSX MaxLPS allocates power where workloads need it, and how 800 VDC power delivery and liquid cooling support dense AI infrastructure.",
     "Whenever you train an agent with RL, the obvious question is whether it learned general research skills or just overfit to your own harness and evals.",
     "If businesses think their costs are going up, they raise prices before they even see the bills. If workers think everything's getting more expensive, they ask for bigger raises. Everybody acts on the expectation, and the expectation comes true.",
     "You all built some incredible things with OpenRouter this year. Together, you sent 3.2 quadrillion tokens across 956 models and 128 providers. That’s 27x last year’s volume. 🤯 To celebrate, we built you your own universe.",
@@ -6153,6 +6151,8 @@
     "Perplexity Decider is the best decision model in the industry",
     "How much could these headwinds dent memory demand? #Micron reportedly estimates that export controls, China’s consumer weakness, and data center regulations could collectively dent the industry’s TAM by a single-digit percentage in 2027 and 2028.",
     "BANK OF JAPAN 🇯🇵 RAISES ITS POLICY RATE TO 1.5% FROM 1.25%, ITS HIGHEST SINCE 1995 THE VOTE WAS 7-2. IT IS THE BOJ'S THIRD RATE HIKE THIS YEAR",
-    "The 3.6T will train from the beginning with double the context length of the 1.8T and hopefully almost double the unique tokens"
+    "The 3.6T will train from the beginning with double the context length of the 1.8T and hopefully almost double the unique tokens",
+    "Global Central Bank Update: -The Bank of Japan hiked rates for the 7th time in the cycle with a 25 bps increase to 1.50%. This is their highest policy rate since 1995 but they remain far behind the curve.",
+    "Further to the last post, the Bank of Japan hiked interest rates by 25 bps to their highest level in 31 years. #economy #markets #japan #boj"
   ]
 }
