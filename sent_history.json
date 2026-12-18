@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127094606915379304",
     "2127092116786733280",
     "2127098385580630403",
     "2127098674518040653",
@@ -2999,11 +2998,10 @@
     "2133919119452094768",
     "2133906555452223532",
     "2133921260107444702",
-    "2133921509202690236"
+    "2133921509202690236",
+    "2133921690547544286"
   ],
   "title_hashes": [
-    "553d856a2559f902",
-    "6642c3c1210bf0d3",
     "6985ad7b9fc30836",
     "cfa08b0a17e64dff",
     "81a3b6a1ad879c23",
@@ -6001,10 +5999,11 @@
     "2fbe2d5066caaee8",
     "567b1352a66fb922",
     "72bf071f24a91ef1",
-    "3fa0657f635972af"
+    "3fa0657f635972af",
+    "78bbd28e362eb8dd",
+    "643ecf9b7881834e"
   ],
   "recent_titles": [
-    "Pretty good performance from Mistral",
     "$NVDA is proposing multiyear revenue-sharing deals with cloud providers for its Vera Rubin 200 chips, while retaining ownership of the servers overseas.",
     "It's a fair question, and not rude at all. The short answer is no, businesses can't just will higher margins into existence. But they don't need wage pressure to keep inflation going, either.",
     "On CNBC, @steveliesman asks @Austan_Goolsbee to react to Bessent's comment and concern about the Fed.",
@@ -6153,6 +6152,7 @@
     "From Bloomberg. #markets #stocks #investing #investors",
     "\"In our production LLM serving deployment, a dedicated 300-node 3FS instance stores ~100 PiB of KVCache.",
     "Fed’s Williams: AI spending is pushing up consumer and business prices “QUITE A BIT,” but expects near-term AI investment to remain strong despite longer-term uncertainty. AI is boosting productivity and lifting the neutral rate.",
-    "On CNBC, NY Fed President John Williams says he had expected to be able to serve 10 years as the bank's CEO."
+    "On CNBC, NY Fed President John Williams says he had expected to be able to serve 10 years as the bank's CEO.",
+    "Crypto is under pressure again today, with Bitcoins rent trading below $44,000. (CNBC chart below.) #crypto #bitcoin #markets"
   ]
 }
