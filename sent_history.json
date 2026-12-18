@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126824634473734381",
     "2126829451233444025",
     "2126777058831577387",
     "2126863167833907710",
@@ -2999,11 +2998,10 @@
     "2133592232959885341",
     "2133669923964833979",
     "2133804453341868472",
-    "2133805106453770650"
+    "2133805106453770650",
+    "2133806261200433660"
   ],
   "title_hashes": [
-    "939eab98342392df",
-    "a0dd11abd35e6a89",
     "1ffd9478d3edc553",
     "2e4135651d9756ab",
     "4a168581479321eb",
@@ -6001,10 +5999,11 @@
     "b5aad99a863f61be",
     "f9956c63738b3463",
     "a372d2a02e3dd104",
-    "d81028b70667572c"
+    "d81028b70667572c",
+    "7f12fba9861042e9",
+    "0176c8d71a7e304d"
   ],
   "recent_titles": [
-    "A weak peak season for smartphones! #Apple led 3Q26 production with nearly 59 million units, but QoQ growth slowed to 12%. #Samsung’s output fell to 58 million. 💡More analysis from #TrendForce: 🔗",
     "Exclusive: OpenAI's first AI device, a screenless speaker from Jony Ive's team, has been delayed, and the company now wants it to offer at least one use for business customers.",
     "Exclusive: Alibaba, ByteDance and Tencent are pushing to shrink their long-term memory chip contracts with Samsung and SK Hynix as U.S. restrictions cut their supply of AI chips.",
     "we’re rolling out muse to the glasses! just ask your muse to try it!",
@@ -6153,6 +6152,7 @@
     "try muse video 2 in muse!",
     "Exactly. Physicists also have a theoretical tool for certain types of coarse-graining called Renormalization Group Theory.",
     "Winter wonderland mode in the Christmas release",
-    "Cybercab is something special"
+    "Cybercab is something special",
+    "As of tonight, ChatGPT has its own Apple Watch app and integrates with Contacts, HomeKit, Reminders and Alarms on the iPhone. OpenAI is systematically eliminating the reasons to use Siri on Apple’s own devices."
   ]
 }
