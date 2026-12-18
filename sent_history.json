@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127021869346013222",
-    "2127031056046121258",
     "2127026085837889994",
     "2127041918647361866",
     "2127042240770191471",
@@ -2999,12 +2997,11 @@
     "2133893584881598670",
     "2133895124572651994",
     "2133896463981961509",
-    "2133896821927977318"
+    "2133896821927977318",
+    "2133898228978663489",
+    "2133898828336304365"
   ],
   "title_hashes": [
-    "db6544c0c2b8e706",
-    "95f09cf0036e38b6",
-    "053d5740bc4f2f3f",
     "a51bdebacad1f78d",
     "5200ee58016f2e77",
     "fe540b2d452598b9",
@@ -6001,11 +5998,12 @@
     "d3092370be66262a",
     "e80c68c46ffcfe88",
     "cf5a324b3b4355af",
-    "a13512b5d5f73b54"
+    "a13512b5d5f73b54",
+    "f93d4823969a15d7",
+    "98d4f7f31306752e",
+    "3ded3f9d32318b71"
   ],
   "recent_titles": [
-    "Historically, retail investor appetite for stocks has weakened over the next 14 days then rebounds in January.",
-    "Good way to make your presence felt when you start something new",
     "Perplexity is now a coding agent. Our bar to ship was waiting until our engineers moved organically from their existing tools. Everyone says they built an internal coding harness, but few see their engineers actually adopt it.",
     "Hedra just launched mINT, a tool that fixes errors in AI world models without costly retraining, a process that can take over 1,000 GPU-hours to improve a single skill.",
     "I don't know if China will ever be able to match US semi companies across accelerators, CPUs, and networking, (all required to actually compete) but I don't see them ever stop trying.",
@@ -6153,6 +6151,8 @@
     "Marsh just received nearly 11 weeks’ worth of U.S. cyber insurance claims in 7 days. The world’s largest insurance broker received a record 141 claims last week vs. a weekly average of 13 last year as AI-powered attacks surge, per the FT.",
     "Raymond James reiterates its Strong Buy rating & $350 price target on Nvidia, saying the fundamentals of the AI market remain intact.",
     "$IREN confirms 3.2 GW of its Texas data center projects are included in ERCOT’s Batch Zero Base Load, including a previously unannounced 600 MW project in Roscoe.",
-    "$UBER Eats will become the exclusive delivery marketplace for Darden’s restaurant brands in the U.S. under a long-term deal, starting with Olive Garden in early 2027."
+    "$UBER Eats will become the exclusive delivery marketplace for Darden’s restaurant brands in the U.S. under a long-term deal, starting with Olive Garden in early 2027.",
+    "Sharon AI secures $400 million in financing from Brookfield to help fund the deployment of over 68,000 Nvidia GPUs through 2027.",
+    "$ONDS UNIT DZYNE TECHNOLOGIES HAS WON A $500 MILLION U.S. ARMY CONTRACT FOR COUNTER-DRONE SYSTEMS"
   ]
 }
