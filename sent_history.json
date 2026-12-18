@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127098385580630403",
     "2127098674518040653",
     "2127073518177423860",
     "2127089203590856748",
@@ -2999,11 +2998,10 @@
     "2133921260107444702",
     "2133921509202690236",
     "2133921690547544286",
-    "2133924585007731135"
+    "2133924585007731135",
+    "2133930581557973460"
   ],
   "title_hashes": [
-    "cfa08b0a17e64dff",
-    "81a3b6a1ad879c23",
     "4febf90241127566",
     "02b45f4167192afe",
     "5c1f99414e10af9d",
@@ -6001,10 +5999,11 @@
     "3fa0657f635972af",
     "78bbd28e362eb8dd",
     "643ecf9b7881834e",
-    "d5d672083ff6f35f"
+    "d5d672083ff6f35f",
+    "04467ea9dc2b3b22",
+    "f45b861f3bf8574e"
   ],
   "recent_titles": [
-    "It's a fair question, and not rude at all. The short answer is no, businesses can't just will higher margins into existence. But they don't need wage pressure to keep inflation going, either.",
     "On CNBC, @steveliesman asks @Austan_Goolsbee to react to Bessent's comment and concern about the Fed.",
     "Major US 🇺🇸 banks including JPMorgan, Bank of America, Wells Fargo and Citi have reportedly detected AI agents inside customer accounts taking actions independently, the Fed has warned.",
     "3/ Muse Video 2 • 4-30s clips with audio, 720p at 24 fps • 16:9, 9:16, 4:3, 3:4, 1:1, and 21:9 • Up to 20 reference images, 5 videos, and voice or music clips • Continue from the final frame or edit existing clips $0.08 per second See more:",
@@ -6153,6 +6152,7 @@
     "Fed’s Williams: AI spending is pushing up consumer and business prices “QUITE A BIT,” but expects near-term AI investment to remain strong despite longer-term uncertainty. AI is boosting productivity and lifting the neutral rate.",
     "On CNBC, NY Fed President John Williams says he had expected to be able to serve 10 years as the bank's CEO.",
     "Crypto is under pressure again today, with Bitcoins rent trading below $44,000. (CNBC chart below.) #crypto #bitcoin #markets",
-    "BREAKING: Bitcoin falls below $44,000 and ETH nears $1,400 as selling pressure returns to crypto."
+    "BREAKING: Bitcoin falls below $44,000 and ETH nears $1,400 as selling pressure returns to crypto.",
+    "Tether just released an open-source AI inference engine that can generate AI responses up to 2.6x as fast using the same Nvidia GPUs."
   ]
 }
