@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127131211093229797",
     "2127181854499602799",
     "2127184989695451228",
     "2127185225281335538",
@@ -2999,11 +2998,10 @@
     "2133967275057418604",
     "2133966975332483583",
     "2133960982728946135",
-    "2133960985832759588"
+    "2133960985832759588",
+    "2133902666170572842"
   ],
   "title_hashes": [
-    "b9058df30ae36f9d",
-    "49634a8629699c77",
     "dd535e5d5448c3cb",
     "2b3b8c467ee7e678",
     "63b57632d83492d5",
@@ -6001,10 +5999,11 @@
     "cfa28f15c0988c47",
     "af51853751d21874",
     "33440e611a3567dd",
-    "ead9218631a10488"
+    "ead9218631a10488",
+    "0be2bd5b88b0b814",
+    "1820f5b10bd9ed76"
   ],
   "recent_titles": [
-    "MICRON $MU EXPECTS THE GLOBAL MARKET FOR HBM, THE STACKED CHIPS USED WITH AI PROCESSORS, TO TRIPLE FROM A YEAR EARLIER IN 2027 & REACH CLOSE TO $200B",
     "with Managed Agents on the Gemini API, one API call spins up a hosted Linux sandbox where agents can: - write & execute code - manage files & search the web - create triggers & run on schedules now you can manage & observe them in Google AI Studio ht",
     "MICRON $MU EXPECTS NEXT-GENERATION HBM4 SHIPMENTS TO SURPASS HBM3E IN EARLY 2027",
     "MICRON $MU HAS ABOUT $172B OF CONTRACTED FUTURE REVENUE STILL TO BE BOOKED; UP FROM ABOUT $150B LAST QTR.",
@@ -6153,6 +6152,7 @@
     "BREAKING: The S&P 500 rises above 7,300 for the first time since December 4th, now up +1.4% today. The Nasdaq 100 extends gains to +7% from its low seen 48 hours ago.",
     "Whale not even showing the CoT I wonder how it will perform on ExploitBench",
     "GPT-Live-1.2 is also better at reasoning through what you say and following spoken instructions—including how much detail you want and when it should chime in.",
-    "To use live video, start a voice conversation in ChatGPT on iOS or Android and tap the video icon in the top right. Once the session has started, you can have a conversation with ChatGPT about anything your camera sees."
+    "To use live video, start a voice conversation in ChatGPT on iOS or Android and tap the video icon in the top right. Once the session has started, you can have a conversation with ChatGPT about anything your camera sees.",
+    "If you limit the analysis to US developers, the new Astra model briefly overtook Opus 5.5 as the model with the most spend among these top labs. Developer spend tends to be more reactive to new model launches."
   ]
 }
