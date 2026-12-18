@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127255601294032952",
     "2127273333087773125",
     "2127290345956511986",
     "2127294666638839825",
@@ -2999,11 +2998,10 @@
     "2133993071616438339",
     "2133993902692548961",
     "2133985668544008598",
-    "2133997090019868976"
+    "2133997090019868976",
+    "2133996978984083925"
   ],
   "title_hashes": [
-    "5e58986996376697",
-    "fde755073dd8f233",
     "8526994e93b03742",
     "2ae43f17f18980bc",
     "e6168c5992453f57",
@@ -6001,10 +5999,11 @@
     "e8b3769839467163",
     "a2857bf4990f4e27",
     "7a5a70eba42a75f3",
-    "53b62a7029b60cdd"
+    "53b62a7029b60cdd",
+    "c9fca3505229dae6",
+    "7611e3da70908999"
   ],
   "recent_titles": [
-    "MICRON $MU EXPECTS GROSS MARGINS TO STAY NEAR 87% FOR THE REST OF FISCAL 2027, CFO MARK MURPHY SAID",
     "MICRON $MU SAID IT HAS NO LONG-TERM SUPPLY DEALS WITH CHINA-BASED CUSTOMERS CHINA 🇨🇳 IS A SINGLE-DIGIT % OF ITS FY27 REVENUE, DOWN FROM DOUBLE DIGITS A YEAR EARLIER CEO SAID WEAK CHINA CONSUMER DEMAN",
     "Micron CEO says export controls, licensing restrictions & weak consumer demand in China are hitting NAND harder than DRAM. Note: NAND accounts for nearly 100% of $SNDK’s revenue and 26% of $MU’s revenue.",
     "MICRON $MU SAYS ABOUT 80% OF ITS FISCAL 2027 VOLUME IS ALREADY COMMITTED UNDER CUSTOMER CONTRACTS, AND IT IS A SIMILAR STORY FOR 2028",
@@ -6153,6 +6152,7 @@
     "BREAKING: Nike, $NKE, is freezing hiring and cutting back on employee travel as the company struggles with declining sales, per Bloomberg.",
     "In case you’re wondering why Starship is made of stainless steel, which most people normally think of as too heavy for flying objects",
     "The Information | TITV | December 18, 2026",
-    "Apple Notes integration would be nice as well. The other AI apps already have this."
+    "Apple Notes integration would be nice as well. The other AI apps already have this.",
+    "Across key open-weight models, tokens are less expensive coming from a variety of inference providers than they are coming directly from the model maker."
   ]
 }
