@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127108500866126131",
-    "2127103635465064899",
     "2127112261907128468",
     "2127101001484443720",
     "2127117166172377465",
@@ -2999,12 +2997,11 @@
     "2133936825379020867",
     "2133938222455759022",
     "2133941125622943978",
-    "2133942980813975690"
+    "2133942980813975690",
+    "2133942286216024200",
+    "2133943700505886933"
   ],
   "title_hashes": [
-    "cade91892100346b",
-    "6272089d89963aa3",
-    "7059518ead651ae4",
     "c2387d43093386ec",
     "d0e4d6b22528c636",
     "6498c9f687efde00",
@@ -6001,11 +5998,12 @@
     "ad925fc43462345f",
     "30638943b1584d7b",
     "e00dceab16691b5a",
-    "fd081bf58f41576f"
+    "fd081bf58f41576f",
+    "37972bc0b74a6623",
+    "43bd02717e90c081",
+    "46755dfb8731a99f"
   ],
   "recent_titles": [
-    "Exclusive: Trump killed the federal EV tax credit, but a former Republican strategist is working to bring it back state by state.",
-    "Once again, the \"doomer\" trade is looking very nervous today. This is an incredibly dangerous market to have long-term short exposure to.",
     "SpaceX shares will be distributed a few days before Christmas",
     "President Trump just described lower-end chips approved for sale to China as “common,” while saying the U.S. fights “very hard” to keep “elite” chips like Nvidia’s Blackwell under American control.",
     "Great article from Perplexity Cofounder @randomjohnnyh on how he uses Perplexity as a coding agent and his vision for the future of software engineering",
@@ -6153,6 +6151,8 @@
     "BREAKING: US new building permits dropped -106,000 units in November, to an annualized rate of 1.19 million units, the lowest since April 2020. Excluding April 2020, this is the lowest level since April 2016.",
     "Tesla $TSLA shares are now up 13% for the week.",
     "UMICH CONSUMER SENTIMENT (DEC FINAL): 56.4 VS 55.7 EXPECTED 1-YEAR 🇺🇸 INFLATION EXPECTATIONS: 3.5% 5-YEAR 🇺🇸 INFLATION EXPECTATIONS: 3.2%",
-    "Sandisk $SNDK -10% Following $MU’s earnings call, where it said export controls, data center regulations & financing and weak consumer demand are hitting NAND demand harder than DRAM."
+    "Sandisk $SNDK -10% Following $MU’s earnings call, where it said export controls, data center regulations & financing and weak consumer demand are hitting NAND demand harder than DRAM.",
+    "Happy holidays from all of us at NVIDIA. 💚",
+    "Thanks to our friends at @pollenrobotics for joining in. 🦆🎄 Want a Microduck of your own?"
   ]
 }
