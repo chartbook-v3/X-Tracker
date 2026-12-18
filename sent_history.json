@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126854041284264021",
     "2126900633471246499",
     "2126907506936946723",
     "2126924681093554195",
@@ -2999,11 +2998,10 @@
     "2133851955281965554",
     "2133855151320674375",
     "2133855416308355453",
-    "2133860591869833295"
+    "2133860591869833295",
+    "2133866899113193680"
   ],
   "title_hashes": [
-    "069e2cde5b2bb03e",
-    "b2abb95c43bc4afc",
     "23a6a70b2e2fc84f",
     "d4ed4bebed0b549b",
     "427ba65007011e68",
@@ -6001,10 +5999,11 @@
     "b407a4cceab52acd",
     "4c80b5760569163e",
     "1edbf9486af8220c",
-    "d75d7e93eb8c7461"
+    "d75d7e93eb8c7461",
+    "fb2c72df054ea8e9",
+    "dc05063570352941"
   ],
   "recent_titles": [
-    "Landbase’s new Landmark AI extracts data from documents without generating text Here it checks 6 AI claims in 1.61s, flags 2 as unsupported & cites 4 50x faster than frontier LLMs in landbase’s benchmark & up to 190x cheaper on input tokens @danielsaks",
     "2027 peak capex seems full consensus now.",
     "This isn't a new idea. I wrote about it here, almost five years ago. The thing about expectations is that by the time they show up in the inflation data, you've already lost.",
     "Before the pandemic, the default was to eat it. You were afraid your competitors wouldn't follow and you'd lose customers. Now the default is to pass it through, because companies have learned two things.",
@@ -6153,6 +6152,7 @@
     "China’s Huawei aims to double its AI chip shipments to over 2 million units in 2027, per Reuters. However, limited chipmaking capacity and HBM shortages could constrain production.",
     "BOJ 🇯🇵 GOVERNOR UEDA SAYS THE BANK WILL CONTINUE RAISING RATES, BUT HAS NO SET PACE HE SAYS CURRENCY MOVES NOW HAVE A GREATER IMPACT ON INFLATION",
     "CITI SAYS CRYPTO ETFS ARE UNLIKELY TO SEE MEANINGFUL INFLOWS IN 2027 AS QUANTUM & AI-DRIVEN THREATS TO ENCRYPTION CLOUD THE OUTLOOK",
-    "Stifel on $NKE: Sales of Nike’s classic sneaker lines, including Hoops Classics and Chuck Taylor, are expected to fall from $13 billion at their peak to about $6 billion in FY27. That explains most of Nike’s revenue decline."
+    "Stifel on $NKE: Sales of Nike’s classic sneaker lines, including Hoops Classics and Chuck Taylor, are expected to fall from $13 billion at their peak to about $6 billion in FY27. That explains most of Nike’s revenue decline.",
+    "A quick heads-up for anyone who’s been wanting to try TrendSpider. They’re offering 7 days of free access to any plan as part of their Holiday Sale. If you decide to stick with it, you can save up to 72%."
   ]
 }
