@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127428798794875225",
     "2127435168239808898",
     "2127431063932948988",
     "2127441848339988867",
@@ -2999,11 +2998,10 @@
     "2134049815021687268",
     "2134050259126939930",
     "2134053666172940345",
-    "2134054864523051380"
+    "2134054864523051380",
+    "2134055186016645414"
   ],
   "title_hashes": [
-    "a4169254757c4ec4",
-    "880fb14eb2bffded",
     "ebe478090cd59116",
     "559efbd1cf9d686b",
     "e22ca3619733d839",
@@ -6001,10 +5999,11 @@
     "c6f7d3a42d05a7f2",
     "2b8ef66771119db5",
     "93daf58f0eb61b0f",
-    "64d6635751c6c7e5"
+    "64d6635751c6c7e5",
+    "a21b4e5ef9bb4ec9",
+    "bc7ce3e85ec81288"
   ],
   "recent_titles": [
-    "BREAKING: The US Military is currently planning for a potential military operation in Cuba, per CNN. Senior US military officials reportedly met this week to discuss the operation.",
     "Grog3D 3D Grounded Generation of Complete Scenes from Sparse Views paper: app:",
     "Tesla Reality View turns any scene into a winter wonderland",
     "try muse video 2 in muse!",
@@ -6153,6 +6152,7 @@
     "Tune in now to hear from Johnny Ho, Perplexity Cofounder, on how we made Perplexity the best coding agent",
     "Thanks for spending 2026 with AMD. We’re grateful to everyone who built with us, tried something new, or shared what they’d like to see next.",
     "Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours, on their custom chip architecture, which was outside our training data.",
-    "Starlink Mini V2 with integrated battery is awesome for any travel or hiking around the world"
+    "Starlink Mini V2 with integrated battery is awesome for any travel or hiking around the world",
+    "Trump said Friday that he would “like to” fire Fed governor Lisa Cook, days after a White House committee held a closed-door hearing on mortgage-fraud allegations against her that she declined to attend."
   ]
 }
