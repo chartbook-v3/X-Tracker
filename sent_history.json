@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126801264889487423",
     "2126803467662426393",
     "2126799446789034399",
     "2126801761520238718",
@@ -2999,11 +2998,10 @@
     "2133751013802668205",
     "2133761313339834412",
     "2133762006020915417",
-    "2133758369416527951"
+    "2133758369416527951",
+    "2133766137359806804"
   ],
   "title_hashes": [
-    "ce8c793c70089d62",
-    "8fdde6a464962650",
     "f6c3f1301f5068ec",
     "8932f106cc64bb6d",
     "193a611fca6d0613",
@@ -6001,10 +5999,11 @@
     "7264c0f21a45d6cc",
     "57d0599670a901cf",
     "df5a37464d96ac85",
-    "090ef9d43a0c144a"
+    "090ef9d43a0c144a",
+    "1819969cccc11387",
+    "b5ff4bb2045030e4"
   ],
   "recent_titles": [
-    "If businesses think their costs are going up, they raise prices before they even see the bills. If workers think everything's getting more expensive, they ask for bigger raises. Everybody acts on the expectation, and the expectation comes true.",
     "You all built some incredible things with OpenRouter this year. Together, you sent 3.2 quadrillion tokens across 956 models and 128 providers. That’s 27x last year’s volume. 🤯 To celebrate, we built you your own universe.",
     "🚨 MUSE LAUNCH ALERT🚨 you can now use uber eats in muse. order all the food you want, muse won’t judge [video by muse video 2]",
     "OpenRouter has processed 3.2 QUADRILLION AI tokens in 2026, 27x last year’s volume. That usage spans 956 AI models and 128 providers. It just launched its own version of Spotify Wrapped, letting users see how their AI usage ranks.",
@@ -6153,6 +6152,7 @@
     "The 3.6T will train from the beginning with double the context length of the 1.8T and hopefully almost double the unique tokens",
     "Global Central Bank Update: -The Bank of Japan hiked rates for the 7th time in the cycle with a 25 bps increase to 1.50%. This is their highest policy rate since 1995 but they remain far behind the curve.",
     "Further to the last post, the Bank of Japan hiked interest rates by 25 bps to their highest level in 31 years. #economy #markets #japan #boj",
-    "Higher inflation just ahead of the Bank of Japan's policy meeting: Japan's core inflation came in at 2.2%, with headline inflation at 2.5%, highlighting the risk of an adverse currency-price loop."
+    "Higher inflation just ahead of the Bank of Japan's policy meeting: Japan's core inflation came in at 2.2%, with headline inflation at 2.5%, highlighting the risk of an adverse currency-price loop.",
+    "BREAKING: The US Military is currently planning for a potential military operation in Cuba, per CNN. Senior US military officials reportedly met this week to discuss the operation."
   ]
 }
