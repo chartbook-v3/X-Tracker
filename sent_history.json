@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127430672633717186",
     "2127451004308471970",
     "2127460125287866480",
     "2127465612691566949",
@@ -2999,11 +2998,10 @@
     "2134060384978186638",
     "2133940891924545756",
     "2133982427290984929",
-    "2134049878493782407"
+    "2134049878493782407",
+    "2134064967015928063"
   ],
   "title_hashes": [
-    "2dd0cb2422644594",
-    "b2c3c4cf2546d81b",
     "43696ac2b205126f",
     "2930fc817f3fb633",
     "f2f5e77dfadf7b74",
@@ -6001,10 +5999,11 @@
     "0f1f87f0650a3ce2",
     "b12500275c19cf2e",
     "04e54c65b0fafb7c",
-    "58102e00bd6642b5"
+    "58102e00bd6642b5",
+    "d6131689733d0f8a",
+    "6c525cffb24206da"
   ],
   "recent_titles": [
-    "spoonful of sugar",
     "“Fully blown away. This is my new favorite model.”",
     "uh *looks around* it wasn’t us [made with muse video 2]",
     "China’s Huawei aims to double its AI chip shipments to over 2 million units in 2027, per Reuters. However, limited chipmaking capacity and HBM shortages could constrain production.",
@@ -6153,6 +6152,7 @@
     "Neuralink is helping people who have lost the connection from their mind to their body",
     "Global #ARglasses shipments are projected to reach 1.31M units in 2026, with Chinese brands shipping 1.02M units, up 85% YoY and capturing a 78% share.💡#TrendForce on the global near-eye display market size and competitive landscape:",
     "Happy to partner with Vantage on this. LLM Token Allocation for OpenRouter is now live!",
-    "Is OpenAI’s IPO a matter of when, not if? An Anthropic investor weighs in."
+    "Is OpenAI’s IPO a matter of when, not if? An Anthropic investor weighs in.",
+    "A milestone for the future of scientific discovery. AMD Chair and CEO Dr. @LisaSu celebrates Lux, the first system to come online as part of the Genesis Mission, and the collaboration helping bring this vision to life."
   ]
 }
