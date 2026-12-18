@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2126871221103133124",
     "2126883401353544080",
     "2126853663989887400",
     "2126887489541652689",
@@ -2999,11 +2998,10 @@
     "2133806261200433660",
     "2133799718363037751",
     "2133807162472223231",
-    "2133817255981203598"
+    "2133817255981203598",
+    "2133819638429462672"
   ],
   "title_hashes": [
-    "48973e2b4b1de553",
-    "3727fde2ff3515dd",
     "eb316375d55d1404",
     "7187a207f7ff30cf",
     "f4f4ae604a85228a",
@@ -6001,10 +5999,11 @@
     "0fd9c4378db7aee9",
     "c73ff6d7c4a55f91",
     "015c07c1bcc6aced",
-    "67550ead5a29bcc9"
+    "67550ead5a29bcc9",
+    "513db57f59eca97a",
+    "694af509fac19f96"
   ],
   "recent_titles": [
-    "Exclusive: Models from Anthropic, Google and Meta agents struggle with honesty, memory and social cues. According to a new Scale AI benchmark, even the top model solved just 51.8% of everyday general tasks.",
     "The revised FY2027 NDAA has stalled three times in the House, but its MATCH Act provisions could be reintroduced in 2027. If enacted, the controls could constrain China’s fab expansion in the near term.",
     "GTE has launched Edge, an AI agent for financial research and trading. It can analyze market data, track trader positioning, send market alerts and build custom dashboards from a single prompt.",
     "Yep and anyone who has studied the China grey market knew this already.",
@@ -6153,6 +6152,7 @@
     "As of tonight, ChatGPT has its own Apple Watch app and integrates with Contacts, HomeKit, Reminders and Alarms on the iPhone. OpenAI is systematically eliminating the reasons to use Siri on Apple’s own devices.",
     "Huawei aims to produce 2 million AI chips in 2027, but an HBM shortage has cast doubt on whether it can meet that target, Reuters reports.",
     "JPM cut CoWoS forecasts on slower $NVDA Rubin ramp, adjusted $AMZN demand, and TPU constraints. Offsets include upward revisions for MediaTek & $AVGO while $MSFT/ $META tempered on newer internal ASIC ramps slower.",
-    "tbh giving alysa liu a run for her money"
+    "tbh giving alysa liu a run for her money",
+    "Today's Key Events (All EST) — 12/18/2026 10:00: University Michigan Sentiment Final 13:00: US Baker Hughes Total Rig Count 16:00: Monthly OPEX (Triple Witch) Before Open 👇 07:00: Darden Restaurants (DRI) 07:00: Winnebago Industries (WGO) 09:15:"
   ]
 }
