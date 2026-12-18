@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127319845100544477",
     "2127325629343469951",
     "2127326600077443231",
     "2127339964656754785",
@@ -2999,11 +2998,10 @@
     "2134000130902966500",
     "2134006096109113682",
     "2134002681534722281",
-    "2133970639220314262"
+    "2133970639220314262",
+    "2134016302587035725"
   ],
   "title_hashes": [
-    "7c6dfd107eca3618",
-    "18a7f1f47bdd433b",
     "7499774a7cbaf958",
     "c9210b31d8f0038e",
     "3fcb947f5e65b14f",
@@ -6001,10 +5999,11 @@
     "200e34eee557f5ce",
     "ab875b55707140dd",
     "8a2d4d410d22f07f",
-    "7dec633bdebcb891"
+    "7dec633bdebcb891",
+    "f791df69d78964bb",
+    "1199c72e693d48a9"
   ],
   "recent_titles": [
-    "It was never in doubt. But the question people want about durability past 2028 will not be answered but is the catalyst for sentiment at the moment.",
     "Most memory LTAs are two years, which is why confidence seems baked for at least into 2028. Past that we will see but a growing consensus of those in procurment we talk to think specific parts of memory, namely HBM, continue to see price increases.",
     "This is interesting: The 26-week correlation between the US Dollar Index and the Semiconductor Index, SOX, is up to +0.28, its highest since March 2020. This marks a sharp reversal from the negative 26-week correlation of -0.45 recorded in June.",
     "Congratulations, Tesla Megapack team!",
@@ -6153,6 +6152,7 @@
     "PEAR-Go Learning to Use Robots Efficiently paper:",
     "We are going to see frontier labs (which includes Google) offer a wide range of specialty models (cyber, coding, legal, finance, etc) in order to offer enterprises a wide range of bundle options of model families and range of prices.",
     "Our $mu earnings note and analysis out for clients in Atlas.",
-    "Monday/Tuesday’s AI news covered here if you want to catch up on the whole week:"
+    "Monday/Tuesday’s AI news covered here if you want to catch up on the whole week:",
+    "We believe in the importance of preserving human understanding as we develop frontier AI. Even today, it's not always easy for researchers to determine what choices Codex made."
   ]
 }
