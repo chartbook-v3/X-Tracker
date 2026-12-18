@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127173725556805850",
     "2127188426923331619",
     "2127100998711972297",
     "2127200261739618540",
@@ -2999,11 +2998,10 @@
     "2133902666170572842",
     "2133959673988681911",
     "2133966959637397889",
-    "2133967319386730779"
+    "2133967319386730779",
+    "2133975468919673150"
   ],
   "title_hashes": [
-    "539c08c0d117f6ea",
-    "c4265451a4cd6f94",
     "ee88fb2284f98c68",
     "7195b60d26f82705",
     "dea2ec8784ada927",
@@ -6001,10 +5999,11 @@
     "68a30d914cf96fef",
     "ffce46258771d7d9",
     "f6f9aab997daa0bc",
-    "9eff65381a6ddd10"
+    "9eff65381a6ddd10",
+    "b93a4c99d38a9382",
+    "b793007f3aec06b7"
   ],
   "recent_titles": [
-    "We’re publishing our first Public Benefit Impact Report that shows how we’re working toward our mission of ensuring AGI benefits all of humanity.",
     "Micron expects industry DRAM shipment growth to slow from the high 20% range in 2026 to the low 20% range in 2027 and 2028, with NAND growth in the low-to-mid 20% range both years.",
     "4/ this model already powers millions of conversations in muse. huge amount of work from teams across meta on this one. more here →",
     "BREAKING: Nike stock, $NKE, falls after the company reports an -8% decline in North America revenue and a -29% decline in Greater China sales. Nike says sales declined in all of its major geographic markets.",
@@ -6153,6 +6152,7 @@
     "If you limit the analysis to US developers, the new Astra model briefly overtook Opus 5.5 as the model with the most spend among these top labs. Developer spend tends to be more reactive to new model launches.",
     "I like $intc’s prospects in the upcoming transition to silicon photonics.",
     "“Training”, not “pretraining”. “Pretraining” is such a dumb word.",
-    "Very impressive model production line!"
+    "Very impressive model production line!",
+    "Capy unveils Swarms, letting 100s of AI coding agents across multiple models work on a single goal - 400+ agent runs per human input - Shared state 400x faster than Git - 1000s of cloud VMs - Verified 1,000 security flaws across 100s of open-source repos"
   ]
 }
