@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127453205235642465",
     "2127430672633717186",
     "2127451004308471970",
     "2127460125287866480",
@@ -2999,11 +2998,10 @@
     "2134033548860620803",
     "2134060384978186638",
     "2133940891924545756",
-    "2133982427290984929"
+    "2133982427290984929",
+    "2134049878493782407"
   ],
   "title_hashes": [
-    "3eb551f62bc17076",
-    "03dfca8e4088dcb5",
     "2dd0cb2422644594",
     "b2c3c4cf2546d81b",
     "43696ac2b205126f",
@@ -6001,10 +5999,11 @@
     "dc37f474ad5bbc86",
     "23a5e012ffa97492",
     "0f1f87f0650a3ce2",
-    "b12500275c19cf2e"
+    "b12500275c19cf2e",
+    "04e54c65b0fafb7c",
+    "58102e00bd6642b5"
   ],
   "recent_titles": [
-    "Today's Key Events (All EST) — 12/18/2026 10:00: University Michigan Sentiment Final 13:00: US Baker Hughes Total Rig Count 16:00: Monthly OPEX (Triple Witch) Before Open 👇 07:00: Darden Restaurants (DRI) 07:00: Winnebago Industries (WGO) 09:15:",
     "spoonful of sugar",
     "“Fully blown away. This is my new favorite model.”",
     "uh *looks around* it wasn’t us [made with muse video 2]",
@@ -6153,6 +6152,7 @@
     "3/ dflash-2 speeds up generation, and we built muse-inference to make glimmer easier to run locally. weights are on and hugging face under apache 2.0. huge thanks to the teams across meta who built this! more on our research →",
     "Neuralink is helping people who have lost the connection from their mind to their body",
     "Global #ARglasses shipments are projected to reach 1.31M units in 2026, with Chinese brands shipping 1.02M units, up 85% YoY and capturing a 78% share.💡#TrendForce on the global near-eye display market size and competitive landscape:",
-    "Happy to partner with Vantage on this. LLM Token Allocation for OpenRouter is now live!"
+    "Happy to partner with Vantage on this. LLM Token Allocation for OpenRouter is now live!",
+    "Is OpenAI’s IPO a matter of when, not if? An Anthropic investor weighs in."
   ]
 }
