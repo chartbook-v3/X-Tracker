@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127123883446681774",
     "2127156067075608708",
     "2127137090274197907",
     "2127161122004643917",
@@ -2999,11 +2998,10 @@
     "2133963018396406133",
     "2133963505602855414",
     "2133964555923718517",
-    "2133963942745776573"
+    "2133963942745776573",
+    "2133964528694030813"
   ],
   "title_hashes": [
-    "d254e94b2ec4d761",
-    "a5102b3152854280",
     "d5f1c361c26340b2",
     "3b25c9fef7618aed",
     "a2f34fd3bf3910ff",
@@ -6001,10 +5999,11 @@
     "9b042868ab0105ee",
     "0fd5e76685869dc0",
     "2dae084efd03a46e",
-    "eb8c135aeb7e326a"
+    "eb8c135aeb7e326a",
+    "41043ff502fbff73",
+    "396d93f71cbdd74b"
   ],
   "recent_titles": [
-    "Microsoft left its paid Copilot seat count out of its October earnings report after disclosing it in each of the previous three quarters.",
     "US STOCKS CLOSE SHARPLY HIGHER S&P 500 +3.07% NASDAQ +4.12% DOW +2.1%",
     "BREAKING: Micron, $MU, reports record quarterly revenue of $63.6 billion, above expectations. This marks over +360% year-over-year revenue growth. The AI Revolution is in full swing.",
     "EVERY ONE OF MICRON'S $MU FOUR BUSINESS UNITS NOW HAS A GROSS MARGIN OF 83% OR HIGHER CORE DATA CENTER 90% MOBILE & CLIENT 90% AUTOMOTIVE & EMBEDDED 85% CLOUD MEMORY 83% A YEAR AGO THE HIGHEST WA",
@@ -6153,6 +6152,7 @@
     "GPT-Live-1.2 extends our full-duplex architecture to video. It continuously processes your speech and video while deciding when to speak, and can delegate more complex reasoning to our frontier models.",
     "Exclusive: Apollo and Goldman Sachs are designing an unusual debt structure to help Nvidia's $500 billion chip financing plan win over investors.",
     "Google DeepMind just dropped the benchmarks for Gemini Helium.",
-    "Gemini Helium combines best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks. It scores 55 at xhigh on the updated @ArtificialAnlys Intelligence Index (v5.1), leading its class."
+    "Gemini Helium combines best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks. It scores 55 at xhigh on the updated @ArtificialAnlys Intelligence Index (v5.1), leading its class.",
+    "The market is finding its confidence again. Yesterday's Senate testimony by Commerce Secretary Lutnick was a major hurdle for markets. However, we believe the best possible outcome was achieved from a market perspective."
   ]
 }
