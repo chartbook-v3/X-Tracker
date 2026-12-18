@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127065674820260048",
     "2127039481198887373",
     "2127065492393431175",
     "2127068635894030460",
@@ -2999,11 +2998,10 @@
     "2133895618863181995",
     "2133902631903039833",
     "2133904257699221883",
-    "2133907224070443010"
+    "2133907224070443010",
+    "2133909870705537208"
   ],
   "title_hashes": [
-    "ac2aa2f3d3b50d73",
-    "ba84f6ee08547999",
     "bf8a014ebb85254e",
     "766d863a1ce0b5c6",
     "3261cbe494da7147",
@@ -6001,10 +5999,11 @@
     "657ed4ed970080bd",
     "3d8f4343248998e2",
     "5f808b0e48c66c2c",
-    "6d6d8d85bfec087d"
+    "6d6d8d85bfec087d",
+    "0c1572f483c5c2af",
+    "240e7043eff7f08a"
   ],
   "recent_titles": [
-    "🚨 MODEL LAUNCH ALERT🚨 1/ we’re bringing muse realtime voice, the model powering voice in muse, to the api! it’s a conversational speech model on the pareto frontier that delegates to reasoning and agentic text backends, to deliver top-tier performance",
     "Powell made this point in 2022. Someone asked him what he'd look for to see whether expectations were coming unglued, and his answer was essentially that the point is not to see it, because by then it's too late.",
     "thanks to the ~1,500 of you for celebrating Gemini 4 with us last week from 3D on Neon and agentic video evals to a 3D-printed robot dog running Gemini on a Raspberry Pi we asked founders at Gemini 4 Night in San Francisco what changed when Gemini 4",
     "Anthropic just launched Quick Write, letting you use Claude to write and edit text by VOICE in almost any desktop app or website, alongside live translation in 50 languages on iPhone and Android.",
@@ -6153,6 +6152,7 @@
     "V4.1 1214 is already at 77T",
     "How has GPT-6.3 Astra performed in its first week? We looked at all spend on Anthropic, Google, and OpenAI models across OpenRouter. 6.3 Astra is approaching Gemini 4 Neon but is well behind Opus 5.5.",
     "BofA resumes cybersecurity coverage, ranked by upside: Buy $AKAM $145 (+29%) $S $40 (+25%) $NET $450 (+23%) $CRWD $295 (+22%) $PANW $560 (+20%) $CHKP $200 (+20%) $OKTA $250 (+17%) Neutral: $FTNT, $SAIL Underperform: $FSLY (-9%)",
-    "Morgan Stanley cuts its price target on Applied Digital $APLD to $22, saying that while its new 150MW lease offers better economics (14.2% estimated yield on capex vs."
+    "Morgan Stanley cuts its price target on Applied Digital $APLD to $22, saying that while its new 150MW lease offers better economics (14.2% estimated yield on capex vs.",
+    "BofA’s Hartnett says a contrarian “BUY SIGNAL” has triggered. 91% of global stock indexes are trading below both their 50- and 200-day moving averages."
   ]
 }
