@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127161122004643917",
-    "2127160325669621890",
     "2127160858908217393",
     "2127165008266318202",
     "2127165184905273754",
@@ -2999,12 +2997,11 @@
     "2133963942745776573",
     "2133964528694030813",
     "2133964878956187721",
-    "2133947927210897654"
+    "2133947927210897654",
+    "2133967746602037676",
+    "2133967275057418604"
   ],
   "title_hashes": [
-    "2890a3c443175ea0",
-    "995d1c8f89485656",
-    "a31bc4b79562cd98",
     "9a59ebfa776123b4",
     "e8cdcd2d462982d9",
     "a57611077a9b4d62",
@@ -6001,11 +5998,12 @@
     "879f0f9188a6830b",
     "15afb20200bf681c",
     "b7d77cdbe9fb9e2c",
-    "7020fef65bb34593"
+    "7020fef65bb34593",
+    "0e254e08a654a8c1",
+    "d26857351d6289e6",
+    "a028a06df34b574e"
   ],
   "recent_titles": [
-    "EVERY ONE OF MICRON'S $MU FOUR BUSINESS UNITS NOW HAS A GROSS MARGIN OF 83% OR HIGHER CORE DATA CENTER 90% MOBILE & CLIENT 90% AUTOMOTIVE & EMBEDDED 85% CLOUD MEMORY 83% A YEAR AGO THE HIGHEST WA",
-    "MICRON $MU EXPECTS ABOUT $24B OF CAPEX IN H1, & SAYS H2 SPENDING WILL BE HIGHER IT SPENT $11.7B IN THE QUARTER THAT JUST ENDED",
     "MICRON $MU SAYS WEAKNESS IN THE CONSUMER MARKET HAS HURT ITS DEMAND OUTLOOK, & IT IS MONITORING EXPORT CONTROL LICENSING & DATA CENTER REGULATIONS & FINANCING",
     "NIKE $NKE Q2’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $11.02B (Est. $11.09B) 🔴; -11% YoY 🔹 EPS: $0.37 (Est. $0.38) 🔴 🔹 Gross Margin: 40.8% (Est.",
     "BREAKING: Micron, $MU, increases its share buyback authorization by +$36 billion, crushing expectations of +$15 billion.",
@@ -6153,6 +6151,8 @@
     "Gemini Helium combines best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks. It scores 55 at xhigh on the updated @ArtificialAnlys Intelligence Index (v5.1), leading its class.",
     "The market is finding its confidence again. Yesterday's Senate testimony by Commerce Secretary Lutnick was a major hurdle for markets. However, we believe the best possible outcome was achieved from a market perspective.",
     "meet Gemini Helium, rolling out today in AI Studio & the Gemini API built for high-volume workloads, parallel subagents, and complex everyday tasks fewer tokens, faster turns, and minimal thinking is back",
-    "Stripe is testing a way for AI shopping agents to earn commissions on purchases they bring to retailers. The feature is still in preview, and merchants have to opt in and agree to the fees upfront. Read more:"
+    "Stripe is testing a way for AI shopping agents to earn commissions on purchases they bring to retailers. The feature is still in preview, and merchants have to opt in and agree to the fees upfront. Read more:",
+    "NIKE $NKE IS PLANNING A HIRING FREEZE AMID MARKET SHARE LOSSES: BLOOMBERG",
+    "BREAKING: The S&P 500 rises above 7,300 for the first time since December 4th, now up +1.4% today. The Nasdaq 100 extends gains to +7% from its low seen 48 hours ago."
   ]
 }
