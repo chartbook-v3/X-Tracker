@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127301073593602371",
     "2127300505143763248",
     "2127319162397794420",
     "2127319845100544477",
@@ -2999,10 +2998,10 @@
     "2133996978984083925",
     "2133996669989441597",
     "2134008547381846502",
-    "2134000130902966500"
+    "2134000130902966500",
+    "2134006096109113682"
   ],
   "title_hashes": [
-    "d3747ef1a3091b2f",
     "9a047b63f29f4c1e",
     "32fd94c09cc22a0b",
     "7c6dfd107eca3618",
@@ -6001,10 +6000,10 @@
     "bc56ee895100f17b",
     "74eeffa47ac0c0b2",
     "e9fbfad1ae4fd5bd",
-    "200e34eee557f5ce"
+    "200e34eee557f5ce",
+    "ab875b55707140dd"
   ],
   "recent_titles": [
-    "The S&P 500 gained 3.2% today, the 2nd biggest up day of the year (biggest was the 4.7% gain on Nov 23). Volatility cuts both ways and these big up days typically occur right near big down days.",
     "MICRON $MU SAYS MEMORY PRICES IN THE MARKET ARE NOW ABOVE THE PRICE CEILINGS IN ITS LONG-TERM CUSTOMER DEALS NEW DEALS CARRY EVEN HIGHER FLOORS & CEILINGS, & CUSTOMERS ARE ASKING FOR MORE DRAM & H",
     "New Signal or Noise: Lessons from the greatest to ever do it, the Oracle of Omaha... Video:",
     "It was never in doubt. But the question people want about durability past 2028 will not be answered but is the catalyst for sentiment at the moment.",
@@ -6153,6 +6152,7 @@
     "Across key open-weight models, tokens are less expensive coming from a variety of inference providers than they are coming directly from the model maker.",
     "Wonderful to be back at @ORNL today with @SecretaryWright, @RepChuck, Stephen Streiffer and @trish_damkroger to celebrate the launch of Lux, the first superintelligence system dedicated to the Genesis Mission, giving American scientists the compute to",
     "Bearish bets on regional banks are skyrocketing: The 5-day average of put option volume on the US Regional Banking ETF, $KRE, is up to $247 million, its highest since the March 2023 Banking Crisis.",
-    "PEAR-Go Learning to Use Robots Efficiently paper:"
+    "PEAR-Go Learning to Use Robots Efficiently paper:",
+    "We are going to see frontier labs (which includes Google) offer a wide range of specialty models (cyber, coding, legal, finance, etc) in order to offer enterprises a wide range of bundle options of model families and range of prices."
   ]
 }
