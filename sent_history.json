@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127160858908217393",
     "2127165008266318202",
     "2127165184905273754",
     "2127131211093229797",
@@ -2999,11 +2998,10 @@
     "2133964878956187721",
     "2133947927210897654",
     "2133967746602037676",
-    "2133967275057418604"
+    "2133967275057418604",
+    "2133966975332483583"
   ],
   "title_hashes": [
-    "9a59ebfa776123b4",
-    "e8cdcd2d462982d9",
     "a57611077a9b4d62",
     "cd4d291cfe5a6090",
     "bd2dfd4c45892419",
@@ -6001,10 +5999,11 @@
     "7020fef65bb34593",
     "0e254e08a654a8c1",
     "d26857351d6289e6",
-    "a028a06df34b574e"
+    "a028a06df34b574e",
+    "1a16b0880391529b",
+    "f68c441d1475a967"
   ],
   "recent_titles": [
-    "MICRON $MU SAYS WEAKNESS IN THE CONSUMER MARKET HAS HURT ITS DEMAND OUTLOOK, & IT IS MONITORING EXPORT CONTROL LICENSING & DATA CENTER REGULATIONS & FINANCING",
     "NIKE $NKE Q2’27 EARNINGS HIGHLIGHTS 🔹 Revenue: $11.02B (Est. $11.09B) 🔴; -11% YoY 🔹 EPS: $0.37 (Est. $0.38) 🔴 🔹 Gross Margin: 40.8% (Est.",
     "BREAKING: Micron, $MU, increases its share buyback authorization by +$36 billion, crushing expectations of +$15 billion.",
     "MICRON $MU EXPECTS THE GLOBAL MARKET FOR HBM, THE STACKED CHIPS USED WITH AI PROCESSORS, TO TRIPLE FROM A YEAR EARLIER IN 2027 & REACH CLOSE TO $200B",
@@ -6153,6 +6152,7 @@
     "meet Gemini Helium, rolling out today in AI Studio & the Gemini API built for high-volume workloads, parallel subagents, and complex everyday tasks fewer tokens, faster turns, and minimal thinking is back",
     "Stripe is testing a way for AI shopping agents to earn commissions on purchases they bring to retailers. The feature is still in preview, and merchants have to opt in and agree to the fees upfront. Read more:",
     "NIKE $NKE IS PLANNING A HIRING FREEZE AMID MARKET SHARE LOSSES: BLOOMBERG",
-    "BREAKING: The S&P 500 rises above 7,300 for the first time since December 4th, now up +1.4% today. The Nasdaq 100 extends gains to +7% from its low seen 48 hours ago."
+    "BREAKING: The S&P 500 rises above 7,300 for the first time since December 4th, now up +1.4% today. The Nasdaq 100 extends gains to +7% from its low seen 48 hours ago.",
+    "Whale not even showing the CoT I wonder how it will perform on ExploitBench"
   ]
 }
