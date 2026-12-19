@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127470174681067901",
     "2127475421830852976",
     "2127480633559543849",
     "2127482054468386835",
@@ -2999,11 +2998,10 @@
     "2133956079310471605",
     "2134079973451276393",
     "2134063058825711980",
-    "2134086245441806823"
+    "2134086245441806823",
+    "2134087586742452527"
   ],
   "title_hashes": [
-    "c0b87b2df143493b",
-    "8f53f08637dd7bd6",
     "7d4236d6db13343f",
     "6a48dfeca3f5c7fb",
     "53f2c466e1f268c9",
@@ -6001,10 +5999,11 @@
     "70b81afd63814faf",
     "607b6cfe45648df7",
     "a5c10aa6ccd33b53",
-    "60be524638522368"
+    "60be524638522368",
+    "cf817cf5680b274c",
+    "e864a59a876c1424"
   ],
   "recent_titles": [
-    "A quick heads-up for anyone who’s been wanting to try TrendSpider. They’re offering 7 days of free access to any plan as part of their Holiday Sale. If you decide to stick with it, you can save up to 72%.",
     "TRUMP TO HOST SOUTH KOREAN 🇰🇷 PRESIDENT LEE AT MAR-A-LAGO ON FRIDAY AFTERNOON",
     "ChatGPT is now on track to end 2026 with the top-ranked AI model, following the launch of GPT-6.3 Astra.",
     "GFHK: “The recent rebound in Micron shares is a selling opportunity.” Jeff Pu downgraded Micron.",
@@ -6153,6 +6152,7 @@
     "The 3Q26 global top 10 #ICdesign revenue rankings are out! Fueled by AI demand, combined sales surged 81% YoY to US$168.57B.",
     "November 5 (-4.4%) and November 20 (-3.7%): two of the worst days in the US stock market since 1989. November 23 (+4.7%) and December 17 (+3.2%): two of the best.",
     "True! I have immense respect for China.",
-    "I’ve become so dependent on Claude lately that I’m seriously reconsidering my trip to China. What if I go there and Anthropic suspends my Claude account? My life would be over."
+    "I’ve become so dependent on Claude lately that I’m seriously reconsidering my trip to China. What if I go there and Anthropic suspends my Claude account? My life would be over.",
+    "Amazon $AMZN plans to back 12 small modular reactors at Vistra’s $VST Beaver Valley nuclear plant near Pittsburgh, PA, to power its AI buildout. The X-Energy Xe-100 reactors will total up to 960 MW."
   ]
 }
