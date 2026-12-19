@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127604739336462664",
     "2127606738878874103",
     "2127607084657279066",
     "2127567726914986266",
@@ -2999,11 +2998,10 @@
     "2134150799324283342",
     "2134348104543486077",
     "2134363013197209989",
-    "2134366269470126244"
+    "2134366269470126244",
+    "2134357038318965088"
   ],
   "title_hashes": [
-    "dcb38f5aecde77c4",
-    "1b360babe8635b15",
     "7632820b37d875ab",
     "27353e4d465aeafa",
     "d9d2fd0dfcba8b28",
@@ -6001,10 +5999,11 @@
     "78166352964cc7b9",
     "024bd88e1d46132f",
     "f58eb2265662074a",
-    "a84c6256cb072ef3"
+    "a84c6256cb072ef3",
+    "4541d7255eadefc1",
+    "7986ad5d6259bdf7"
   ],
   "recent_titles": [
-    "I’ve concluded memory is too hard for the average investor to model in order to get conviction. You have to have very detailed assumptions of sku volume, price, margins, XB growth, etc.",
     "GPT-Live-1.2 extends our full-duplex architecture to video. It continuously processes your speech and video while deciding when to speak, and can delegate more complex reasoning to our frontier models.",
     "Exclusive: Apollo and Goldman Sachs are designing an unusual debt structure to help Nvidia's $500 billion chip financing plan win over investors.",
     "Google DeepMind just dropped the benchmarks for Gemini Helium.",
@@ -6153,6 +6152,7 @@
     "See live stats:",
     "Salesforce wanted to earn a cut when customers used Claude to do work in its apps. It eased the plan after customers questioned why they should pay both Salesforce and Anthropic, but uncertainty over the new fees has already cost Salesforce deals.",
     "If Anthropic monopolizes superintelligence, an Orwellian future is guaranteed.",
-    "An explosive, AI-led late-week equity rally lifted markets, accompanied by several notable economic and policy developments ... all ahead of a low-liquidity week with a full slate of data releases."
+    "An explosive, AI-led late-week equity rally lifted markets, accompanied by several notable economic and policy developments ... all ahead of a low-liquidity week with a full slate of data releases.",
+    "Spoiler - it’s because you have a lot of investors in semis (including memory) who have never covered it before and don’t understand it."
   ]
 }
