@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127482054468386835",
     "2127478499531477005",
     "2127404222089994523",
     "2127480431457251787",
@@ -2999,10 +2998,10 @@
     "2134086245441806823",
     "2134087586742452527",
     "2134074884494106852",
-    "2134056646284366129"
+    "2134056646284366129",
+    "2134087909200502850"
   ],
   "title_hashes": [
-    "20202edecf6ec8c0",
     "c152e5be7c08de83",
     "375f7206a102a9fe",
     "07b749dca37159d6",
@@ -6001,10 +6000,10 @@
     "e219da63ab9dc9ad",
     "be6623abc1648535",
     "d4de73f465574230",
-    "b930617b9a1a6aad"
+    "b930617b9a1a6aad",
+    "2ce13ee228f2ba18"
   ],
   "recent_titles": [
-    "GFHK: “The recent rebound in Micron shares is a selling opportunity.” Jeff Pu downgraded Micron.",
     "Micron $MU bought back 25M shares for $19 Billion in 7 trading days at an avg. $765/share. That’s 2% of the company & over 2x its buyback spending in the prior 8 fiscal years combined.",
     "Japan 🇯🇵 unveiled its first data center action plan amid local pushback, targeting 20+ GW of new capacity by FY2035. 1. Clearer data center building classifications 2.",
     "UBS GLOBAL WEALTH MANAGEMENT CUTS ITS END-2027 S&P 500 TARGET TO 7,700 FROM 8,200, CITING AI SPENDING WORRIES, CYBER RISKS AND A HAWKISH FED",
@@ -6153,6 +6152,7 @@
     "I’ve become so dependent on Claude lately that I’m seriously reconsidering my trip to China. What if I go there and Anthropic suspends my Claude account? My life would be over.",
     "Amazon $AMZN plans to back 12 small modular reactors at Vistra’s $VST Beaver Valley nuclear plant near Pittsburgh, PA, to power its AI buildout. The X-Energy Xe-100 reactors will total up to 960 MW.",
     "Cardea Learning How Much Robot Policies Should Rely on Imagination paper:",
-    "We built 12 engineering Teammates you can start using today. Each one is an agent with a specific job, running in a cloud sandbox connected to your GitHub, Linear, Datadog, Sentry and the rest of your stack."
+    "We built 12 engineering Teammates you can start using today. Each one is an agent with a specific job, running in a cloud sandbox connected to your GitHub, Linear, Datadog, Sentry and the rest of your stack.",
+    "Security spending to the moon."
   ]
 }
