@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127492728032288899",
     "2127486983433814464",
     "2127484347448172987",
     "2127498902857236819",
@@ -2999,11 +2998,10 @@
     "2134087909200502850",
     "2134094124638928985",
     "2134094308823159053",
-    "2134093053988155542"
+    "2134093053988155542",
+    "2134088356174921739"
   ],
   "title_hashes": [
-    "dfef4020df03b945",
-    "f1cb898d9e6a837b",
     "1ff9d7c2e862816c",
     "e7201f2e0aaa74a8",
     "43103dc796b8daf0",
@@ -6001,10 +5999,11 @@
     "eaf40dbe4585fd70",
     "953fd0c8feefb548",
     "26c7050d14e0a293",
-    "ef47de57d87a3eb2"
+    "ef47de57d87a3eb2",
+    "7440e06db38b143f",
+    "79e2b515d2877a31"
   ],
   "recent_titles": [
-    "The EU 🇪🇺 is considering making it harder for Netflix, Amazon and Disney to meet their European content quotas using Hollywood movies produced in Britain, the FT reports.",
     "MICHAEL BURRY's $NVDA CALLS ARE OUT-OF-THE-MONEY LEAPS THAT EXPIRE IN 2028 & 2029, PER BUSINESS INSIDER",
     "Jefferies sees “compelling upside” in $GOOGL after a 30% drop from its May high, saying fears of AI disrupting Google Search are overdone.",
     "They will finally open source their crown jewel Their KV cache offloading system (to SSDs)",
@@ -6153,6 +6152,7 @@
     "Security spending to the moon.",
     "Tesla self-driving is incredible",
     "Creator monetization is getting better",
-    "US homebuilder sentiment is approaching crisis levels: The NAHB Housing Market Index fell -1 point in December, to 24, its lowest since December 2011."
+    "US homebuilder sentiment is approaching crisis levels: The NAHB Housing Market Index fell -1 point in December, to 24, its lowest since December 2011.",
+    "Helium is pareto-mogging on our internal Frontier Knowledge Work. Try it out now on Perplexity (on model selector inside both Ask and Computer modes)."
   ]
 }
