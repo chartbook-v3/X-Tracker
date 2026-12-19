@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127600558349692976",
     "2127604739336462664",
     "2127606738878874103",
     "2127607084657279066",
@@ -2999,11 +2998,10 @@
     "2134353820587360488",
     "2134150799324283342",
     "2134348104543486077",
-    "2134363013197209989"
+    "2134363013197209989",
+    "2134366269470126244"
   ],
   "title_hashes": [
-    "d03074bd1a63ac83",
-    "be46d6bbc4921f1c",
     "dcb38f5aecde77c4",
     "1b360babe8635b15",
     "7632820b37d875ab",
@@ -6001,10 +5999,11 @@
     "273eec1867769d08",
     "53095cbfd68d48aa",
     "78166352964cc7b9",
-    "024bd88e1d46132f"
+    "024bd88e1d46132f",
+    "f58eb2265662074a",
+    "a84c6256cb072ef3"
   ],
   "recent_titles": [
-    "$GOOGL LAUNCHED GEMINI HELIUM, PRICED 25% BELOW COMPARABLE MODELS FROM OPENAI & ANTHROPIC Google’s internal tests vs.",
     "I’ve concluded memory is too hard for the average investor to model in order to get conviction. You have to have very detailed assumptions of sku volume, price, margins, XB growth, etc.",
     "GPT-Live-1.2 extends our full-duplex architecture to video. It continuously processes your speech and video while deciding when to speak, and can delegate more complex reasoning to our frontier models.",
     "Exclusive: Apollo and Goldman Sachs are designing an unusual debt structure to help Nvidia's $500 billion chip financing plan win over investors.",
@@ -6153,6 +6152,7 @@
     "⁠If you’ve been wanting to give TrendSpider a shot for charting and market research, they’re offering a 7-day trial on any plan for $5. You just have to start your trial by Sunday night and you also get up to 71% off if you decide to stick with it.",
     "See live stats:",
     "Salesforce wanted to earn a cut when customers used Claude to do work in its apps. It eased the plan after customers questioned why they should pay both Salesforce and Anthropic, but uncertainty over the new fees has already cost Salesforce deals.",
-    "If Anthropic monopolizes superintelligence, an Orwellian future is guaranteed."
+    "If Anthropic monopolizes superintelligence, an Orwellian future is guaranteed.",
+    "An explosive, AI-led late-week equity rally lifted markets, accompanied by several notable economic and policy developments ... all ahead of a low-liquidity week with a full slate of data releases."
   ]
 }
