@@ -95,7 +95,7 @@ X_VIP_PROFILES = {
     "gavinsbaker": "X ｜ 개빈 베이커(아트레이디스 경영총괄 CIO)",
     "markzandi": "X ｜ 마크 잔디(무디스 애널리틱스 수석 이코노미스트)",
     "sean_________": "X ｜ 션(The Cleanest Setup · TMT·반도체 리서치 트레이더)",
-    "realnickmugalli": "X ｜ 니콜라스 무갈리(월드트레이드증권 CEO · TMT·네오클라우드)",
+    "realnickmugalli": "X ｜ 니콜라스 무갈리(TMT, 네오클라우드)",
     # 3. AI 연구자 · 빌더 · 뉴스 큐레이터 (8명)
     "karpathy": "X ｜ 안드레이 카파시(앤트로픽 사전학습 연구원)",
     "jeffdean": "X ｜ 제프 딘(디스커버리 루프 공동창립자·CEO)",
