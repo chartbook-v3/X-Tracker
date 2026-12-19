@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127598572006744189",
     "2127598676520435854",
     "2127461414310945275",
     "2127593658778313032",
@@ -2999,10 +2998,10 @@
     "2134337018125836340",
     "2134344201978659007",
     "2134344314343850126",
-    "2134343791679312062"
+    "2134343791679312062",
+    "2134348402674766170"
   ],
   "title_hashes": [
-    "2c21f7307aa921c4",
     "82df1f981524658b",
     "a51e0225fda8435f",
     "aa242fb657736dbb",
@@ -6001,10 +6000,10 @@
     "0575e9a163f21ae2",
     "3e11701343475533",
     "3b758e325b789bfe",
-    "7fd7840529f0260f"
+    "7fd7840529f0260f",
+    "1274110aadced6a8"
   ],
   "recent_titles": [
-    "TREASURY SECRETARY BESSENT SAID HE'S UPSET THAT COMMERCE SECRETARY LUTNICK BLAMED HIM YESTERDAY, THE WSJ REPORTS",
     "The Senate passes the first new farm bill since 2018, sending the five-year bill to Trump’s desk. > Allows year-round E15 gasoline sales nationwide > Delays new state SNAP cost-sharing rules by 2 years > Lets SNAP recipients buy rotisserie chickens",
     "Glean pioneered AI-powered search for the workplace. Now Anthropic, OpenAI and major software companies offer similar tools, while the companies that control much of the data Glean searches are tightening access.",
     "ChatGPT can now see what you see. OpenAI launched GPT-Live-1.2, letting users video chat with ChatGPT through their phone camera or by sharing their screen. It's now the default voice model for paid users.",
@@ -6153,6 +6152,7 @@
     "There has always been strong arguments for open research and open models. But the need is stronger than ever.",
     "7 months ago…",
     "May need to have a real conversation about what it means to be competitive. The basis of competing in AI infra is now the full system.",
-    "Observationally, it’s interesting what drives me to go from iPhone Duo folded to unfolded. When @mweinbach sends me something unfold worthy I just respond “unfolding” lol."
+    "Observationally, it’s interesting what drives me to go from iPhone Duo folded to unfolded. When @mweinbach sends me something unfold worthy I just respond “unfolding” lol.",
+    "The greatest trick Anthropic pulled was defining competition (“racing”) as a core safety problem. Once that frame is locked in, every anti-competitive move becomes a safety measure by definition. Their monopoly is necessary for your protection."
   ]
 }
