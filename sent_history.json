@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127631975569903791",
     "2127632337513140249",
     "2127635994862408103",
     "2127639667273244939",
@@ -2999,10 +2998,10 @@
     "2134415940406440421",
     "2134416152420131083",
     "2134429297074925976",
-    "2134430783687499789"
+    "2134430783687499789",
+    "2134429057412694233"
   ],
   "title_hashes": [
-    "2081222a3d9fd18d",
     "9e6e105b4ab029e8",
     "4e3306d520c589ac",
     "dc926ef08c5c250a",
@@ -6001,10 +6000,10 @@
     "21422fbf7c773561",
     "708bda9174a548d4",
     "51a3e9d2fba991bd",
-    "4af9f496c4af50da"
+    "4af9f496c4af50da",
+    "1a3a11cfc4d22407"
   ],
   "recent_titles": [
-    "If you limit the analysis to US developers, the new Astra model briefly overtook Opus 5.5 as the model with the most spend among these top labs. Developer spend tends to be more reactive to new model launches.",
     "I like $intc’s prospects in the upcoming transition to silicon photonics.",
     "“Training”, not “pretraining”. “Pretraining” is such a dumb word.",
     "Very impressive model production line!",
@@ -6153,6 +6152,7 @@
     "Please tell anyone you know who has children about this",
     "Arguing with fools is pointless. I have run this experiment many times 😂",
     "There is some chance Starship will fly tomorrow if weather trends positive",
-    "Regarding Grok Bot usage limits, we are operating under the principle that either revenue must be at least break even or the user must allow Grok to train on the data."
+    "Regarding Grok Bot usage limits, we are operating under the principle that either revenue must be at least break even or the user must allow Grok to train on the data.",
+    "Tesla’s contribution to Texas"
   ]
 }
