@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127529913250898120",
     "2127541388502053091",
     "2127552735553978816",
     "2127550465139487226",
@@ -2999,10 +2998,10 @@
     "2134151355094782252",
     "2134146785245540828",
     "2134179540150935869",
-    "2134178619870396676"
+    "2134178619870396676",
+    "2134182255908315637"
   ],
   "title_hashes": [
-    "e917a933fadf1fab",
     "d9cb6bdaf97c174c",
     "d365a8836b947fd9",
     "f7c0806966683f7c",
@@ -6001,10 +6000,10 @@
     "163955cc2b0d6ab3",
     "196cf1e59965d3b4",
     "4b886c566db06465",
-    "bb43dd6933b39fce"
+    "bb43dd6933b39fce",
+    "d25f63e2441718be"
   ],
   "recent_titles": [
-    "General Motors $GM will make Tomahawk cruise missile components for Raytheon, supporting a seven-year, $22.9 billion contract to accelerate Tomahawk production.",
     "Within the OpenAI model family, GPT-6.3 Astra has captured spend share much more quickly than 6.2 Astra or 6.2 Sol did. It has a strong chance to be the top model by spend across OpenAI in the coming days. 4/4",
     "White House adviser Hassett: - Trailing 6-month headline CPI was only 1.9% - “Lots of good news” on forward inflation - Job market is close to full employment - Natural for growth to slow somewhat at full employment - There’s an argument for the Fed to hold, c",
     "Nvidia has rarely been this volatile: Nvidia’s, $NVDA, 30-day realized volatility is up to 117, its highest since April 2020. This figure has more than quadrupled since October.",
@@ -6153,6 +6152,7 @@
     "In the past, the blast radius of these “safeguards” has been way too large, creating issues even for AI or other work that is not directly competitive with Anthropic. For example, @TimSweeneyEpic got his account suspended for doing math research!",
     "Spin up Prime Agent, the harness INTELLECT-4 was co-trained with, on your OpenRouter key: $ curl -fsSL | bash $ ori prime-agent --model prime-intellect/intellect-4",
     "skydive for windows:",
-    "Seriously. Just “training”, it’s cleaner. How can you have pre-training and post-training, but never actually train 🤡"
+    "Seriously. Just “training”, it’s cleaner. How can you have pre-training and post-training, but never actually train 🤡",
+    "sometimes it’s hard to tell the difference between muse video 2 and real footage"
   ]
 }
