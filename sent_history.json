@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127549122920194542",
-    "2127552639508640090",
     "2127548496731664427",
     "2127510872025100400",
     "2127565223901233165",
@@ -2999,10 +2997,11 @@
     "2134183718164242605",
     "2134185146978902229",
     "2134182786848444905",
-    "2134202384939368791"
+    "2134202384939368791",
+    "2134218821343047816",
+    "2134218826111955113"
   ],
   "title_hashes": [
-    "36b8bcf4632228a5",
     "b740a30c4b48b592",
     "df9c724d0f6b18f7",
     "9f305d9925868c18",
@@ -6001,10 +6000,10 @@
     "d7627b3368a7275f",
     "015024051080e245",
     "f529f18b6811b2a4",
-    "790915e4963f1bfa"
+    "790915e4963f1bfa",
+    "84a1277fadca84bc"
   ],
   "recent_titles": [
-    "US 🇺🇸 Q3 CURRENT ACCOUNT DEFICIT: $361.4 BILLION EST. $320 BILLION PRIOR $260 BILLION (REVISED UP FROM $246.0 BILLION)",
     "FED'S WILLIAMS: THE CURRENT OUTLOOK DOES IMPLY HIGHER RATES, & POLICY NEEDS TO BE MORE RESTRICTIVE TO BALANCE ACTIVITY",
     "From Bloomberg. #markets #stocks #investing #investors",
     "\"In our production LLM serving deployment, a dedicated 300-node 3FS instance stores ~100 PiB of KVCache.",
@@ -6153,6 +6152,7 @@
     "listen to Jim apples!",
     "there’s never been a better time to build and create",
     "wait I think this could be a movie",
-    "very much looking forward to the future of dynamic AI-powered presentations and meetings"
+    "very much looking forward to the future of dynamic AI-powered presentations and meetings",
+    "Anthropic’s full announcement⁠:"
   ]
 }
