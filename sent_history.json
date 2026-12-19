@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127537949768372703",
     "2127539856800989584",
     "2127529913250898120",
     "2127541388502053091",
@@ -2999,10 +2998,10 @@
     "2134129929541259409",
     "2134146781516882116",
     "2134151355094782252",
-    "2134146785245540828"
+    "2134146785245540828",
+    "2134179540150935869"
   ],
   "title_hashes": [
-    "9b6fe3ad23c3044f",
     "f0b0161805fdd790",
     "77e14d745b106cf5",
     "e917a933fadf1fab",
@@ -6001,10 +6000,10 @@
     "31033c5dee9ec59d",
     "2c16f27eb0e58c70",
     "1ba2a32f287fdecc",
-    "163955cc2b0d6ab3"
+    "163955cc2b0d6ab3",
+    "196cf1e59965d3b4"
   ],
   "recent_titles": [
-    "Morgan Stanley cuts its price target on Applied Digital $APLD to $22, saying that while its new 150MW lease offers better economics (14.2% estimated yield on capex vs.",
     "BofA’s Hartnett says a contrarian “BUY SIGNAL” has triggered. 91% of global stock indexes are trading below both their 50- and 200-day moving averages.",
     "General Motors $GM will make Tomahawk cruise missile components for Raytheon, supporting a seven-year, $22.9 billion contract to accelerate Tomahawk production.",
     "Within the OpenAI model family, GPT-6.3 Astra has captured spend share much more quickly than 6.2 Astra or 6.2 Sol did. It has a strong chance to be the top model by spend across OpenAI in the coming days. 4/4",
@@ -6153,6 +6152,7 @@
     "Elad Gil has a knack for predicting the future.",
     "Prime Intellect’s INTELLECT-4 is live on OpenRouter! Post trained from DeepSeek V4 Flash Base as a native recursive language model that acts by writing python code.",
     "In the past, the blast radius of these “safeguards” has been way too large, creating issues even for AI or other work that is not directly competitive with Anthropic. For example, @TimSweeneyEpic got his account suspended for doing math research!",
-    "Spin up Prime Agent, the harness INTELLECT-4 was co-trained with, on your OpenRouter key: $ curl -fsSL | bash $ ori prime-agent --model prime-intellect/intellect-4"
+    "Spin up Prime Agent, the harness INTELLECT-4 was co-trained with, on your OpenRouter key: $ curl -fsSL | bash $ ori prime-agent --model prime-intellect/intellect-4",
+    "skydive for windows:"
   ]
 }
