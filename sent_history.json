@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127620064845213729",
-    "2127443877590401493",
     "2127481816756216165",
     "2127561640724091306",
     "2127570192616280114",
@@ -2999,11 +2997,11 @@
     "2134385177992237132",
     "2134391464469696778",
     "2134383353096982563",
-    "2134389680648978600"
+    "2134389680648978600",
+    "2134415601892540529",
+    "2134415940406440421"
   ],
   "title_hashes": [
-    "fad902c33cee7ff8",
-    "71cdbfd3444ef935",
     "f7b2b11d6c730a63",
     "ec4d34fa5e7e0af6",
     "9e1596d55c52507d",
@@ -6001,11 +5999,11 @@
     "4e10a9b2c22d618d",
     "3c8e34e3fabf1c93",
     "db6fdd0341f5d48a",
-    "c2e0ff664fbe3cef"
+    "c2e0ff664fbe3cef",
+    "8ecd3faced0f3e2e",
+    "c15d6a8961cb7cb2"
   ],
   "recent_titles": [
-    "NIKE $NKE IS PLANNING A HIRING FREEZE AMID MARKET SHARE LOSSES: BLOOMBERG",
-    "BREAKING: The S&P 500 rises above 7,300 for the first time since December 4th, now up +1.4% today. The Nasdaq 100 extends gains to +7% from its low seen 48 hours ago.",
     "Whale not even showing the CoT I wonder how it will perform on ExploitBench",
     "GPT-Live-1.2 is also better at reasoning through what you say and following spoken instructions—including how much detail you want and when it should chime in.",
     "To use live video, start a voice conversation in ChatGPT on iOS or Android and tap the video icon in the top right. Once the session has started, you can have a conversation with ChatGPT about anything your camera sees.",
@@ -6153,6 +6151,8 @@
     "What I'm talking about here is the Moravec Paradox, which roboticist Hans Moravec formulated in 1988.",
     "What are you building with Gemini this weekend?",
     "They don't want to do it, but they definitely can.",
-    "Exactly. The cult behind the doomer neurosis."
+    "Exactly. The cult behind the doomer neurosis.",
+    "Starship Flight 16 preparing for launch on Monday",
+    "Please tell anyone you know who has children about this"
   ]
 }
