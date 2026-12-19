@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127576034480648386",
     "2127568473953898531",
     "2127515267332735038",
     "2127558407578144801",
@@ -2999,10 +2998,10 @@
     "2134048498387739077",
     "2134261314658726157",
     "2134294153320161499",
-    "2134293607783756141"
+    "2134293607783756141",
+    "2134146787988619545"
   ],
   "title_hashes": [
-    "fc2e247ddc289e66",
     "cfa4816622b1e04f",
     "a92e21b5313f057b",
     "abc70d4aa76d4b44",
@@ -6001,10 +6000,10 @@
     "2409e3dfbed2f7e5",
     "242fdeaa9325d8fd",
     "2f872f47ad39218b",
-    "3c196e18f9c89b99"
+    "3c196e18f9c89b99",
+    "3417c2dfefd885b6"
   ],
   "recent_titles": [
-    "BREAKING: Bitcoin falls below $44,000 and ETH nears $1,400 as selling pressure returns to crypto.",
     "Tether just released an open-source AI inference engine that can generate AI responses up to 2.6x as fast using the same Nvidia GPUs.",
     "These are board rules, not laws or some other code, and the board created them, so the board can change them however they want. It's highly unusual to see a Fed process dispute play out in public to the extent this is playing out now.",
     "Model spend can take more than a week to ramp up. When comparing the first 7 days of each flagship model, 6.3 Astra is a clear second. 2/4",
@@ -6153,6 +6152,7 @@
     "As Anthropic heads to all time highs, here’s what Wall Street thinks about the company: $ANT",
     "Astra 6.3 has surpassed 2T tokens of usage on Perplexity. Sometimes it gives you crazy outputs that’s hard to believe. Here’s a Wild West film demo it built in 8 hours in Unreal engine, about $1780 in Perplexity Computer credits.",
     "BREAKING: The S&P Global US Manufacturing PMI index fell -1.6 points in December, to 52.2, its lowest since February. This marks its 2nd consecutive monthly decline, totaling -3.7 points, the largest 2-month decline since June 2023.",
-    "Fantastic op-ed in the @washingtonpost The tide is turning against regulatory capture. I do not want to live in a world where only a few frontier model companies shape every aspect of America."
+    "Fantastic op-ed in the @washingtonpost The tide is turning against regulatory capture. I do not want to live in a world where only a few frontier model companies shape every aspect of America.",
+    "Read more:"
   ]
 }
