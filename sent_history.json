@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127606738878874103",
     "2127607084657279066",
     "2127567726914986266",
     "2127612364896026629",
@@ -2999,10 +2998,10 @@
     "2134348104543486077",
     "2134363013197209989",
     "2134366269470126244",
-    "2134357038318965088"
+    "2134357038318965088",
+    "2134374896193171820"
   ],
   "title_hashes": [
-    "7632820b37d875ab",
     "27353e4d465aeafa",
     "d9d2fd0dfcba8b28",
     "665dd3f56fafe752",
@@ -6001,10 +6000,10 @@
     "f58eb2265662074a",
     "a84c6256cb072ef3",
     "4541d7255eadefc1",
-    "7986ad5d6259bdf7"
+    "7986ad5d6259bdf7",
+    "6b64eafe47ae5a06"
   ],
   "recent_titles": [
-    "GPT-Live-1.2 extends our full-duplex architecture to video. It continuously processes your speech and video while deciding when to speak, and can delegate more complex reasoning to our frontier models.",
     "Exclusive: Apollo and Goldman Sachs are designing an unusual debt structure to help Nvidia's $500 billion chip financing plan win over investors.",
     "Google DeepMind just dropped the benchmarks for Gemini Helium.",
     "Gemini Helium combines best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks. It scores 55 at xhigh on the updated @ArtificialAnlys Intelligence Index (v5.1), leading its class.",
@@ -6153,6 +6152,7 @@
     "Salesforce wanted to earn a cut when customers used Claude to do work in its apps. It eased the plan after customers questioned why they should pay both Salesforce and Anthropic, but uncertainty over the new fees has already cost Salesforce deals.",
     "If Anthropic monopolizes superintelligence, an Orwellian future is guaranteed.",
     "An explosive, AI-led late-week equity rally lifted markets, accompanied by several notable economic and policy developments ... all ahead of a low-liquidity week with a full slate of data releases.",
-    "Spoiler - it’s because you have a lot of investors in semis (including memory) who have never covered it before and don’t understand it."
+    "Spoiler - it’s because you have a lot of investors in semis (including memory) who have never covered it before and don’t understand it.",
+    "Gearing up for the youngest daughter’s graduation from the school with the best ocean views in the country."
   ]
 }
