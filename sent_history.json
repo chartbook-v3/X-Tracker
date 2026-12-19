@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127566475669942559",
     "2127563830716707021",
     "2127576034480648386",
     "2127568473953898531",
@@ -2999,11 +2998,10 @@
     "2133962636056559676",
     "2134033226142503079",
     "2134048498387739077",
-    "2134261314658726157"
+    "2134261314658726157",
+    "2134294153320161499"
   ],
   "title_hashes": [
-    "2a9076a28a7c242c",
-    "1ef2ceb406897eee",
     "5999869b0ab190bc",
     "6d6b669429318d47",
     "fc2e247ddc289e66",
@@ -6001,10 +5999,11 @@
     "64fd86d4d0d1a71a",
     "1cb9ca1bda1901da",
     "df856a178edda3fb",
-    "3c7777b7f4a1dd12"
+    "3c7777b7f4a1dd12",
+    "2409e3dfbed2f7e5",
+    "242fdeaa9325d8fd"
   ],
   "recent_titles": [
-    "On CNBC, NY Fed President John Williams says he had expected to be able to serve 10 years as the bank's CEO.",
     "Crypto is under pressure again today, with Bitcoins rent trading below $44,000. (CNBC chart below.) #crypto #bitcoin #markets",
     "BREAKING: Bitcoin falls below $44,000 and ETH nears $1,400 as selling pressure returns to crypto.",
     "Tether just released an open-source AI inference engine that can generate AI responses up to 2.6x as fast using the same Nvidia GPUs.",
@@ -6153,6 +6152,7 @@
     "Micron CEO: we delivered exceptional results above what we guided and guided higher for Feb quarter $MU -10%",
     "Bernstein is a bingo on $NVDA A MUST read!! @Srasgon",
     "As Anthropic heads to all time highs, here’s what Wall Street thinks about the company: $ANT",
-    "Astra 6.3 has surpassed 2T tokens of usage on Perplexity. Sometimes it gives you crazy outputs that’s hard to believe. Here’s a Wild West film demo it built in 8 hours in Unreal engine, about $1780 in Perplexity Computer credits."
+    "Astra 6.3 has surpassed 2T tokens of usage on Perplexity. Sometimes it gives you crazy outputs that’s hard to believe. Here’s a Wild West film demo it built in 8 hours in Unreal engine, about $1780 in Perplexity Computer credits.",
+    "BREAKING: The S&P Global US Manufacturing PMI index fell -1.6 points in December, to 52.2, its lowest since February. This marks its 2nd consecutive monthly decline, totaling -3.7 points, the largest 2-month decline since June 2023."
   ]
 }
