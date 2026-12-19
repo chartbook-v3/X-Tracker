@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127561640724091306",
-    "2127570192616280114",
     "2127631975569903791",
     "2127632337513140249",
     "2127635994862408103",
@@ -2999,12 +2997,11 @@
     "2134389680648978600",
     "2134415601892540529",
     "2134415940406440421",
-    "2134416152420131083"
+    "2134416152420131083",
+    "2134429297074925976",
+    "2134430783687499789"
   ],
   "title_hashes": [
-    "ec4d34fa5e7e0af6",
-    "9e1596d55c52507d",
-    "b76aafb9315dc566",
     "2081222a3d9fd18d",
     "9e6e105b4ab029e8",
     "4e3306d520c589ac",
@@ -6001,11 +5998,12 @@
     "c2e0ff664fbe3cef",
     "8ecd3faced0f3e2e",
     "c15d6a8961cb7cb2",
-    "21422fbf7c773561"
+    "21422fbf7c773561",
+    "708bda9174a548d4",
+    "51a3e9d2fba991bd",
+    "4af9f496c4af50da"
   ],
   "recent_titles": [
-    "GPT-Live-1.2 is also better at reasoning through what you say and following spoken instructions—including how much detail you want and when it should chime in.",
-    "To use live video, start a voice conversation in ChatGPT on iOS or Android and tap the video icon in the top right. Once the session has started, you can have a conversation with ChatGPT about anything your camera sees.",
     "If you limit the analysis to US developers, the new Astra model briefly overtook Opus 5.5 as the model with the most spend among these top labs. Developer spend tends to be more reactive to new model launches.",
     "I like $intc’s prospects in the upcoming transition to silicon photonics.",
     "“Training”, not “pretraining”. “Pretraining” is such a dumb word.",
@@ -6153,6 +6151,8 @@
     "Exactly. The cult behind the doomer neurosis.",
     "Starship Flight 16 preparing for launch on Monday",
     "Please tell anyone you know who has children about this",
-    "Arguing with fools is pointless. I have run this experiment many times 😂"
+    "Arguing with fools is pointless. I have run this experiment many times 😂",
+    "There is some chance Starship will fly tomorrow if weather trends positive",
+    "Regarding Grok Bot usage limits, we are operating under the principle that either revenue must be at least break even or the user must allow Grok to train on the data."
   ]
 }
