@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127529461818040792",
     "2127542045640384672",
     "2127499899629347103",
     "2127537949768372703",
@@ -2999,11 +2998,10 @@
     "2133960987606991335",
     "2134069750045032689",
     "2134132724805882192",
-    "2134129929541259409"
+    "2134129929541259409",
+    "2134146781516882116"
   ],
   "title_hashes": [
-    "ee8ded3a680e8c7c",
-    "179fa8b0be58f804",
     "2ba536aa524337af",
     "59d84cb2adaa4d9b",
     "4806308eec6879cd",
@@ -6001,10 +5999,11 @@
     "5a142aced8e7febb",
     "fe4ac00a54d2ce7b",
     "0fe3fb36cc17c0c3",
-    "84bde3e06ef2ab92"
+    "84bde3e06ef2ab92",
+    "4c307a4e346238c1",
+    "1a9c7d977a29a514"
   ],
   "recent_titles": [
-    "V4.1 1214 is already at 77T",
     "How has GPT-6.3 Astra performed in its first week? We looked at all spend on Anthropic, Google, and OpenAI models across OpenRouter. 6.3 Astra is approaching Gemini 4 Neon but is well behind Opus 5.5.",
     "BofA resumes cybersecurity coverage, ranked by upside: Buy $AKAM $145 (+29%) $S $40 (+25%) $NET $450 (+23%) $CRWD $295 (+22%) $PANW $560 (+20%) $CHKP $200 (+20%) $OKTA $250 (+17%) Neutral: $FTNT, $SAIL Underperform: $FSLY (-9%)",
     "Morgan Stanley cuts its price target on Applied Digital $APLD to $22, saying that while its new 150MW lease offers better economics (14.2% estimated yield on capex vs.",
@@ -6153,6 +6152,7 @@
     "For Plus, Pro, Business, and Enterprise users, GPT-Live-1.2 is now the default model for voice conversations in ChatGPT and Codex, and powers voice calls with your dot. Free and Go users get GPT-Live-1.2 Quip in ChatGPT.",
     "The 52% decline in the $VIX over the last 4 weeks is the 2nd biggest volatility crash in history.",
     "Gemini Helium (and Neon, and Carbon) available on Perplexity Orchestrator API",
-    "Elad Gil has a knack for predicting the future."
+    "Elad Gil has a knack for predicting the future.",
+    "Prime Intellect’s INTELLECT-4 is live on OpenRouter! Post trained from DeepSeek V4 Flash Base as a native recursive language model that acts by writing python code."
   ]
 }
