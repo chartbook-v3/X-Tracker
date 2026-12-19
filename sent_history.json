@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127486983433814464",
-    "2127484347448172987",
     "2127498902857236819",
     "2127481942493037009",
     "2127435930772636124",
@@ -2999,11 +2997,11 @@
     "2134094124638928985",
     "2134094308823159053",
     "2134093053988155542",
-    "2134088356174921739"
+    "2134088356174921739",
+    "2134101343388229731",
+    "2134101691779686578"
   ],
   "title_hashes": [
-    "1ff9d7c2e862816c",
-    "e7201f2e0aaa74a8",
     "43103dc796b8daf0",
     "1bc0caf6fed2fcdf",
     "50faa4d48f6eb5c0",
@@ -6001,11 +5999,11 @@
     "26c7050d14e0a293",
     "ef47de57d87a3eb2",
     "7440e06db38b143f",
-    "79e2b515d2877a31"
+    "79e2b515d2877a31",
+    "46ac9a48c0629169",
+    "f208a59280aba6f8"
   ],
   "recent_titles": [
-    "MICHAEL BURRY's $NVDA CALLS ARE OUT-OF-THE-MONEY LEAPS THAT EXPIRE IN 2028 & 2029, PER BUSINESS INSIDER",
-    "Jefferies sees “compelling upside” in $GOOGL after a 30% drop from its May high, saying fears of AI disrupting Google Search are overdone.",
     "They will finally open source their crown jewel Their KV cache offloading system (to SSDs)",
     "JPMORGAN SETS JULY 2027 TARGET TO BE QUANTUM-READY, YEARS AHEAD OF BANKS' 2030+ TIMELINES",
     "Marsh just received nearly 11 weeks’ worth of U.S. cyber insurance claims in 7 days. The world’s largest insurance broker received a record 141 claims last week vs. a weekly average of 13 last year as AI-powered attacks surge, per the FT.",
@@ -6153,6 +6151,8 @@
     "Tesla self-driving is incredible",
     "Creator monetization is getting better",
     "US homebuilder sentiment is approaching crisis levels: The NAHB Housing Market Index fell -1 point in December, to 24, its lowest since December 2011.",
-    "Helium is pareto-mogging on our internal Frontier Knowledge Work. Try it out now on Perplexity (on model selector inside both Ask and Computer modes)."
+    "Helium is pareto-mogging on our internal Frontier Knowledge Work. Try it out now on Perplexity (on model selector inside both Ask and Computer modes).",
+    "Starlink gigabit connectivity will also be in commercial airliners",
+    "Taxpayer subsidies are not needed for Starlink"
   ]
 }
