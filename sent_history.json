@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127617518970016075",
     "2127618492308553941",
     "2127620064845213729",
     "2127443877590401493",
@@ -2999,10 +2998,10 @@
     "2134364667229434166",
     "2134370535475658827",
     "2134385177992237132",
-    "2134391464469696778"
+    "2134391464469696778",
+    "2134383353096982563"
   ],
   "title_hashes": [
-    "015d4a6c138e6648",
     "d7d067a5ff2da035",
     "fad902c33cee7ff8",
     "71cdbfd3444ef935",
@@ -6001,10 +6000,10 @@
     "533c801e0fd8a3c9",
     "340361dd5d374850",
     "4e10a9b2c22d618d",
-    "3c8e34e3fabf1c93"
+    "3c8e34e3fabf1c93",
+    "db6fdd0341f5d48a"
   ],
   "recent_titles": [
-    "meet Gemini Helium, rolling out today in AI Studio & the Gemini API built for high-volume workloads, parallel subagents, and complex everyday tasks fewer tokens, faster turns, and minimal thinking is back",
     "Stripe is testing a way for AI shopping agents to earn commissions on purchases they bring to retailers. The feature is still in preview, and merchants have to opt in and agree to the fees upfront. Read more:",
     "NIKE $NKE IS PLANNING A HIRING FREEZE AMID MARKET SHARE LOSSES: BLOOMBERG",
     "BREAKING: The S&P 500 rises above 7,300 for the first time since December 4th, now up +1.4% today. The Nasdaq 100 extends gains to +7% from its low seen 48 hours ago.",
@@ -6153,6 +6152,7 @@
     "The goat is irreplaceable…",
     "Just hit #12 in Finance on Substack. Genuinely humbled by the response to this piece. We work hard to give away the best research in the industry for free deeply grateful to everyone reading, sharing, & supporting.",
     "What I'm talking about here is the Moravec Paradox, which roboticist Hans Moravec formulated in 1988.",
-    "What are you building with Gemini this weekend?"
+    "What are you building with Gemini this weekend?",
+    "They don't want to do it, but they definitely can."
   ]
 }
