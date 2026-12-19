@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127593658778313032",
     "2127578853849903555",
     "2127591078421582267",
     "2127597988566736978",
@@ -2999,11 +2998,10 @@
     "2134343791679312062",
     "2134348402674766170",
     "2134352145877274683",
-    "2134352605853954397"
+    "2134352605853954397",
+    "2134353820587360488"
   ],
   "title_hashes": [
-    "aa242fb657736dbb",
-    "f147104f40c764e1",
     "a5dbb4d6adcfe64c",
     "ff2cc569323f6ac1",
     "17386da7168edf32",
@@ -6001,10 +5999,11 @@
     "7fd7840529f0260f",
     "1274110aadced6a8",
     "d92c3bfc3935e3d4",
-    "de218b82c3036122"
+    "de218b82c3036122",
+    "f714479928118ca3",
+    "1cb7989836e06c2a"
   ],
   "recent_titles": [
-    "ChatGPT can now see what you see. OpenAI launched GPT-Live-1.2, letting users video chat with ChatGPT through their phone camera or by sharing their screen. It's now the default voice model for paid users.",
     "BREAKING: Anthropic, $ANT, surges to a fresh record high, now up +73% from its IPO price and +97% from its November 25th low. The company is now worth a record $1.9 trillion.",
     "Here's the official blog:",
     "A voice model that can listen, speak, and see—all at the same time.",
@@ -6153,6 +6152,7 @@
     "Observationally, it’s interesting what drives me to go from iPhone Duo folded to unfolded. When @mweinbach sends me something unfold worthy I just respond “unfolding” lol.",
     "The greatest trick Anthropic pulled was defining competition (“racing”) as a core safety problem. Once that frame is locked in, every anti-competitive move becomes a safety measure by definition. Their monopoly is necessary for your protection.",
     "P(Orwell) is proportional to Anthropic’s market share.",
-    "You can import your CC and Codex into Perplexity Mac app and continue seamlessly. Also can switch to models (eg Helium, Neon) and everything still works."
+    "You can import your CC and Codex into Perplexity Mac app and continue seamlessly. Also can switch to models (eg Helium, Neon) and everything still works.",
+    "⁠If you’ve been wanting to give TrendSpider a shot for charting and market research, they’re offering a 7-day trial on any plan for $5. You just have to start your trial by Sunday night and you also get up to 71% off if you decide to stick with it."
   ]
 }
