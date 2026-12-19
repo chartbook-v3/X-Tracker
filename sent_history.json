@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127591078421582267",
     "2127597988566736978",
     "2127600558349692976",
     "2127604739336462664",
@@ -2999,11 +2998,10 @@
     "2134352145877274683",
     "2134352605853954397",
     "2134353820587360488",
-    "2134150799324283342"
+    "2134150799324283342",
+    "2134348104543486077"
   ],
   "title_hashes": [
-    "ff2cc569323f6ac1",
-    "17386da7168edf32",
     "50c94ac4ca205aa7",
     "d03074bd1a63ac83",
     "be46d6bbc4921f1c",
@@ -6001,10 +5999,11 @@
     "de218b82c3036122",
     "f714479928118ca3",
     "1cb7989836e06c2a",
-    "273eec1867769d08"
+    "273eec1867769d08",
+    "53095cbfd68d48aa",
+    "78166352964cc7b9"
   ],
   "recent_titles": [
-    "Here's the official blog:",
     "A voice model that can listen, speak, and see—all at the same time.",
     "$GOOGL LAUNCHED GEMINI HELIUM, PRICED 25% BELOW COMPARABLE MODELS FROM OPENAI & ANTHROPIC Google’s internal tests vs.",
     "I’ve concluded memory is too hard for the average investor to model in order to get conviction. You have to have very detailed assumptions of sku volume, price, margins, XB growth, etc.",
@@ -6153,6 +6152,7 @@
     "P(Orwell) is proportional to Anthropic’s market share.",
     "You can import your CC and Codex into Perplexity Mac app and continue seamlessly. Also can switch to models (eg Helium, Neon) and everything still works.",
     "⁠If you’ve been wanting to give TrendSpider a shot for charting and market research, they’re offering a 7-day trial on any plan for $5. You just have to start your trial by Sunday night and you also get up to 71% off if you decide to stick with it.",
-    "See live stats:"
+    "See live stats:",
+    "Salesforce wanted to earn a cut when customers used Claude to do work in its apps. It eased the plan after customers questioned why they should pay both Salesforce and Anthropic, but uncertainty over the new fees has already cost Salesforce deals."
   ]
 }
