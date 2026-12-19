@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127499899629347103",
     "2127537949768372703",
     "2127539856800989584",
     "2127529913250898120",
@@ -2999,11 +2998,10 @@
     "2134132724805882192",
     "2134129929541259409",
     "2134146781516882116",
-    "2134151355094782252"
+    "2134151355094782252",
+    "2134146785245540828"
   ],
   "title_hashes": [
-    "4806308eec6879cd",
-    "7ff16b1a7598a864",
     "9b6fe3ad23c3044f",
     "f0b0161805fdd790",
     "77e14d745b106cf5",
@@ -6001,10 +5999,11 @@
     "4c307a4e346238c1",
     "1a9c7d977a29a514",
     "31033c5dee9ec59d",
-    "2c16f27eb0e58c70"
+    "2c16f27eb0e58c70",
+    "1ba2a32f287fdecc",
+    "163955cc2b0d6ab3"
   ],
   "recent_titles": [
-    "BofA resumes cybersecurity coverage, ranked by upside: Buy $AKAM $145 (+29%) $S $40 (+25%) $NET $450 (+23%) $CRWD $295 (+22%) $PANW $560 (+20%) $CHKP $200 (+20%) $OKTA $250 (+17%) Neutral: $FTNT, $SAIL Underperform: $FSLY (-9%)",
     "Morgan Stanley cuts its price target on Applied Digital $APLD to $22, saying that while its new 150MW lease offers better economics (14.2% estimated yield on capex vs.",
     "BofA’s Hartnett says a contrarian “BUY SIGNAL” has triggered. 91% of global stock indexes are trading below both their 50- and 200-day moving averages.",
     "General Motors $GM will make Tomahawk cruise missile components for Raytheon, supporting a seven-year, $22.9 billion contract to accelerate Tomahawk production.",
@@ -6153,6 +6152,7 @@
     "Gemini Helium (and Neon, and Carbon) available on Perplexity Orchestrator API",
     "Elad Gil has a knack for predicting the future.",
     "Prime Intellect’s INTELLECT-4 is live on OpenRouter! Post trained from DeepSeek V4 Flash Base as a native recursive language model that acts by writing python code.",
-    "In the past, the blast radius of these “safeguards” has been way too large, creating issues even for AI or other work that is not directly competitive with Anthropic. For example, @TimSweeneyEpic got his account suspended for doing math research!"
+    "In the past, the blast radius of these “safeguards” has been way too large, creating issues even for AI or other work that is not directly competitive with Anthropic. For example, @TimSweeneyEpic got his account suspended for doing math research!",
+    "Spin up Prime Agent, the harness INTELLECT-4 was co-trained with, on your OpenRouter key: $ curl -fsSL | bash $ ori prime-agent --model prime-intellect/intellect-4"
   ]
 }
