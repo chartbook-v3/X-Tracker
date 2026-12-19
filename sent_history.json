@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127567726914986266",
-    "2127612364896026629",
     "2127611727697387548",
     "2127617518970016075",
     "2127618492308553941",
@@ -2999,13 +2997,11 @@
     "2134366269470126244",
     "2134357038318965088",
     "2134374896193171820",
-    "2134364667229434166"
+    "2134364667229434166",
+    "2134370535475658827",
+    "2134385177992237132"
   ],
   "title_hashes": [
-    "d9d2fd0dfcba8b28",
-    "665dd3f56fafe752",
-    "468cbf791c05137d",
-    "8e6dcdc32ddd95f3",
     "8e33b25e49aa6fab",
     "015d4a6c138e6648",
     "d7d067a5ff2da035",
@@ -6001,11 +5997,13 @@
     "4541d7255eadefc1",
     "7986ad5d6259bdf7",
     "6b64eafe47ae5a06",
-    "cfea270b8dbb79d2"
+    "cfea270b8dbb79d2",
+    "04701bedbaf3a460",
+    "533c801e0fd8a3c9",
+    "340361dd5d374850",
+    "4e10a9b2c22d618d"
   ],
   "recent_titles": [
-    "Google DeepMind just dropped the benchmarks for Gemini Helium.",
-    "Gemini Helium combines best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks. It scores 55 at xhigh on the updated @ArtificialAnlys Intelligence Index (v5.1), leading its class.",
     "The market is finding its confidence again. Yesterday's Senate testimony by Commerce Secretary Lutnick was a major hurdle for markets. However, we believe the best possible outcome was achieved from a market perspective.",
     "meet Gemini Helium, rolling out today in AI Studio & the Gemini API built for high-volume workloads, parallel subagents, and complex everyday tasks fewer tokens, faster turns, and minimal thinking is back",
     "Stripe is testing a way for AI shopping agents to earn commissions on purchases they bring to retailers. The feature is still in preview, and merchants have to opt in and agree to the fees upfront. Read more:",
@@ -6153,6 +6151,8 @@
     "An explosive, AI-led late-week equity rally lifted markets, accompanied by several notable economic and policy developments ... all ahead of a low-liquidity week with a full slate of data releases.",
     "Spoiler - it’s because you have a lot of investors in semis (including memory) who have never covered it before and don’t understand it.",
     "Gearing up for the youngest daughter’s graduation from the school with the best ocean views in the country.",
-    "The goat is irreplaceable…"
+    "The goat is irreplaceable…",
+    "Just hit #12 in Finance on Substack. Genuinely humbled by the response to this piece. We work hard to give away the best research in the industry for free deeply grateful to everyone reading, sharing, & supporting.",
+    "What I'm talking about here is the Moravec Paradox, which roboticist Hans Moravec formulated in 1988."
   ]
 }
