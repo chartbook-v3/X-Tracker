@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127435930772636124",
     "2127508227999010880",
     "2127500549990002950",
     "2127495298167800083",
@@ -2999,11 +2998,10 @@
     "2134101343388229731",
     "2134101691779686578",
     "2134103373896876393",
-    "2134104062589333829"
+    "2134104062589333829",
+    "2134076031200039158"
   ],
   "title_hashes": [
-    "50faa4d48f6eb5c0",
-    "60ac4d65f337cd6e",
     "8d44e4ff7fc002f2",
     "6702b4bd7fdcde8f",
     "b3ab446c1c074953",
@@ -6001,10 +5999,11 @@
     "46ac9a48c0629169",
     "f208a59280aba6f8",
     "0e571999092df21d",
-    "b889d11ac0cc01a3"
+    "b889d11ac0cc01a3",
+    "aa6658b57cb2b33e",
+    "4f28c525f607fa1d"
   ],
   "recent_titles": [
-    "Marsh just received nearly 11 weeks’ worth of U.S. cyber insurance claims in 7 days. The world’s largest insurance broker received a record 141 claims last week vs. a weekly average of 13 last year as AI-powered attacks surge, per the FT.",
     "Raymond James reiterates its Strong Buy rating & $350 price target on Nvidia, saying the fundamentals of the AI market remain intact.",
     "$IREN confirms 3.2 GW of its Texas data center projects are included in ERCOT’s Batch Zero Base Load, including a previously unannounced 600 MW project in Roscoe.",
     "$UBER Eats will become the exclusive delivery marketplace for Darden’s restaurant brands in the U.S. under a long-term deal, starting with Olive Garden in early 2027.",
@@ -6153,6 +6152,7 @@
     "Starlink gigabit connectivity will also be in commercial airliners",
     "Taxpayer subsidies are not needed for Starlink",
     "Perplexity Computer on Slack is how leading research firms that make industry moving decisions like @SemiAnalysis_ work. Slack enables natural multiplayer interaction between agents and humans in one shared workspace.",
-    "hearing from many customers that they're seeing some individuals become \"20-30x engineers\". the models are granting real superpowers to those who maximally explore them and put them to full use."
+    "hearing from many customers that they're seeing some individuals become \"20-30x engineers\". the models are granting real superpowers to those who maximally explore them and put them to full use.",
+    "WorldAtlas A Unified Large-Scale Benchmark for World Generation toward World Intelligence paper:"
   ]
 }
