@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127579068896071688",
-    "2127595213086458331",
     "2127578539746623567",
     "2127598572006744189",
     "2127598676520435854",
@@ -2999,10 +2997,11 @@
     "2134306072785563740",
     "2134332431297650772",
     "2134280957049921806",
-    "2134337018125836340"
+    "2134337018125836340",
+    "2134344201978659007",
+    "2134344314343850126"
   ],
   "title_hashes": [
-    "5b98e07bd537462c",
     "031864ad6cfade38",
     "2c21f7307aa921c4",
     "82df1f981524658b",
@@ -6001,10 +6000,10 @@
     "60f1c0cbd29ca5bd",
     "0466d9a4c11f703a",
     "0575e9a163f21ae2",
-    "3e11701343475533"
+    "3e11701343475533",
+    "3b758e325b789bfe"
   ],
   "recent_titles": [
-    "BREAKING: The S&P 500 rises above 7,250, now up +5.3% from its low seen on Wednedsay. The S&P 500 has added +$3.3 trillion in market cap over the last 48 hours.",
     "Cybersecurity stocks extend their rally: Netskope $NTSK +9.2% Fortinet $FTNT +8.7% Zscaler $ZS +8.5% CrowdStrike $CRWD +8.4% SentinelOne $S +7.8% Palo Alto Networks $PANW +7.7% Rubrik $RBRK +7.3% Cloudflare $NET +5.7% Okta $OKTA +5.6",
     "TREASURY SECRETARY BESSENT SAID HE'S UPSET THAT COMMERCE SECRETARY LUTNICK BLAMED HIM YESTERDAY, THE WSJ REPORTS",
     "The Senate passes the first new farm bill since 2018, sending the five-year bill to Trump’s desk. > Allows year-round E15 gasoline sales nationwide > Delays new state SNAP cost-sharing rules by 2 years > Lets SNAP recipients buy rotisserie chickens",
@@ -6153,6 +6152,7 @@
     "LLMs (augmented with many tricks) are amazing at math, coding, and a few other things where automatic evaluation/verification applies. But try plugging an LLM into a humanoid robot. Can it load your dishwasher?",
     "US credit market stress continues to rise: US single-B high-yield corporate bond spreads are up to 4.21% over Treasuries, the widest gap since April 2025.",
     "There has always been strong arguments for open research and open models. But the need is stronger than ever.",
-    "7 months ago…"
+    "7 months ago…",
+    "May need to have a real conversation about what it means to be competitive. The basis of competing in AI infra is now the full system."
   ]
 }
