@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2127563691306496248",
-    "2127564272687325623",
-    "2127573781384163487",
     "2127558678425256077",
     "2127515811308814613",
     "2127514171420147971",
@@ -2999,12 +2996,12 @@
     "2134308549983384047",
     "2134317331983540726",
     "2134282129185865939",
-    "2134305470496350586"
+    "2134305470496350586",
+    "2134318553922670748",
+    "2134322845324808310",
+    "2134323945314886002"
   ],
   "title_hashes": [
-    "873cfe0e45f3a8f5",
-    "944c9915175070ae",
-    "8ecd39b8b6df2532",
     "c9f0351a1a260df3",
     "ade75a8074ca9b78",
     "c281e2a7b312b386",
@@ -6001,12 +5998,12 @@
     "cccf6294e292da68",
     "f6aa6c1230cfa88a",
     "46b06a03e64dec6b",
-    "342f0804b7ea85f7"
+    "342f0804b7ea85f7",
+    "302f57c924f0890e",
+    "562d14176c8be318",
+    "924cc8026a42a304"
   ],
   "recent_titles": [
-    "UMICH CONSUMER SENTIMENT (DEC FINAL): 56.4 VS 55.7 EXPECTED 1-YEAR 🇺🇸 INFLATION EXPECTATIONS: 3.5% 5-YEAR 🇺🇸 INFLATION EXPECTATIONS: 3.2%",
-    "Sandisk $SNDK -10% Following $MU’s earnings call, where it said export controls, data center regulations & financing and weak consumer demand are hitting NAND demand harder than DRAM.",
-    "Happy holidays from all of us at NVIDIA. 💚",
     "Thanks to our friends at @pollenrobotics for joining in. 🦆🎄 Want a Microduck of your own?",
     "Anthropic co-founder and President Daniela Amodei is now the RICHEST self-made woman in the U.S., with a net worth of more than $33 billion.",
     "Meta expects to spend up to $145 billion on capital expenditures in 2026, roughly double what it spent in 2025.",
@@ -6153,6 +6150,9 @@
     "Global Central Bank Update: -Taiwan hiked rates for the first time since 2024, 12.5 bps increase to 2.125% (highest level in 18 years). -Chile hiked rates for the first time since 2022, 25 bps increase to 4.7%. -Philippines hiked rates for the fifth time this year, 25",
     "US computer exports to Asia are surging: US exports of digital processing units to Malaysia are up to $3.7 billion in the first 10 months of 2026, making it the largest destination globally.",
     "No, not really. The main cause of concern is the capture of the main medium to disseminate knowledge and information by a handful of secretive companies.",
-    "Absolutely true because vertical integration is the best strategy to truly own— and defend—your differentiation."
+    "Absolutely true because vertical integration is the best strategy to truly own— and defend—your differentiation.",
+    "Perplexity Orchestrator API now has Seedance, GPT Image and Nano Banana. Enjoy!",
+    "Next episode of the @SpaceX documentary: Catching the Ship!",
+    "Bandwidth upgrades coming to Starlink"
   ]
 }
