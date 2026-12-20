@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """
-X-Tracker - 글로벌 빅테크·AI·반도체·매크로·네오클라우드 주요 인사 및 공식 계정 64곳 X(트위터) 24시간 실시간 추적 봇
+X-Tracker - 글로벌 빅테크·AI·반도체·매크로·네오클라우드 주요 인사 및 공식 계정 65곳 X(트위터) 24시간 실시간 추적 봇
 - 출력 대상: 텔레그램 채널 (@chartbookx)
 - 핵심 개선 사항:
-  1) 고빈도 핵심 인물(일론 머스크 등) 단독 쿼리 + 나머지 소그룹 38개 분할 (저빈도 CEO·공식 그룹은 24h 윈도우 적용)
+  1) 고빈도 핵심 인물(일론 머스크 등) 단독 쿼리 + 나머지 소그룹 39개 분할 (저빈도 CEO·공식 그룹은 24h 윈도우 적용)
   2) 키워드 필터 전면 폐지(누락 방지) + 최소 위생 필터만 유지 (빈 리포스트 껍데기·초단문·짧은 답글·스포츠/연예 노이즈만 차단)
   3) X Article(장문 아티클) 블록 추출 지원 + URL 단독 입력 번역 환각 차단 가드레일
   4) X Snowflake 64비트 Status ID 기반 100% 정확한 UTC 발행시각 및 원작성자 핸들 검증
@@ -111,7 +111,7 @@ X_VIP_PROFILES = {
     "patrickc": "X ｜ 패트릭 콜리슨(스트라이프 공동창립자·CEO)",
     "peterthiel": "X ｜ 피터 틸(파운더스펀드 파트너·팔란티어 의장)",
     "davidsacks": "X ｜ 데이비드 색스(크래프트벤처스 공동창립자·백악관 PCAST 공동의장)",
-    # 5. 빅테크 · 반도체 · 프론티어 AI 수장 (18명)
+    # 5. 빅테크 · 반도체 · 프론티어 AI 수장 (19명)
     "elonmusk": "X ｜ 일론 머스크(테슬라·xAI·스페이스X CEO)",
     "jeffbezos": "X ｜ 제프 베이조스(아마존 의장·블루오리진·프로메테우스 공동CEO)",
     "tim_cook": "X ｜ 팀 쿡(애플 이사회 의장)",
@@ -120,6 +120,7 @@ X_VIP_PROFILES = {
     "mustafasuleyman": "X ｜ 무스타파 술레이만(마이크로소프트 AI CEO)",
     "ajassy": "X ｜ 앤디 재시(아마존 사장·CEO)",
     "finkd": "X ｜ 마크 저커버그(메타 이사회 의장·CEO)",
+    "michaeldell": "X ｜ 마이클 델(델 테크놀로지스 창립자·CEO)",
     "lisasu": "X ｜ 리사 수(AMD 이사회 의장·CEO)",
     "jimkxa": "X ｜ 짐 켈러(텐스토렌트 CEO)",
     "jensenhuang": "X ｜ 젠슨 황(엔비디아 창립자·CEO)",
@@ -170,6 +171,7 @@ VIP_SHORT_ALLOW_HANDLES = {
     "satyanadella",
     "finkd",
     "ajassy",
+    "michaeldell",
     "karpathy",
     "demishassabis",
     "nvidianewsroom",
@@ -189,6 +191,7 @@ LOW_FREQ_GROUPS = {
     "X-BigTech1",
     "X-BigTech2",
     "X-BigTech3",
+    "X-BigTech4",
     "X-ChipCEO",
     "X-AI-CEO1",
     "X-AI-CEO2",
@@ -219,7 +222,7 @@ LOW_FREQ_GROUPS = {
     "X-Policy-Sacks",
 }
 
-# 고빈도 4개 그룹(when:2h) + 저/중빈도 및 색인 지연 방어 34개 그룹(when:1d) = 총 38개 정밀 분할 쿼리
+# 고빈도 4개 그룹(when:2h) + 저/중빈도 및 색인 지연 방어 35개 그룹(when:1d) = 총 39개 정밀 분할 쿼리
 X_QUERY_GROUPS = [
     # 고빈도 실시간 VIP 단독 쿼리 (when:2h)
     ("X-ElonMusk", ["elonmusk"]),
@@ -234,6 +237,7 @@ X_QUERY_GROUPS = [
     ("X-BigTech1", ["tim_cook", "sundarpichai", "satyanadella"]),
     ("X-BigTech2", ["ajassy", "finkd"]),
     ("X-BigTech3", ["JeffBezos", "jimkxa", "patrickc"]),
+    ("X-BigTech4", ["MichaelDell"]),
     ("X-ChipCEO", ["LisaSu", "AMD", "Intel"]),
     ("X-AI-CEO1", ["gdb", "DarioAmodei", "demishassabis"]),
     ("X-AI-CEO2", ["AravSrinivas", "alexandr_wang", "ClementDelangue"]),
