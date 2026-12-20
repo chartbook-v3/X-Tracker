@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127757213464989749",
     "2127776706257961452",
     "2127781701451399232",
     "2127727216771387551",
@@ -2999,11 +2998,10 @@
     "2134645943341351086",
     "2134646666439336229",
     "2134734924812816825",
-    "2134755858735091736"
+    "2134755858735091736",
+    "2134643720771252606"
   ],
   "title_hashes": [
-    "a5a2de21349fc9a5",
-    "b3539dcd8fda7767",
     "31ca2f842fc21abd",
     "aee8009fe9b75e8b",
     "f0a39aeefa04b5db",
@@ -6001,10 +5999,11 @@
     "7a8e556f8f6e77b0",
     "00c7821dfe0c78ec",
     "3ac8c2fd52f8535a",
-    "fe6ecafc4de6cd80"
+    "fe6ecafc4de6cd80",
+    "21b256d76c3ba77e",
+    "d445d5237a7453db"
   ],
   "recent_titles": [
-    "We're in a realtime model renaissance.",
     "BREAKING: China's wholesale gold demand surged +71% YoY in November, to 144 tonnes, the highest November reading since 2021. This also marks the 3rd consecutive monthly increase, and is slightly above its 10-year average.",
     "The 3Q26 global top 10 #ICdesign revenue rankings are out! Fueled by AI demand, combined sales surged 81% YoY to US$168.57B.",
     "November 5 (-4.4%) and November 20 (-3.7%): two of the worst days in the US stock market since 1989. November 23 (+4.7%) and December 17 (+3.2%): two of the best.",
@@ -6153,6 +6152,7 @@
     "It's as if you were asking in 2021 \"is there an LLM the public can play with?\" No one cared about LLMs or even knew they existed until late 2023. But there had been feverish research activities on the topic for years before that.",
     "Curing cancer requires AI models that understand real-world phenomena. LLMs only deal with textual descriptions of these phenomena. It's useful, but insufficient.",
     "But you can't run nature faster than real time. And using nature requires resources, energy, time, and taking risks.",
-    "They’re already gone for me and have been for months! It’s so irritating to use an interface where I see them again. Quality of the post is all that should matter."
+    "They’re already gone for me and have been for months! It’s so irritating to use an interface where I see them again. Quality of the post is all that should matter.",
+    "I made statements about the limitations of *auto-regressive* LLMs."
   ]
 }
