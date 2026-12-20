@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127727233246929380",
     "2127751130671419619",
     "2127764199422009645",
     "2127763195146203539",
@@ -2999,11 +2998,10 @@
     "2134701085109768409",
     "2134702725648773595",
     "2134703724790702179",
-    "2134706994510532962"
+    "2134706994510532962",
+    "2134718289553346720"
   ],
   "title_hashes": [
-    "ac3db98cce044094",
-    "83a7ac0e0420a47e",
     "237a3733251f0ede",
     "f87a216af4fdc8dc",
     "ccedb9ca268cfee3",
@@ -6001,10 +5999,11 @@
     "b3df1f915290cccf",
     "2e93c54856fbf840",
     "6131612c58e94032",
-    "52a17573505f973c"
+    "52a17573505f973c",
+    "a0ebe103c3c07200",
+    "0a060f863ca288f5"
   ],
   "recent_titles": [
-    "Thanks for spending 2026 with AMD. We’re grateful to everyone who built with us, tried something new, or shared what they’d like to see next.",
     "Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours, on their custom chip architecture, which was outside our training data.",
     "Starlink Mini V2 with integrated battery is awesome for any travel or hiking around the world",
     "Trump said Friday that he would “like to” fire Fed governor Lisa Cook, days after a White House committee held a closed-door hearing on mortgage-fraud allegations against her that she declined to attend.",
@@ -6153,6 +6152,7 @@
     "Microsoft CEO Satya Nadella says each new AI model could force firms to spend more on cybersecurity just to stay as secure, a “permanent tax on the world.” One prompt can launch nation-state-level attacks.",
     "LOL So, Alibaba and Tencent can't even buy chips for social media and e-commerce stuff",
     "A 3D snowmobile freeride game built by Perplexity Computer, with Fable 5.2 orchestrating a swarm of Astra 6.3 agents.",
-    "Much appreciated!"
+    "Much appreciated!",
+    "Allowing us to improve Grok Bot would be super appreciated! On Wednesday this week, I will do an hour of Q&A with the SpaceX team about what we can do to make Bot more useful."
   ]
 }
