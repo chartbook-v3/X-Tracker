@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127784319620149305",
-    "2127785164009029944",
     "2127787947143418364",
     "2127787351476777456",
     "2127795071323975910",
@@ -2999,10 +2997,11 @@
     "2134643720771252606",
     "2134741095820980680",
     "2134645192976155066",
-    "2134650315987104168"
+    "2134650315987104168",
+    "2134640801409880310",
+    "2134644196409544972"
   ],
   "title_hashes": [
-    "f48d83e00a376abe",
     "fa9a6a1571efe148",
     "0de32920561b1204",
     "125cc282793e6d38",
@@ -6001,10 +6000,10 @@
     "21ad665449776f6f",
     "1b2fd98c02420263",
     "a23ee9e58abf3f27",
-    "69e3224a5f694ce3"
+    "69e3224a5f694ce3",
+    "5ee8f7b7d822f93e"
   ],
   "recent_titles": [
-    "November 5 (-4.4%) and November 20 (-3.7%): two of the worst days in the US stock market since 1989. November 23 (+4.7%) and December 17 (+3.2%): two of the best.",
     "True! I have immense respect for China.",
     "I’ve become so dependent on Claude lately that I’m seriously reconsidering my trip to China. What if I go there and Anthropic suspends my Claude account? My life would be over.",
     "Amazon $AMZN plans to back 12 small modular reactors at Vistra’s $VST Beaver Valley nuclear plant near Pittsburgh, PA, to power its AI buildout. The X-Energy Xe-100 reactors will total up to 960 MW.",
@@ -6153,6 +6152,7 @@
     "They’re already gone for me and have been for months! It’s so irritating to use an interface where I see them again. Quality of the post is all that should matter.",
     "I made statements about the limitations of *auto-regressive* LLMs.",
     "I still make this argument, and it's still true.",
-    "These numbers show that they really can't. More importantly, *none* of the *practical* autonomous driving systems are LLM based {Waymo, Wayve, Tesla, etc...)."
+    "These numbers show that they really can't. More importantly, *none* of the *practical* autonomous driving systems are LLM based {Waymo, Wayve, Tesla, etc...).",
+    "The lesson is that, compared to machines, humans totally suck at games that involve tree search. That includes chess, go, and several other scenarios."
   ]
 }
