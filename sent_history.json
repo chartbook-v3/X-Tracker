@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127500436076699654",
-    "2127508030681960851",
     "2127484096897311033",
     "2127513073120420284",
     "2127515143395262718",
@@ -2999,11 +2997,11 @@
     "2134544087416250429",
     "2134570367025107161",
     "2134597311041048756",
-    "2134601066444644633"
+    "2134601066444644633",
+    "2134609661567627443",
+    "2134610547517895029"
   ],
   "title_hashes": [
-    "43fd5e72616570e5",
-    "478720167082cfda",
     "5bfab8196f715719",
     "aa8fc4f47d24a72e",
     "715a61f6b6446069",
@@ -6001,10 +5999,11 @@
     "fd35f00a08ee4311",
     "759b15595245ed55",
     "6faf5d0e05ff03e8",
-    "c78a7de8988b1d65"
+    "c78a7de8988b1d65",
+    "35fa368249ec2cf6",
+    "edbe308596e962bb"
   ],
   "recent_titles": [
-    "Bearish bets on regional banks are skyrocketing: The 5-day average of put option volume on the US Regional Banking ETF, $KRE, is up to $247 million, its highest since the March 2023 Banking Crisis.",
     "PEAR-Go Learning to Use Robots Efficiently paper:",
     "We are going to see frontier labs (which includes Google) offer a wide range of specialty models (cyber, coding, legal, finance, etc) in order to offer enterprises a wide range of bundle options of model families and range of prices.",
     "Our $mu earnings note and analysis out for clients in Atlas.",
@@ -6153,6 +6152,7 @@
     "3 down, 3 more to go",
     "Korean Media: Meta Is Working with LG Electronics Instead of Broadcom to Develop an ASIC for Instagram",
     "Anthropic is directly buying TPUs from Broadcom They have $220B on their balance sheet",
-    "Samsung has begun testing MicroLED technology for a smartwatch, a project Apple previously abandoned, according to Korean media reports. This is probably why Samsung acquired a stake in ams OSRAM."
+    "Samsung has begun testing MicroLED technology for a smartwatch, a project Apple previously abandoned, according to Korean media reports. This is probably why Samsung acquired a stake in ams OSRAM.",
+    "\"They’re in a spot where they either have to show revenue growth inflection, or they have to sell compute capacity\" “It has to be one or the other. The current state can’t continue.”"
   ]
 }
