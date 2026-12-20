@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127569884767003057",
     "2127475954708557835",
     "2127565936609882275",
     "2127705723182211363",
@@ -2999,10 +2998,10 @@
     "2134639679475536053",
     "2134630130211529196",
     "2134646780654706699",
-    "2134647683579318706"
+    "2134647683579318706",
+    "2134649635000164426"
   ],
   "title_hashes": [
-    "7b7b1d387b9dc1e8",
     "83ea719e873f732c",
     "4fe78ac3531ac6e4",
     "9ce316ca345d4826",
@@ -6001,10 +6000,10 @@
     "20d091fa98e17662",
     "93fa05b461e1c8a2",
     "c0a2bbd7d61f15f9",
-    "bb443bec4d7e3bdc"
+    "bb443bec4d7e3bdc",
+    "24f795ffe9823d04"
   ],
   "recent_titles": [
-    "Apple presents Flint Benchmarking Embodied Fluid Intelligence paper:",
     "The Trump administration has agreed to start processing tariff refunds for smaller importers, who could recover as much as $30 billion in duties the Supreme Court ruled were illegal.",
     "Investors now credit AI with a third of their returns: In an HSBC survey of 9,993 wealthy investors, 90% said AI tools influenced their portfolio returns over the last 12 months. On average, they attribute 33% of their returns to AI.",
     "Yesterday, we passed 200K Perplexity Teammates created and 2M automations performed by Teammates. In the next two to three years, the world will have 10-100x more AI Teammates than human knowledge workers, so we're just getting started.",
@@ -6153,6 +6152,7 @@
     "BREAKING: One of America's largest energy companies, NRG Energy, $NRG, has been hit by a cybersecurity breach exposing personal information belonging to current and prospective customers, per Fox News.",
     "Chinese benchmarking + data startups are starting to emerge now",
     "\"The bottleneck is scale-out networking. Network efficiency is only 60–70% of what AMD officially reports. The issue has been traced to the low-level driver for AMD's in-house SmartNIC.\" Big L for AMD if true",
-    "Although OpenAI can just rip out AMD's NIC and use ConnectX-7 or Broadcom's Thor 2"
+    "Although OpenAI can just rip out AMD's NIC and use ConnectX-7 or Broadcom's Thor 2",
+    "Imagine indeed"
   ]
 }
