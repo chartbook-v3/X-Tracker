@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127769606098219479",
     "2127773788397805646",
     "2127453677564633090",
     "2127774248433295780",
@@ -2999,11 +2998,10 @@
     "2134730598946128293",
     "2134741219049644043",
     "2134743412075024535",
-    "2134747885094793331"
+    "2134747885094793331",
+    "2134741051776565532"
   ],
   "title_hashes": [
-    "1d64d87eae0bac97",
-    "7abf4fd450cc316a",
     "437144a5255573f5",
     "6663a06a4cb8d7fe",
     "c32ee6943e23d222",
@@ -6001,10 +5999,11 @@
     "5b87ae8ceb0743be",
     "e84df732d949214e",
     "283c937aba100f6c",
-    "3ec374ca00e6c075"
+    "3ec374ca00e6c075",
+    "b4a6c7f21cf288b1",
+    "7147fea48194eee5"
   ],
   "recent_titles": [
-    "it's really magical being able to talk with your AI over realtime video, try it in chatgpt:",
     "muse video 2 has been an overnight success, 18 months in the making when we were founding msl in june 2025 and thinking through what we wanted to build, @_tim_brooks was one of my first calls. we had known each other for a few years, and i knew i wan",
     "muse glimmer 1.5 can really save you in a pickle [made with muse video 2]",
     "3/ dflash-2 speeds up generation, and we built muse-inference to make glimmer easier to run locally. weights are on and hugging face under apache 2.0. huge thanks to the teams across meta who built this! more on our research →",
@@ -6153,6 +6152,7 @@
     "The Kobeissi Letter for the week of December 21st has been published and may be viewed through the link below: The Chart of the Week for the week of December 21st has been published.",
     "True. “Far right” lmao … that’s basically a normal person from 2010",
     "Well said, @StefanoErmon. The spread of scientific discoveries and the ability to discover things more easily is at the heart of our mission at Discovery Loop. @DiscoLoopAI",
-    "US housing demand is falling at a record pace: US existing home sales dropped -6.2% MoM in November, to an annualized rate of 3.49 million units, the 3rd-lowest reading on record."
+    "US housing demand is falling at a record pace: US existing home sales dropped -6.2% MoM in November, to an annualized rate of 3.49 million units, the 3rd-lowest reading on record.",
+    "In case you missed it, here are 5 UI quality-of-life updates that shipped recently in the Antigravity app: • Redesigned left sidebar • Conversation forking + worktrees • Floating composer in maximized panels • Browser element picker + HTML artifact \"Add to Chat\""
   ]
 }
