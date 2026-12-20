@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127795071323975910",
     "2127797307953603035",
     "2127801696055398465",
     "2127806398427971988",
@@ -2999,11 +2998,10 @@
     "2134640801409880310",
     "2134644196409544972",
     "2134689877849432503",
-    "2134734631014654191"
+    "2134734631014654191",
+    "2134733123640598813"
   ],
   "title_hashes": [
-    "fcaafbde097fc553",
-    "86a1ec013efec3cc",
     "eba1e92d7c1a21e6",
     "9a38be92f6b1ff18",
     "f618731de417904f",
@@ -6001,10 +5999,11 @@
     "c2da754b9665dbae",
     "83a691149156a478",
     "3a6bf1f0c716e3f1",
-    "a1c280362f084aec"
+    "a1c280362f084aec",
+    "7a605027a866aefc",
+    "da435fca421b6e5c"
   ],
   "recent_titles": [
-    "Amazon $AMZN plans to back 12 small modular reactors at Vistra’s $VST Beaver Valley nuclear plant near Pittsburgh, PA, to power its AI buildout. The X-Energy Xe-100 reactors will total up to 960 MW.",
     "Cardea Learning How Much Robot Policies Should Rely on Imagination paper:",
     "We built 12 engineering Teammates you can start using today. Each one is an agent with a specific job, running in a cloud sandbox connected to your GitHub, Linear, Datadog, Sentry and the rest of your stack.",
     "Security spending to the moon.",
@@ -6153,6 +6152,7 @@
     "These numbers show that they really can't. More importantly, *none* of the *practical* autonomous driving systems are LLM based {Waymo, Wayve, Tesla, etc...).",
     "The lesson is that, compared to machines, humans totally suck at games that involve tree search. That includes chess, go, and several other scenarios.",
     "Extremely cool. Congrats 👏👏👏 Coarse-graining hierarchies are the solutions to every problem 😁",
-    "RSI as an idea is a completely obvious concept. The difficulty is to make it work."
+    "RSI as an idea is a completely obvious concept. The difficulty is to make it work.",
+    "Dude, I spent the first 15 years of my career in industry (AT&T), doing research and making products (ConvNet, check reader, DjVu). I only became an academic in 2003 at age 43 by joining NYU. I was an academic for only 10 years."
   ]
 }
