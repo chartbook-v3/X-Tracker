@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127485334132756792",
     "2127492911683993875",
     "2127500436076699654",
     "2127508030681960851",
@@ -2999,11 +2998,10 @@
     "2134532509644079170",
     "2134547525105541371",
     "2134544087416250429",
-    "2134570367025107161"
+    "2134570367025107161",
+    "2134597311041048756"
   ],
   "title_hashes": [
-    "70c6e4ebc3561ec4",
-    "939ff2c460909fb7",
     "b2e318bfb1a60d58",
     "c3bc126e643af02b",
     "43fd5e72616570e5",
@@ -6001,10 +5999,11 @@
     "50da1068d985a2ab",
     "4cdb2abf371bff35",
     "9db296040a9198d7",
-    "63c80fb6f2a26d14"
+    "63c80fb6f2a26d14",
+    "fd35f00a08ee4311",
+    "759b15595245ed55"
   ],
   "recent_titles": [
-    "Across key open-weight models, tokens are less expensive coming from a variety of inference providers than they are coming directly from the model maker.",
     "Wonderful to be back at @ORNL today with @SecretaryWright, @RepChuck, Stephen Streiffer and @trish_damkroger to celebrate the launch of Lux, the first superintelligence system dedicated to the Genesis Mission, giving American scientists the compute to",
     "Bearish bets on regional banks are skyrocketing: The 5-day average of put option volume on the US Regional Banking ETF, $KRE, is up to $247 million, its highest since the March 2023 Banking Crisis.",
     "PEAR-Go Learning to Use Robots Efficiently paper:",
@@ -6153,6 +6152,7 @@
     "Excited to see @ArtifactsOrg come to life. It's a space for builders and tinkerers, where the history of technology inspires what comes next. Congrats @gauravahuja!",
     "I’ve almost hit my Claude usage limit, so I’ve been coding with GPT-6.3 Astra… but I can’t help feeling that Astra is a bit too sycophantic.",
     "3 down, 3 more to go",
-    "Korean Media: Meta Is Working with LG Electronics Instead of Broadcom to Develop an ASIC for Instagram"
+    "Korean Media: Meta Is Working with LG Electronics Instead of Broadcom to Develop an ASIC for Instagram",
+    "Anthropic is directly buying TPUs from Broadcom They have $220B on their balance sheet"
   ]
 }
