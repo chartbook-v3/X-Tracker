@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127492911683993875",
     "2127500436076699654",
     "2127508030681960851",
     "2127484096897311033",
@@ -2999,11 +2998,10 @@
     "2134547525105541371",
     "2134544087416250429",
     "2134570367025107161",
-    "2134597311041048756"
+    "2134597311041048756",
+    "2134601066444644633"
   ],
   "title_hashes": [
-    "b2e318bfb1a60d58",
-    "c3bc126e643af02b",
     "43fd5e72616570e5",
     "478720167082cfda",
     "5bfab8196f715719",
@@ -6001,10 +5999,11 @@
     "9db296040a9198d7",
     "63c80fb6f2a26d14",
     "fd35f00a08ee4311",
-    "759b15595245ed55"
+    "759b15595245ed55",
+    "6faf5d0e05ff03e8",
+    "c78a7de8988b1d65"
   ],
   "recent_titles": [
-    "Wonderful to be back at @ORNL today with @SecretaryWright, @RepChuck, Stephen Streiffer and @trish_damkroger to celebrate the launch of Lux, the first superintelligence system dedicated to the Genesis Mission, giving American scientists the compute to",
     "Bearish bets on regional banks are skyrocketing: The 5-day average of put option volume on the US Regional Banking ETF, $KRE, is up to $247 million, its highest since the March 2023 Banking Crisis.",
     "PEAR-Go Learning to Use Robots Efficiently paper:",
     "We are going to see frontier labs (which includes Google) offer a wide range of specialty models (cyber, coding, legal, finance, etc) in order to offer enterprises a wide range of bundle options of model families and range of prices.",
@@ -6153,6 +6152,7 @@
     "I’ve almost hit my Claude usage limit, so I’ve been coding with GPT-6.3 Astra… but I can’t help feeling that Astra is a bit too sycophantic.",
     "3 down, 3 more to go",
     "Korean Media: Meta Is Working with LG Electronics Instead of Broadcom to Develop an ASIC for Instagram",
-    "Anthropic is directly buying TPUs from Broadcom They have $220B on their balance sheet"
+    "Anthropic is directly buying TPUs from Broadcom They have $220B on their balance sheet",
+    "Samsung has begun testing MicroLED technology for a smartwatch, a project Apple previously abandoned, according to Korean media reports. This is probably why Samsung acquired a stake in ams OSRAM."
   ]
 }
