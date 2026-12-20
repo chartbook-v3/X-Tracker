@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127646745031053696",
     "2127648492063723744",
     "2127548421649424614",
     "2127648715968328164",
@@ -2999,10 +2998,10 @@
     "2134429057412694233",
     "2134439210824421458",
     "2134459705598894566",
-    "2134463599791984808"
+    "2134463599791984808",
+    "2134477091307446503"
   ],
   "title_hashes": [
-    "036544a3c924d108",
     "8384fccdc300e774",
     "e6b1f8a7a74e9999",
     "32e0f729a7e28faf",
@@ -6001,10 +6000,10 @@
     "2b83e87ffd47d6b9",
     "77c3be3be4feed34",
     "af834b570efcfa07",
-    "bfbf1f727764d744"
+    "bfbf1f727764d744",
+    "7b746a6491a58e8e"
   ],
   "recent_titles": [
-    "Capy unveils Swarms, letting 100s of AI coding agents across multiple models work on a single goal - 400+ agent runs per human input - Shared state 400x faster than Git - 1000s of cloud VMs - Verified 1,000 security flaws across 100s of open-source repos",
     "Gemini Helium from @GoogleDeepMind is live on OpenRouter! Google reports up to 2x faster coding turns than Hydrogen at xhigh, at the same price per token.",
     "This is the right way to view it",
     "China is the biggest and toughest market in the world",
@@ -6153,6 +6152,7 @@
     "Tesla’s contribution to Texas",
     "Astra for determining the optimal coffee cup for your walk to your desk:",
     "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:",
-    "Omdia has reportedly raised its forecast for DRAM price growth in 2027 by 9.4 percentage points, from 31.5% to 40.9%. Global DRAM revenue is projected to reach $1.1428 trillion in 2027, up 66.8% YoY from $685 billion in 2026."
+    "Omdia has reportedly raised its forecast for DRAM price growth in 2027 by 9.4 percentage points, from 31.5% to 40.9%. Global DRAM revenue is projected to reach $1.1428 trillion in 2027, up 66.8% YoY from $685 billion in 2026.",
+    "All Teslas made in the last ~5 years can do this"
   ]
 }
