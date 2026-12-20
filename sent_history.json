@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127484096897311033",
-    "2127513073120420284",
     "2127515143395262718",
     "2127515719814266948",
     "2127523113122287998",
@@ -2999,12 +2997,11 @@
     "2134597311041048756",
     "2134601066444644633",
     "2134609661567627443",
-    "2134610547517895029"
+    "2134610547517895029",
+    "2134630553312002198",
+    "2134630673516318894"
   ],
   "title_hashes": [
-    "5bfab8196f715719",
-    "aa8fc4f47d24a72e",
-    "715a61f6b6446069",
     "6073204485df4357",
     "4b31bd720758ae94",
     "d372ef6e5de2af0f",
@@ -6001,11 +5998,12 @@
     "6faf5d0e05ff03e8",
     "c78a7de8988b1d65",
     "35fa368249ec2cf6",
-    "edbe308596e962bb"
+    "edbe308596e962bb",
+    "a6146e44d9495be5",
+    "d1d8d2934d746161",
+    "ce6aacbca74f8629"
   ],
   "recent_titles": [
-    "PEAR-Go Learning to Use Robots Efficiently paper:",
-    "We are going to see frontier labs (which includes Google) offer a wide range of specialty models (cyber, coding, legal, finance, etc) in order to offer enterprises a wide range of bundle options of model families and range of prices.",
     "Our $mu earnings note and analysis out for clients in Atlas.",
     "Monday/Tuesday’s AI news covered here if you want to catch up on the whole week:",
     "We believe in the importance of preserving human understanding as we develop frontier AI. Even today, it's not always easy for researchers to determine what choices Codex made.",
@@ -6153,6 +6151,8 @@
     "Korean Media: Meta Is Working with LG Electronics Instead of Broadcom to Develop an ASIC for Instagram",
     "Anthropic is directly buying TPUs from Broadcom They have $220B on their balance sheet",
     "Samsung has begun testing MicroLED technology for a smartwatch, a project Apple previously abandoned, according to Korean media reports. This is probably why Samsung acquired a stake in ams OSRAM.",
-    "\"They’re in a spot where they either have to show revenue growth inflection, or they have to sell compute capacity\" “It has to be one or the other. The current state can’t continue.”"
+    "\"They’re in a spot where they either have to show revenue growth inflection, or they have to sell compute capacity\" “It has to be one or the other. The current state can’t continue.”",
+    "Weekend market check on @liquidtrading",
+    "BREAKING: President Trump says he has submitted a report on “election fraud and foreign election interference,” which appears to concern the November 3rd US midterm elections. Trump says the report is “comprehensive and highly accurate.”"
   ]
 }
