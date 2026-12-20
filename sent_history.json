@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127515719814266948",
     "2127523113122287998",
     "2127526885710053735",
     "2127530629835129031",
@@ -2999,10 +2998,10 @@
     "2134610547517895029",
     "2134630553312002198",
     "2134630673516318894",
-    "2134633441362849820"
+    "2134633441362849820",
+    "2134631562948043040"
   ],
   "title_hashes": [
-    "4b31bd720758ae94",
     "d372ef6e5de2af0f",
     "df009cc6c8ed70a4",
     "2eec0a8f944944db",
@@ -6001,10 +6000,10 @@
     "a6146e44d9495be5",
     "d1d8d2934d746161",
     "ce6aacbca74f8629",
-    "83988ac863ff1ee3"
+    "83988ac863ff1ee3",
+    "0ef203c31d9e9d1f"
   ],
   "recent_titles": [
-    "Monday/Tuesday’s AI news covered here if you want to catch up on the whole week:",
     "We believe in the importance of preserving human understanding as we develop frontier AI. Even today, it's not always easy for researchers to determine what choices Codex made.",
     "Proud to power the next chapter of American science 🇺🇸",
     "Put this bad boy in glasses asap.",
@@ -6153,6 +6152,7 @@
     "\"They’re in a spot where they either have to show revenue growth inflection, or they have to sell compute capacity\" “It has to be one or the other. The current state can’t continue.”",
     "Weekend market check on @liquidtrading",
     "BREAKING: President Trump says he has submitted a report on “election fraud and foreign election interference,” which appears to concern the November 3rd US midterm elections. Trump says the report is “comprehensive and highly accurate.”",
-    "Broadcom $AVGO has agreed to backstop most of the tens of billions of dollars OpenAI needs to roll out its custom “Jalapeño” AI chip, the FT reports."
+    "Broadcom $AVGO has agreed to backstop most of the tens of billions of dollars OpenAI needs to roll out its custom “Jalapeño” AI chip, the FT reports.",
+    "Very interesting use case"
   ]
 }
