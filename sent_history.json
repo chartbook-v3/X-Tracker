@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127548421649424614",
     "2127648715968328164",
     "2127648858826223888",
     "2127649296447418700",
@@ -2999,10 +2998,10 @@
     "2134459705598894566",
     "2134463599791984808",
     "2134477091307446503",
-    "2134474287478452680"
+    "2134474287478452680",
+    "2134474130070389141"
   ],
   "title_hashes": [
-    "e6b1f8a7a74e9999",
     "32e0f729a7e28faf",
     "f80e16c0cbc8a3b5",
     "fa19c3aba0100606",
@@ -6001,10 +6000,10 @@
     "af834b570efcfa07",
     "bfbf1f727764d744",
     "7b746a6491a58e8e",
-    "e8ebc9f1185b39dc"
+    "e8ebc9f1185b39dc",
+    "90cbaeccc416670d"
   ],
   "recent_titles": [
-    "This is the right way to view it",
     "China is the biggest and toughest market in the world",
     "Microsoft $MSFT to transition its critical products and services to post-quantum encryption by year-end 2027, two years ahead of its original 2029 deadline.",
     "BREAKING: China’s 10Y Government Bond Yield is down to 1.48%, its lowest on record. This figure has declined -40 basis points since the start of 2026.",
@@ -6153,6 +6152,7 @@
     "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:",
     "Omdia has reportedly raised its forecast for DRAM price growth in 2027 by 9.4 percentage points, from 31.5% to 40.9%. Global DRAM revenue is projected to reach $1.1428 trillion in 2027, up 66.8% YoY from $685 billion in 2026.",
     "All Teslas made in the last ~5 years can do this",
-    "There are also usage bugs that are being fixed"
+    "There are also usage bugs that are being fixed",
+    "Hey genius, we can’t both lose money ANd get zero training data. Hello?"
   ]
 }
