@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127797307953603035",
     "2127801696055398465",
     "2127806398427971988",
     "2127608109371998527",
@@ -2999,11 +2998,10 @@
     "2134644196409544972",
     "2134689877849432503",
     "2134734631014654191",
-    "2134733123640598813"
+    "2134733123640598813",
+    "2134775609565807095"
   ],
   "title_hashes": [
-    "eba1e92d7c1a21e6",
-    "9a38be92f6b1ff18",
     "f618731de417904f",
     "89ce8801e9fd6547",
     "f2e70b19f8ed88f6",
@@ -6001,10 +5999,11 @@
     "3a6bf1f0c716e3f1",
     "a1c280362f084aec",
     "7a605027a866aefc",
-    "da435fca421b6e5c"
+    "da435fca421b6e5c",
+    "dffb2190aa2113c8",
+    "516f7a753c889736"
   ],
   "recent_titles": [
-    "Cardea Learning How Much Robot Policies Should Rely on Imagination paper:",
     "We built 12 engineering Teammates you can start using today. Each one is an agent with a specific job, running in a cloud sandbox connected to your GitHub, Linear, Datadog, Sentry and the rest of your stack.",
     "Security spending to the moon.",
     "Tesla self-driving is incredible",
@@ -6153,6 +6152,7 @@
     "The lesson is that, compared to machines, humans totally suck at games that involve tree search. That includes chess, go, and several other scenarios.",
     "Extremely cool. Congrats 👏👏👏 Coarse-graining hierarchies are the solutions to every problem 😁",
     "RSI as an idea is a completely obvious concept. The difficulty is to make it work.",
-    "Dude, I spent the first 15 years of my career in industry (AT&T), doing research and making products (ConvNet, check reader, DjVu). I only became an academic in 2003 at age 43 by joining NYU. I was an academic for only 10 years."
+    "Dude, I spent the first 15 years of my career in industry (AT&T), doing research and making products (ConvNet, check reader, DjVu). I only became an academic in 2003 at age 43 by joining NYU. I was an academic for only 10 years.",
+    "Commodity prices are falling sharply: The Bloomberg Commodity Spot Index is down to 619.3, its lowest since January 2026. This gauge tracks 23 physical commodities across energy, precious and industrial metals, agriculture, and livestock."
   ]
 }
