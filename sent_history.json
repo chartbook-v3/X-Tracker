@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2127776706257961452",
-    "2127781701451399232",
-    "2127727216771387551",
     "2127784319620149305",
     "2127785164009029944",
     "2127787947143418364",
@@ -2999,13 +2996,12 @@
     "2134646666439336229",
     "2134734924812816825",
     "2134755858735091736",
-    "2134643720771252606"
+    "2134643720771252606",
+    "2134741095820980680",
+    "2134645192976155066",
+    "2134650315987104168"
   ],
   "title_hashes": [
-    "31ca2f842fc21abd",
-    "aee8009fe9b75e8b",
-    "f0a39aeefa04b5db",
-    "91876b886ba25f21",
     "f48d83e00a376abe",
     "fa9a6a1571efe148",
     "0de32920561b1204",
@@ -6001,11 +5997,13 @@
     "3ac8c2fd52f8535a",
     "fe6ecafc4de6cd80",
     "21b256d76c3ba77e",
-    "d445d5237a7453db"
+    "d445d5237a7453db",
+    "21ad665449776f6f",
+    "1b2fd98c02420263",
+    "a23ee9e58abf3f27",
+    "69e3224a5f694ce3"
   ],
   "recent_titles": [
-    "BREAKING: China's wholesale gold demand surged +71% YoY in November, to 144 tonnes, the highest November reading since 2021. This also marks the 3rd consecutive monthly increase, and is slightly above its 10-year average.",
-    "The 3Q26 global top 10 #ICdesign revenue rankings are out! Fueled by AI demand, combined sales surged 81% YoY to US$168.57B.",
     "November 5 (-4.4%) and November 20 (-3.7%): two of the worst days in the US stock market since 1989. November 23 (+4.7%) and December 17 (+3.2%): two of the best.",
     "True! I have immense respect for China.",
     "I’ve become so dependent on Claude lately that I’m seriously reconsidering my trip to China. What if I go there and Anthropic suspends my Claude account? My life would be over.",
@@ -6153,6 +6151,8 @@
     "Curing cancer requires AI models that understand real-world phenomena. LLMs only deal with textual descriptions of these phenomena. It's useful, but insufficient.",
     "But you can't run nature faster than real time. And using nature requires resources, energy, time, and taking risks.",
     "They’re already gone for me and have been for months! It’s so irritating to use an interface where I see them again. Quality of the post is all that should matter.",
-    "I made statements about the limitations of *auto-regressive* LLMs."
+    "I made statements about the limitations of *auto-regressive* LLMs.",
+    "I still make this argument, and it's still true.",
+    "These numbers show that they really can't. More importantly, *none* of the *practical* autonomous driving systems are LLM based {Waymo, Wayve, Tesla, etc...)."
   ]
 }
