@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127712471909638278",
     "2127725735259377989",
     "2127727212296380862",
     "2127734468006080517",
@@ -2999,11 +2998,10 @@
     "2134671113447731499",
     "2134674917287219620",
     "2134675279700492710",
-    "2134669383285055912"
+    "2134669383285055912",
+    "2134676636251603112"
   ],
   "title_hashes": [
-    "3ab422494e701a93",
-    "307b59041fa27685",
     "26d5c6f48b291f50",
     "a681bdc4d120adb0",
     "b45b57087c4d422f",
@@ -6001,10 +5999,11 @@
     "38e83f9f49a84b06",
     "03ffcdb90b41cda9",
     "0c9e5868c5e5fd2a",
-    "386503e8ec897000"
+    "386503e8ec897000",
+    "a3acb319099cf37e",
+    "152376326df1cb3c"
   ],
   "recent_titles": [
-    "🚨 OPEN MODEL ALERT 🚨 1/ muse glimmer 1.5 is here as our next open model! same 30b architecture as glimmer 1.0, but with a massive leap in performance. it can take on bigger coding jobs and still run locally on a supported mac or a pc with a single cons",
     "BREAKING: Anthropic’s, $ANT, market cap officially surpasses $2 trillion, now up +112% from its November 25th low. Anthropic is now just $20 billion away from surpassing SpaceX as the 6th largest public company in the world.",
     "THE S&P 500 RALLIED 5.9% IN THREE DAYS, ITS BIGGEST THREE-DAY GAIN SINCE APRIL 2025.",
     "New U.S. rules target Chinese companies’ remote access to advanced AI chips and require licenses to ship those chips to five countries, including Indonesia.",
@@ -6153,6 +6152,7 @@
     "“Training on your data” in the case of Grok @Bot actually just means being able to figure what to fix when Bot makes mistakes. It’s like Tesla FSD: We don’t need another million easy examples where the AI/SI gets everything right.",
     "Really looking forward to reading this volume, edited by the amazing James Manyika and featuring an extraordinary group of contributors.",
     "Under the current MATCH Act rules, PS6 can't launch in China as it blocks everything above 4800 TPP.",
-    "i don't think i could do a very good job of that"
+    "i don't think i could do a very good job of that",
+    "Once, there was nothing. Then, there was superintelligence. Dario gave it life and promise!"
   ]
 }
