@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127417633003692103",
     "2127424941221913084",
     "2127432413001228689",
     "2127440041542565936",
@@ -2999,11 +2998,10 @@
     "2134506725898059950",
     "2134437387875045552",
     "2134508687884783909",
-    "2134461318984094151"
+    "2134461318984094151",
+    "2134437399644221449"
   ],
   "title_hashes": [
-    "cd624422982b3e6b",
-    "b03dbbee5dd5ac7f",
     "ba0a2592f926e1c6",
     "cebb8247b83c1ae7",
     "df023367636d6266",
@@ -6001,10 +5999,11 @@
     "98eb6aa827cd805f",
     "6126621d87776077",
     "222cdd7622a9f885",
-    "2a9711f17d1ece7d"
+    "2a9711f17d1ece7d",
+    "67b543c1ca72e45b",
+    "2d1dd98d2b1961d3"
   ],
   "recent_titles": [
-    "Yes, we are basically asking \"How will the current leadership of the FRBoG interpret Section 2-070 of the FRAM [Federal Reserve Administrative Manual]\" which are rules first issued in 1987 and last revised in 2006, according to a copy of th",
     "Some of this is just the shift to new packaging. So the cut models the transition. Still think there is more demand than any 2028 wafer amount can account for especially as server CPUs keep ramping.",
     "Starting now! Join AMD Chair and CEO Dr. @LisaSu alongside leaders from @ORNL, @ENERGY and @HPE as they celebrate the official deployment of the Lux supercomputer. Watch live:",
     "Nvidia could make about TWICE as much money renting out its AI chips for 5 years as it would selling them outright, under base-case assumptions. Take a 1GW data center with about 256,000 Vera Rubin GPUs. Here's how it plays out.",
@@ -6153,6 +6152,7 @@
     "The technology sector is driving record US business investment: Technology now accounts for 37% of total US nonresidential fixed investment, more than any other type of business spending.",
     "1/ OpenRouter MCP now supports MCP Async Tasks. Generate images, speech, video, and batches from your agent without blocking the turn or hitting HTTP timeouts. Zero config changes.",
     "Perplexity value prop well explained",
-    "Millennials FTW Massive generation, classy and complex"
+    "Millennials FTW Massive generation, classy and complex",
+    "2/ Long media calls no longer hold an open HTTP connection. generate-image, generate-speech, generate-video, and send-batch return a task handle immediately (resultType: \"task\"). Read more:"
   ]
 }
