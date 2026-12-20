@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127758400737968266",
     "2127758033589809491",
     "2127727233246929380",
     "2127751130671419619",
@@ -2999,11 +2998,10 @@
     "2134698783439208504",
     "2134696298431279155",
     "2134701085109768409",
-    "2134702725648773595"
+    "2134702725648773595",
+    "2134703724790702179"
   ],
   "title_hashes": [
-    "db6ddb2598a6e780",
-    "cbae8dfdf5aad73f",
     "9e7ac37b545ef8d2",
     "ac3db98cce044094",
     "83a7ac0e0420a47e",
@@ -6001,10 +5999,11 @@
     "222c5f717a8f8751",
     "f5faa11bce25bccd",
     "35fe1233508de462",
-    "b3df1f915290cccf"
+    "b3df1f915290cccf",
+    "2e93c54856fbf840",
+    "6131612c58e94032"
   ],
   "recent_titles": [
-    "AI-powered attacks are surging, and the firms companies call for help are running out of people.",
     "Tune in now to hear from Johnny Ho, Perplexity Cofounder, on how we made Perplexity the best coding agent",
     "Thanks for spending 2026 with AMD. We’re grateful to everyone who built with us, tried something new, or shared what they’d like to see next.",
     "Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours, on their custom chip architecture, which was outside our training data.",
@@ -6153,6 +6152,7 @@
     "AVENGERS: DOOMSDAY MAKES THE BIGGEST OPENING WEEKEND EVER IN THE US & CANADA; IT TOOK IN AN ESTIMATED $365 MILLION",
     "FYI. Includes a summary by Ceyla Pazarbasioglu of the latest G30 meeting. #economy #markets #g30 @GroupofThirty @CeylaP_IMF @GitaGopinath",
     "Microsoft CEO Satya Nadella says each new AI model could force firms to spend more on cybersecurity just to stay as secure, a “permanent tax on the world.” One prompt can launch nation-state-level attacks.",
-    "LOL So, Alibaba and Tencent can't even buy chips for social media and e-commerce stuff"
+    "LOL So, Alibaba and Tencent can't even buy chips for social media and e-commerce stuff",
+    "A 3D snowmobile freeride game built by Perplexity Computer, with Fable 5.2 orchestrating a swarm of Astra 6.3 agents."
   ]
 }
