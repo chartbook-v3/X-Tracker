@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127787947143418364",
     "2127787351476777456",
     "2127795071323975910",
     "2127797307953603035",
@@ -2999,11 +2998,10 @@
     "2134645192976155066",
     "2134650315987104168",
     "2134640801409880310",
-    "2134644196409544972"
+    "2134644196409544972",
+    "2134689877849432503"
   ],
   "title_hashes": [
-    "fa9a6a1571efe148",
-    "0de32920561b1204",
     "125cc282793e6d38",
     "cdd4e3d44ab979ed",
     "fcaafbde097fc553",
@@ -6001,10 +5999,11 @@
     "1b2fd98c02420263",
     "a23ee9e58abf3f27",
     "69e3224a5f694ce3",
-    "5ee8f7b7d822f93e"
+    "5ee8f7b7d822f93e",
+    "c2da754b9665dbae",
+    "83a691149156a478"
   ],
   "recent_titles": [
-    "True! I have immense respect for China.",
     "I’ve become so dependent on Claude lately that I’m seriously reconsidering my trip to China. What if I go there and Anthropic suspends my Claude account? My life would be over.",
     "Amazon $AMZN plans to back 12 small modular reactors at Vistra’s $VST Beaver Valley nuclear plant near Pittsburgh, PA, to power its AI buildout. The X-Energy Xe-100 reactors will total up to 960 MW.",
     "Cardea Learning How Much Robot Policies Should Rely on Imagination paper:",
@@ -6153,6 +6152,7 @@
     "I made statements about the limitations of *auto-regressive* LLMs.",
     "I still make this argument, and it's still true.",
     "These numbers show that they really can't. More importantly, *none* of the *practical* autonomous driving systems are LLM based {Waymo, Wayve, Tesla, etc...).",
-    "The lesson is that, compared to machines, humans totally suck at games that involve tree search. That includes chess, go, and several other scenarios."
+    "The lesson is that, compared to machines, humans totally suck at games that involve tree search. That includes chess, go, and several other scenarios.",
+    "Extremely cool. Congrats 👏👏👏 Coarse-graining hierarchies are the solutions to every problem 😁"
   ]
 }
