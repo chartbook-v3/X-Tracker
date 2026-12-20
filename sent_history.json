@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2127453677564633090",
-    "2127774248433295780",
-    "2127731897111621897",
     "2127768031333904730",
     "2127779747417452919",
     "2127780617035346342",
@@ -2999,15 +2996,12 @@
     "2134743412075024535",
     "2134747885094793331",
     "2134741051776565532",
-    "2134748394442694681"
+    "2134748394442694681",
+    "2134756778826990060",
+    "2134628328233402540",
+    "2134729914628665694"
   ],
   "title_hashes": [
-    "c32ee6943e23d222",
-    "c66bc52ca26e08f0",
-    "704d1f037985ac3b",
-    "6af2150a1d715e2d",
-    "c9676c48d5279334",
-    "50aacb63f39ae918",
     "44f2ec5ef45df3ee",
     "235f1e6de79c7149",
     "8a7470016a5cccea",
@@ -6001,12 +5995,15 @@
     "b4a6c7f21cf288b1",
     "7147fea48194eee5",
     "5b89017b418ee64f",
-    "1549ba5ca53b68ba"
+    "1549ba5ca53b68ba",
+    "4378af4038324a51",
+    "4b056c521ddede6c",
+    "19e8b5f00e764948",
+    "10c7261639079408",
+    "ac5f9887bf6df942",
+    "72c38865834dd275"
   ],
   "recent_titles": [
-    "muse glimmer 1.5 can really save you in a pickle [made with muse video 2]",
-    "3/ dflash-2 speeds up generation, and we built muse-inference to make glimmer easier to run locally. weights are on and hugging face under apache 2.0. huge thanks to the teams across meta who built this! more on our research →",
-    "Neuralink is helping people who have lost the connection from their mind to their body",
     "Global #ARglasses shipments are projected to reach 1.31M units in 2026, with Chinese brands shipping 1.02M units, up 85% YoY and capturing a 78% share.💡#TrendForce on the global near-eye display market size and competitive landscape:",
     "Happy to partner with Vantage on this. LLM Token Allocation for OpenRouter is now live!",
     "Is OpenAI’s IPO a matter of when, not if? An Anthropic investor weighs in.",
@@ -6153,6 +6150,9 @@
     "Well said, @StefanoErmon. The spread of scientific discoveries and the ability to discover things more easily is at the heart of our mission at Discovery Loop. @DiscoLoopAI",
     "US housing demand is falling at a record pace: US existing home sales dropped -6.2% MoM in November, to an annualized rate of 3.49 million units, the 3rd-lowest reading on record.",
     "In case you missed it, here are 5 UI quality-of-life updates that shipped recently in the Antigravity app: • Redesigned left sidebar • Conversation forking + worktrees • Floating composer in maximized panels • Browser element picker + HTML artifact \"Add to Chat\"",
-    "You can still see them when you tap in the post. If you didn’t like this, you really won’t like when take all engagement metrics out of the main feed. But my prediction is that the reduction in pixel noise in the main feed is worth it."
+    "You can still see them when you tap in the post. If you didn’t like this, you really won’t like when take all engagement metrics out of the main feed. But my prediction is that the reduction in pixel noise in the main feed is worth it.",
+    "Postponing Starship launch to tomorrow. Several issues today, including questionable weather, some ships too close to flight path and launchpad glitches, make it prudent to push the date.",
+    "The point is that evolution is very slow, because the real world doesn't run faster than real time. Evolution compensates this by running in parallel on billions of organisms. That requires a fairly large planet.",
+    "No one is \"writing off LLMs\" Keep them for what they're good at. Don't use them for what they suck at."
   ]
 }
