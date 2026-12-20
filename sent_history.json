@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127709145100898696",
     "2127710345762337195",
     "2127712612825874839",
     "2127714621377122552",
@@ -2999,11 +2998,10 @@
     "2134588434497065012",
     "2134665191602217219",
     "2134666634950287679",
-    "2134666866832409052"
+    "2134666866832409052",
+    "2134671113447731499"
   ],
   "title_hashes": [
-    "9ed7e690da4edd45",
-    "26467009ccf5a869",
     "174f019e8bec01aa",
     "b1d8f66f47270941",
     "dee39591ac97f605",
@@ -6001,10 +5999,11 @@
     "c40e2fe3a60c9576",
     "364aa13306a97d52",
     "927707f10682d032",
-    "94d7c0355c910eb0"
+    "94d7c0355c910eb0",
+    "418e1a0f72ff264a",
+    "965a520448f5a420"
   ],
   "recent_titles": [
-    "Mostly consist with our enterprise adoption survey with the exception of which clouds large production inference workloads will land.",
     "BREAKING: The S&P 500 officially closes the day up +1.5%, adding +$1 trillion worth of market cap.",
     "Anthropic $ANT shares are up nearly 100% from their lows three weeks ago, and the company is now worth over $2 trillion, about as much as SpaceXAI $SPCX.",
     "Quest Diagnostics $DGX disclosed that an October cyberattack affected 2.45 million people, potentially exposing Social Security numbers, medical test results, diagnosis codes and health insurance information.",
@@ -6153,6 +6152,7 @@
     "Why do they need LG for it??",
     "One sec, just plugging in the AMD Ryzen AI Halo. 🔌 Power-on to tokens in minutes. Then it’s over to you and your AI agents.",
     "Key Events This Week: 1. December Consumer Confidence data - Tuesday 2. API Weekly Crude Oil Inventory data - Tuesday 3.",
-    "Meanwhile, the S&P 500 just rallied over +6% in 72 hours last week. We just published our weekly outlook for premium members. Since 2020, our calls are up over +516%."
+    "Meanwhile, the S&P 500 just rallied over +6% in 72 hours last week. We just published our weekly outlook for premium members. Since 2020, our calls are up over +516%.",
+    "“Training on your data” in the case of Grok @Bot actually just means being able to figure what to fix when Bot makes mistakes. It’s like Tesla FSD: We don’t need another million easy examples where the AI/SI gets everything right."
   ]
 }
