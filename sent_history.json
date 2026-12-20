@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127755910067933567",
-    "2127742489520181271",
     "2127752385711808999",
     "2127758400737968266",
     "2127758033589809491",
@@ -2999,13 +2997,11 @@
     "2134693666547491074",
     "2134690806137250012",
     "2134695475131363339",
-    "2134698783439208504"
+    "2134698783439208504",
+    "2134696298431279155",
+    "2134701085109768409"
   ],
   "title_hashes": [
-    "364c58552ab5be5a",
-    "3584300f9f84ba15",
-    "960e5544ec9014f7",
-    "8b3aba0721a9bb23",
     "5b74332c0a47c830",
     "f3f0c95281cf5f43",
     "db6ddb2598a6e780",
@@ -6001,11 +5997,13 @@
     "0fb259c61fa6ec9d",
     "0163db1c1d2f0605",
     "b223024f1b3f5f96",
-    "ff3925ecec941119"
+    "ff3925ecec941119",
+    "32e0920c454f1870",
+    "0a2ddf47d46e98e9",
+    "222c5f717a8f8751",
+    "f5faa11bce25bccd"
   ],
   "recent_titles": [
-    "now this movie i would actually watch",
-    "Microsoft sold $30 Copilot seats for as little as $1 a month to land hundred-thousand-seat deals.",
     "muse glimmer 1.5. heavy lifting. light footprint.",
     "AI-powered attacks are surging, and the firms companies call for help are running out of people.",
     "Tune in now to hear from Johnny Ho, Perplexity Cofounder, on how we made Perplexity the best coding agent",
@@ -6153,6 +6151,8 @@
     "BREAKING: Commercial and industrial loans at all US commercial banks surged +$316 billion YoY in the week ended December 2nd, to $3.03 trillion, their highest since May 2020. This also marks the 2nd-largest YoY increase since February 2023.",
     "OMG!! Citadel Securities finally turns BULLISH on Semis/AI names this week and here’s their full MUST read thesis:",
     "Is recursive self-improvement already happening?",
-    "AVENGERS: DOOMSDAY MAKES THE BIGGEST OPENING WEEKEND EVER IN THE US & CANADA; IT TOOK IN AN ESTIMATED $365 MILLION"
+    "AVENGERS: DOOMSDAY MAKES THE BIGGEST OPENING WEEKEND EVER IN THE US & CANADA; IT TOOK IN AN ESTIMATED $365 MILLION",
+    "FYI. Includes a summary by Ceyla Pazarbasioglu of the latest G30 meeting. #economy #markets #g30 @GroupofThirty @CeylaP_IMF @GitaGopinath",
+    "Microsoft CEO Satya Nadella says each new AI model could force firms to spend more on cybersecurity just to stay as secure, a “permanent tax on the world.” One prompt can launch nation-state-level attacks."
   ]
 }
