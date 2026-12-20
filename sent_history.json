@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127632337513140249",
     "2127635994862408103",
     "2127639667273244939",
     "2127646745031053696",
@@ -2999,10 +2998,10 @@
     "2134416152420131083",
     "2134429297074925976",
     "2134430783687499789",
-    "2134429057412694233"
+    "2134429057412694233",
+    "2134439210824421458"
   ],
   "title_hashes": [
-    "9e6e105b4ab029e8",
     "4e3306d520c589ac",
     "dc926ef08c5c250a",
     "cecbedc548684200",
@@ -6001,10 +6000,10 @@
     "708bda9174a548d4",
     "51a3e9d2fba991bd",
     "4af9f496c4af50da",
-    "1a3a11cfc4d22407"
+    "1a3a11cfc4d22407",
+    "2b83e87ffd47d6b9"
   ],
   "recent_titles": [
-    "I like $intc’s prospects in the upcoming transition to silicon photonics.",
     "“Training”, not “pretraining”. “Pretraining” is such a dumb word.",
     "Very impressive model production line!",
     "Capy unveils Swarms, letting 100s of AI coding agents across multiple models work on a single goal - 400+ agent runs per human input - Shared state 400x faster than Git - 1000s of cloud VMs - Verified 1,000 security flaws across 100s of open-source repos",
@@ -6153,6 +6152,7 @@
     "Arguing with fools is pointless. I have run this experiment many times 😂",
     "There is some chance Starship will fly tomorrow if weather trends positive",
     "Regarding Grok Bot usage limits, we are operating under the principle that either revenue must be at least break even or the user must allow Grok to train on the data.",
-    "Tesla’s contribution to Texas"
+    "Tesla’s contribution to Texas",
+    "Astra for determining the optimal coffee cup for your walk to your desk:"
   ]
 }
