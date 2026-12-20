@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127750710158614702",
     "2127737839471186063",
     "2127737608319164763",
     "2127755910067933567",
@@ -2999,11 +2998,10 @@
     "2134661689328959565",
     "2134681220789186561",
     "2134689989976060101",
-    "2134693666547491074"
+    "2134693666547491074",
+    "2134690806137250012"
   ],
   "title_hashes": [
-    "f1ea9f75dc1dd72f",
-    "1e2776746d1cf1ce",
     "12e445b58fe9d3a3",
     "bfff705bff2330a1",
     "13205fe5e277991f",
@@ -6001,10 +5999,11 @@
     "4ba762890154f0c1",
     "306557aec923f5b0",
     "2fa6cea81b18c05c",
-    "f12e00a72111012d"
+    "f12e00a72111012d",
+    "1258e2fdc5da83db",
+    "0fb259c61fa6ec9d"
   ],
   "recent_titles": [
-    "2/ it uses shorter reasoning traces and makes fewer tool calls. with 4-bit weights and a compressed kv cache, it fits 1m+ tokens of context in 32 gb on supported hardware. that gives it room for a big repo and a long tool history.",
     "if only SF could be like this (japan)",
     "Prices for used Teslas are rising fast. My guess is that a Model S or X with AI4, since they are no longer in production, will ultimately exceed their original price when they were new.",
     "now this movie i would actually watch",
@@ -6153,6 +6152,7 @@
     "Listen to economists when it comes to measuring and predicting the effects of AI on the labor market and the economy.",
     "TSMC picks Texas for new $22.6 billion chip campus, governor says. 📰 News Source:",
     "I have seen the growing Declaude movement. I reject it. I will use no other superintelligence but Claude.",
-    "BREAKING: Commercial and industrial loans at all US commercial banks surged +$316 billion YoY in the week ended December 2nd, to $3.03 trillion, their highest since May 2020. This also marks the 2nd-largest YoY increase since February 2023."
+    "BREAKING: Commercial and industrial loans at all US commercial banks surged +$316 billion YoY in the week ended December 2nd, to $3.03 trillion, their highest since May 2020. This also marks the 2nd-largest YoY increase since February 2023.",
+    "OMG!! Citadel Securities finally turns BULLISH on Semis/AI names this week and here’s their full MUST read thesis:"
   ]
 }
