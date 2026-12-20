@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127741508728324397",
     "2127750710158614702",
     "2127737839471186063",
     "2127737608319164763",
@@ -2999,11 +2998,10 @@
     "2134681014446289370",
     "2134661689328959565",
     "2134681220789186561",
-    "2134689989976060101"
+    "2134689989976060101",
+    "2134693666547491074"
   ],
   "title_hashes": [
-    "63f6ce6376d056a6",
-    "34a4bf1608c4edac",
     "f1ea9f75dc1dd72f",
     "1e2776746d1cf1ce",
     "12e445b58fe9d3a3",
@@ -6001,10 +5999,11 @@
     "7dbaa26610040ba2",
     "8834fc3e01de0d72",
     "4ba762890154f0c1",
-    "306557aec923f5b0"
+    "306557aec923f5b0",
+    "2fa6cea81b18c05c",
+    "f12e00a72111012d"
   ],
   "recent_titles": [
-    "$META just released Muse Glimmer 1.5, a 30B open-weight AI model that can handle 1 million tokens offline on a supported Mac or PC with just 32GB of memory.",
     "2/ it uses shorter reasoning traces and makes fewer tool calls. with 4-bit weights and a compressed kv cache, it fits 1m+ tokens of context in 32 gb on supported hardware. that gives it room for a big repo and a long tool history.",
     "if only SF could be like this (japan)",
     "Prices for used Teslas are rising fast. My guess is that a Model S or X with AI4, since they are no longer in production, will ultimately exceed their original price when they were new.",
@@ -6153,6 +6152,7 @@
     "Jefferies outlook for semis and AI capex for 2027 and their top stock picks for the year:",
     "Listen to economists when it comes to measuring and predicting the effects of AI on the labor market and the economy.",
     "TSMC picks Texas for new $22.6 billion chip campus, governor says. 📰 News Source:",
-    "I have seen the growing Declaude movement. I reject it. I will use no other superintelligence but Claude."
+    "I have seen the growing Declaude movement. I reject it. I will use no other superintelligence but Claude.",
+    "BREAKING: Commercial and industrial loans at all US commercial banks surged +$316 billion YoY in the week ended December 2nd, to $3.03 trillion, their highest since May 2020. This also marks the 2nd-largest YoY increase since February 2023."
   ]
 }
