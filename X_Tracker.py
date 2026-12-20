@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """
-X-Tracker - 글로벌 빅테크·AI·반도체·매크로·네오클라우드 주요 인사 및 공식 계정 63곳 X(트위터) 24시간 실시간 추적 봇
+X-Tracker - 글로벌 빅테크·AI·반도체·매크로·네오클라우드 주요 인사 및 공식 계정 64곳 X(트위터) 24시간 실시간 추적 봇
 - 출력 대상: 텔레그램 채널 (@chartbookx)
 - 핵심 개선 사항:
-  1) 고빈도 핵심 인물(일론 머스크 등) 단독 쿼리 + 나머지 소그룹 37개 분할 (저빈도 CEO·공식 그룹은 24h 윈도우 적용)
+  1) 고빈도 핵심 인물(일론 머스크 등) 단독 쿼리 + 나머지 소그룹 38개 분할 (저빈도 CEO·공식 그룹은 24h 윈도우 적용)
   2) 키워드 필터 전면 폐지(누락 방지) + 최소 위생 필터만 유지 (빈 리포스트 껍데기·초단문·짧은 답글·스포츠/연예 노이즈만 차단)
   3) X Article(장문 아티클) 블록 추출 지원 + URL 단독 입력 번역 환각 차단 가드레일
   4) X Snowflake 64비트 Status ID 기반 100% 정확한 UTC 발행시각 및 원작성자 핸들 검증
@@ -130,8 +130,9 @@ X_VIP_PROFILES = {
     "aravsrinivas": "X ｜ 아라빈드 스리니바스(퍼플렉시티 공동창립자·CEO)",
     "alexandr_wang": "X ｜ 알렉산드르 왕(메타 CAIO·MSL 수장)",
     "clementdelangue": "X ｜ 클레망 들랑그(허깅페이스 공동창립자·CEO)",
-    # 6. 핵심 빅테크 · 반도체 · AI · 테크 미디어 공식 계정 (11개)
+    # 6. 핵심 빅테크 · 반도체 · AI · 테크 미디어 공식 계정 (12개)
     "googleaistudio": "X ｜ 구글 AI 스튜디오(공식 채널)",
+    "antigravity": "X ｜ 구글 안티그래비티(공식 채널)",
     "nvidianewsroom": "X ｜ 엔비디아 뉴스룸(공식 보도 채널)",
     "nvidia": "X ｜ 엔비디아(글로벌 공식 계정)",
     "nvidiaai": "X ｜ 엔비디아 AI(연구·개발 공식 계정)",
@@ -174,6 +175,11 @@ VIP_SHORT_ALLOW_HANDLES = {
     "nvidianewsroom",
 }
 
+# 댓글·스레드 답글 전면 제외, 메인 게시물만 발송하는 계정 목록
+MAIN_POST_ONLY_HANDLES = {
+    "antigravity",
+}
+
 # Google News 색인 지연(1~12시간) 방어용 24시간(1d) 윈도우 적용 그룹 (고빈도 4개 그룹만 2h 유지)
 LOW_FREQ_MAX_AGE_MINUTES = 1440
 LOW_FREQ_GROUPS = {
@@ -190,6 +196,7 @@ LOW_FREQ_GROUPS = {
     "X-Official-NVDA",
     "X-Official-AI",
     "X-Official-GoogleAI",
+    "X-Official-Antigravity",
     "X-Official-OpenRouter",
     "X-Media-TheInfo",
     "X-Media-TrendForce",
@@ -212,7 +219,7 @@ LOW_FREQ_GROUPS = {
     "X-Policy-Sacks",
 }
 
-# 고빈도 4개 그룹(when:2h) + 저/중빈도 및 색인 지연 방어 33개 그룹(when:1d) = 총 37개 정밀 분할 쿼리
+# 고빈도 4개 그룹(when:2h) + 저/중빈도 및 색인 지연 방어 34개 그룹(when:1d) = 총 38개 정밀 분할 쿼리
 X_QUERY_GROUPS = [
     # 고빈도 실시간 VIP 단독 쿼리 (when:2h)
     ("X-ElonMusk", ["elonmusk"]),
@@ -235,6 +242,7 @@ X_QUERY_GROUPS = [
     ("X-Official-NVDA", ["nvidianewsroom", "nvidia", "nvidiaai"]),
     ("X-Official-AI", ["OpenAI", "AnthropicAI"]),
     ("X-Official-GoogleAI", ["GoogleAIStudio"]),
+    ("X-Official-Antigravity", ["antigravity"]),
     ("X-Official-OpenRouter", ["OpenRouter"]),
     ("X-Media-TheInfo", ["theinformation"]),
     ("X-Media-TrendForce", ["trendforce"]),
@@ -535,10 +543,11 @@ def _strip_all_urls(text: str) -> str:
     return re.sub(r"https?://\S+", "", text or "").strip()
 
 
-def fetch_full_x_text(handle_low: str, status_id: str) -> str | None:
-    """Google News 245자 절단을 보완해 X 원문 전문(일반 트윗 + X Article)을 가져옵니다 (API 키 불필요)."""
+def fetch_full_x_meta(handle_low: str, status_id: str) -> tuple[str | None, bool]:
+    """Google News 245자 절단을 보완해 (X 원문 전문, 답글·스레드 여부)를 반환합니다 (API 키 불필요)."""
     raw_full = ""
-    # 1순위: fxtwitter 공개 JSON API
+    is_reply_meta = False
+    # 1순위: fxtwitter 공개 JSON API (답글 및 본인 스레드 후속 댓글 메타데이터 지원)
     try:
         r = requests.get(
             f"https://api.fxtwitter.com/{handle_low}/status/{status_id}",
@@ -548,7 +557,12 @@ def fetch_full_x_text(handle_low: str, status_id: str) -> str | None:
         )
         if r.status_code == 200:
             tw = r.json().get("tweet") or {}
-            base_text = _strip_all_urls(tw.get("text") or "")
+            if tw.get("replying_to") or tw.get("replying_to_status"):
+                is_reply_meta = True
+            raw_tw_text = (tw.get("text") or "").strip()
+            if raw_tw_text.startswith("@"):
+                is_reply_meta = True
+            base_text = _strip_all_urls(raw_tw_text)
             art_text = _extract_article_text(tw.get("article"))
             if art_text:
                 raw_full = f"{base_text}\n\n{art_text}".strip() if base_text else art_text
@@ -558,7 +572,7 @@ def fetch_full_x_text(handle_low: str, status_id: str) -> str | None:
         pass
 
     # 2순위: X 공식 Syndication 엔드포인트 폴백
-    if not raw_full:
+    if not raw_full and not is_reply_meta:
         try:
             r2 = requests.get(
                 f"https://cdn.syndication.twimg.com/tweet-result?id={status_id}&lang=en&token=4c2mmul6mnh",
@@ -568,7 +582,12 @@ def fetch_full_x_text(handle_low: str, status_id: str) -> str | None:
             )
             if r2.status_code == 200:
                 d2 = r2.json() or {}
-                base_text = _strip_all_urls(d2.get("text") or "")
+                if d2.get("in_reply_to_status_id_str") or d2.get("in_reply_to_screen_name"):
+                    is_reply_meta = True
+                raw_d2_text = (d2.get("text") or "").strip()
+                if raw_d2_text.startswith("@"):
+                    is_reply_meta = True
+                base_text = _strip_all_urls(raw_d2_text)
                 art_text = _extract_article_text(d2.get("article"))
                 if art_text:
                     raw_full = f"{base_text}\n\n{art_text}".strip() if base_text else art_text
@@ -577,8 +596,10 @@ def fetch_full_x_text(handle_low: str, status_id: str) -> str | None:
         except Exception:
             pass
 
+    if is_reply_meta and not raw_full:
+        return None, True
     if not raw_full:
-        return None
+        return None, is_reply_meta
 
     t = html.unescape(raw_full).strip()
     t = LEADING_MENTIONS_RE.sub("", t).strip()
@@ -587,7 +608,13 @@ def fetch_full_x_text(handle_low: str, status_id: str) -> str | None:
     lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in t.splitlines()]
     cleaned = "\n".join(lines)
     cleaned = re.sub(r"\n{3,}", "\n\n", cleaned).strip()
-    return cleaned if len(cleaned) >= 10 else None
+    return (cleaned if len(cleaned) >= 10 else None), is_reply_meta
+
+
+def fetch_full_x_text(handle_low: str, status_id: str) -> str | None:
+    """Google News 245자 절단을 보완해 X 원문 전문(일반 트윗 + X Article)을 가져옵니다."""
+    text, _ = fetch_full_x_meta(handle_low, status_id)
+    return text
 
 
 def _has_meaningful_text(text: str) -> bool:
@@ -860,6 +887,10 @@ def run_scan_cycle(hist: dict, max_age_minutes: int, dry_run: bool, window: str 
                 continue
         if sid_str in sid_set:
             continue
+        if handle_low in MAIN_POST_ONLY_HANDLES and item.get("is_reply"):
+            sid_set.add(sid_str)
+            hist["status_ids"].append(sid_str)
+            continue
         if tweet_dt is not None:
             true_age_m = (now_utc - tweet_dt).total_seconds() / 60.0
             item_max_age = item.get("max_age_m", max_age_minutes)
@@ -867,8 +898,13 @@ def run_scan_cycle(hist: dict, max_age_minutes: int, dry_run: bool, window: str 
                 continue
 
         profile_label = X_VIP_PROFILES[handle_low]
-        # Google News 245자 절단 보완: 원문 전문(일반 트윗 + X Article) 확보 후 요약 없이 충실 완역
-        full_en = fetch_full_x_text(handle_low, sid_str) or item["text_en"]
+        # Google News 245자 절단 보완: 원문 전문(일반 트윗 + X Article) 및 답글·스레드 여부 확보
+        full_en, api_is_reply = fetch_full_x_meta(handle_low, sid_str)
+        if handle_low in MAIN_POST_ONLY_HANDLES and api_is_reply:
+            sid_set.add(sid_str)
+            hist["status_ids"].append(sid_str)
+            continue
+        full_en = full_en or item["text_en"]
         if not _has_meaningful_text(full_en):
             continue
         full_hash = hashlib.md5(full_en.lower().encode("utf-8")).hexdigest()[:16]
