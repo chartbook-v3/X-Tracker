@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127447768658583634",
-    "2127455162876719324",
     "2127462686317293966",
     "2127470252443234349",
     "2127477821207400450",
@@ -2999,11 +2997,11 @@
     "2134437399644221449",
     "2134386835904467061",
     "2134515383625498668",
-    "2134527014333821401"
+    "2134527014333821401",
+    "2134333057087766839",
+    "2134532509644079170"
   ],
   "title_hashes": [
-    "f6698011de0fb040",
-    "abad710678ccf1e0",
     "edfadcb4abe4be96",
     "b9b3c3ff609f271a",
     "fd4647e1715ccee1",
@@ -6001,10 +5999,11 @@
     "a47069fb515caca2",
     "f9bfac0f60185ac4",
     "da75a02e1551e9c0",
-    "79b010fe785575af"
+    "79b010fe785575af",
+    "c9dfb24470dd5a0e",
+    "50da1068d985a2ab"
   ],
   "recent_titles": [
-    "BREAKING: Nike, $NKE, is freezing hiring and cutting back on employee travel as the company struggles with declining sales, per Bloomberg.",
     "In case you’re wondering why Starship is made of stainless steel, which most people normally think of as too heavy for flying objects",
     "The Information | TITV | December 18, 2026",
     "Apple Notes integration would be nice as well. The other AI apps already have this.",
@@ -6153,6 +6152,7 @@
     "2/ Long media calls no longer hold an open HTTP connection. generate-image, generate-speech, generate-video, and send-batch return a task handle immediately (resultType: \"task\"). Read more:",
     "Comma is not based on an LLM. None of the self-driving car systems are based on LLMs. Recording people doing stuff is what much of the robotics industry is doing these days.",
     "Yep. I was pleasantly surprised when the third party evals came. Here's how we did it:",
-    "Treat Grok @Bot like a smart person"
+    "Treat Grok @Bot like a smart person",
+    "Excited to see @ArtifactsOrg come to life. It's a space for builders and tinkerers, where the history of technology inspires what comes next. Congrats @gauravahuja!"
   ]
 }
