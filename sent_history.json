@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127751130671419619",
     "2127764199422009645",
     "2127763195146203539",
     "2127765395704619064",
@@ -2999,10 +2998,10 @@
     "2134702725648773595",
     "2134703724790702179",
     "2134706994510532962",
-    "2134718289553346720"
+    "2134718289553346720",
+    "2134722444946723127"
   ],
   "title_hashes": [
-    "237a3733251f0ede",
     "f87a216af4fdc8dc",
     "ccedb9ca268cfee3",
     "51f3ab08604518ca",
@@ -6001,10 +6000,10 @@
     "6131612c58e94032",
     "52a17573505f973c",
     "a0ebe103c3c07200",
-    "0a060f863ca288f5"
+    "0a060f863ca288f5",
+    "c5d419bd4fca236b"
   ],
   "recent_titles": [
-    "Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours, on their custom chip architecture, which was outside our training data.",
     "Starlink Mini V2 with integrated battery is awesome for any travel or hiking around the world",
     "Trump said Friday that he would “like to” fire Fed governor Lisa Cook, days after a White House committee held a closed-door hearing on mortgage-fraud allegations against her that she declined to attend.",
     "Love that this started on the OpenRouter leaderboards. It’s been so fun watching @cline grow. Congrats to everyone at @cline and @Replit!",
@@ -6153,6 +6152,7 @@
     "LOL So, Alibaba and Tencent can't even buy chips for social media and e-commerce stuff",
     "A 3D snowmobile freeride game built by Perplexity Computer, with Fable 5.2 orchestrating a swarm of Astra 6.3 agents.",
     "Much appreciated!",
-    "Allowing us to improve Grok Bot would be super appreciated! On Wednesday this week, I will do an hour of Q&A with the SpaceX team about what we can do to make Bot more useful."
+    "Allowing us to improve Grok Bot would be super appreciated! On Wednesday this week, I will do an hour of Q&A with the SpaceX team about what we can do to make Bot more useful.",
+    "“We can’t let Big Tech write its own rules” say the politicians promoting legislation drafted by Anthropic."
   ]
 }
