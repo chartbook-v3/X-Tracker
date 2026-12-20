@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127470252443234349",
     "2127477821207400450",
     "2127485334132756792",
     "2127492911683993875",
@@ -2999,10 +2998,10 @@
     "2134527014333821401",
     "2134333057087766839",
     "2134532509644079170",
-    "2134547525105541371"
+    "2134547525105541371",
+    "2134544087416250429"
   ],
   "title_hashes": [
-    "b9b3c3ff609f271a",
     "fd4647e1715ccee1",
     "70c6e4ebc3561ec4",
     "939ff2c460909fb7",
@@ -6001,10 +6000,10 @@
     "79b010fe785575af",
     "c9dfb24470dd5a0e",
     "50da1068d985a2ab",
-    "4cdb2abf371bff35"
+    "4cdb2abf371bff35",
+    "9db296040a9198d7"
   ],
   "recent_titles": [
-    "The Information | TITV | December 18, 2026",
     "Apple Notes integration would be nice as well. The other AI apps already have this.",
     "Across key open-weight models, tokens are less expensive coming from a variety of inference providers than they are coming directly from the model maker.",
     "Wonderful to be back at @ORNL today with @SecretaryWright, @RepChuck, Stephen Streiffer and @trish_damkroger to celebrate the launch of Lux, the first superintelligence system dedicated to the Genesis Mission, giving American scientists the compute to",
@@ -6153,6 +6152,7 @@
     "Yep. I was pleasantly surprised when the third party evals came. Here's how we did it:",
     "Treat Grok @Bot like a smart person",
     "Excited to see @ArtifactsOrg come to life. It's a space for builders and tinkerers, where the history of technology inspires what comes next. Congrats @gauravahuja!",
-    "I’ve almost hit my Claude usage limit, so I’ve been coding with GPT-6.3 Astra… but I can’t help feeling that Astra is a bit too sycophantic."
+    "I’ve almost hit my Claude usage limit, so I’ve been coding with GPT-6.3 Astra… but I can’t help feeling that Astra is a bit too sycophantic.",
+    "3 down, 3 more to go"
   ]
 }
