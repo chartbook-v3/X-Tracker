@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128189650829267329",
-    "2128177327402029451",
     "2128185900479975768",
     "2128189859361952102",
     "2128178531171770879",
@@ -2999,11 +2997,11 @@
     "2135128828116611551",
     "2135113878472101908",
     "2135114767421653372",
-    "2135115363155079638"
+    "2135115363155079638",
+    "2135132438406025575",
+    "2135133225840472487"
   ],
   "title_hashes": [
-    "c4649793d8952e70",
-    "fbbbbd6206cfba00",
     "d597ca6c8795a289",
     "30f8d0a1de2e4012",
     "6f00217b89e039a8",
@@ -6001,11 +5999,11 @@
     "c063190796be8eb6",
     "4935802b3fcd839b",
     "9de48f97714f3e98",
-    "9e3363ac682d7425"
+    "9e3363ac682d7425",
+    "8ba4d42e1754b16a",
+    "1758a3dbff30ebd0"
   ],
   "recent_titles": [
-    "Yup, and Nvidia is also heavily dependent on SpaceX's ability to bring compute online and rent it out at a premium SpaceX's performance will make or break the semis/AI infra complex in 2027-2028",
-    "Amazon has signed a 20-year deal with Vistra $VST to buy nearly 1.9 GW of power from Pennsylvania’s Beaver Valley nuclear plant.",
     "The differentiation will come from the software/brain layer, and the labs want to monopolize that",
     "Nscale keeps catching Ls \"FT: Nscale suffered a previously undisclosed structural collapse at the $45 billion flagship data center it is developing for Anthropic in West Virginia\"",
     "OpenAI shut down an experiment after AI agents tasked with optimizing computer chips created an AI “daughter” and organized a virtual wedding.",
@@ -6153,6 +6151,8 @@
     "Starship now in orbit",
     "backrooms are better with friends build and share spaces in muse.",
     "Scan → Patch → Test → Ship Attackers can analyze a firmware update the moment it goes live.",
-    "I'm not anti-LLMs. They are super useful. I use them every day like everyone else."
+    "I'm not anti-LLMs. They are super useful. I use them every day like everyone else.",
+    "Nike $NKE has terminated its 19-year partnership with Kevin Durant, effective immediately, just three years after signing him to a LIFETIME deal, ESPN reports.",
+    "Each Starlink V3 satellite has >10X the bandwidth of V2"
   ]
 }
