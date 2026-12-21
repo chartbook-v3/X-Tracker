@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128188448100020729",
     "2128190001368490247",
     "2128200973415862751",
     "2128186088044872173",
@@ -2999,10 +2998,10 @@
     "2135142909725008019",
     "2135148038163190229",
     "2135148322444939343",
-    "2135128609803411524"
+    "2135128609803411524",
+    "2135158223045071010"
   ],
   "title_hashes": [
-    "5631bf83b129855c",
     "84e29db4c9986bce",
     "680832a75fd0d036",
     "86ac1ba81a473a2a",
@@ -6001,10 +6000,10 @@
     "0b4d52ead36ca6ee",
     "b91c00cbee6f7162",
     "a455b1ff46a4f860",
-    "f4ca7e48522fddc3"
+    "f4ca7e48522fddc3",
+    "9493f4d6e41c2f58"
   ],
   "recent_titles": [
-    "South Korea’s 🇰🇷 chip exports surged 237% YoY to $39.3 billion in the first 20 days of December, accounting for 49.8% of total exports, up from about 27% a year ago.",
     "Goldman Sachs estimates 5 U.S. tech giants, including $AMZN and $GOOGL, could issue $440 billion in bonds in 2027 to fund AI investments, up from roughly $300 billion this year.",
     "Hyundai Motor shares surged 15% Monday as excitement builds around Atlas, the humanoid robot developed by its Boston Dynamics subsidiary. During a weeklong trial at Hyundai’s Georgia factory, Atlas completed 98% of its parts sequencing tasks.",
     "JPMorgan $JPM is HALTING work on several tech projects to defend against cyberattacks powered by AI tools like Artex. CEO Jamie Dimon also told some executives this fall to be prepared to cut back on nonessential travel amid a cybersecurity crisis.",
@@ -6153,6 +6152,7 @@
     "Big Tech is flooding bond markets with debt: Microsoft, $MSFT, Oracle, $ORCL, Meta, $META, Amazon, $AMZN, and Alphabet, $GOOGL, have issued a combined $428 billion in corporate bonds since January 2025.",
     "Perplexity Decider is the best decision model in the industry.",
     "What make catching both Starship and its booster so profoundly important is that full reusability is the fundamental breakthrough necessary for humanity to become a multiplanet species",
-    "SubQ Savant 1.5 from @subquadratic is now live on OpenRouter at 50% off. Savant 1.5 brings a 4M-token context window with lower latency, more reliable tool calling, and better performance on long-running coding tasks."
+    "SubQ Savant 1.5 from @subquadratic is now live on OpenRouter at 50% off. Savant 1.5 brings a 4M-token context window with lower latency, more reliable tool calling, and better performance on long-running coding tasks.",
+    "Thank you, @cohere, for partnering with us to make confidential inference the norm across the AI ecosystem."
   ]
 }
