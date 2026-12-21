@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127826245090251201",
     "2127825554930090267",
     "2127828102856470601",
     "2127844037407187436",
@@ -2999,11 +2998,10 @@
     "2134979181272572173",
     "2134981856521273492",
     "2134982221400580349",
-    "2134935663749599254"
+    "2134935663749599254",
+    "2134987734494396594"
   ],
   "title_hashes": [
-    "83676a9365b57ec9",
-    "5e387f51916c2f76",
     "5cd28796b21f67ee",
     "cc5042e28b3ee13c",
     "3168af06a71a8619",
@@ -6001,10 +5999,11 @@
     "4e466feb2641f23e",
     "a3d0182aa329d64c",
     "69aec52aa2f1ec40",
-    "0d1d33e794931860"
+    "0d1d33e794931860",
+    "0af229d3a3c7074a",
+    "d40f911825a876db"
   ],
   "recent_titles": [
-    "Bandwidth upgrades coming to Starlink",
     "LLMs (augmented with many tricks) are amazing at math, coding, and a few other things where automatic evaluation/verification applies. But try plugging an LLM into a humanoid robot. Can it load your dishwasher?",
     "US credit market stress continues to rise: US single-B high-yield corporate bond spreads are up to 4.21% over Treasuries, the widest gap since April 2025.",
     "There has always been strong arguments for open research and open models. But the need is stronger than ever.",
@@ -6153,6 +6152,7 @@
     "JPMorgan $JPM is HALTING work on several tech projects to defend against cyberattacks powered by AI tools like Artex. CEO Jamie Dimon also told some executives this fall to be prepared to cut back on nonessential travel amid a cybersecurity crisis.",
     "Cantor Fitzgerald DOWNGRADED $NBIS to Neutral from Overweight, expecting data center delays to push Q4 revenue below the low end of company guidance and potentially jeopardize its $12B-$13B revenue target for 2027.",
     "HDD lead times have reached 52 weeks, more than three times the balanced level of 16 weeks. Hyperscalers have finalized their 2028 HDD supply agreements but still face a shortfall that year. (1/2)",
-    "check out muse glimmer 1.5!"
+    "check out muse glimmer 1.5!",
+    "DAN IVES' TOP 5 TECH STOCKS FOR 2027: MICROSOFT PALANTIR APPLE CROWDSTRIKE AMAZON"
   ]
 }
