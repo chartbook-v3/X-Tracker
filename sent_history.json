@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127962563304403304",
     "2127988645030515077",
     "2127993628396335137",
     "2128003580364001325",
@@ -2999,11 +2998,10 @@
     "2135080818318151970",
     "2135077562426773545",
     "2135079797445574806",
-    "2135084753930068110"
+    "2135084753930068110",
+    "2135086306804023426"
   ],
   "title_hashes": [
-    "b8c3b997d524d434",
-    "dcc78caf975b645b",
     "b7f46f53fff21941",
     "f581b34b88024024",
     "0ba69fa7d0ec6d41",
@@ -6001,10 +5999,11 @@
     "443ad6106811c767",
     "d5e66610e8d08b0f",
     "19a9d2e1dfe0e9bf",
-    "c87ca4ea2b5fd3da"
+    "c87ca4ea2b5fd3da",
+    "32d9205c556faaa8",
+    "f885d616821bbb17"
   ],
   "recent_titles": [
-    "Microsoft CEO Satya Nadella says each new AI model could force firms to spend more on cybersecurity just to stay as secure, a “permanent tax on the world.” One prompt can launch nation-state-level attacks.",
     "LOL So, Alibaba and Tencent can't even buy chips for social media and e-commerce stuff",
     "A 3D snowmobile freeride game built by Perplexity Computer, with Fable 5.2 orchestrating a swarm of Astra 6.3 agents.",
     "Much appreciated!",
@@ -6153,6 +6152,7 @@
     "many engineers i know began programming because they wanted to build games. with GPT-Ada, game development feels on the cusp of a renaissance, becoming much more accessible for beginners and raising the ceiling of ambition for professionals: https:/",
     "Jensen Huang of $NVDA sends this email to all employees “I’m all in” 🤯",
     "The competition for US developer spend has become more competitive across 2026. Recent love for GPT-6.3 Astra has driven a surge in OpenAI spend in the past 10 days.",
-    "developers are loving GPT-6.3 Astra"
+    "developers are loving GPT-6.3 Astra",
+    "American kids with active Trump Accounts have started receiving two free SpaceX $SPCX shares each, one from Elon Musk and one from SpaceX. That's worth about $308 per child, or roughly $2.8 billion across 9.2 million accounts."
   ]
 }
