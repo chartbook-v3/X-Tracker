@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127866543023571064",
-    "2127875804847816753",
     "2127879041856233900",
     "2127881426666135888",
     "2127855326452240563",
@@ -2999,13 +2997,11 @@
     "2135017624736317502",
     "2135018003721011544",
     "2134989907030429697",
-    "2135018874408239401"
+    "2135018874408239401",
+    "2135020976853418362",
+    "2135021013859729750"
   ],
   "title_hashes": [
-    "207397418bfdf464",
-    "5427b22a89147c85",
-    "3736d094894c3435",
-    "a2cecc7d0a614815",
     "cc7c9d37dc5bcb13",
     "8b0be6cec25dddb8",
     "2ac6718dafc12d0c",
@@ -6001,11 +5997,13 @@
     "a666db65aaa88ee8",
     "0871e58ed3210b4a",
     "3050dabdc05af697",
-    "158244d21f9cbac4"
+    "158244d21f9cbac4",
+    "19411b95ea6c323e",
+    "0ae2845d15f43358",
+    "1c328d5b1dee4fe8",
+    "047b2c9d168c8cef"
   ],
   "recent_titles": [
-    "There is some chance Starship will fly tomorrow if weather trends positive",
-    "Regarding Grok Bot usage limits, we are operating under the principle that either revenue must be at least break even or the user must allow Grok to train on the data.",
     "Tesla’s contribution to Texas",
     "Astra for determining the optimal coffee cup for your walk to your desk:",
     "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:",
@@ -6153,6 +6151,8 @@
     "OpenAI built two video games entirely from scratch in just two weeks using its new AI model, GPT-Ada, and you can download one of them now.",
     "With this latest announcement, isn’t OpenAI essentially laying the groundwork for an entirely new tier of customers, distinct from its existing B2C market?",
     "China shipped #gallium to the U.S. for the first time since June 2023, while its worldwide gallium exports surged 783% MoM. A sign of easing supply constraints for GaAs and #GaN, or a one-off? 💡More: 🔗",
-    "A very, very capable new model. We want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention."
+    "A very, very capable new model. We want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.",
+    "The Biological Computing Company just unveiled Mischief 2, an AI model that can generate a 5-second video with stereo audio in just 2.2 seconds for 10 cents. To make it possible, researchers took inspiration from living rat brain cells.",
+    "BREAKING: The S&P 500 rises +0.9% at the open, adding +$600 billion in market cap. This officially puts the S&P 500 up +7% from Wednesday's low."
   ]
 }
