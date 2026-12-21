@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127901740410478810",
-    "2127898013553029289",
     "2127904372994589000",
     "2127906244971417646",
     "2127904978165743627",
@@ -2999,12 +2997,11 @@
     "2135015156036129253",
     "2135021602450604193",
     "2135029423997165907",
-    "2135030261029220856"
+    "2135030261029220856",
+    "2135034869185237305",
+    "2135035062060269679"
   ],
   "title_hashes": [
-    "eebdbb6e87aa9633",
-    "294264533ad8f3de",
-    "785713af429bc855",
     "35f09fe430236ede",
     "2dccca8fa545bc1e",
     "66bd0e1dc5e62e59",
@@ -6001,11 +5998,12 @@
     "0d5e12356e52f6cf",
     "57d919031b18fbac",
     "937feda33da49728",
-    "4a10e00b933d7430"
+    "4a10e00b933d7430",
+    "53b3062bcd03e820",
+    "960bbeaa56555fff",
+    "12cbc63aac51f762"
   ],
   "recent_titles": [
-    "Treat Grok @Bot like a smart person",
-    "Excited to see @ArtifactsOrg come to life. It's a space for builders and tinkerers, where the history of technology inspires what comes next. Congrats @gauravahuja!",
     "I’ve almost hit my Claude usage limit, so I’ve been coding with GPT-6.3 Astra… but I can’t help feeling that Astra is a bit too sycophantic.",
     "3 down, 3 more to go",
     "Korean Media: Meta Is Working with LG Electronics Instead of Broadcom to Develop an ASIC for Instagram",
@@ -6153,6 +6151,8 @@
     "Global R&D spending was over $3.3T in 2025 AI labs can easily eat 20%-30% of this by 2030 Huge TAM",
     "Even with high cache hit rates, can get to real upside to what seems like “consensus” December NNARR for a private company. Kinda funny to write it out.",
     "NEBIUS $NBIS FALLS 7% AFTER CANTOR DOWNGRADES IT TO NEUTRAL",
-    "BofA on Anthropic seeking $17B of $NVDA chips and $ARM partnership and $META & $GOOGL growing competition: “growing adoption of lower-cost open models which could pressure pricing and value capture” $ANT -10%"
+    "BofA on Anthropic seeking $17B of $NVDA chips and $ARM partnership and $META & $GOOGL growing competition: “growing adoption of lower-cost open models which could pressure pricing and value capture” $ANT -10%",
+    "CLOUDFLARE $NET JUST HIT A RECORD HIGH; UP ALMOST 100% THIS YEAR",
+    "The US equity market experienced a historic rebound last week: The S&P 500 rose +5.9% between Wednesday and Friday last week, its strongest 3-day rolling performance since April 2025."
   ]
 }
