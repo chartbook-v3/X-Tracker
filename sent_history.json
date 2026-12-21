@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127854254463590644",
-    "2127861974222664158",
     "2127867234987221206",
     "2127867996064600143",
     "2127865636181413982",
@@ -2999,12 +2997,11 @@
     "2135012840683827413",
     "2135013568039010333",
     "2135014448427565210",
-    "2135014450201866431"
+    "2135014450201866431",
+    "2135014452965642287",
+    "2135014462595944703"
   ],
   "title_hashes": [
-    "6508dc2366c9957c",
-    "f479344c3ff79d3c",
-    "cc8e35ff2f2a7665",
     "cf6b559dbbc63a4f",
     "4112e4553c8c0e5e",
     "60378dffabf23097",
@@ -6001,11 +5998,12 @@
     "e3d17dc798ba3fac",
     "6391ac8c4e8c3b78",
     "ae891a3b313f763d",
-    "ca9e48167dd40b35"
+    "ca9e48167dd40b35",
+    "aef2836ecf0cef19",
+    "01a84692b20b139a",
+    "188b4216f44a5665"
   ],
   "recent_titles": [
-    "The goat is irreplaceable…",
-    "Just hit #12 in Finance on Substack. Genuinely humbled by the response to this piece. We work hard to give away the best research in the industry for free deeply grateful to everyone reading, sharing, & supporting.",
     "What I'm talking about here is the Moravec Paradox, which roboticist Hans Moravec formulated in 1988.",
     "What are you building with Gemini this weekend?",
     "They don't want to do it, but they definitely can.",
@@ -6153,6 +6151,8 @@
     "AT&T, T-MOBILE & VERIZON HAVE CHOSEN $ASTS AS THE FIRST SATELLITE PARTNER FOR THEIR JOINT VENTURE TO END CELL PHONE DEAD ZONES",
     "Some companies have discussed paying OpenAI or Anthropic $100 million or more for access to AI models unavailable to the public, Axios reports.",
     "We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-    "Partners will be able to use GPT-Ada in Codex, the API, and through our partner platforms. They can also work with our researchers on experiments using models still in development."
+    "Partners will be able to use GPT-Ada in Codex, the API, and through our partner platforms. They can also work with our researchers on experiments using models still in development.",
+    "We’re sharing more early results from our own usage and from our partners applying GPT-Ada and other in-development frontier capabilities. We gave a Voyager model a written spec and asked it to design a CPU from scratch.",
+    "GPT-Ada has gone through our full suite of safety, security, and alignment testing, including with third parties, and comes with built-in safeguards like all of our broadly available models."
   ]
 }
