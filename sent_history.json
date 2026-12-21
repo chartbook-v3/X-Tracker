@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128150698877469154",
     "2128153511409959066",
     "2128149926903480361",
     "2128150786840633460",
@@ -2999,11 +2998,10 @@
     "2135109466072957273",
     "2135110568570974708",
     "2135111143337365747",
-    "2135108307706692027"
+    "2135108307706692027",
+    "2135112973341671704"
   ],
   "title_hashes": [
-    "0d284644812ef9af",
-    "b5ea84a71b70490d",
     "eb06e5aa2b7f1060",
     "f1624b2f1f32dbff",
     "21e5ddc34dcd33fd",
@@ -6001,10 +5999,11 @@
     "8dcc81c7f1c590e9",
     "3cba196b48af50d3",
     "af4ae370b8c69068",
-    "bf74f09145eefb36"
+    "bf74f09145eefb36",
+    "437e2e228c662f30",
+    "9e0d90c707995817"
   ],
   "recent_titles": [
-    "Taiwanese media report that Intel plans to outsource more production to TSMC due to capacity constraints.",
     "Taiwanese media report that TSMC is being asked to enter the “memory foundry” business. Specifically, NVIDIA has reportedly asked TSMC to manufacture 3D DRAM.",
     "$ORCL isn't a broken company. It's a broken stock… 2027 is the year OpenAI shows up on the top and bottom line…and the Street isn't ready for it!! @cvpayne",
     "BREAKING: Foreign holdings of US Treasuries surged +$85 billion in October, to $9.33 trillion, the highest since June 2026. This also marks the largest monthly increase since February.",
@@ -6153,6 +6152,7 @@
     "Starship liftoff in 45 minutes!",
     "White House economic adviser Kevin Hassett says $1,000 invested when he was born in 1962 would be worth $650,000 today.",
     "$META announced shared spaces for Muse AI. You can now ask Muse to build a trip plan, a family wishlist or a concert tracker, then invite friends and family to work on it with you. Everyone you invite can add to it.",
-    "Saving America and capitalism, one child at a time. Got these screenshots from Becky. So awesome."
+    "Saving America and capitalism, one child at a time. Got these screenshots from Becky. So awesome.",
+    "OPENAI JUST RELEASED GPT-6.2 CYBER: It's built to find security flaws, prove they can be used in an attack, and then fix them. In OpenAI's test, it turned known Chrome bugs into working attacks 82.7% of the time."
   ]
 }
