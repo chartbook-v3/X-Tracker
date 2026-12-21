@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127839585019498980",
     "2127834025696092411",
     "2127826245090251201",
     "2127825554930090267",
@@ -2999,11 +2998,10 @@
     "2134974943586869360",
     "2134976955971940603",
     "2134979181272572173",
-    "2134981856521273492"
+    "2134981856521273492",
+    "2134982221400580349"
   ],
   "title_hashes": [
-    "d39d972bd38f4623",
-    "53d92319da54e808",
     "8c44f815d75d13c6",
     "83676a9365b57ec9",
     "5e387f51916c2f76",
@@ -6001,10 +5999,11 @@
     "f78af0906d885d53",
     "a088f0a3e8d466f7",
     "205e6cd85e481af5",
-    "4e466feb2641f23e"
+    "4e466feb2641f23e",
+    "a3d0182aa329d64c",
+    "69aec52aa2f1ec40"
   ],
   "recent_titles": [
-    "Perplexity Orchestrator API now has Seedance, GPT Image and Nano Banana. Enjoy!",
     "Next episode of the @SpaceX documentary: Catching the Ship!",
     "Bandwidth upgrades coming to Starlink",
     "LLMs (augmented with many tricks) are amazing at math, coding, and a few other things where automatic evaluation/verification applies. But try plugging an LLM into a humanoid robot. Can it load your dishwasher?",
@@ -6153,6 +6152,7 @@
     "Goldman Sachs estimates 5 U.S. tech giants, including $AMZN and $GOOGL, could issue $440 billion in bonds in 2027 to fund AI investments, up from roughly $300 billion this year.",
     "Hyundai Motor shares surged 15% Monday as excitement builds around Atlas, the humanoid robot developed by its Boston Dynamics subsidiary. During a weeklong trial at Hyundai’s Georgia factory, Atlas completed 98% of its parts sequencing tasks.",
     "JPMorgan $JPM is HALTING work on several tech projects to defend against cyberattacks powered by AI tools like Artex. CEO Jamie Dimon also told some executives this fall to be prepared to cut back on nonessential travel amid a cybersecurity crisis.",
-    "Cantor Fitzgerald DOWNGRADED $NBIS to Neutral from Overweight, expecting data center delays to push Q4 revenue below the low end of company guidance and potentially jeopardize its $12B-$13B revenue target for 2027."
+    "Cantor Fitzgerald DOWNGRADED $NBIS to Neutral from Overweight, expecting data center delays to push Q4 revenue below the low end of company guidance and potentially jeopardize its $12B-$13B revenue target for 2027.",
+    "HDD lead times have reached 52 weeks, more than three times the balanced level of 16 weeks. Hyperscalers have finalized their 2028 HDD supply agreements but still face a shortfall that year. (1/2)"
   ]
 }
