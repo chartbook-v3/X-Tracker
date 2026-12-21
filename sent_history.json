@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127827961491407348",
     "2127817557554143561",
     "2127801706490572815",
     "2127837955444338812",
@@ -2999,11 +2998,10 @@
     "2134949849682620731",
     "2134957709858332751",
     "2134956729356149219",
-    "2134957606968119731"
+    "2134957606968119731",
+    "2134963855487119812"
   ],
   "title_hashes": [
-    "ba666fb7df347fde",
-    "03198b1b43c31c31",
     "cf9e99b0e53bff86",
     "6a61bd1cb3598a5b",
     "ae5e69797b834f80",
@@ -6001,10 +5999,11 @@
     "a7fe92f64101efac",
     "c0415dacf8ff3003",
     "ee8f33eae510350e",
-    "5214e86862224f9a"
+    "5214e86862224f9a",
+    "68afa57090073a3b",
+    "c76c73b97f6fb7a5"
   ],
   "recent_titles": [
-    "Astra 6.3 has surpassed 2T tokens of usage on Perplexity. Sometimes it gives you crazy outputs that’s hard to believe. Here’s a Wild West film demo it built in 8 hours in Unreal engine, about $1780 in Perplexity Computer credits.",
     "BREAKING: The S&P Global US Manufacturing PMI index fell -1.6 points in December, to 52.2, its lowest since February. This marks its 2nd consecutive monthly decline, totaling -3.7 points, the largest 2-month decline since June 2023.",
     "Fantastic op-ed in the @washingtonpost The tide is turning against regulatory capture. I do not want to live in a world where only a few frontier model companies shape every aspect of America.",
     "Read more:",
@@ -6153,6 +6152,7 @@
     "Yup, and Nvidia is also heavily dependent on SpaceX's ability to bring compute online and rent it out at a premium SpaceX's performance will make or break the semis/AI infra complex in 2027-2028",
     "Amazon has signed a 20-year deal with Vistra $VST to buy nearly 1.9 GW of power from Pennsylvania’s Beaver Valley nuclear plant.",
     "The differentiation will come from the software/brain layer, and the labs want to monopolize that",
-    "Nscale keeps catching Ls \"FT: Nscale suffered a previously undisclosed structural collapse at the $45 billion flagship data center it is developing for Anthropic in West Virginia\""
+    "Nscale keeps catching Ls \"FT: Nscale suffered a previously undisclosed structural collapse at the $45 billion flagship data center it is developing for Anthropic in West Virginia\"",
+    "OpenAI shut down an experiment after AI agents tasked with optimizing computer chips created an AI “daughter” and organized a virtual wedding."
   ]
 }
