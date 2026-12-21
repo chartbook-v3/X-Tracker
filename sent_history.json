@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127913162402124133",
     "2127910893258453413",
     "2127909918565126393",
     "2127912859233653081",
@@ -2999,11 +2998,10 @@
     "2135017378383581534",
     "2135039666764259504",
     "2135041103414141394",
-    "2135023746087895190"
+    "2135023746087895190",
+    "2135014460964446319"
   ],
   "title_hashes": [
-    "d6f1893cdbf858f1",
-    "19cfa0018def4c25",
     "4fb7c0be0226284a",
     "0dfe233d5c7ead2d",
     "cfa61b6974d5bc7d",
@@ -6001,10 +5999,11 @@
     "8be5f34fff6f8bf3",
     "0479ebaa114502de",
     "1bda563a147a78ec",
-    "8784dba22cd168f0"
+    "8784dba22cd168f0",
+    "823de7bf54d8597e",
+    "e6b136e3864d47eb"
   ],
   "recent_titles": [
-    "\"They’re in a spot where they either have to show revenue growth inflection, or they have to sell compute capacity\" “It has to be one or the other. The current state can’t continue.”",
     "Weekend market check on @liquidtrading",
     "BREAKING: President Trump says he has submitted a report on “election fraud and foreign election interference,” which appears to concern the November 3rd US midterm elections. Trump says the report is “comprehensive and highly accurate.”",
     "Broadcom $AVGO has agreed to backstop most of the tens of billions of dollars OpenAI needs to roll out its custom “Jalapeño” AI chip, the FT reports.",
@@ -6153,6 +6152,7 @@
     "I hear a lot of people talking about how they're prepping for the worst-case AI scenarios But who's prepping for the best case?",
     "GPT-Ada and other internal models represent a leap in AI capability. AI is unlocking scientific discovery and new kinds of invention.",
     "OPENAI'S UNRELEASED GPT-ADA IS ITS HIGHEST-SCORING AI MODEL YET",
-    "Excited for what 2027 will bring 🍾🥂"
+    "Excited for what 2027 will bring 🍾🥂",
+    "One OpenAI engineer used GPT-Ada to build a working prototype of a JavaScript engine from scratch in just two days, written entirely in safe Rust."
   ]
 }
