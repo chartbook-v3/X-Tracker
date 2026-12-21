@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127821775446897049",
     "2127823481358426376",
     "2127829582284026170",
     "2127827961491407348",
@@ -2999,11 +2998,10 @@
     "2134935744833593477",
     "2134946309593301093",
     "2134949436669444329",
-    "2134949849682620731"
+    "2134949849682620731",
+    "2134957709858332751"
   ],
   "title_hashes": [
-    "9f9912044015f41f",
-    "323f513db75d22a5",
     "566ed11f61236617",
     "79ed3163132dc9e8",
     "42a7cdfa58e7c0be",
@@ -6001,10 +5999,11 @@
     "9745a929a8d80563",
     "d4ab67ce6321151b",
     "693bc4d873ed1e08",
-    "d613ede4be5d791a"
+    "d613ede4be5d791a",
+    "9bcb61c15759ecc5",
+    "a7fe92f64101efac"
   ],
   "recent_titles": [
-    "Micron CEO: we delivered exceptional results above what we guided and guided higher for Feb quarter $MU -10%",
     "Bernstein is a bingo on $NVDA A MUST read!! @Srasgon",
     "As Anthropic heads to all time highs, here’s what Wall Street thinks about the company: $ANT",
     "Astra 6.3 has surpassed 2T tokens of usage on Perplexity. Sometimes it gives you crazy outputs that’s hard to believe. Here’s a Wild West film demo it built in 8 hours in Unreal engine, about $1780 in Perplexity Computer credits.",
@@ -6153,6 +6152,7 @@
     "lots of great evals for muse realtime voice 1.0!",
     "BREAKING: Nvidia, $NVDA, rises over +3% and reclaims $145/share, now up +25% from its low seen 6 days ago. The stock has now added +$700 billion worth of market cap since Tuesday’s low.",
     "AI STOCKS ARE EXTENDING THE RALLY, AFTER THE NASDAQ'S BIGGEST 3-DAY POINT GAIN EVER: $IREN +5.9% ORACLE +5.8% $CRWV +4.8% $NBIS +3.9% $GOOGL +3.6% $NVDA +3.4% $META +1.9% MICRON +1.8%",
-    "Yup, and Nvidia is also heavily dependent on SpaceX's ability to bring compute online and rent it out at a premium SpaceX's performance will make or break the semis/AI infra complex in 2027-2028"
+    "Yup, and Nvidia is also heavily dependent on SpaceX's ability to bring compute online and rent it out at a premium SpaceX's performance will make or break the semis/AI infra complex in 2027-2028",
+    "Amazon has signed a 20-year deal with Vistra $VST to buy nearly 1.9 GW of power from Pennsylvania’s Beaver Valley nuclear plant."
   ]
 }
