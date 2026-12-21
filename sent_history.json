@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128072877425492172",
     "2128092997925441988",
     "2127999644949229700",
     "2128072875647082511",
@@ -2999,11 +2998,10 @@
     "2135099329480405147",
     "2135100099743342777",
     "2135100471497089240",
-    "2135101395745575105"
+    "2135101395745575105",
+    "2135102131489448292"
   ],
   "title_hashes": [
-    "cfb572a18c4fe492",
-    "0541d5057eb8a67d",
     "3c271625c157a6cc",
     "221de7f61fe6d6e2",
     "5ef20e0fd78348d3",
@@ -6001,10 +5999,11 @@
     "e444ba30c47ac75b",
     "407301fd7c827521",
     "d235dfdd46028c24",
-    "00122f84b31a7057"
+    "00122f84b31a7057",
+    "a787db55105a4247",
+    "eb48c27a1852f6d6"
   ],
   "recent_titles": [
-    "It's as if you were asking in 2021 \"is there an LLM the public can play with?\" No one cared about LLMs or even knew they existed until late 2023. But there had been feverish research activities on the topic for years before that.",
     "Curing cancer requires AI models that understand real-world phenomena. LLMs only deal with textual descriptions of these phenomena. It's useful, but insufficient.",
     "But you can't run nature faster than real time. And using nature requires resources, energy, time, and taking risks.",
     "They’re already gone for me and have been for months! It’s so irritating to use an interface where I see them again. Quality of the post is all that should matter.",
@@ -6153,6 +6152,7 @@
     "Anthropic is giving Claude subscribers up to double the usage through January 3. Most people who were already on an eligible paid plan by 10 AM PT today also get one free reset of their limits.",
     "Trump says regular contributions could grow each child’s Trump Account to $100,000 or more by the time they turn 18.",
     "Trump thanks Robinhood CEO @vladtenev for working with Treasury on the app, then says, “Nice-looking guy. Good hair. He’s got good hair.”",
-    "Trump jokes, “I’m gonna start using Uber instead of Secret Service. That’s how much I like ’em.”"
+    "Trump jokes, “I’m gonna start using Uber instead of Secret Service. That’s how much I like ’em.”",
+    "Bessent says every U.S. company should think about doing what SpaceX did and give stock to American kids. He says $SPCX's gift amounts to 0.5% of the company."
   ]
 }
