@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128024862245666867",
-    "2127817571106013340",
     "2128026988061540540",
     "2128043088002122089",
     "2128033909057171868",
@@ -2999,12 +2997,11 @@
     "2135092223993917636",
     "2135094882578686041",
     "2135095772144382413",
-    "2135096456868765825"
+    "2135096456868765825",
+    "2135088712635855045",
+    "2135097659920945316"
   ],
   "title_hashes": [
-    "57e27834d66eac93",
-    "b8a2f889e0f0f9fe",
-    "1f441baa39e25cb2",
     "c7346607ed30955a",
     "ad5a19bb39dcebf6",
     "d361fb0f2abcf993",
@@ -6001,11 +5998,12 @@
     "7b51bda3a11c17e9",
     "eb0289bef41e69a4",
     "c67d3419c312e23f",
-    "9ce40303a3a44f9d"
+    "9ce40303a3a44f9d",
+    "78c269336633552f",
+    "6793c9140edbd80a",
+    "d725dbe22d237a02"
   ],
   "recent_titles": [
-    "Well said, @StefanoErmon. The spread of scientific discoveries and the ability to discover things more easily is at the heart of our mission at Discovery Loop. @DiscoLoopAI",
-    "US housing demand is falling at a record pace: US existing home sales dropped -6.2% MoM in November, to an annualized rate of 3.49 million units, the 3rd-lowest reading on record.",
     "In case you missed it, here are 5 UI quality-of-life updates that shipped recently in the Antigravity app: • Redesigned left sidebar • Conversation forking + worktrees • Floating composer in maximized panels • Browser element picker + HTML artifact \"Add to Chat\"",
     "You can still see them when you tap in the post. If you didn’t like this, you really won’t like when take all engagement metrics out of the main feed. But my prediction is that the reduction in pixel noise in the main feed is worth it.",
     "Postponing Starship launch to tomorrow. Several issues today, including questionable weather, some ships too close to flight path and launchpad glitches, make it prudent to push the date.",
@@ -6153,6 +6151,8 @@
     "JEFFERIES $JEF HAS CUT 11 JOBS ACROSS US RATES AND AGENCY BOND TRADING, INCLUDING TWO MANAGING DIRECTORS, BLOOMBERG REPORTS",
     "Anthropic's $ANT new Claude Opus 5.6 is now the TOP-scoring AI model on Artificial Analysis' Intelligence Index, at half the price of the model it beat.",
     "Open-source AI is essential for cybersecurity. The reason Deepseek found more vulnerabilities than Mythos or Astra is because it runs at a lower margin so the $1000 goes much, much further for the customer.",
-    "Anthropic $ANT says it delayed the release of Claude Opus 5.6 over concerns that, without safeguards, it could help develop new chemical or biological weapons."
+    "Anthropic $ANT says it delayed the release of Claude Opus 5.6 over concerns that, without safeguards, it could help develop new chemical or biological weapons.",
+    "V4.1 Flash 1214 is a very strong model at cyber",
+    "Here's what Anthropic's $ANT new Claude Opus 5.6 may refuse to work on: • Most cybersecurity work • Some advanced biology research • Most cryptography research • Research on training new AI models"
   ]
 }
