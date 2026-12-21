@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127986174572839387",
     "2127998618103959602",
     "2128021334957711737",
     "2128024862245666867",
@@ -2999,11 +2998,10 @@
     "2135089281316348098",
     "2135090517793034557",
     "2135090816037347459",
-    "2135092223993917636"
+    "2135092223993917636",
+    "2135094882578686041"
   ],
   "title_hashes": [
-    "75d45fe253fc1217",
-    "6a6e519c162e5243",
     "366ff32860c1cb69",
     "4d8ca56f2e2d36a5",
     "614ff86989ad5db1",
@@ -6001,10 +5999,11 @@
     "915035b71ec16f33",
     "caf341207f82955d",
     "393f4e5e1807853b",
-    "6879c2c56524b53e"
+    "6879c2c56524b53e",
+    "6dd5722c78d0eb5f",
+    "044c9ba73e1fd216"
   ],
   "recent_titles": [
-    "US small businesses are struggling. The percentage of small businesses reporting poor sales as their single most important problem rose 1 point in September, to 11%, the highest reading since 2021.",
     "The Kobeissi Letter for the week of December 21st has been published and may be viewed through the link below: The Chart of the Week for the week of December 21st has been published.",
     "True. “Far right” lmao … that’s basically a normal person from 2010",
     "Well said, @StefanoErmon. The spread of scientific discoveries and the ability to discover things more easily is at the heart of our mission at Discovery Loop. @DiscoLoopAI",
@@ -6153,6 +6152,7 @@
     "ANTHROPIC $ANT JUST LAUNCHED CLAUDE OPUS 5.6 AND SONNET 5.6, THE VERGE REPORTS",
     "OpenAI added about as much AI usage in a single week as all of ChatGPT was handling last July, thanks to GPT-6.3 Astra.",
     "BREAKING: Global seaborne crude oil and condensate imports surged to a record 47.5 million barrels per day in November, according to Kpler. According to Vortexa, these imports rose to a record 45.5 million barrels per day last month.",
-    "JEFFERIES $JEF HAS CUT 11 JOBS ACROSS US RATES AND AGENCY BOND TRADING, INCLUDING TWO MANAGING DIRECTORS, BLOOMBERG REPORTS"
+    "JEFFERIES $JEF HAS CUT 11 JOBS ACROSS US RATES AND AGENCY BOND TRADING, INCLUDING TWO MANAGING DIRECTORS, BLOOMBERG REPORTS",
+    "Anthropic's $ANT new Claude Opus 5.6 is now the TOP-scoring AI model on Artificial Analysis' Intelligence Index, at half the price of the model it beat."
   ]
 }
