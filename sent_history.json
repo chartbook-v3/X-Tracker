@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127833671453532383",
     "2127839585019498980",
     "2127834025696092411",
     "2127826245090251201",
@@ -2999,11 +2998,10 @@
     "2134971297943928938",
     "2134974943586869360",
     "2134976955971940603",
-    "2134979181272572173"
+    "2134979181272572173",
+    "2134981856521273492"
   ],
   "title_hashes": [
-    "fe224b989a70bb98",
-    "63600ae9b05bc3c0",
     "d39d972bd38f4623",
     "53d92319da54e808",
     "8c44f815d75d13c6",
@@ -6001,10 +5999,11 @@
     "5a9ff66ce9a3e4a9",
     "2cfe9106c8475a81",
     "f78af0906d885d53",
-    "a088f0a3e8d466f7"
+    "a088f0a3e8d466f7",
+    "205e6cd85e481af5",
+    "4e466feb2641f23e"
   ],
   "recent_titles": [
-    "Absolutely true because vertical integration is the best strategy to truly own— and defend—your differentiation.",
     "Perplexity Orchestrator API now has Seedance, GPT Image and Nano Banana. Enjoy!",
     "Next episode of the @SpaceX documentary: Catching the Ship!",
     "Bandwidth upgrades coming to Starlink",
@@ -6153,6 +6152,7 @@
     "South Korea’s 🇰🇷 chip exports surged 237% YoY to $39.3 billion in the first 20 days of December, accounting for 49.8% of total exports, up from about 27% a year ago.",
     "Goldman Sachs estimates 5 U.S. tech giants, including $AMZN and $GOOGL, could issue $440 billion in bonds in 2027 to fund AI investments, up from roughly $300 billion this year.",
     "Hyundai Motor shares surged 15% Monday as excitement builds around Atlas, the humanoid robot developed by its Boston Dynamics subsidiary. During a weeklong trial at Hyundai’s Georgia factory, Atlas completed 98% of its parts sequencing tasks.",
-    "JPMorgan $JPM is HALTING work on several tech projects to defend against cyberattacks powered by AI tools like Artex. CEO Jamie Dimon also told some executives this fall to be prepared to cut back on nonessential travel amid a cybersecurity crisis."
+    "JPMorgan $JPM is HALTING work on several tech projects to defend against cyberattacks powered by AI tools like Artex. CEO Jamie Dimon also told some executives this fall to be prepared to cut back on nonessential travel amid a cybersecurity crisis.",
+    "Cantor Fitzgerald DOWNGRADED $NBIS to Neutral from Overweight, expecting data center delays to push Q4 revenue below the low end of company guidance and potentially jeopardize its $12B-$13B revenue target for 2027."
   ]
 }
