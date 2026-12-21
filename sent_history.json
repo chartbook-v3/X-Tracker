@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127932239216562466",
     "2128072877425492172",
     "2128092997925441988",
     "2127999644949229700",
@@ -2999,10 +2998,10 @@
     "2135098780945142233",
     "2135099329480405147",
     "2135100099743342777",
-    "2135100471497089240"
+    "2135100471497089240",
+    "2135101395745575105"
   ],
   "title_hashes": [
-    "b5235237435a76ba",
     "cfb572a18c4fe492",
     "0541d5057eb8a67d",
     "3c271625c157a6cc",
@@ -6001,10 +6000,10 @@
     "bc706b3833b808bf",
     "e444ba30c47ac75b",
     "407301fd7c827521",
-    "d235dfdd46028c24"
+    "d235dfdd46028c24",
+    "00122f84b31a7057"
   ],
   "recent_titles": [
-    "No one is \"writing off LLMs\" Keep them for what they're good at. Don't use them for what they suck at.",
     "It's as if you were asking in 2021 \"is there an LLM the public can play with?\" No one cared about LLMs or even knew they existed until late 2023. But there had been feverish research activities on the topic for years before that.",
     "Curing cancer requires AI models that understand real-world phenomena. LLMs only deal with textual descriptions of these phenomena. It's useful, but insufficient.",
     "But you can't run nature faster than real time. And using nature requires resources, energy, time, and taking risks.",
@@ -6153,6 +6152,7 @@
     "Trump says the U.S. Treasury has set up over 70 million Trump Accounts for eligible American children.",
     "Anthropic is giving Claude subscribers up to double the usage through January 3. Most people who were already on an eligible paid plan by 10 AM PT today also get one free reset of their limits.",
     "Trump says regular contributions could grow each child’s Trump Account to $100,000 or more by the time they turn 18.",
-    "Trump thanks Robinhood CEO @vladtenev for working with Treasury on the app, then says, “Nice-looking guy. Good hair. He’s got good hair.”"
+    "Trump thanks Robinhood CEO @vladtenev for working with Treasury on the app, then says, “Nice-looking guy. Good hair. He’s got good hair.”",
+    "Trump jokes, “I’m gonna start using Uber instead of Secret Service. That’s how much I like ’em.”"
   ]
 }
