@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128193948124619259",
     "2128170309836800443",
     "2128189454158582210",
     "2128185919564079420",
@@ -2999,11 +2998,10 @@
     "2135133225840472487",
     "2135085311323787682",
     "2135130889046610256",
-    "2135135276842242245"
+    "2135135276842242245",
+    "2135141906514428017"
   ],
   "title_hashes": [
-    "7ac0eab54c940d5e",
-    "13d9e3026a603a91",
     "9751d6128607a8e9",
     "75616ef571751f4c",
     "3cd828dd833d33d4",
@@ -6001,10 +5999,11 @@
     "c936b47ef5a1cd93",
     "6dea27f68895593e",
     "523a11f69870a612",
-    "8a89fc468bb0362b"
+    "8a89fc468bb0362b",
+    "8cfdfc44ec12121d",
+    "d092efd2aafe7856"
   ],
   "recent_titles": [
-    "Some Oracle executives want to cut the company’s workforce to fewer than 100,000 employees, down from 141,000 in May, Business Insider reports.",
     "ANTHROPIC JOINS THE NASDAQ 100 TODAY. JPMORGAN ESTIMATED $12.8 BILLION IN INDEX FUND BUYING. MOST OF IT LIKELY CAME FRIDAY, WHEN $ANT JUMPED 13%",
     "As Nobel Laureate Michael Spence has observed, \"AI's offensive capabilities are outpacing its defensive capabilities.\" This makes it even more urgent to accelerate work on both crisis prevention and crisis management.",
     "Williams Trading downgraded $NKE to Sell and cut its price target to $21 from $28, citing tariffs, rising costs and shipping delays that it expects will cause Nike to miss its fiscal 2027 targets.",
@@ -6153,6 +6152,7 @@
     "Each Starlink V3 satellite has >10X the bandwidth of V2",
     "i think they wanna drown Ada",
     "Just awesome.",
-    "Good conversation. Reflections *and* actions. Jensen is back."
+    "Good conversation. Reflections *and* actions. Jensen is back.",
+    "Big Tech is flooding bond markets with debt: Microsoft, $MSFT, Oracle, $ORCL, Meta, $META, Amazon, $AMZN, and Alphabet, $GOOGL, have issued a combined $428 billion in corporate bonds since January 2025."
   ]
 }
