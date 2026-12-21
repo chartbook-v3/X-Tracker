@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128136857540018274",
-    "2128136924430991456",
     "2128142298525450469",
     "2128143575317696971",
     "2128144116001181780",
@@ -2999,12 +2997,11 @@
     "2135105574832668840",
     "2135106567611822242",
     "2135107362432143592",
-    "2135108151347495218"
+    "2135108151347495218",
+    "2135095482070577561",
+    "2135109044436349037"
   ],
   "title_hashes": [
-    "933a4d9125228310",
-    "06cdf06f2cf78a76",
-    "1cc99235751c042b",
     "1d8e43ff3cd312d1",
     "a6efe526aa29a193",
     "5140babafe0be89f",
@@ -6001,11 +5998,12 @@
     "d15641d570a8aef7",
     "49f6505148369ce4",
     "8077f740d83bb9c4",
-    "004fdf51997c471d"
+    "004fdf51997c471d",
+    "6597fc5e62df89ff",
+    "01eb84bb393ea485",
+    "c4fcd2a8e6ec4bec"
   ],
   "recent_titles": [
-    "These numbers show that they really can't. More importantly, *none* of the *practical* autonomous driving systems are LLM based {Waymo, Wayve, Tesla, etc...).",
-    "The lesson is that, compared to machines, humans totally suck at games that involve tree search. That includes chess, go, and several other scenarios.",
     "Extremely cool. Congrats 👏👏👏 Coarse-graining hierarchies are the solutions to every problem 😁",
     "RSI as an idea is a completely obvious concept. The difficulty is to make it work.",
     "Dude, I spent the first 15 years of my career in industry (AT&T), doing research and making products (ConvNet, check reader, DjVu). I only became an academic in 2003 at age 43 by joining NYU. I was an academic for only 10 years.",
@@ -6153,6 +6151,8 @@
     "$UBER plans to match the $1,000 federal contribution to Trump Accounts for eligible children of its most active drivers and couriers, for a total of $2,000. Uber is also in talks with Treasury to give contractors the same tax benefits as employees.",
     "Claude Opus 5.6 and Claude Sonnet 5.6 from @AnthropicAI are live on OpenRouter!",
     "🚨 MUSE LAUNCH ALERT 🚨 muse 🤝 muse we’re launching muse network! connect your muses to get things done together. you choose who to connect with and what to share and approve all interactions.",
-    "Financial institutions are set to rotate back into stocks: US pension funds are set to buy +$63 billion of US equities by month-end, marking the 2nd-largest monthly purchase estimate on record, according to Goldman Sachs."
+    "Financial institutions are set to rotate back into stocks: US pension funds are set to buy +$63 billion of US equities by month-end, marking the 2nd-largest monthly purchase estimate on record, according to Goldman Sachs.",
+    "Auto Router is now available with US In-Region Routing. Set your model to openrouter/auto or openrouter/auto-code on The router picks the optimal model for quality and cost from 157 US-hosted LLMs.",
+    "$META just launched Muse Network, allowing your Muse to talk to your friends’ Muse and work together on tasks like coordinating schedules and making plans."
   ]
 }
