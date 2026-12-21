@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127829526738780623",
     "2127824650336178604",
     "2127828191255609353",
     "2127847710963225041",
@@ -2999,11 +2998,10 @@
     "2134741124195520560",
     "2134984367479070944",
     "2134992448866922689",
-    "2134995136811880931"
+    "2134995136811880931",
+    "2134995333910565366"
   ],
   "title_hashes": [
-    "6b7b98cc369a24e3",
-    "62e3f20546a1bc01",
     "4f17c75c25fa09e2",
     "ab5eff4d1078bb16",
     "6b8bfe51a4444bc5",
@@ -6001,10 +5999,11 @@
     "0cd3e37619e80f80",
     "2d4dc099d3d8fed8",
     "4e1caa5d20be8f4b",
-    "73a9bd7bc0cfe932"
+    "73a9bd7bc0cfe932",
+    "4596219fe54274be",
+    "69ca1afdf014acd0"
   ],
   "recent_titles": [
-    "Observationally, it’s interesting what drives me to go from iPhone Duo folded to unfolded. When @mweinbach sends me something unfold worthy I just respond “unfolding” lol.",
     "The greatest trick Anthropic pulled was defining competition (“racing”) as a core safety problem. Once that frame is locked in, every anti-competitive move becomes a safety measure by definition. Their monopoly is necessary for your protection.",
     "P(Orwell) is proportional to Anthropic’s market share.",
     "You can import your CC and Codex into Perplexity Mac app and continue seamlessly. Also can switch to models (eg Helium, Neon) and everything still works.",
@@ -6153,6 +6152,7 @@
     "ABBVIE $ABBV WILL PAY UP TO $2.2 BILLION FOR RIGHTS TO A WEIGHT-LOSS DRUG FROM CHINA'S 🇨🇳 RAYNOVENT IN A LATE-STAGE TRIAL IN CHINA, PATIENTS ON THE TOP DOSE LOST ABOUT 22% OF THEIR WEIGHT IN A YEAR IT'S TAKEN",
     "Latepost: DeepSeek will soon roll out paid features on its website and mobile app. Unlike most major AI assistants, which use a subscription model, DeepSeek has opted for pay-as-you-go pricing. Both the website and app will remain free by default.",
     "According to TrendForce’s channel checks, HDD lead times have extended further from 50 to 52 weeks. DRAM lead times have shortened from 15 to 14 weeks.",
-    "Tiger Woods and Rory McIlroy have built TMRW Sports into a $1.2 BILLION company in just four years, starting with indoor golf."
+    "Tiger Woods and Rory McIlroy have built TMRW Sports into a $1.2 BILLION company in just four years, starting with indoor golf.",
+    "RENTAL CONTRACTS FOR $NVDA'S OLDER HOPPER CHIPS ARE RENEWING AT UP TO TWICE THEIR ORIGINAL PRICE, STIFEL SAYS RATES FOR THE NEWER B300 ARE UP MORE THAN 60% SINCE LAUNCH"
   ]
 }
