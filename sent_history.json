@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128173265210483114",
     "2128172498919297075",
     "2128173581372916065",
     "2128176058906399018",
@@ -2999,11 +2998,10 @@
     "2134982221782307169",
     "2135121460595470639",
     "2135121554786975876",
-    "2135122951913783676"
+    "2135122951913783676",
+    "2135116650995204504"
   ],
   "title_hashes": [
-    "3ab3b63a9720314d",
-    "bd9e41bc69487ed9",
     "11e3a31b53c1fd66",
     "41cd111d5259ed4e",
     "0f53736296b921c7",
@@ -6001,10 +5999,11 @@
     "b45c3aaa3fc45ef2",
     "0b4bd26a75e0e78e",
     "a8979a7e795f8da8",
-    "4416e2ffbc451910"
+    "4416e2ffbc451910",
+    "a5a965e043501702",
+    "68aa5b114dc1ed35"
   ],
   "recent_titles": [
-    "As three export control measures head to the House, the #MATCHAct puts chipmaking equipment giants in the spotlight. With China still accounting for over a third of sales at some major suppliers, how much is at stake?",
     "BREAKING: Short interest on the largest US Bitcoin ETF, $IBIT, is up to ~4.2% of its outstanding shares, the highest reading since the fund's debut in January 2024.",
     "Don’t take my word for it…",
     "Perplexity CLI and Mac App for Engineering explained well on this YT Video:",
@@ -6153,6 +6152,7 @@
     "Meanwhile, DRAM lead times have shortened for a third straight week, to 14 weeks, but the market remains Tight. Spot and contract pricing are also worth watching heading into 1Q27. Full read: Weekly Radar 015 🔗 (2/2)",
     "THE FTC IS SUING ROBLOX $RBLX, ACCUSING IT OF MISLEADING PARENTS ABOUT HOW SAFE IT IS FOR KIDS - Reuters",
     "we're working to create the best cyber models for not just finding bugs but for fixing them too. gpt-6.2 cyber (available in daybreak red) sets a new state-of-the-art for bug finding, including being a step function better at binary analysis (critical for analyzing and s",
-    "SpaceX $SPCX just launched Starship on its 16th test flight. It’s attempting to catch both stages with its launch tower on the same mission, something no one has ever done. The plan is to catch the Super Heavy booster first, then Starship on Tuesday."
+    "SpaceX $SPCX just launched Starship on its 16th test flight. It’s attempting to catch both stages with its launch tower on the same mission, something no one has ever done. The plan is to catch the Super Heavy booster first, then Starship on Tuesday.",
+    "leave the AI Studio Playground prompt bar idle for a few seconds and see what happens also: Explore on the left now breaks out Playground, Images, Video, Audio, and Decisions on hover"
   ]
 }
