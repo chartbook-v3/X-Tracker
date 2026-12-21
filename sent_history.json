@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127999644949229700",
     "2128072875647082511",
     "2128125336286347715",
     "2128134625146855762",
@@ -2999,11 +2998,10 @@
     "2135100471497089240",
     "2135101395745575105",
     "2135102131489448292",
-    "2135104902695408015"
+    "2135104902695408015",
+    "2135105574832668840"
   ],
   "title_hashes": [
-    "221de7f61fe6d6e2",
-    "5ef20e0fd78348d3",
     "c564b23c9e6f5636",
     "9027b4e6329fba1d",
     "8f80dc3dce75d321",
@@ -6001,10 +5999,11 @@
     "00122f84b31a7057",
     "a787db55105a4247",
     "eb48c27a1852f6d6",
-    "703d6b203668bc71"
+    "703d6b203668bc71",
+    "d79c87414da67f27",
+    "fb1cedeec3bbd90b"
   ],
   "recent_titles": [
-    "But you can't run nature faster than real time. And using nature requires resources, energy, time, and taking risks.",
     "They’re already gone for me and have been for months! It’s so irritating to use an interface where I see them again. Quality of the post is all that should matter.",
     "I made statements about the limitations of *auto-regressive* LLMs.",
     "I still make this argument, and it's still true.",
@@ -6153,6 +6152,7 @@
     "Trump thanks Robinhood CEO @vladtenev for working with Treasury on the app, then says, “Nice-looking guy. Good hair. He’s got good hair.”",
     "Trump jokes, “I’m gonna start using Uber instead of Secret Service. That’s how much I like ’em.”",
     "Bessent says every U.S. company should think about doing what SpaceX did and give stock to American kids. He says $SPCX's gift amounts to 0.5% of the company.",
-    "Anthropic’s Claude now lets anyone create 3D models of real-world objects simply by describing them through a new tool on 3D Builds."
+    "Anthropic’s Claude now lets anyone create 3D models of real-world objects simply by describing them through a new tool on 3D Builds.",
+    "$UBER plans to match the $1,000 federal contribution to Trump Accounts for eligible children of its most active drivers and couriers, for a total of $2,000. Uber is also in talks with Treasury to give contractors the same tax benefits as employees."
   ]
 }
