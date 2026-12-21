@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127914488288694589",
     "2127920511753633865",
     "2127921497021046995",
     "2127727220580041036",
@@ -2999,11 +2998,10 @@
     "2135049241596703171",
     "2135049463123288355",
     "2135050659636400221",
-    "2135044944536752582"
+    "2135044944536752582",
+    "2135052794663170063"
   ],
   "title_hashes": [
-    "6f7e29c2cf898193",
-    "473d3c68e7f849f1",
     "98b0ee75ef52ca06",
     "0857712083d87939",
     "c665355aededdce4",
@@ -6001,10 +5999,11 @@
     "e3cbcba01798449b",
     "c046e3a72c168b27",
     "0667a62f85ad1880",
-    "99ba469aeafe74ac"
+    "99ba469aeafe74ac",
+    "9638303128da7b9f",
+    "38847a3226e6c180"
   ],
   "recent_titles": [
-    "BREAKING: One of America's largest energy companies, NRG Energy, $NRG, has been hit by a cybersecurity breach exposing personal information belonging to current and prospective customers, per Fox News.",
     "Chinese benchmarking + data startups are starting to emerge now",
     "\"The bottleneck is scale-out networking. Network efficiency is only 60–70% of what AMD officially reports. The issue has been traced to the low-level driver for AMD's in-house SmartNIC.\" Big L for AMD if true",
     "Although OpenAI can just rip out AMD's NIC and use ConnectX-7 or Broadcom's Thor 2",
@@ -6153,6 +6152,7 @@
     "BREAKING: The semiconductor ETF, $SMH, attracted +$600 million worth of inflows last week. This follows +$1.7 billion worth of inflows in the previous week, marking a sharp reversal from -$3.9 billion in outflows in the week ending December 4th.",
     "Please let me know if you encounter any problems with receiving the SpaceX shares for your children and I will address them right away",
     "Every month, as more children are signed up with accounts, they will each receive two SpaceX shares",
-    "> $ANT join the Nasdaq > declaude movement starts > Jensen is back w open models > Index funds bought the top > grandma’s pension immediately gets liquidated"
+    "> $ANT join the Nasdaq > declaude movement starts > Jensen is back w open models > Index funds bought the top > grandma’s pension immediately gets liquidated",
+    "Luma AI just launched Luma Build, letting you create your own video editors, photo editing apps and 3D design tools simply by describing what you want. Its AI agents build the entire tool for you, with no coding required."
   ]
 }
