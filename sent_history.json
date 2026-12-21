@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128043088002122089",
     "2128033909057171868",
     "2128052113444139491",
     "2127932239216562466",
@@ -2999,11 +2998,10 @@
     "2135096456868765825",
     "2135088712635855045",
     "2135097659920945316",
-    "2135098780945142233"
+    "2135098780945142233",
+    "2135099329480405147"
   ],
   "title_hashes": [
-    "ad5a19bb39dcebf6",
-    "d361fb0f2abcf993",
     "2bc7350f215d5eb5",
     "ea0d1b2675fef02f",
     "b5235237435a76ba",
@@ -6001,10 +5999,11 @@
     "78c269336633552f",
     "6793c9140edbd80a",
     "d725dbe22d237a02",
-    "964346d1154efad4"
+    "964346d1154efad4",
+    "bc706b3833b808bf",
+    "e444ba30c47ac75b"
   ],
   "recent_titles": [
-    "You can still see them when you tap in the post. If you didn’t like this, you really won’t like when take all engagement metrics out of the main feed. But my prediction is that the reduction in pixel noise in the main feed is worth it.",
     "Postponing Starship launch to tomorrow. Several issues today, including questionable weather, some ships too close to flight path and launchpad glitches, make it prudent to push the date.",
     "The point is that evolution is very slow, because the real world doesn't run faster than real time. Evolution compensates this by running in parallel on billions of organisms. That requires a fairly large planet.",
     "No one is \"writing off LLMs\" Keep them for what they're good at. Don't use them for what they suck at.",
@@ -6153,6 +6152,7 @@
     "Anthropic $ANT says it delayed the release of Claude Opus 5.6 over concerns that, without safeguards, it could help develop new chemical or biological weapons.",
     "V4.1 Flash 1214 is a very strong model at cyber",
     "Here's what Anthropic's $ANT new Claude Opus 5.6 may refuse to work on: • Most cybersecurity work • Some advanced biology research • Most cryptography research • Research on training new AI models",
-    "Trump says the U.S. Treasury has set up over 70 million Trump Accounts for eligible American children."
+    "Trump says the U.S. Treasury has set up over 70 million Trump Accounts for eligible American children.",
+    "Anthropic is giving Claude subscribers up to double the usage through January 3. Most people who were already on an eligible paid plan by 10 AM PT today also get one free reset of their limits."
   ]
 }
