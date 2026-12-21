@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127885519572922613",
-    "2127886337613427117",
     "2127887601965339018",
     "2127893074487734512",
     "2127896253975441520",
@@ -2999,11 +2997,11 @@
     "2135014459173445999",
     "2135023092238065749",
     "2135024472440856688",
-    "2135024733125251568"
+    "2135024733125251568",
+    "2135013291646910485",
+    "2135014455620846027"
   ],
   "title_hashes": [
-    "aa72b4b0518a3ca0",
-    "6d6c7ee44a11b520",
     "24df0cb4264bec68",
     "e4f77cbb26d6f8b7",
     "45aa57ffb10a9958",
@@ -6001,11 +5999,11 @@
     "ee76121ca2301346",
     "7ca47935d588eb68",
     "542c9b63b54a96df",
-    "32606e31683c0cd0"
+    "32606e31683c0cd0",
+    "ecb43e9dbdb4d138",
+    "89198a280b2e6ca5"
   ],
   "recent_titles": [
-    "Korean media report that chipmakers that have been aggressively expanding their fabs in Japan with the help of government subsidies are now slowing the pace of expansion as local housing, transportation infrastructure, and labor supply struggle to keep up.",
-    "The technology sector is driving record US business investment: Technology now accounts for 37% of total US nonresidential fixed investment, more than any other type of business spending.",
     "1/ OpenRouter MCP now supports MCP Async Tasks. Generate images, speech, video, and batches from your agent without blocking the turn or hitting HTTP timeouts. Zero config changes.",
     "Perplexity value prop well explained",
     "Millennials FTW Massive generation, classy and complex",
@@ -6153,6 +6151,8 @@
     "We used GPT-Ada to build two games in two weeks. With Native Foreign and Amersia, we turned their upcoming film CRITTERZ into a playable 3D world.",
     "ANTHROPIC $ANT HAS LOST MORE THAN $150 BILLION IN MARKET VALUE; DOWN 9% ON ITS FIRST DAY IN THE NASDAQ 100",
     "IMPERIAL BRANDS HAS REJECTED A FOURTH TAKEOVER OFFER FROM ALTRIA $MO & JAPAN TOBACCO, WORTH UP TO $38 BILLION BOARD SAYS THE OFFER STILL SIGNIFICANTLY UNDERVALUES THE COMPANY IT'S OPEN TO A BETTER ON",
-    "BREAKING: Anthropic stock, $ANT, extends losses to nearly -10% on the day after surging +27.5% last week. Anthropic officially joined the Nasdaq 100 today."
+    "BREAKING: Anthropic stock, $ANT, extends losses to nearly -10% on the day after surging +27.5% last week. Anthropic officially joined the Nasdaq 100 today.",
+    "Labs will stop releasing their best models through API and just productize them and sell them to a few entities",
+    "Starting with a written description, a Voyager model built this rally car scene in Blender, down to the way reflections shift as the driver turns their head."
   ]
 }
