@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127921497021046995",
-    "2127727220580041036",
     "2127868709821890997",
     "2127922680372633952",
     "2127911931293860305",
@@ -2999,11 +2997,11 @@
     "2135050659636400221",
     "2135044944536752582",
     "2135052794663170063",
-    "2135044596585623937"
+    "2135044596585623937",
+    "2135039960898265113",
+    "2135055588514209864"
   ],
   "title_hashes": [
-    "c665355aededdce4",
-    "5baebd51b08a46e1",
     "f981a31833fdad69",
     "7b6c0b32940811cd",
     "9ff117f3811ce02c",
@@ -6001,10 +5999,11 @@
     "9638303128da7b9f",
     "38847a3226e6c180",
     "29d2fe08b8d5ef5d",
-    "04a94189bd894dbd"
+    "04a94189bd894dbd",
+    "2e1ad82f7b89410a",
+    "4e9b752aaf1dd039"
   ],
   "recent_titles": [
-    "\"The bottleneck is scale-out networking. Network efficiency is only 60–70% of what AMD officially reports. The issue has been traced to the low-level driver for AMD's in-house SmartNIC.\" Big L for AMD if true",
     "Although OpenAI can just rip out AMD's NIC and use ConnectX-7 or Broadcom's Thor 2",
     "Imagine indeed",
     "Why do they need LG for it??",
@@ -6153,6 +6152,7 @@
     "Every month, as more children are signed up with accounts, they will each receive two SpaceX shares",
     "> $ANT join the Nasdaq > declaude movement starts > Jensen is back w open models > Index funds bought the top > grandma’s pension immediately gets liquidated",
     "Luma AI just launched Luma Build, letting you create your own video editors, photo editing apps and 3D design tools simply by describing what you want. Its AI agents build the entire tool for you, with no coding required.",
-    "As we close 2026 we had quite the year @creativestrat launching @DiligenceStack to a top Substack bringing our industry analysis (which used to be highly exclusive) to a wider audience."
+    "As we close 2026 we had quite the year @creativestrat launching @DiligenceStack to a top Substack bringing our industry analysis (which used to be highly exclusive) to a wider audience.",
+    "It would be a positive, as we inevitably move toward every platform player (and humanoid players) will need to design silicon for differentiation, for design to get somewhat easier."
   ]
 }
