@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127899958691176502",
     "2127929232341061983",
     "2127963966169354652",
     "2127974776421716386",
@@ -2999,11 +2998,10 @@
     "2135071854557839561",
     "2135076613092237426",
     "2135076214801072474",
-    "2135078561925242898"
+    "2135078561925242898",
+    "2135078885977133080"
   ],
   "title_hashes": [
-    "39be8f6b21b6f9c9",
-    "75aa70858e2c7c2b",
     "59bfbed9a900a05d",
     "76cdc22466c3ec77",
     "46cfdc66fba3ade3",
@@ -6001,10 +5999,11 @@
     "7a6b3d89a21d4d39",
     "1c68d11bfbe30a28",
     "c1198a49e6e3da02",
-    "6842d1c2b1a37958"
+    "6842d1c2b1a37958",
+    "09802a8a4c5cc9ed",
+    "4315beab14977675"
   ],
   "recent_titles": [
-    "OMG!! Citadel Securities finally turns BULLISH on Semis/AI names this week and here’s their full MUST read thesis:",
     "Is recursive self-improvement already happening?",
     "AVENGERS: DOOMSDAY MAKES THE BIGGEST OPENING WEEKEND EVER IN THE US & CANADA; IT TOOK IN AN ESTIMATED $365 MILLION",
     "FYI. Includes a summary by Ceyla Pazarbasioglu of the latest G30 meeting. #economy #markets #g30 @GroupofThirty @CeylaP_IMF @GitaGopinath",
@@ -6153,6 +6152,7 @@
     "NVIDIA is joining the Frontier Model Forum and contributing our expertise to help make AI models more accessible and safe for all. Read more:",
     "A computer scientist who wrote a book on P vs. NP doesn't believe it will be solved in his lifetime, \"by man or machine.\" Kalshi has it at 51% before 2028.",
     "Neon inside Perplexity harness mogs",
-    "THE AVERAGE AMERICAN 🇺🇸 SAYS IT WOULD TAKE AT LEAST $90,016 A YEAR TO ACCEPT A NEW JOB, A RECORD HIGH: NY FED SURVEY"
+    "THE AVERAGE AMERICAN 🇺🇸 SAYS IT WOULD TAKE AT LEAST $90,016 A YEAR TO ACCEPT A NEW JOB, A RECORD HIGH: NY FED SURVEY",
+    "many engineers i know began programming because they wanted to build games. with GPT-Ada, game development feels on the cusp of a renaissance, becoming much more accessible for beginners and raising the ceiling of ambition for professionals: https:/"
   ]
 }
