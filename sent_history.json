@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128162728980173149",
     "2128163426531000549",
     "2128165230303945006",
     "2128168160855474657",
@@ -2999,11 +2998,10 @@
     "2135113808196805034",
     "2135113634695270555",
     "2135114759423078503",
-    "2135114765362180551"
+    "2135114765362180551",
+    "2135116627331150001"
   ],
   "title_hashes": [
-    "621edef6ba8b42df",
-    "4dd34798ddf73676",
     "6be379fd06fc8adc",
     "af810af9fd7e826b",
     "da5031bd505ae3d9",
@@ -6001,10 +5999,11 @@
     "fd61e20441568a3d",
     "dfc62f0999de065a",
     "65b512981c0a0857",
-    "967e8e56f48277f1"
+    "967e8e56f48277f1",
+    "6a55936dcead2168",
+    "fe6a499ad7949ad1"
   ],
   "recent_titles": [
-    "Foreign demand for US assets is at historic levels: Investors outside the US bought +$1.9 trillion of US securities in the 12 months ending August 2026, the largest 12-month rolling sum on record.",
     "If you actually believe that AI will kill us all, you should want to padlock Anthropic’s doors, not pass legislation that protects their monopoly.",
     "Oh my user",
     "Step 1: Give an actor a script about AI safety. Step 2: Politicians retweet it within minutes. Step 3: Call it a grassroots movement.",
@@ -6153,6 +6152,7 @@
     "Shares of 3D design software maker Autodesk $ADSK fell as much as 3.8% after Anthropic unveiled a Claude tool that lets users create 3D models from text prompts.",
     "connections really are all around. just ask muse.",
     "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.",
-    "During initial testing of GPT-6.2 Cyber, @gdb prompted the model to find an exploit in a popular device running up-to-date software."
+    "During initial testing of GPT-6.2 Cyber, @gdb prompted the model to find an exploit in a popular device running up-to-date software.",
+    "DEMOCRATS PLAN TO BRING BACK OBAMACARE SUBSIDIES IN THEIR FIRST MONTH IN CONTROL OF CONGRESS: WSJ $OSCR $CI"
   ]
 }
