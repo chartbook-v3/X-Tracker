@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128178531171770879",
     "2128193948124619259",
     "2128170309836800443",
     "2128189454158582210",
@@ -2999,11 +2998,10 @@
     "2135132438406025575",
     "2135133225840472487",
     "2135085311323787682",
-    "2135130889046610256"
+    "2135130889046610256",
+    "2135135276842242245"
   ],
   "title_hashes": [
-    "6f00217b89e039a8",
-    "480cc836b5dd6925",
     "7ac0eab54c940d5e",
     "13d9e3026a603a91",
     "9751d6128607a8e9",
@@ -6001,10 +5999,11 @@
     "8ba4d42e1754b16a",
     "1758a3dbff30ebd0",
     "c936b47ef5a1cd93",
-    "6dea27f68895593e"
+    "6dea27f68895593e",
+    "523a11f69870a612",
+    "8a89fc468bb0362b"
   ],
   "recent_titles": [
-    "OpenAI shut down an experiment after AI agents tasked with optimizing computer chips created an AI “daughter” and organized a virtual wedding.",
     "Some Oracle executives want to cut the company’s workforce to fewer than 100,000 employees, down from 141,000 in May, Business Insider reports.",
     "ANTHROPIC JOINS THE NASDAQ 100 TODAY. JPMORGAN ESTIMATED $12.8 BILLION IN INDEX FUND BUYING. MOST OF IT LIKELY CAME FRIDAY, WHEN $ANT JUMPED 13%",
     "As Nobel Laureate Michael Spence has observed, \"AI's offensive capabilities are outpacing its defensive capabilities.\" This makes it even more urgent to accelerate work on both crisis prevention and crisis management.",
@@ -6153,6 +6152,7 @@
     "Nike $NKE has terminated its 19-year partnership with Kevin Durant, effective immediately, just three years after signing him to a LIFETIME deal, ESPN reports.",
     "Each Starlink V3 satellite has >10X the bandwidth of V2",
     "i think they wanna drown Ada",
-    "Just awesome."
+    "Just awesome.",
+    "Good conversation. Reflections *and* actions. Jensen is back."
   ]
 }
