@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128168160855474657",
     "2128168787803619548",
     "2128168584144683470",
     "2128173265210483114",
@@ -2999,10 +2998,10 @@
     "2135114765362180551",
     "2135116627331150001",
     "2135114762719764548",
-    "2134982221782307169"
+    "2134982221782307169",
+    "2135121460595470639"
   ],
   "title_hashes": [
-    "035bd117418948fb",
     "10bd9eb2bcec1ee3",
     "a14cbf269094b009",
     "5a1b6d8d7dd65840",
@@ -6001,10 +6000,10 @@
     "3aa9d084d34b1ab0",
     "5ea4d08f39ee9225",
     "f05553d6bb7af59f",
-    "fb961f1baae91253"
+    "fb961f1baae91253",
+    "e8bc9303a91d22f7"
   ],
   "recent_titles": [
-    "Step 1: Give an actor a script about AI safety. Step 2: Politicians retweet it within minutes. Step 3: Call it a grassroots movement.",
     "US technology stocks suffered a historic reversal this year: The S&P 500 Technology sector dropped from a peak year-to-date gain of +31.9% on October 6th, to -0.6% by December 15th, marking the largest reversal from a positive to a negative year-to-date ret",
     "Huawei Expects Ascend AI Chip Shipments to Surge 10-Fold in Next Five Years, Rotating Chair Says. 📰 News Source:",
     "As three export control measures head to the House, the #MATCHAct puts chipmaking equipment giants in the spotlight. With China still accounting for over a third of sales at some major suppliers, how much is at stake?",
@@ -6153,6 +6152,7 @@
     "During initial testing of GPT-6.2 Cyber, @gdb prompted the model to find an exploit in a popular device running up-to-date software.",
     "DEMOCRATS PLAN TO BRING BACK OBAMACARE SUBSIDIES IN THEIR FIRST MONTH IN CONTROL OF CONGRESS: WSJ $OSCR $CI",
     "We built Binary ExploitBench to see how much a security patch reveals. Given only the binaries before and after a fix, GPT-6.2 Cyber developed a working exploit in nearly every case.",
-    "Meanwhile, DRAM lead times have shortened for a third straight week, to 14 weeks, but the market remains Tight. Spot and contract pricing are also worth watching heading into 1Q27. Full read: Weekly Radar 015 🔗 (2/2)"
+    "Meanwhile, DRAM lead times have shortened for a third straight week, to 14 weeks, but the market remains Tight. Spot and contract pricing are also worth watching heading into 1Q27. Full read: Weekly Radar 015 🔗 (2/2)",
+    "THE FTC IS SUING ROBLOX $RBLX, ACCUSING IT OF MISLEADING PARENTS ABOUT HOW SAFE IT IS FOR KIDS - Reuters"
   ]
 }
