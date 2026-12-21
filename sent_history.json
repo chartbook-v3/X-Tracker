@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127821586510094611",
     "2127809322491261256",
     "2127818428379693223",
     "2127808569244565545",
@@ -2999,10 +2998,10 @@
     "2134847448270913837",
     "2134855847708922259",
     "2134869993648984136",
-    "2134880862592495941"
+    "2134880862592495941",
+    "2134894722443596279"
   ],
   "title_hashes": [
-    "1366b4b2137c7720",
     "52cad46e5325e8d0",
     "b9d3c536f6510239",
     "f08312a70ad8bad9",
@@ -6001,10 +6000,10 @@
     "b81ad39230c9a3b8",
     "7e0d6d04cd228686",
     "c2a5119055074853",
-    "e5f801cd91f7fc18"
+    "e5f801cd91f7fc18",
+    "f2b01f94c6538c1e"
   ],
   "recent_titles": [
-    "Prime Intellect’s INTELLECT-4 is live on OpenRouter! Post trained from DeepSeek V4 Flash Base as a native recursive language model that acts by writing python code.",
     "In the past, the blast radius of these “safeguards” has been way too large, creating issues even for AI or other work that is not directly competitive with Anthropic. For example, @TimSweeneyEpic got his account suspended for doing math research!",
     "Spin up Prime Agent, the harness INTELLECT-4 was co-trained with, on your OpenRouter key: $ curl -fsSL | bash $ ori prime-agent --model prime-intellect/intellect-4",
     "skydive for windows:",
@@ -6153,6 +6152,7 @@
     "Huawei Expects Ascend AI Chip Shipments to Surge 10-Fold in Next Five Years, Rotating Chair Says. 📰 News Source:",
     "As three export control measures head to the House, the #MATCHAct puts chipmaking equipment giants in the spotlight. With China still accounting for over a third of sales at some major suppliers, how much is at stake?",
     "BREAKING: Short interest on the largest US Bitcoin ETF, $IBIT, is up to ~4.2% of its outstanding shares, the highest reading since the fund's debut in January 2024.",
-    "Don’t take my word for it…"
+    "Don’t take my word for it…",
+    "Perplexity CLI and Mac App for Engineering explained well on this YT Video:"
   ]
 }
