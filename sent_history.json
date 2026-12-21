@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127818103748968594",
     "2127809179851382795",
     "2127810570288255151",
     "2127747130647535732",
@@ -2999,11 +2998,10 @@
     "2134823227352604767",
     "2134741208740028826",
     "2134812441666011320",
-    "2134845413983183029"
+    "2134845413983183029",
+    "2134847448270913837"
   ],
   "title_hashes": [
-    "eb875719f06e91f9",
-    "a5f39da5d072afa8",
     "a0f03bcf4a1fb041",
     "2ebee76de7c5f008",
     "bc2938aed17c9b60",
@@ -6001,10 +5999,11 @@
     "b1f70cc066b8aa65",
     "07bb22d07978f2a2",
     "0a5d8a499056be5c",
-    "ae6a9e8ef5b72588"
+    "ae6a9e8ef5b72588",
+    "3b0c24b27f687fba",
+    "8ecfa2cd238accc5"
   ],
   "recent_titles": [
-    "For Plus, Pro, Business, and Enterprise users, GPT-Live-1.2 is now the default model for voice conversations in ChatGPT and Codex, and powers voice calls with your dot. Free and Go users get GPT-Live-1.2 Quip in ChatGPT.",
     "The 52% decline in the $VIX over the last 4 weeks is the 2nd biggest volatility crash in history.",
     "Gemini Helium (and Neon, and Carbon) available on Perplexity Orchestrator API",
     "Elad Gil has a knack for predicting the future.",
@@ -6153,6 +6152,7 @@
     "If you actually believe that AI will kill us all, you should want to padlock Anthropic’s doors, not pass legislation that protects their monopoly.",
     "Oh my user",
     "Step 1: Give an actor a script about AI safety. Step 2: Politicians retweet it within minutes. Step 3: Call it a grassroots movement.",
-    "US technology stocks suffered a historic reversal this year: The S&P 500 Technology sector dropped from a peak year-to-date gain of +31.9% on October 6th, to -0.6% by December 15th, marking the largest reversal from a positive to a negative year-to-date ret"
+    "US technology stocks suffered a historic reversal this year: The S&P 500 Technology sector dropped from a peak year-to-date gain of +31.9% on October 6th, to -0.6% by December 15th, marking the largest reversal from a positive to a negative year-to-date ret",
+    "Huawei Expects Ascend AI Chip Shipments to Surge 10-Fold in Next Five Years, Rotating Chair Says. 📰 News Source:"
   ]
 }
