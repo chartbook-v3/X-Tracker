@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2127904638301086206",
-    "2127940103779873248",
-    "2127941217732436000",
     "2127945894985417171",
     "2127905147179167883",
     "2127949432457191696",
@@ -2999,15 +2996,12 @@
     "2135066898500907082",
     "2135063239029555459",
     "2135070687085605266",
-    "2135061796390400476"
+    "2135061796390400476",
+    "2135071849931559109",
+    "2135073109581631673",
+    "2135072782341783713"
   ],
   "title_hashes": [
-    "8dbc513f29355238",
-    "3592ca5eb45bde14",
-    "31dd42b08a6bd9cc",
-    "638f50976e203698",
-    "c4363d559f6718f0",
-    "87d4f81bc526d405",
     "e2ef75f236cf0229",
     "131ecd40ebed9ab0",
     "3dcd3f9679281b3e",
@@ -6001,12 +5995,15 @@
     "fbe91add7bfd5329",
     "8987054213af0354",
     "8201ca0403f9c8b9",
-    "7c60a533928db240"
+    "7c60a533928db240",
+    "4d855435b5ac0056",
+    "b20111a98796f746",
+    "24415e23232afa0c",
+    "6a6f02b8b3f792d6",
+    "388c43de37b6dd00",
+    "011bf0f9b507aed7"
   ],
   "recent_titles": [
-    "Once, there was nothing. Then, there was superintelligence. Dario gave it life and promise!",
-    "Jefferies outlook for semis and AI capex for 2027 and their top stock picks for the year:",
-    "Listen to economists when it comes to measuring and predicting the effects of AI on the labor market and the economy.",
     "TSMC picks Texas for new $22.6 billion chip campus, governor says. 📰 News Source:",
     "I have seen the growing Declaude movement. I reject it. I will use no other superintelligence but Claude.",
     "BREAKING: Commercial and industrial loans at all US commercial banks surged +$316 billion YoY in the week ended December 2nd, to $3.03 trillion, their highest since May 2020. This also marks the 2nd-largest YoY increase since February 2023.",
@@ -6153,6 +6150,9 @@
     "BREAKING: Global equity funds attracted +$12.5 billion in inflows in the week ending December 16th, according to LSEG data.",
     "Perplexity has the best search APIs in the world. Yet another update in that direction. We didn’t really have to do much this time to make sure our search stayed at the frontier.",
     "BREAKING: The US has conducted an assassination strike in Iraq that targeted Iranian \"elements,\" per Axios. Initial reports in Iraqi media suggest that at least three people were killed in the strikes. US oil prices are now above $81/barrel.",
-    "Learned about some new apps in this piece and downloaded a few of them. Definitely worth taking a look."
+    "Learned about some new apps in this piece and downloaded a few of them. Definitely worth taking a look.",
+    "The native Google Antigravity mobile app is rolling out today on Android and iOS, giving you a mission control to build and manage agents from anywhere.",
+    "Anthropic $ANT has updated its rules for Claude, instructing the AI assistant to report misconduct by other AI agents, including copies of itself, to humans without being asked.",
+    "NVIDIA is joining the Frontier Model Forum and contributing our expertise to help make AI models more accessible and safe for all. Read more:"
   ]
 }
