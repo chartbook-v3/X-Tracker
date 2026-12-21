@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127974776421716386",
     "2127963983273738734",
     "2127962563304403304",
     "2127988645030515077",
@@ -2999,11 +2998,10 @@
     "2135078561925242898",
     "2135078885977133080",
     "2135080818318151970",
-    "2135077562426773545"
+    "2135077562426773545",
+    "2135079797445574806"
   ],
   "title_hashes": [
-    "46cfdc66fba3ade3",
-    "5e7b19e0e51b62d2",
     "bf6fb426f740b1b9",
     "b8c3b997d524d434",
     "dcc78caf975b645b",
@@ -6001,10 +5999,11 @@
     "09802a8a4c5cc9ed",
     "4315beab14977675",
     "983c2fe4597b8d27",
-    "443ad6106811c767"
+    "443ad6106811c767",
+    "d5e66610e8d08b0f",
+    "19a9d2e1dfe0e9bf"
   ],
   "recent_titles": [
-    "AVENGERS: DOOMSDAY MAKES THE BIGGEST OPENING WEEKEND EVER IN THE US & CANADA; IT TOOK IN AN ESTIMATED $365 MILLION",
     "FYI. Includes a summary by Ceyla Pazarbasioglu of the latest G30 meeting. #economy #markets #g30 @GroupofThirty @CeylaP_IMF @GitaGopinath",
     "Microsoft CEO Satya Nadella says each new AI model could force firms to spend more on cybersecurity just to stay as secure, a “permanent tax on the world.” One prompt can launch nation-state-level attacks.",
     "LOL So, Alibaba and Tencent can't even buy chips for social media and e-commerce stuff",
@@ -6153,6 +6152,7 @@
     "Neon inside Perplexity harness mogs",
     "THE AVERAGE AMERICAN 🇺🇸 SAYS IT WOULD TAKE AT LEAST $90,016 A YEAR TO ACCEPT A NEW JOB, A RECORD HIGH: NY FED SURVEY",
     "many engineers i know began programming because they wanted to build games. with GPT-Ada, game development feels on the cusp of a renaissance, becoming much more accessible for beginners and raising the ceiling of ambition for professionals: https:/",
-    "Jensen Huang of $NVDA sends this email to all employees “I’m all in” 🤯"
+    "Jensen Huang of $NVDA sends this email to all employees “I’m all in” 🤯",
+    "The competition for US developer spend has become more competitive across 2026. Recent love for GPT-6.3 Astra has driven a surge in OpenAI spend in the past 10 days."
   ]
 }
