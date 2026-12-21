@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127848356768837910",
     "2127847733964779544",
     "2127849074569384305",
     "2127801708810277340",
@@ -2999,11 +2998,10 @@
     "2134996716936159313",
     "2134999135233409339",
     "2134999487072383167",
-    "2135003321999999475"
+    "2135003321999999475",
+    "2135003505106813067"
   ],
   "title_hashes": [
-    "acc67877b56957e1",
-    "b7f24413f23bff6f",
     "a6ecf4c9136d8324",
     "250d5014a2e51470",
     "a4c72fcdce3c7b2e",
@@ -6001,10 +5999,11 @@
     "dea7508b207cdcaf",
     "ac35b8f00eacb3c3",
     "6f0c3c73f370e432",
-    "0f5dbfd87c01b645"
+    "0f5dbfd87c01b645",
+    "83b67c068c77b8b1",
+    "8a07367d97689a29"
   ],
   "recent_titles": [
-    "See live stats:",
     "Salesforce wanted to earn a cut when customers used Claude to do work in its apps. It eased the plan after customers questioned why they should pay both Salesforce and Anthropic, but uncertainty over the new fees has already cost Salesforce deals.",
     "If Anthropic monopolizes superintelligence, an Orwellian future is guaranteed.",
     "An explosive, AI-led late-week equity rally lifted markets, accompanied by several notable economic and policy developments ... all ahead of a low-liquidity week with a full slate of data releases.",
@@ -6153,6 +6152,7 @@
     "Capital One $COF is nearing a $993 million deal to acquire car-shopping website $CARS .com for $17 a share, the WSJ reports. The acquisition could help Capital One expand its auto lending business.",
     "$VKTX -20% Following AbbVie’s announcement of a $2.2B potential obesity drug deal with China’s Raynovent, dampening speculation that AbbVie would acquire Viking Therapeutics.",
     "Really good from @satyanadella Open-source AI is the only way that AI cyber defense is economically viable and the only way to avoid “buying a fire extinguisher from the arsonists.” *Every* American cybersecurity company supports open-source AI for this re",
-    "US stocks are experiencing an unusually high frequency of down days: The S&P 500 has closed lower in 56% of trading sessions over the last 6 months, the highest proportion of negative days since March 2023."
+    "US stocks are experiencing an unusually high frequency of down days: The S&P 500 has closed lower in 56% of trading sessions over the last 6 months, the highest proportion of negative days since March 2023.",
+    "$MSTR SOLD $630 MILLION OF ITS OWN STOCK LAST WEEK. ONLY 11% OF THAT WENT INTO BITCOIN $328M: BUYING BACK ITS STRC PREFERRED STOCK $233M: CASH $68M: 1,500 BITCOIN ITS 855,000 BITCOIN ARE NOW WORTH ABOUT $26"
   ]
 }
