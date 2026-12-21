@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128130241314824654",
     "2128189650829267329",
     "2128177327402029451",
     "2128185900479975768",
@@ -2999,11 +2998,10 @@
     "2135125915701027163",
     "2135128828116611551",
     "2135113878472101908",
-    "2135114767421653372"
+    "2135114767421653372",
+    "2135115363155079638"
   ],
   "title_hashes": [
-    "3227b760d147c9e6",
-    "a24b63ce9fed5109",
     "c4649793d8952e70",
     "fbbbbd6206cfba00",
     "d597ca6c8795a289",
@@ -6001,10 +5999,11 @@
     "aaa676642e024993",
     "45fec8d21e66ad62",
     "c063190796be8eb6",
-    "4935802b3fcd839b"
+    "4935802b3fcd839b",
+    "9de48f97714f3e98",
+    "9e3363ac682d7425"
   ],
   "recent_titles": [
-    "AI STOCKS ARE EXTENDING THE RALLY, AFTER THE NASDAQ'S BIGGEST 3-DAY POINT GAIN EVER: $IREN +5.9% ORACLE +5.8% $CRWV +4.8% $NBIS +3.9% $GOOGL +3.6% $NVDA +3.4% $META +1.9% MICRON +1.8%",
     "Yup, and Nvidia is also heavily dependent on SpaceX's ability to bring compute online and rent it out at a premium SpaceX's performance will make or break the semis/AI infra complex in 2027-2028",
     "Amazon has signed a 20-year deal with Vistra $VST to buy nearly 1.9 GW of power from Pennsylvania’s Beaver Valley nuclear plant.",
     "The differentiation will come from the software/brain layer, and the labs want to monopolize that",
@@ -6153,6 +6152,7 @@
     "Stripe is bringing a familiar online shopping model to AI agents: retailers can pay a commission when an agent sends them a sale.",
     "Starship now in orbit",
     "backrooms are better with friends build and share spaces in muse.",
-    "Scan → Patch → Test → Ship Attackers can analyze a firmware update the moment it goes live."
+    "Scan → Patch → Test → Ship Attackers can analyze a firmware update the moment it goes live.",
+    "I'm not anti-LLMs. They are super useful. I use them every day like everyone else."
   ]
 }
