@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128190001368490247",
     "2128200973415862751",
     "2128186088044872173",
     "2128181740170629510",
@@ -2999,11 +2998,10 @@
     "2135148038163190229",
     "2135148322444939343",
     "2135128609803411524",
-    "2135158223045071010"
+    "2135158223045071010",
+    "2135160682014486577"
   ],
   "title_hashes": [
-    "84e29db4c9986bce",
-    "680832a75fd0d036",
     "86ac1ba81a473a2a",
     "2dd94c20861965d7",
     "917cb9e11a481421",
@@ -6001,10 +5999,11 @@
     "b91c00cbee6f7162",
     "a455b1ff46a4f860",
     "f4ca7e48522fddc3",
-    "9493f4d6e41c2f58"
+    "9493f4d6e41c2f58",
+    "cddc9303f434ce35",
+    "f30c12dce35e3e5a"
   ],
   "recent_titles": [
-    "Goldman Sachs estimates 5 U.S. tech giants, including $AMZN and $GOOGL, could issue $440 billion in bonds in 2027 to fund AI investments, up from roughly $300 billion this year.",
     "Hyundai Motor shares surged 15% Monday as excitement builds around Atlas, the humanoid robot developed by its Boston Dynamics subsidiary. During a weeklong trial at Hyundai’s Georgia factory, Atlas completed 98% of its parts sequencing tasks.",
     "JPMorgan $JPM is HALTING work on several tech projects to defend against cyberattacks powered by AI tools like Artex. CEO Jamie Dimon also told some executives this fall to be prepared to cut back on nonessential travel amid a cybersecurity crisis.",
     "Cantor Fitzgerald DOWNGRADED $NBIS to Neutral from Overweight, expecting data center delays to push Q4 revenue below the low end of company guidance and potentially jeopardize its $12B-$13B revenue target for 2027.",
@@ -6153,6 +6152,7 @@
     "Perplexity Decider is the best decision model in the industry.",
     "What make catching both Starship and its booster so profoundly important is that full reusability is the fundamental breakthrough necessary for humanity to become a multiplanet species",
     "SubQ Savant 1.5 from @subquadratic is now live on OpenRouter at 50% off. Savant 1.5 brings a 4M-token context window with lower latency, more reliable tool calling, and better performance on long-running coding tasks.",
-    "Thank you, @cohere, for partnering with us to make confidential inference the norm across the AI ecosystem."
+    "Thank you, @cohere, for partnering with us to make confidential inference the norm across the AI ecosystem.",
+    "Nvidia CEO Huang says free, open AI models should handle 99% of cybersecurity work to create an “asymmetry of capability.” A single attacking AI model should face “swarms of free models."
   ]
 }
