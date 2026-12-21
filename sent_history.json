@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128165230303945006",
     "2128168160855474657",
     "2128168787803619548",
     "2128168584144683470",
@@ -2999,11 +2998,10 @@
     "2135114759423078503",
     "2135114765362180551",
     "2135116627331150001",
-    "2135114762719764548"
+    "2135114762719764548",
+    "2134982221782307169"
   ],
   "title_hashes": [
-    "da5031bd505ae3d9",
-    "f777af722022fa62",
     "035bd117418948fb",
     "10bd9eb2bcec1ee3",
     "a14cbf269094b009",
@@ -6001,10 +5999,11 @@
     "6a55936dcead2168",
     "fe6a499ad7949ad1",
     "3aa9d084d34b1ab0",
-    "5ea4d08f39ee9225"
+    "5ea4d08f39ee9225",
+    "f05553d6bb7af59f",
+    "fb961f1baae91253"
   ],
   "recent_titles": [
-    "Oh my user",
     "Step 1: Give an actor a script about AI safety. Step 2: Politicians retweet it within minutes. Step 3: Call it a grassroots movement.",
     "US technology stocks suffered a historic reversal this year: The S&P 500 Technology sector dropped from a peak year-to-date gain of +31.9% on October 6th, to -0.6% by December 15th, marking the largest reversal from a positive to a negative year-to-date ret",
     "Huawei Expects Ascend AI Chip Shipments to Surge 10-Fold in Next Five Years, Rotating Chair Says. 📰 News Source:",
@@ -6153,6 +6152,7 @@
     "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.",
     "During initial testing of GPT-6.2 Cyber, @gdb prompted the model to find an exploit in a popular device running up-to-date software.",
     "DEMOCRATS PLAN TO BRING BACK OBAMACARE SUBSIDIES IN THEIR FIRST MONTH IN CONTROL OF CONGRESS: WSJ $OSCR $CI",
-    "We built Binary ExploitBench to see how much a security patch reveals. Given only the binaries before and after a fix, GPT-6.2 Cyber developed a working exploit in nearly every case."
+    "We built Binary ExploitBench to see how much a security patch reveals. Given only the binaries before and after a fix, GPT-6.2 Cyber developed a working exploit in nearly every case.",
+    "Meanwhile, DRAM lead times have shortened for a third straight week, to 14 weeks, but the market remains Tight. Spot and contract pricing are also worth watching heading into 1Q27. Full read: Weekly Radar 015 🔗 (2/2)"
   ]
 }
