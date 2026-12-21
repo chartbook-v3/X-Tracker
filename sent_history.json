@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2127887601965339018",
-    "2127893074487734512",
-    "2127896253975441520",
     "2127899647691645096",
     "2127825074728083918",
     "2127900249926541685",
@@ -2999,13 +2996,12 @@
     "2135024472440856688",
     "2135024733125251568",
     "2135013291646910485",
-    "2135014455620846027"
+    "2135014455620846027",
+    "2135014117966762379",
+    "2135015804211212469",
+    "2135015156036129253"
   ],
   "title_hashes": [
-    "24df0cb4264bec68",
-    "e4f77cbb26d6f8b7",
-    "45aa57ffb10a9958",
-    "0f793c35744b23b3",
     "b73c0b6e44e6371a",
     "2b38d12aa0b51697",
     "713a428e3e403175",
@@ -6001,12 +5997,13 @@
     "542c9b63b54a96df",
     "32606e31683c0cd0",
     "ecb43e9dbdb4d138",
-    "89198a280b2e6ca5"
+    "89198a280b2e6ca5",
+    "c3d4b53447d75298",
+    "4cef2f30ac7d3341",
+    "ce3d2c53438062c0",
+    "ca5bbfa9978ad49c"
   ],
   "recent_titles": [
-    "1/ OpenRouter MCP now supports MCP Async Tasks. Generate images, speech, video, and batches from your agent without blocking the turn or hitting HTTP timeouts. Zero config changes.",
-    "Perplexity value prop well explained",
-    "Millennials FTW Massive generation, classy and complex",
     "2/ Long media calls no longer hold an open HTTP connection. generate-image, generate-speech, generate-video, and send-batch return a task handle immediately (resultType: \"task\"). Read more:",
     "Comma is not based on an LLM. None of the self-driving car systems are based on LLMs. Recording people doing stuff is what much of the robotics industry is doing these days.",
     "Yep. I was pleasantly surprised when the third party evals came. Here's how we did it:",
@@ -6153,6 +6150,9 @@
     "IMPERIAL BRANDS HAS REJECTED A FOURTH TAKEOVER OFFER FROM ALTRIA $MO & JAPAN TOBACCO, WORTH UP TO $38 BILLION BOARD SAYS THE OFFER STILL SIGNIFICANTLY UNDERVALUES THE COMPANY IT'S OPEN TO A BETTER ON",
     "BREAKING: Anthropic stock, $ANT, extends losses to nearly -10% on the day after surging +27.5% last week. Anthropic officially joined the Nasdaq 100 today.",
     "Labs will stop releasing their best models through API and just productize them and sell them to a few entities",
-    "Starting with a written description, a Voyager model built this rally car scene in Blender, down to the way reflections shift as the driver turns their head."
+    "Starting with a written description, a Voyager model built this rally car scene in Blender, down to the way reflections shift as the driver turns their head.",
+    "6 months...",
+    "LOCKED",
+    "Global R&D spending was over $3.3T in 2025 AI labs can easily eat 20%-30% of this by 2030 Huge TAM"
   ]
 }
