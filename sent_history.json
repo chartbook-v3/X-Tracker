@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127801706490572815",
     "2127837955444338812",
     "2127836602580037855",
     "2127838069529178259",
@@ -2999,11 +2998,10 @@
     "2134956729356149219",
     "2134957606968119731",
     "2134963855487119812",
-    "2134965949577183304"
+    "2134965949577183304",
+    "2134968577581302097"
   ],
   "title_hashes": [
-    "ae5e69797b834f80",
-    "28dd836a6248d91c",
     "c30b30ed96f5341b",
     "649adbcc22127636",
     "113be9220199a139",
@@ -6001,10 +5999,11 @@
     "68afa57090073a3b",
     "c76c73b97f6fb7a5",
     "259df4346507d95f",
-    "0666f1dd0cb661a2"
+    "0666f1dd0cb661a2",
+    "8befb1c508b19944",
+    "2c6cfe06e1ded600"
   ],
   "recent_titles": [
-    "Fantastic op-ed in the @washingtonpost The tide is turning against regulatory capture. I do not want to live in a world where only a few frontier model companies shape every aspect of America.",
     "Read more:",
     "Microsoft disclosed its paid Copilot seats for three straight quarters. Then it stopped sharing.",
     "Thankfully \"reaching ASI\" will not be a singular event by a single group of people.",
@@ -6153,6 +6152,7 @@
     "The differentiation will come from the software/brain layer, and the labs want to monopolize that",
     "Nscale keeps catching Ls \"FT: Nscale suffered a previously undisclosed structural collapse at the $45 billion flagship data center it is developing for Anthropic in West Virginia\"",
     "OpenAI shut down an experiment after AI agents tasked with optimizing computer chips created an AI “daughter” and organized a virtual wedding.",
-    "Some Oracle executives want to cut the company’s workforce to fewer than 100,000 employees, down from 141,000 in May, Business Insider reports."
+    "Some Oracle executives want to cut the company’s workforce to fewer than 100,000 employees, down from 141,000 in May, Business Insider reports.",
+    "ANTHROPIC JOINS THE NASDAQ 100 TODAY. JPMORGAN ESTIMATED $12.8 BILLION IN INDEX FUND BUYING. MOST OF IT LIKELY CAME FRIDAY, WHEN $ANT JUMPED 13%"
   ]
 }
