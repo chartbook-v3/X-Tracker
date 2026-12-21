@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127900249926541685",
     "2127901740410478810",
     "2127898013553029289",
     "2127904372994589000",
@@ -2999,11 +2998,10 @@
     "2135015804211212469",
     "2135015156036129253",
     "2135021602450604193",
-    "2135029423997165907"
+    "2135029423997165907",
+    "2135030261029220856"
   ],
   "title_hashes": [
-    "713a428e3e403175",
-    "c7e6b3ecacc7f691",
     "eebdbb6e87aa9633",
     "294264533ad8f3de",
     "785713af429bc855",
@@ -6001,10 +5999,11 @@
     "ce3d2c53438062c0",
     "ca5bbfa9978ad49c",
     "0d5e12356e52f6cf",
-    "57d919031b18fbac"
+    "57d919031b18fbac",
+    "937feda33da49728",
+    "4a10e00b933d7430"
   ],
   "recent_titles": [
-    "Yep. I was pleasantly surprised when the third party evals came. Here's how we did it:",
     "Treat Grok @Bot like a smart person",
     "Excited to see @ArtifactsOrg come to life. It's a space for builders and tinkerers, where the history of technology inspires what comes next. Congrats @gauravahuja!",
     "I’ve almost hit my Claude usage limit, so I’ve been coding with GPT-6.3 Astra… but I can’t help feeling that Astra is a bit too sycophantic.",
@@ -6153,6 +6152,7 @@
     "LOCKED",
     "Global R&D spending was over $3.3T in 2025 AI labs can easily eat 20%-30% of this by 2030 Huge TAM",
     "Even with high cache hit rates, can get to real upside to what seems like “consensus” December NNARR for a private company. Kinda funny to write it out.",
-    "NEBIUS $NBIS FALLS 7% AFTER CANTOR DOWNGRADES IT TO NEUTRAL"
+    "NEBIUS $NBIS FALLS 7% AFTER CANTOR DOWNGRADES IT TO NEUTRAL",
+    "BofA on Anthropic seeking $17B of $NVDA chips and $ARM partnership and $META & $GOOGL growing competition: “growing adoption of lower-cost open models which could pressure pricing and value capture” $ANT -10%"
   ]
 }
