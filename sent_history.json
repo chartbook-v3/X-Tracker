@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127829582284026170",
     "2127827961491407348",
     "2127817557554143561",
     "2127801706490572815",
@@ -2999,11 +2998,10 @@
     "2134949436669444329",
     "2134949849682620731",
     "2134957709858332751",
-    "2134956729356149219"
+    "2134956729356149219",
+    "2134957606968119731"
   ],
   "title_hashes": [
-    "79ed3163132dc9e8",
-    "42a7cdfa58e7c0be",
     "ba666fb7df347fde",
     "03198b1b43c31c31",
     "cf9e99b0e53bff86",
@@ -6001,10 +5999,11 @@
     "d613ede4be5d791a",
     "9bcb61c15759ecc5",
     "a7fe92f64101efac",
-    "c0415dacf8ff3003"
+    "c0415dacf8ff3003",
+    "ee8f33eae510350e",
+    "5214e86862224f9a"
   ],
   "recent_titles": [
-    "As Anthropic heads to all time highs, here’s what Wall Street thinks about the company: $ANT",
     "Astra 6.3 has surpassed 2T tokens of usage on Perplexity. Sometimes it gives you crazy outputs that’s hard to believe. Here’s a Wild West film demo it built in 8 hours in Unreal engine, about $1780 in Perplexity Computer credits.",
     "BREAKING: The S&P Global US Manufacturing PMI index fell -1.6 points in December, to 52.2, its lowest since February. This marks its 2nd consecutive monthly decline, totaling -3.7 points, the largest 2-month decline since June 2023.",
     "Fantastic op-ed in the @washingtonpost The tide is turning against regulatory capture. I do not want to live in a world where only a few frontier model companies shape every aspect of America.",
@@ -6153,6 +6152,7 @@
     "AI STOCKS ARE EXTENDING THE RALLY, AFTER THE NASDAQ'S BIGGEST 3-DAY POINT GAIN EVER: $IREN +5.9% ORACLE +5.8% $CRWV +4.8% $NBIS +3.9% $GOOGL +3.6% $NVDA +3.4% $META +1.9% MICRON +1.8%",
     "Yup, and Nvidia is also heavily dependent on SpaceX's ability to bring compute online and rent it out at a premium SpaceX's performance will make or break the semis/AI infra complex in 2027-2028",
     "Amazon has signed a 20-year deal with Vistra $VST to buy nearly 1.9 GW of power from Pennsylvania’s Beaver Valley nuclear plant.",
-    "The differentiation will come from the software/brain layer, and the labs want to monopolize that"
+    "The differentiation will come from the software/brain layer, and the labs want to monopolize that",
+    "Nscale keeps catching Ls \"FT: Nscale suffered a previously undisclosed structural collapse at the $45 billion flagship data center it is developing for Anthropic in West Virginia\""
   ]
 }
