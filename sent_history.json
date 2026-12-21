@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127747130647535732",
     "2127821586510094611",
     "2127809322491261256",
     "2127818428379693223",
@@ -2999,10 +2998,10 @@
     "2134845413983183029",
     "2134847448270913837",
     "2134855847708922259",
-    "2134869993648984136"
+    "2134869993648984136",
+    "2134880862592495941"
   ],
   "title_hashes": [
-    "edfdebaae3bd6b15",
     "1366b4b2137c7720",
     "52cad46e5325e8d0",
     "b9d3c536f6510239",
@@ -6001,10 +6000,10 @@
     "8ecfa2cd238accc5",
     "b81ad39230c9a3b8",
     "7e0d6d04cd228686",
-    "c2a5119055074853"
+    "c2a5119055074853",
+    "e5f801cd91f7fc18"
   ],
   "recent_titles": [
-    "Elad Gil has a knack for predicting the future.",
     "Prime Intellect’s INTELLECT-4 is live on OpenRouter! Post trained from DeepSeek V4 Flash Base as a native recursive language model that acts by writing python code.",
     "In the past, the blast radius of these “safeguards” has been way too large, creating issues even for AI or other work that is not directly competitive with Anthropic. For example, @TimSweeneyEpic got his account suspended for doing math research!",
     "Spin up Prime Agent, the harness INTELLECT-4 was co-trained with, on your OpenRouter key: $ curl -fsSL | bash $ ori prime-agent --model prime-intellect/intellect-4",
@@ -6153,6 +6152,7 @@
     "US technology stocks suffered a historic reversal this year: The S&P 500 Technology sector dropped from a peak year-to-date gain of +31.9% on October 6th, to -0.6% by December 15th, marking the largest reversal from a positive to a negative year-to-date ret",
     "Huawei Expects Ascend AI Chip Shipments to Surge 10-Fold in Next Five Years, Rotating Chair Says. 📰 News Source:",
     "As three export control measures head to the House, the #MATCHAct puts chipmaking equipment giants in the spotlight. With China still accounting for over a third of sales at some major suppliers, how much is at stake?",
-    "BREAKING: Short interest on the largest US Bitcoin ETF, $IBIT, is up to ~4.2% of its outstanding shares, the highest reading since the fund's debut in January 2024."
+    "BREAKING: Short interest on the largest US Bitcoin ETF, $IBIT, is up to ~4.2% of its outstanding shares, the highest reading since the fund's debut in January 2024.",
+    "Don’t take my word for it…"
   ]
 }
