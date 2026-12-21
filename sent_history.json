@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127904372994589000",
     "2127906244971417646",
     "2127904978165743627",
     "2127900405468139954",
@@ -2999,11 +2998,10 @@
     "2135029423997165907",
     "2135030261029220856",
     "2135034869185237305",
-    "2135035062060269679"
+    "2135035062060269679",
+    "2135025618249204023"
   ],
   "title_hashes": [
-    "35f09fe430236ede",
-    "2dccca8fa545bc1e",
     "66bd0e1dc5e62e59",
     "43599c005804399a",
     "304e66219094d45c",
@@ -6001,10 +5999,11 @@
     "4a10e00b933d7430",
     "53b3062bcd03e820",
     "960bbeaa56555fff",
-    "12cbc63aac51f762"
+    "12cbc63aac51f762",
+    "575c4c5fb5f73b22",
+    "a0719f4fa320feab"
   ],
   "recent_titles": [
-    "I’ve almost hit my Claude usage limit, so I’ve been coding with GPT-6.3 Astra… but I can’t help feeling that Astra is a bit too sycophantic.",
     "3 down, 3 more to go",
     "Korean Media: Meta Is Working with LG Electronics Instead of Broadcom to Develop an ASIC for Instagram",
     "Anthropic is directly buying TPUs from Broadcom They have $220B on their balance sheet",
@@ -6153,6 +6152,7 @@
     "NEBIUS $NBIS FALLS 7% AFTER CANTOR DOWNGRADES IT TO NEUTRAL",
     "BofA on Anthropic seeking $17B of $NVDA chips and $ARM partnership and $META & $GOOGL growing competition: “growing adoption of lower-cost open models which could pressure pricing and value capture” $ANT -10%",
     "CLOUDFLARE $NET JUST HIT A RECORD HIGH; UP ALMOST 100% THIS YEAR",
-    "The US equity market experienced a historic rebound last week: The S&P 500 rose +5.9% between Wednesday and Friday last week, its strongest 3-day rolling performance since April 2025."
+    "The US equity market experienced a historic rebound last week: The S&P 500 rose +5.9% between Wednesday and Friday last week, its strongest 3-day rolling performance since April 2025.",
+    "UBS playbook/outlook for AI and semis going into 2027… A MUST read for AI bulls!! What comes after the singularity??"
   ]
 }
