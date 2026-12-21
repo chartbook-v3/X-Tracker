@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128175843256275431",
-    "2128185898470908147",
     "2128130241314824654",
     "2128189650829267329",
     "2128177327402029451",
@@ -2999,13 +2997,11 @@
     "2135109524600095204",
     "2135127761740050755",
     "2135125915701027163",
-    "2135128828116611551"
+    "2135128828116611551",
+    "2135113878472101908",
+    "2135114767421653372"
   ],
   "title_hashes": [
-    "fbbb17ede9a2f6f8",
-    "a379234d0f50afaf",
-    "2dd49f0be5b54142",
-    "89e71a79011685bc",
     "3227b760d147c9e6",
     "a24b63ce9fed5109",
     "c4649793d8952e70",
@@ -6001,11 +5997,13 @@
     "ca3705abed0e2f56",
     "cf13a6e3eff323a3",
     "ab6eb47b63a2fe78",
-    "ae66598d908b532e"
+    "ae66598d908b532e",
+    "aaa676642e024993",
+    "45fec8d21e66ad62",
+    "c063190796be8eb6",
+    "4935802b3fcd839b"
   ],
   "recent_titles": [
-    "lots of great evals for muse realtime voice 1.0!",
-    "BREAKING: Nvidia, $NVDA, rises over +3% and reclaims $145/share, now up +25% from its low seen 6 days ago. The stock has now added +$700 billion worth of market cap since Tuesday’s low.",
     "AI STOCKS ARE EXTENDING THE RALLY, AFTER THE NASDAQ'S BIGGEST 3-DAY POINT GAIN EVER: $IREN +5.9% ORACLE +5.8% $CRWV +4.8% $NBIS +3.9% $GOOGL +3.6% $NVDA +3.4% $META +1.9% MICRON +1.8%",
     "Yup, and Nvidia is also heavily dependent on SpaceX's ability to bring compute online and rent it out at a premium SpaceX's performance will make or break the semis/AI infra complex in 2027-2028",
     "Amazon has signed a 20-year deal with Vistra $VST to buy nearly 1.9 GW of power from Pennsylvania’s Beaver Valley nuclear plant.",
@@ -6153,6 +6151,8 @@
     "The first guardrail should be against regulatory capture by one or two secretive providers of proprietary AI systems.",
     "Fourth catch today",
     "Stripe is bringing a familiar online shopping model to AI agents: retailers can pay a commission when an agent sends them a sale.",
-    "Starship now in orbit"
+    "Starship now in orbit",
+    "backrooms are better with friends build and share spaces in muse.",
+    "Scan → Patch → Test → Ship Attackers can analyze a firmware update the moment it goes live."
   ]
 }
