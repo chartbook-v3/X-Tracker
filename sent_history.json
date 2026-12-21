@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127920511753633865",
     "2127921497021046995",
     "2127727220580041036",
     "2127868709821890997",
@@ -2999,11 +2998,10 @@
     "2135049463123288355",
     "2135050659636400221",
     "2135044944536752582",
-    "2135052794663170063"
+    "2135052794663170063",
+    "2135044596585623937"
   ],
   "title_hashes": [
-    "98b0ee75ef52ca06",
-    "0857712083d87939",
     "c665355aededdce4",
     "5baebd51b08a46e1",
     "f981a31833fdad69",
@@ -6001,10 +5999,11 @@
     "0667a62f85ad1880",
     "99ba469aeafe74ac",
     "9638303128da7b9f",
-    "38847a3226e6c180"
+    "38847a3226e6c180",
+    "29d2fe08b8d5ef5d",
+    "04a94189bd894dbd"
   ],
   "recent_titles": [
-    "Chinese benchmarking + data startups are starting to emerge now",
     "\"The bottleneck is scale-out networking. Network efficiency is only 60–70% of what AMD officially reports. The issue has been traced to the low-level driver for AMD's in-house SmartNIC.\" Big L for AMD if true",
     "Although OpenAI can just rip out AMD's NIC and use ConnectX-7 or Broadcom's Thor 2",
     "Imagine indeed",
@@ -6153,6 +6152,7 @@
     "Please let me know if you encounter any problems with receiving the SpaceX shares for your children and I will address them right away",
     "Every month, as more children are signed up with accounts, they will each receive two SpaceX shares",
     "> $ANT join the Nasdaq > declaude movement starts > Jensen is back w open models > Index funds bought the top > grandma’s pension immediately gets liquidated",
-    "Luma AI just launched Luma Build, letting you create your own video editors, photo editing apps and 3D design tools simply by describing what you want. Its AI agents build the entire tool for you, with no coding required."
+    "Luma AI just launched Luma Build, letting you create your own video editors, photo editing apps and 3D design tools simply by describing what you want. Its AI agents build the entire tool for you, with no coding required.",
+    "As we close 2026 we had quite the year @creativestrat launching @DiligenceStack to a top Substack bringing our industry analysis (which used to be highly exclusive) to a wider audience."
   ]
 }
