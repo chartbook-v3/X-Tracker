@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127868709821890997",
-    "2127922680372633952",
     "2127911931293860305",
     "2127871506617127368",
     "2127920438517116966",
@@ -2999,13 +2997,11 @@
     "2135052794663170063",
     "2135044596585623937",
     "2135039960898265113",
-    "2135055588514209864"
+    "2135055588514209864",
+    "2135042768800026867",
+    "2135057912233971729"
   ],
   "title_hashes": [
-    "f981a31833fdad69",
-    "7b6c0b32940811cd",
-    "9ff117f3811ce02c",
-    "8122532f4a301606",
     "6ee3c6c3db6f676f",
     "1a86778d8bca7fc2",
     "5e403ea1d7c9ce21",
@@ -6001,11 +5997,13 @@
     "29d2fe08b8d5ef5d",
     "04a94189bd894dbd",
     "2e1ad82f7b89410a",
-    "4e9b752aaf1dd039"
+    "4e9b752aaf1dd039",
+    "c93ce0246436129c",
+    "0b2650af92dac4e7",
+    "aca3c11821f331f6",
+    "15521f14898205a9"
   ],
   "recent_titles": [
-    "Although OpenAI can just rip out AMD's NIC and use ConnectX-7 or Broadcom's Thor 2",
-    "Imagine indeed",
     "Why do they need LG for it??",
     "One sec, just plugging in the AMD Ryzen AI Halo. 🔌 Power-on to tokens in minutes. Then it’s over to you and your AI agents.",
     "Key Events This Week: 1. December Consumer Confidence data - Tuesday 2. API Weekly Crude Oil Inventory data - Tuesday 3.",
@@ -6153,6 +6151,8 @@
     "> $ANT join the Nasdaq > declaude movement starts > Jensen is back w open models > Index funds bought the top > grandma’s pension immediately gets liquidated",
     "Luma AI just launched Luma Build, letting you create your own video editors, photo editing apps and 3D design tools simply by describing what you want. Its AI agents build the entire tool for you, with no coding required.",
     "As we close 2026 we had quite the year @creativestrat launching @DiligenceStack to a top Substack bringing our industry analysis (which used to be highly exclusive) to a wider audience.",
-    "It would be a positive, as we inevitably move toward every platform player (and humanoid players) will need to design silicon for differentiation, for design to get somewhat easier."
+    "It would be a positive, as we inevitably move toward every platform player (and humanoid players) will need to design silicon for differentiation, for design to get somewhat easier.",
+    "Cursor’s automatic model selection often steered developers to Grok, but Jellyfish’s chief scientist says the model’s subsequent decline reflects users “reasserting [their] preferences.” Read more:",
+    "New U.S. limits on access to advanced Nvidia chips are reshaping data center deals in Southeast Asia. Qatar’s largest telecom operator paused talks to buy Indonesian sites from BDx after the rules made their commercial prospects less certain."
   ]
 }
