@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127810570288255151",
     "2127747130647535732",
     "2127821586510094611",
     "2127809322491261256",
@@ -2999,11 +2998,10 @@
     "2134812441666011320",
     "2134845413983183029",
     "2134847448270913837",
-    "2134855847708922259"
+    "2134855847708922259",
+    "2134869993648984136"
   ],
   "title_hashes": [
-    "2ebee76de7c5f008",
-    "bc2938aed17c9b60",
     "edfdebaae3bd6b15",
     "1366b4b2137c7720",
     "52cad46e5325e8d0",
@@ -6001,10 +5999,11 @@
     "ae6a9e8ef5b72588",
     "3b0c24b27f687fba",
     "8ecfa2cd238accc5",
-    "b81ad39230c9a3b8"
+    "b81ad39230c9a3b8",
+    "7e0d6d04cd228686",
+    "c2a5119055074853"
   ],
   "recent_titles": [
-    "Gemini Helium (and Neon, and Carbon) available on Perplexity Orchestrator API",
     "Elad Gil has a knack for predicting the future.",
     "Prime Intellect’s INTELLECT-4 is live on OpenRouter! Post trained from DeepSeek V4 Flash Base as a native recursive language model that acts by writing python code.",
     "In the past, the blast radius of these “safeguards” has been way too large, creating issues even for AI or other work that is not directly competitive with Anthropic. For example, @TimSweeneyEpic got his account suspended for doing math research!",
@@ -6153,6 +6152,7 @@
     "Step 1: Give an actor a script about AI safety. Step 2: Politicians retweet it within minutes. Step 3: Call it a grassroots movement.",
     "US technology stocks suffered a historic reversal this year: The S&P 500 Technology sector dropped from a peak year-to-date gain of +31.9% on October 6th, to -0.6% by December 15th, marking the largest reversal from a positive to a negative year-to-date ret",
     "Huawei Expects Ascend AI Chip Shipments to Surge 10-Fold in Next Five Years, Rotating Chair Says. 📰 News Source:",
-    "As three export control measures head to the House, the #MATCHAct puts chipmaking equipment giants in the spotlight. With China still accounting for over a third of sales at some major suppliers, how much is at stake?"
+    "As three export control measures head to the House, the #MATCHAct puts chipmaking equipment giants in the spotlight. With China still accounting for over a third of sales at some major suppliers, how much is at stake?",
+    "BREAKING: Short interest on the largest US Bitcoin ETF, $IBIT, is up to ~4.2% of its outstanding shares, the highest reading since the fund's debut in January 2024."
   ]
 }
