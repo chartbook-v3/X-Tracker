@@ -1,9 +1,5 @@
 {
   "status_ids": [
-    "2127855326452240563",
-    "2127869886210679233",
-    "2127870396347130204",
-    "2127881301252522399",
     "2127727229002035308",
     "2127879238229315845",
     "2127885519572922613",
@@ -2999,16 +2995,13 @@
     "2135020976853418362",
     "2135021013859729750",
     "2135014457265009092",
-    "2135021748638622091"
+    "2135021748638622091",
+    "2135014464370151864",
+    "2135021599455576107",
+    "2135014459173445999",
+    "2135023092238065749"
   ],
   "title_hashes": [
-    "d3522b96ec83f6d1",
-    "1da211a5703c1f69",
-    "5385e6e562a617c6",
-    "d9cd63d3c4a5ae15",
-    "f4b9d3a0a34e4ca1",
-    "abb81ed3aa22d71f",
-    "37f92eb129bfc208",
     "3027dfd3d7f3bdad",
     "259ea27cd6bb3f4f",
     "be29d427e0e7a119",
@@ -6001,13 +5994,16 @@
     "a447dc8393ec3033",
     "0fa80f5985fca2fa",
     "cb2d5369ff00a554",
-    "efdd7eca6c8d3708"
+    "efdd7eca6c8d3708",
+    "94ce982d68ae82f4",
+    "b109dfd1eafc3030",
+    "43b2af21ff99af62",
+    "1ead58b9b84aa6aa",
+    "a2b01e5683557173",
+    "00380c2216867135",
+    "f45bfce6a2fbd4d0"
   ],
   "recent_titles": [
-    "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:",
-    "Omdia has reportedly raised its forecast for DRAM price growth in 2027 by 9.4 percentage points, from 31.5% to 40.9%. Global DRAM revenue is projected to reach $1.1428 trillion in 2027, up 66.8% YoY from $685 billion in 2026.",
-    "All Teslas made in the last ~5 years can do this",
-    "There are also usage bugs that are being fixed",
     "Hey genius, we can’t both lose money ANd get zero training data. Hello?",
     "Build your own themes in the Antigravity app. Type /theme to turn a prompt, mood board, or screenshot into a shareable theme: light and dark palettes, syntax highlighting, and animated Home and Chat wallpapers you can apply in one click.",
     "Korean media report that chipmakers that have been aggressively expanding their fabs in Japan with the help of government subsidies are now slowing the pace of expansion as local housing, transportation infrastructure, and labor supply struggle to keep up.",
@@ -6153,6 +6149,10 @@
     "The Biological Computing Company just unveiled Mischief 2, an AI model that can generate a 5-second video with stereo audio in just 2.2 seconds for 10 cents. To make it possible, researchers took inspiration from living rat brain cells.",
     "BREAKING: The S&P 500 rises +0.9% at the open, adding +$600 billion in market cap. This officially puts the S&P 500 up +7% from Wednesday's low.",
     "GPT-Ada controlled a robot doing household and manufacturing tasks. We were surprised at how well it handled tasks and objects it had never seen during training.",
-    "AMAZON TEAMS UP WITH INSTINCT TO LET YOU SHOP BY TEXT Instinct becomes the first third-party personal AI assistant to officially integrate with Amazon’s shopping platform."
+    "AMAZON TEAMS UP WITH INSTINCT TO LET YOU SHOP BY TEXT Instinct becomes the first third-party personal AI assistant to officially integrate with Amazon’s shopping platform.",
+    "Access to OpenAI Voyager will depend on the problems organizations are looking to solve and the capabilities they need. We plan to expand access and bring some of these capabilities to our broadly available models over time.",
+    "The sum of OpenAI, Anthropic, Google, Grok and Muse ARR looks like it has accelerated significantly in December. Astra 6.3 having the same token volume in a week as all of ChatGPT in July is wild. All the other labs seem to have stayed strong.",
+    "We used GPT-Ada to build two games in two weeks. With Native Foreign and Amersia, we turned their upcoming film CRITTERZ into a playable 3D world.",
+    "ANTHROPIC $ANT HAS LOST MORE THAN $150 BILLION IN MARKET VALUE; DOWN 9% ON ITS FIRST DAY IN THE NASDAQ 100"
   ]
 }
