@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2128142298525450469",
-    "2128143575317696971",
-    "2128144116001181780",
     "2128146567425331643",
     "2128142325389946947",
     "2128148742809497633",
@@ -2999,14 +2996,12 @@
     "2135107362432143592",
     "2135108151347495218",
     "2135095482070577561",
-    "2135109044436349037"
+    "2135109044436349037",
+    "2135107755161850114",
+    "2135098688196563436",
+    "2135109466072957273"
   ],
   "title_hashes": [
-    "1d8e43ff3cd312d1",
-    "a6efe526aa29a193",
-    "5140babafe0be89f",
-    "fcf6b5f2a2d7f843",
-    "d91482ff92e4aeb3",
     "fe061edb0d549f47",
     "b7b347d075a18255",
     "2d9f973855aedf97",
@@ -6001,12 +5996,14 @@
     "004fdf51997c471d",
     "6597fc5e62df89ff",
     "01eb84bb393ea485",
-    "c4fcd2a8e6ec4bec"
+    "c4fcd2a8e6ec4bec",
+    "95526ebc5ef3657c",
+    "f5b1fc4c0c245d32",
+    "b361a1d135c0a754",
+    "76e6b87187a067c7",
+    "a0763408ae487f2f"
   ],
   "recent_titles": [
-    "Extremely cool. Congrats 👏👏👏 Coarse-graining hierarchies are the solutions to every problem 😁",
-    "RSI as an idea is a completely obvious concept. The difficulty is to make it work.",
-    "Dude, I spent the first 15 years of my career in industry (AT&T), doing research and making products (ConvNet, check reader, DjVu). I only became an academic in 2003 at age 43 by joining NYU. I was an academic for only 10 years.",
     "Commodity prices are falling sharply: The Bloomberg Commodity Spot Index is down to 619.3, its lowest since January 2026. This gauge tracks 23 physical commodities across energy, precious and industrial metals, agriculture, and livestock.",
     "The Health app update in iOS 27.3 is fantastic. It’s easily my favorite Apple update in a long time.",
     "about 1/3 of the US population uses chat every week",
@@ -6153,6 +6150,9 @@
     "🚨 MUSE LAUNCH ALERT 🚨 muse 🤝 muse we’re launching muse network! connect your muses to get things done together. you choose who to connect with and what to share and approve all interactions.",
     "Financial institutions are set to rotate back into stocks: US pension funds are set to buy +$63 billion of US equities by month-end, marking the 2nd-largest monthly purchase estimate on record, according to Goldman Sachs.",
     "Auto Router is now available with US In-Region Routing. Set your model to openrouter/auto or openrouter/auto-code on The router picks the optimal model for quality and cost from 157 US-hosted LLMs.",
-    "$META just launched Muse Network, allowing your Muse to talk to your friends’ Muse and work together on tasks like coordinating schedules and making plans."
+    "$META just launched Muse Network, allowing your Muse to talk to your friends’ Muse and work together on tasks like coordinating schedules and making plans.",
+    "🚨 MUSE LAUNCH ALERT 🚨 we’re also launching muse shared spaces! collaborate with friends on spaces to make all the annoying planning details you don’t wanna deal with easier.",
+    "LMAO Ada launch got dunked hard I wonder how OAI will respond",
+    "Starship liftoff in 45 minutes!"
   ]
 }
