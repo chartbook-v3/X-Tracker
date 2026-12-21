@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127801708810277340",
     "2127853657442169151",
     "2127845883031245097",
     "2127854254463590644",
@@ -2999,11 +2998,10 @@
     "2135003321999999475",
     "2135003505106813067",
     "2135011599677260186",
-    "2135012840683827413"
+    "2135012840683827413",
+    "2135013568039010333"
   ],
   "title_hashes": [
-    "2d5c0bf9c62e97e4",
-    "2d5fb2d0a2d28da0",
     "d36936a7dafdf812",
     "b67341514c502fce",
     "60bd2d74d58a82aa",
@@ -6001,10 +5999,11 @@
     "8a07367d97689a29",
     "78623ae070d51baa",
     "bb0ff1619af14f19",
-    "e3cc69bee052356e"
+    "e3cc69bee052356e",
+    "7905598b83e8789d",
+    "639aeae0025b0fbb"
   ],
   "recent_titles": [
-    "An explosive, AI-led late-week equity rally lifted markets, accompanied by several notable economic and policy developments ... all ahead of a low-liquidity week with a full slate of data releases.",
     "Spoiler - it’s because you have a lot of investors in semis (including memory) who have never covered it before and don’t understand it.",
     "Gearing up for the youngest daughter’s graduation from the school with the best ocean views in the country.",
     "The goat is irreplaceable…",
@@ -6153,6 +6152,7 @@
     "US stocks are experiencing an unusually high frequency of down days: The S&P 500 has closed lower in 56% of trading sessions over the last 6 months, the highest proportion of negative days since March 2023.",
     "$MSTR SOLD $630 MILLION OF ITS OWN STOCK LAST WEEK. ONLY 11% OF THAT WENT INTO BITCOIN $328M: BUYING BACK ITS STRC PREFERRED STOCK $233M: CASH $68M: 1,500 BITCOIN ITS 855,000 BITCOIN ARE NOW WORTH ABOUT $26",
     "OPENAI UNVEILS GPT-ADA, A NEW AI MODEL THAT CAN DESIGN CHIPS AND OPERATE ROBOTS The public won’t have access to it yet.",
-    "AT&T, T-MOBILE & VERIZON HAVE CHOSEN $ASTS AS THE FIRST SATELLITE PARTNER FOR THEIR JOINT VENTURE TO END CELL PHONE DEAD ZONES"
+    "AT&T, T-MOBILE & VERIZON HAVE CHOSEN $ASTS AS THE FIRST SATELLITE PARTNER FOR THEIR JOINT VENTURE TO END CELL PHONE DEAD ZONES",
+    "Some companies have discussed paying OpenAI or Anthropic $100 million or more for access to AI models unavailable to the public, Axios reports."
   ]
 }
