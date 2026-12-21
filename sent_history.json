@@ -1,9 +1,5 @@
 {
   "status_ids": [
-    "2127867234987221206",
-    "2127867996064600143",
-    "2127865636181413982",
-    "2127866255113703520",
     "2127869508924637337",
     "2127870392438006152",
     "2127855354058834017",
@@ -2999,15 +2995,13 @@
     "2135014448427565210",
     "2135014450201866431",
     "2135014452965642287",
-    "2135014462595944703"
+    "2135014462595944703",
+    "2135016986044162531",
+    "2135016198131814625",
+    "2135017627403812989",
+    "2135017624736317502"
   ],
   "title_hashes": [
-    "cf6b559dbbc63a4f",
-    "4112e4553c8c0e5e",
-    "60378dffabf23097",
-    "464487cf773437d8",
-    "c5132ec056751d8b",
-    "b4e372f9f3ad2858",
     "435ad8f5dc597b92",
     "bcd008fe9a08b29f",
     "21642946103cdbc6",
@@ -6001,13 +5995,15 @@
     "ca9e48167dd40b35",
     "aef2836ecf0cef19",
     "01a84692b20b139a",
-    "188b4216f44a5665"
+    "188b4216f44a5665",
+    "5ea1c5956289412f",
+    "bbd751440e98e6cc",
+    "e7f6073760b58263",
+    "cd10290269d48841",
+    "31c2bb75b8d3792c",
+    "45cd7574b7c708d5"
   ],
   "recent_titles": [
-    "What I'm talking about here is the Moravec Paradox, which roboticist Hans Moravec formulated in 1988.",
-    "What are you building with Gemini this weekend?",
-    "They don't want to do it, but they definitely can.",
-    "Exactly. The cult behind the doomer neurosis.",
     "Starship Flight 16 preparing for launch on Monday",
     "Please tell anyone you know who has children about this",
     "Arguing with fools is pointless. I have run this experiment many times 😂",
@@ -6153,6 +6149,10 @@
     "We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
     "Partners will be able to use GPT-Ada in Codex, the API, and through our partner platforms. They can also work with our researchers on experiments using models still in development.",
     "We’re sharing more early results from our own usage and from our partners applying GPT-Ada and other in-development frontier capabilities. We gave a Voyager model a written spec and asked it to design a CPU from scratch.",
-    "GPT-Ada has gone through our full suite of safety, security, and alignment testing, including with third parties, and comes with built-in safeguards like all of our broadly available models."
+    "GPT-Ada has gone through our full suite of safety, security, and alignment testing, including with third parties, and comes with built-in safeguards like all of our broadly available models.",
+    "BREAKING: OpenAI is granting \"select companies\" access to its most powerful unreleased AI models as part of a new initiative called \"Voyager,\" per Bloomberg.",
+    "OpenAI will also pull the ladder up",
+    "You can Download the game here (Mac and Windows, about 1.8 GB): It's an early preview, so it may not run on every computer.",
+    "OpenAI built two video games entirely from scratch in just two weeks using its new AI model, GPT-Ada, and you can download one of them now."
   ]
 }
