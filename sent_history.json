@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128125336286347715",
     "2128134625146855762",
     "2128136857540018274",
     "2128136924430991456",
@@ -2999,11 +2998,10 @@
     "2135102131489448292",
     "2135104902695408015",
     "2135105574832668840",
-    "2135106567611822242"
+    "2135106567611822242",
+    "2135107362432143592"
   ],
   "title_hashes": [
-    "9027b4e6329fba1d",
-    "8f80dc3dce75d321",
     "d9d970d4650bd376",
     "019b072475245329",
     "933a4d9125228310",
@@ -6001,10 +5999,11 @@
     "703d6b203668bc71",
     "d79c87414da67f27",
     "fb1cedeec3bbd90b",
-    "f36ffe34aa3fee35"
+    "f36ffe34aa3fee35",
+    "d15641d570a8aef7",
+    "49f6505148369ce4"
   ],
   "recent_titles": [
-    "I made statements about the limitations of *auto-regressive* LLMs.",
     "I still make this argument, and it's still true.",
     "These numbers show that they really can't. More importantly, *none* of the *practical* autonomous driving systems are LLM based {Waymo, Wayve, Tesla, etc...).",
     "The lesson is that, compared to machines, humans totally suck at games that involve tree search. That includes chess, go, and several other scenarios.",
@@ -6153,6 +6152,7 @@
     "Bessent says every U.S. company should think about doing what SpaceX did and give stock to American kids. He says $SPCX's gift amounts to 0.5% of the company.",
     "Anthropic’s Claude now lets anyone create 3D models of real-world objects simply by describing them through a new tool on 3D Builds.",
     "$UBER plans to match the $1,000 federal contribution to Trump Accounts for eligible children of its most active drivers and couriers, for a total of $2,000. Uber is also in talks with Treasury to give contractors the same tax benefits as employees.",
-    "Claude Opus 5.6 and Claude Sonnet 5.6 from @AnthropicAI are live on OpenRouter!"
+    "Claude Opus 5.6 and Claude Sonnet 5.6 from @AnthropicAI are live on OpenRouter!",
+    "🚨 MUSE LAUNCH ALERT 🚨 muse 🤝 muse we’re launching muse network! connect your muses to get things done together. you choose who to connect with and what to share and approve all interactions."
   ]
 }
