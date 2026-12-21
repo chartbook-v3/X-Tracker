@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127810191156781375",
-    "2127813597728514352",
     "2127816540758392999",
     "2127825665865191718",
     "2127826193231536552",
@@ -2999,10 +2997,11 @@
     "2134894722443596279",
     "2134904782364237910",
     "2134906772661915964",
-    "2134914688219857226"
+    "2134914688219857226",
+    "2134918434643439888",
+    "2134874877882703913"
   ],
   "title_hashes": [
-    "b77a82cfcc497f18",
     "d5a03f4a74f2e81d",
     "49a74019a2683709",
     "408f5ddfd707cfe6",
@@ -6001,10 +6000,10 @@
     "eeb843c80fb88a50",
     "4717cba3f5375780",
     "1aef26187a39f08b",
-    "81fe42a316bcf896"
+    "81fe42a316bcf896",
+    "5f521d95d6ec0822"
   ],
   "recent_titles": [
-    "Seriously. Just “training”, it’s cleaner. How can you have pre-training and post-training, but never actually train 🤡",
     "sometimes it’s hard to tell the difference between muse video 2 and real footage",
     "Gemini Live Duplex 1 is full-duplex: it listens and speaks at the same time, handles natural interruptions, and takes live video + audio input.",
     "listen to Jim apples!",
@@ -6153,6 +6152,7 @@
     "Perplexity CLI and Mac App for Engineering explained well on this YT Video:",
     "Korean media report that Samsung Electronics plans to expand its DRAM production capacity for seventh-generation high-bandwidth memory (HBM4E) to as much as 160,000 wafers per month next year.",
     "Today's Key Events (All EST) — 12/21/2026 08:30: Chicago National Activity Index After Hours 👇 AMC: RF Industries (RFIL)",
-    "skydive is so much fun"
+    "skydive is so much fun",
+    "i have been wondering about this too"
   ]
 }
