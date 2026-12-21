@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2127837955444338812",
-    "2127836602580037855",
-    "2127838069529178259",
     "2127838642726920292",
     "2127838793516683324",
     "2127832549401743545",
@@ -2999,13 +2996,12 @@
     "2134957606968119731",
     "2134963855487119812",
     "2134965949577183304",
-    "2134968577581302097"
+    "2134968577581302097",
+    "2134969945813348383",
+    "2134970602410971597",
+    "2134971297943928938"
   ],
   "title_hashes": [
-    "c30b30ed96f5341b",
-    "649adbcc22127636",
-    "113be9220199a139",
-    "af29f1d14f75d25d",
     "666d41b3b0d633eb",
     "7a29d3781cc01f62",
     "891539b527c45706",
@@ -6001,12 +5997,13 @@
     "259df4346507d95f",
     "0666f1dd0cb661a2",
     "8befb1c508b19944",
-    "2c6cfe06e1ded600"
+    "2c6cfe06e1ded600",
+    "121ccd695b6a41a3",
+    "b9dbd040d8a1eae1",
+    "4c1c442243ac4690",
+    "818e4274c288bb7b"
   ],
   "recent_titles": [
-    "Read more:",
-    "Microsoft disclosed its paid Copilot seats for three straight quarters. Then it stopped sharing.",
-    "Thankfully \"reaching ASI\" will not be a singular event by a single group of people.",
     "Global Central Bank Update: -Taiwan hiked rates for the first time since 2024, 12.5 bps increase to 2.125% (highest level in 18 years). -Chile hiked rates for the first time since 2022, 25 bps increase to 4.7%. -Philippines hiked rates for the fifth time this year, 25",
     "US computer exports to Asia are surging: US exports of digital processing units to Malaysia are up to $3.7 billion in the first 10 months of 2026, making it the largest destination globally.",
     "No, not really. The main cause of concern is the capture of the main medium to disseminate knowledge and information by a handful of secretive companies.",
@@ -6153,6 +6150,9 @@
     "Nscale keeps catching Ls \"FT: Nscale suffered a previously undisclosed structural collapse at the $45 billion flagship data center it is developing for Anthropic in West Virginia\"",
     "OpenAI shut down an experiment after AI agents tasked with optimizing computer chips created an AI “daughter” and organized a virtual wedding.",
     "Some Oracle executives want to cut the company’s workforce to fewer than 100,000 employees, down from 141,000 in May, Business Insider reports.",
-    "ANTHROPIC JOINS THE NASDAQ 100 TODAY. JPMORGAN ESTIMATED $12.8 BILLION IN INDEX FUND BUYING. MOST OF IT LIKELY CAME FRIDAY, WHEN $ANT JUMPED 13%"
+    "ANTHROPIC JOINS THE NASDAQ 100 TODAY. JPMORGAN ESTIMATED $12.8 BILLION IN INDEX FUND BUYING. MOST OF IT LIKELY CAME FRIDAY, WHEN $ANT JUMPED 13%",
+    "As Nobel Laureate Michael Spence has observed, \"AI's offensive capabilities are outpacing its defensive capabilities.\" This makes it even more urgent to accelerate work on both crisis prevention and crisis management.",
+    "Williams Trading downgraded $NKE to Sell and cut its price target to $21 from $28, citing tariffs, rising costs and shipping delays that it expects will cause Nike to miss its fiscal 2027 targets.",
+    "South Korea’s 🇰🇷 chip exports surged 237% YoY to $39.3 billion in the first 20 days of December, accounting for 49.8% of total exports, up from about 27% a year ago."
   ]
 }
