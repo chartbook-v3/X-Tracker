@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127869508924637337",
     "2127870392438006152",
     "2127855354058834017",
     "2127866543023571064",
@@ -2999,11 +2998,10 @@
     "2135016986044162531",
     "2135016198131814625",
     "2135017627403812989",
-    "2135017624736317502"
+    "2135017624736317502",
+    "2135018003721011544"
   ],
   "title_hashes": [
-    "435ad8f5dc597b92",
-    "bcd008fe9a08b29f",
     "21642946103cdbc6",
     "59aab6e28ccbec0a",
     "e7683adad32a114a",
@@ -6001,10 +5999,11 @@
     "e7f6073760b58263",
     "cd10290269d48841",
     "31c2bb75b8d3792c",
-    "45cd7574b7c708d5"
+    "45cd7574b7c708d5",
+    "13e0a3200dbd3277",
+    "a666db65aaa88ee8"
   ],
   "recent_titles": [
-    "Starship Flight 16 preparing for launch on Monday",
     "Please tell anyone you know who has children about this",
     "Arguing with fools is pointless. I have run this experiment many times 😂",
     "There is some chance Starship will fly tomorrow if weather trends positive",
@@ -6153,6 +6152,7 @@
     "BREAKING: OpenAI is granting \"select companies\" access to its most powerful unreleased AI models as part of a new initiative called \"Voyager,\" per Bloomberg.",
     "OpenAI will also pull the ladder up",
     "You can Download the game here (Mac and Windows, about 1.8 GB): It's an early preview, so it may not run on every computer.",
-    "OpenAI built two video games entirely from scratch in just two weeks using its new AI model, GPT-Ada, and you can download one of them now."
+    "OpenAI built two video games entirely from scratch in just two weeks using its new AI model, GPT-Ada, and you can download one of them now.",
+    "With this latest announcement, isn’t OpenAI essentially laying the groundwork for an entirely new tier of customers, distinct from its existing B2C market?"
   ]
 }
