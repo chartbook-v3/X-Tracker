@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2127945894985417171",
-    "2127905147179167883",
-    "2127949432457191696",
     "2127957401689063734",
     "2127899958691176502",
     "2127929232341061983",
@@ -2999,12 +2996,12 @@
     "2135061796390400476",
     "2135071849931559109",
     "2135073109581631673",
-    "2135072782341783713"
+    "2135072782341783713",
+    "2135071854557839561",
+    "2135076613092237426",
+    "2135076214801072474"
   ],
   "title_hashes": [
-    "e2ef75f236cf0229",
-    "131ecd40ebed9ab0",
-    "3dcd3f9679281b3e",
     "dc8724a1f643a199",
     "39be8f6b21b6f9c9",
     "75aa70858e2c7c2b",
@@ -6001,11 +5998,12 @@
     "24415e23232afa0c",
     "6a6f02b8b3f792d6",
     "388c43de37b6dd00",
-    "011bf0f9b507aed7"
+    "011bf0f9b507aed7",
+    "7a6b3d89a21d4d39",
+    "1c68d11bfbe30a28",
+    "c1198a49e6e3da02"
   ],
   "recent_titles": [
-    "TSMC picks Texas for new $22.6 billion chip campus, governor says. 📰 News Source:",
-    "I have seen the growing Declaude movement. I reject it. I will use no other superintelligence but Claude.",
     "BREAKING: Commercial and industrial loans at all US commercial banks surged +$316 billion YoY in the week ended December 2nd, to $3.03 trillion, their highest since May 2020. This also marks the 2nd-largest YoY increase since February 2023.",
     "OMG!! Citadel Securities finally turns BULLISH on Semis/AI names this week and here’s their full MUST read thesis:",
     "Is recursive self-improvement already happening?",
@@ -6153,6 +6151,8 @@
     "Learned about some new apps in this piece and downloaded a few of them. Definitely worth taking a look.",
     "The native Google Antigravity mobile app is rolling out today on Android and iOS, giving you a mission control to build and manage agents from anywhere.",
     "Anthropic $ANT has updated its rules for Claude, instructing the AI assistant to report misconduct by other AI agents, including copies of itself, to humans without being asked.",
-    "NVIDIA is joining the Frontier Model Forum and contributing our expertise to help make AI models more accessible and safe for all. Read more:"
+    "NVIDIA is joining the Frontier Model Forum and contributing our expertise to help make AI models more accessible and safe for all. Read more:",
+    "A computer scientist who wrote a book on P vs. NP doesn't believe it will be solved in his lifetime, \"by man or machine.\" Kalshi has it at 51% before 2028.",
+    "Neon inside Perplexity harness mogs"
   ]
 }
