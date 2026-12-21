@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127809322491261256",
-    "2127818428379693223",
     "2127808569244565545",
     "2127810191156781375",
     "2127813597728514352",
@@ -2999,13 +2997,11 @@
     "2134855847708922259",
     "2134869993648984136",
     "2134880862592495941",
-    "2134894722443596279"
+    "2134894722443596279",
+    "2134904782364237910",
+    "2134906772661915964"
   ],
   "title_hashes": [
-    "52cad46e5325e8d0",
-    "b9d3c536f6510239",
-    "f08312a70ad8bad9",
-    "3e8caab5a1137b47",
     "91973042a7e30fc2",
     "b77a82cfcc497f18",
     "d5a03f4a74f2e81d",
@@ -6001,11 +5997,13 @@
     "7e0d6d04cd228686",
     "c2a5119055074853",
     "e5f801cd91f7fc18",
-    "f2b01f94c6538c1e"
+    "f2b01f94c6538c1e",
+    "d4166949b22040b2",
+    "eeb843c80fb88a50",
+    "4717cba3f5375780",
+    "1aef26187a39f08b"
   ],
   "recent_titles": [
-    "In the past, the blast radius of these “safeguards” has been way too large, creating issues even for AI or other work that is not directly competitive with Anthropic. For example, @TimSweeneyEpic got his account suspended for doing math research!",
-    "Spin up Prime Agent, the harness INTELLECT-4 was co-trained with, on your OpenRouter key: $ curl -fsSL | bash $ ori prime-agent --model prime-intellect/intellect-4",
     "skydive for windows:",
     "Seriously. Just “training”, it’s cleaner. How can you have pre-training and post-training, but never actually train 🤡",
     "sometimes it’s hard to tell the difference between muse video 2 and real footage",
@@ -6153,6 +6151,8 @@
     "As three export control measures head to the House, the #MATCHAct puts chipmaking equipment giants in the spotlight. With China still accounting for over a third of sales at some major suppliers, how much is at stake?",
     "BREAKING: Short interest on the largest US Bitcoin ETF, $IBIT, is up to ~4.2% of its outstanding shares, the highest reading since the fund's debut in January 2024.",
     "Don’t take my word for it…",
-    "Perplexity CLI and Mac App for Engineering explained well on this YT Video:"
+    "Perplexity CLI and Mac App for Engineering explained well on this YT Video:",
+    "Korean media report that Samsung Electronics plans to expand its DRAM production capacity for seventh-generation high-bandwidth memory (HBM4E) to as much as 160,000 wafers per month next year.",
+    "Today's Key Events (All EST) — 12/21/2026 08:30: Chicago National Activity Index After Hours 👇 AMC: RF Industries (RFIL)"
   ]
 }
