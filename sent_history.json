@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2127920438517116966",
-    "2127931278418907261",
     "2127931352159060061",
     "2127932470787964950",
     "2127934970455117895",
@@ -2999,11 +2997,11 @@
     "2135042768800026867",
     "2135057912233971729",
     "2135035107853402160",
-    "2135057100942532905"
+    "2135057100942532905",
+    "2135049892968210798",
+    "2135050516766097809"
   ],
   "title_hashes": [
-    "85a906ffb6a05a99",
-    "318556bed75062c9",
     "b7967c34a0247557",
     "07d0a64e05f29fb3",
     "4d23752545b55cb9",
@@ -6001,11 +5999,11 @@
     "7ee94bfbd65de187",
     "2ee1f2b979e1336f",
     "ef3e525be7e22489",
-    "67762e110116b98f"
+    "67762e110116b98f",
+    "7ccb1b6d51855ac5",
+    "c3b2902f7091b607"
   ],
   "recent_titles": [
-    "Key Events This Week: 1. December Consumer Confidence data - Tuesday 2. API Weekly Crude Oil Inventory data - Tuesday 3.",
-    "Meanwhile, the S&P 500 just rallied over +6% in 72 hours last week. We just published our weekly outlook for premium members. Since 2020, our calls are up over +516%.",
     "“Training on your data” in the case of Grok @Bot actually just means being able to figure what to fix when Bot makes mistakes. It’s like Tesla FSD: We don’t need another million easy examples where the AI/SI gets everything right.",
     "Really looking forward to reading this volume, edited by the amazing James Manyika and featuring an extraordinary group of contributors.",
     "Under the current MATCH Act rules, PS6 can't launch in China as it blocks everything above 4800 TPP.",
@@ -6153,6 +6151,8 @@
     "Cursor’s automatic model selection often steered developers to Grok, but Jellyfish’s chief scientist says the model’s subsequent decline reflects users “reasserting [their] preferences.” Read more:",
     "New U.S. limits on access to advanced Nvidia chips are reshaping data center deals in Southeast Asia. Qatar’s largest telecom operator paused talks to buy Indonesian sites from BDx after the rules made their commercial prospects less certain.",
     "Amazon’s Prime Channels accounted for about 26% of new U.S. streaming subscriptions in the first 11 months of 2026, up from 24% in all of 2025, according to Antenna. The figures count sign-ups before cancellations.",
-    "We’re taking additional steps to protect our users across the entire inference supply chain."
+    "We’re taking additional steps to protect our users across the entire inference supply chain.",
+    "I predicted this like six months ago on @T_h_e_Circuit but it was specific to cyber models. Makes a ton of sense for premium models as a part of a larger enterprise license to model families.",
+    "Enjoy our chat!"
   ]
 }
