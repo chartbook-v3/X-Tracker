@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127807218372555127",
     "2127818103748968594",
     "2127809179851382795",
     "2127810570288255151",
@@ -2999,11 +2998,10 @@
     "2134830435188543600",
     "2134823227352604767",
     "2134741208740028826",
-    "2134812441666011320"
+    "2134812441666011320",
+    "2134845413983183029"
   ],
   "title_hashes": [
-    "6902cca3d2ad3906",
-    "e781703f01f0e08f",
     "eb875719f06e91f9",
     "a5f39da5d072afa8",
     "a0f03bcf4a1fb041",
@@ -6001,10 +5999,11 @@
     "ad72c58029dcd6bb",
     "7037e037ff5cdad0",
     "b1f70cc066b8aa65",
-    "07bb22d07978f2a2"
+    "07bb22d07978f2a2",
+    "0a5d8a499056be5c",
+    "ae6a9e8ef5b72588"
   ],
   "recent_titles": [
-    "JPM: \"We are also starting to see the Anthropic ASICs appear on the roadmap, with the current engagement led by Broadcom using Samsung Foundry (SF2)\" 👀👀",
     "For Plus, Pro, Business, and Enterprise users, GPT-Live-1.2 is now the default model for voice conversations in ChatGPT and Codex, and powers voice calls with your dot. Free and Go users get GPT-Live-1.2 Quip in ChatGPT.",
     "The 52% decline in the $VIX over the last 4 weeks is the 2nd biggest volatility crash in history.",
     "Gemini Helium (and Neon, and Carbon) available on Perplexity Orchestrator API",
@@ -6153,6 +6152,7 @@
     "Foreign demand for US assets is at historic levels: Investors outside the US bought +$1.9 trillion of US securities in the 12 months ending August 2026, the largest 12-month rolling sum on record.",
     "If you actually believe that AI will kill us all, you should want to padlock Anthropic’s doors, not pass legislation that protects their monopoly.",
     "Oh my user",
-    "Step 1: Give an actor a script about AI safety. Step 2: Politicians retweet it within minutes. Step 3: Call it a grassroots movement."
+    "Step 1: Give an actor a script about AI safety. Step 2: Politicians retweet it within minutes. Step 3: Call it a grassroots movement.",
+    "US technology stocks suffered a historic reversal this year: The S&P 500 Technology sector dropped from a peak year-to-date gain of +31.9% on October 6th, to -0.6% by December 15th, marking the largest reversal from a positive to a negative year-to-date ret"
   ]
 }
