@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2127828099622695164",
     "2127821775446897049",
     "2127823481358426376",
     "2127829582284026170",
@@ -2999,11 +2998,10 @@
     "2134649311409426801",
     "2134935744833593477",
     "2134946309593301093",
-    "2134949436669444329"
+    "2134949436669444329",
+    "2134949849682620731"
   ],
   "title_hashes": [
-    "281cb4aea005aac8",
-    "be4924ad8b1ac5f2",
     "9f9912044015f41f",
     "323f513db75d22a5",
     "566ed11f61236617",
@@ -6001,10 +5999,11 @@
     "1ca32c18aa79b090",
     "1f45a27d46cf73be",
     "9745a929a8d80563",
-    "d4ab67ce6321151b"
+    "d4ab67ce6321151b",
+    "693bc4d873ed1e08",
+    "d613ede4be5d791a"
   ],
   "recent_titles": [
-    "Anthropic’s full announcement⁠:",
     "Micron CEO: we delivered exceptional results above what we guided and guided higher for Feb quarter $MU -10%",
     "Bernstein is a bingo on $NVDA A MUST read!! @Srasgon",
     "As Anthropic heads to all time highs, here’s what Wall Street thinks about the company: $ANT",
@@ -6153,6 +6152,7 @@
     "Congratulations! Super important contribution to the field at a critical time",
     "lots of great evals for muse realtime voice 1.0!",
     "BREAKING: Nvidia, $NVDA, rises over +3% and reclaims $145/share, now up +25% from its low seen 6 days ago. The stock has now added +$700 billion worth of market cap since Tuesday’s low.",
-    "AI STOCKS ARE EXTENDING THE RALLY, AFTER THE NASDAQ'S BIGGEST 3-DAY POINT GAIN EVER: $IREN +5.9% ORACLE +5.8% $CRWV +4.8% $NBIS +3.9% $GOOGL +3.6% $NVDA +3.4% $META +1.9% MICRON +1.8%"
+    "AI STOCKS ARE EXTENDING THE RALLY, AFTER THE NASDAQ'S BIGGEST 3-DAY POINT GAIN EVER: $IREN +5.9% ORACLE +5.8% $CRWV +4.8% $NBIS +3.9% $GOOGL +3.6% $NVDA +3.4% $META +1.9% MICRON +1.8%",
+    "Yup, and Nvidia is also heavily dependent on SpaceX's ability to bring compute online and rent it out at a premium SpaceX's performance will make or break the semis/AI infra complex in 2027-2028"
   ]
 }
