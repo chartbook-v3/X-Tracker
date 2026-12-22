@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128378345796902940",
     "2128390246526259502",
     "2128388655459004626",
     "2128391336529436701",
@@ -2999,11 +2998,10 @@
     "2135366442635972819",
     "2135405262496534776",
     "2135406745329774777",
-    "2135408803726377043"
+    "2135408803726377043",
+    "2135408717898076440"
   ],
   "title_hashes": [
-    "327635e1c2e92aec",
-    "19b46ec9c3c69e27",
     "0ced8f60c9da2341",
     "8c284ae34a750b5f",
     "e9d9dbc770591d26",
@@ -6001,10 +5999,11 @@
     "bd82686e6dba71fb",
     "1c72665cdd0eeca7",
     "e264a22115daa4e8",
-    "a7b74554cf38074c"
+    "a7b74554cf38074c",
+    "da40f4f4ba69c416",
+    "205fd49c08c95770"
   ],
   "recent_titles": [
-    "Jensen Huang of $NVDA sends this email to all employees “I’m all in” 🤯",
     "The competition for US developer spend has become more competitive across 2026. Recent love for GPT-6.3 Astra has driven a surge in OpenAI spend in the past 10 days.",
     "developers are loving GPT-6.3 Astra",
     "American kids with active Trump Accounts have started receiving two free SpaceX $SPCX shares each, one from Elon Musk and one from SpaceX. That's worth about $308 per child, or roughly $2.8 billion across 9.2 million accounts.",
@@ -6153,6 +6152,7 @@
     "Bernstein note was solid @Srasgon",
     "You can break even gambling in 2026 and still owe the IRS thousands. Say you win $100,000 and lose $100,000. You made nothing.",
     "General Motors $GM has partnered with $GOOGL Cloud to build a Gemini-powered OnStar AI assistant that works even without a cell signal. Drivers can control vehicle settings, climate and entertainment by voice.",
-    "Figure just unveiled The Loop, where one humanoid robot’s mistake can help 399 others learn in just 5 minutes. The robots share their successes & failures while loading dishwashers."
+    "Figure just unveiled The Loop, where one humanoid robot’s mistake can help 399 others learn in just 5 minutes. The robots share their successes & failures while loading dishwashers.",
+    "🗳️SpaceX paid $60 billion for Cursor, yet Grok’s usage share fell as users picked Claude. What’s the lesson? The industry said Grok simply isn't good enough."
   ]
 }
