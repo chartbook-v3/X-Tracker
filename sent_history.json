@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128279527923315143",
     "2128280685140234664",
     "2128281116520124665",
     "2128281853304188989",
@@ -2999,10 +2998,10 @@
     "2135289128036237433",
     "2135325506178531350",
     "2135326662976025079",
-    "2135330711167173062"
+    "2135330711167173062",
+    "2135332692053135637"
   ],
   "title_hashes": [
-    "e8d62d306675df8d",
     "e0542f952076fbce",
     "8b640e56a3365003",
     "37c143770ff69225",
@@ -6001,10 +6000,10 @@
     "dacd3b87cd6bbd36",
     "0d2244a27a2c3a24",
     "27199f4077b30c6f",
-    "ad900e858c8409bd"
+    "ad900e858c8409bd",
+    "fdc00fdcfa7db939"
   ],
   "recent_titles": [
-    "The sum of OpenAI, Anthropic, Google, Grok and Muse ARR looks like it has accelerated significantly in December. Astra 6.3 having the same token volume in a week as all of ChatGPT in July is wild. All the other labs seem to have stayed strong.",
     "We used GPT-Ada to build two games in two weeks. With Native Foreign and Amersia, we turned their upcoming film CRITTERZ into a playable 3D world.",
     "ANTHROPIC $ANT HAS LOST MORE THAN $150 BILLION IN MARKET VALUE; DOWN 9% ON ITS FIRST DAY IN THE NASDAQ 100",
     "IMPERIAL BRANDS HAS REJECTED A FOURTH TAKEOVER OFFER FROM ALTRIA $MO & JAPAN TOBACCO, WORTH UP TO $38 BILLION BOARD SAYS THE OFFER STILL SIGNIFICANTLY UNDERVALUES THE COMPANY IT'S OPEN TO A BETTER ON",
@@ -6153,6 +6152,7 @@
     "YMTC is offloading it",
     "$INTC SECURES AI CHIP COMMITMENTS WORTH UP TO $22 BILLION IN CHINA ByteDance, Alibaba and Tencent are among Chinese companies that have committed to buying more than 2 million Intel Crescent Island AI chips, Reuters reports.",
     "NVIDIA SUPPLIER IBIDEN IS NEARLY FULLY BOOKED THROUGH 2035 Japan’s Ibiden, which makes the substrates that connect AI chips to circuit boards inside servers, says the earliest it can accommodate new customers is 2035.",
-    "According to Korean media reports, Samsung is working with Broadcom on panel-level packaging (PLP)."
+    "According to Korean media reports, Samsung is working with Broadcom on panel-level packaging (PLP).",
+    "$NVDA CEO Jensen Huang says he and the board developed an “interim chief operating team” in case he’s suddenly unable to lead. The team would keep Nvidia running and deliver quarterly results “without missing a heartbeat.”"
   ]
 }
