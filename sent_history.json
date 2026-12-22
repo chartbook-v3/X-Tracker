@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128384715107537258",
     "2128136991359504664",
     "2128137041762533531",
     "2128140116573241756",
@@ -2999,11 +2998,10 @@
     "2135391230263808458",
     "2135394796130984378",
     "2135396209225519410",
-    "2135397448004649319"
+    "2135397448004649319",
+    "2135397482360398296"
   ],
   "title_hashes": [
-    "d758196e0d673707",
-    "5920e1a7b46939e3",
     "7441a261065ea21b",
     "6abce0b579f1df7d",
     "a45a08b6b57cd2af",
@@ -6001,10 +5999,11 @@
     "660c383f009554df",
     "a77bd1d8cff01145",
     "a1f3ca8ec74a9128",
-    "46b17add06fa2208"
+    "46b17add06fa2208",
+    "712ac6b99f4c67ca",
+    "c5f55c94459231ba"
   ],
   "recent_titles": [
-    "NVIDIA is joining the Frontier Model Forum and contributing our expertise to help make AI models more accessible and safe for all. Read more:",
     "A computer scientist who wrote a book on P vs. NP doesn't believe it will be solved in his lifetime, \"by man or machine.\" Kalshi has it at 51% before 2028.",
     "Neon inside Perplexity harness mogs",
     "THE AVERAGE AMERICAN 🇺🇸 SAYS IT WOULD TAKE AT LEAST $90,016 A YEAR TO ACCEPT A NEW JOB, A RECORD HIGH: NY FED SURVEY",
@@ -6153,6 +6152,7 @@
     "Full episode",
     "$MP +16%; $UAMY +26% Following Congress passing the AI chip export bill, as China threatens to hit back. Rare earths are one of its biggest weapons. The Pentagon's full ban on Chinese-sourced magnets also takes effect Jan.",
     "Why U.S. consumer confidence just sank to 92.2 from 102.4, according to the Conference Board 1. Stock market losses 2. The Fed signaling higher rates 3.",
-    "BREAKING: The number of tokenized equity products with over $1 million in onchain supply has surged to a record 423."
+    "BREAKING: The number of tokenized equity products with over $1 million in onchain supply has surged to a record 423.",
+    "The US House voted 331–0 to pass the Export Controls Modernization Act of 2026 (S. 6088). This development lends early support to my previous assessment."
   ]
 }
