@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128416386242523512",
     "2128190001448124465",
     "2128423550977774037",
     "2128190564457742791",
@@ -2999,11 +2998,10 @@
     "2135414355638563304",
     "2135414387011915933",
     "2135413992436748494",
-    "2135415104653176839"
+    "2135415104653176839",
+    "2135419409540010092"
   ],
   "title_hashes": [
-    "d1801c22ae48ea99",
-    "0778fa6274009da4",
     "1f61df7bfdae6b5f",
     "6a71c00ec3c3dc13",
     "69a60a8f34dc156e",
@@ -6001,10 +5999,11 @@
     "7a3e044c71ed63f9",
     "1c09fc0965e1ba90",
     "c5d367e024a4c4fb",
-    "faef749e8ce488fc"
+    "faef749e8ce488fc",
+    "2a116002da100719",
+    "d9993171979b2fb5"
   ],
   "recent_titles": [
-    "JEFFERIES $JEF HAS CUT 11 JOBS ACROSS US RATES AND AGENCY BOND TRADING, INCLUDING TWO MANAGING DIRECTORS, BLOOMBERG REPORTS",
     "Anthropic's $ANT new Claude Opus 5.6 is now the TOP-scoring AI model on Artificial Analysis' Intelligence Index, at half the price of the model it beat.",
     "Open-source AI is essential for cybersecurity. The reason Deepseek found more vulnerabilities than Mythos or Astra is because it runs at a lower margin so the $1000 goes much, much further for the customer.",
     "Anthropic $ANT says it delayed the release of Claude Opus 5.6 over concerns that, without safeguards, it could help develop new chemical or biological weapons.",
@@ -6153,6 +6152,7 @@
     "Model Y is the best-selling car in the world, despite costing more than the cars in second and third place",
     "$GOOGL’s Waymo just released its 2026 numbers - 420M+ lifetime driverless miles - 7,000+ vehicles in its fleet - 15 cities, up from 5 a year ago - 925,000+ weekly rides, up from 400K+ in Feb",
     "Tesla went from zero to 2M cars/year, SpaceX delivers ~90% of total Earth payload to orbit and will soon exceed 2M phased array Starlink terminals per month",
-    "These posts are so value-destructive for Anthropic. And obviously terrible for the country."
+    "These posts are so value-destructive for Anthropic. And obviously terrible for the country.",
+    "Today would be the 16th time this year that chip stocks dropped 5% or more in a single day. It's the most in any year since the dot-com crash. Interestingly, the semiconductor index $SOX is still up 35% this year."
   ]
 }
