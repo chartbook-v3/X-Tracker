@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128320571155128576",
     "2128323127016841536",
     "2128326972946162045",
     "2128319771779473409",
@@ -2999,11 +2998,10 @@
     "2135348843877396781",
     "2135352405709738345",
     "2135352783490433411",
-    "2135344796726157595"
+    "2135344796726157595",
+    "2135356839323976129"
   ],
   "title_hashes": [
-    "c89d0b3ccf4df6ed",
-    "21c7fb1d806b67f9",
     "1cf0b255b66e908d",
     "2e0149b65284d15b",
     "86707857024ee4ce",
@@ -6001,10 +5999,11 @@
     "1e4d6952ce097d87",
     "3c3d756378ffae81",
     "7bf4244b6a10dfce",
-    "19b1c34ff90d0c13"
+    "19b1c34ff90d0c13",
+    "96f79fce623ba403",
+    "4e146dec0b3c94a9"
   ],
   "recent_titles": [
-    "UBS playbook/outlook for AI and semis going into 2027… A MUST read for AI bulls!! What comes after the singularity??",
     "I hear a lot of people talking about how they're prepping for the worst-case AI scenarios But who's prepping for the best case?",
     "GPT-Ada and other internal models represent a leap in AI capability. AI is unlocking scientific discovery and new kinds of invention.",
     "OPENAI'S UNRELEASED GPT-ADA IS ITS HIGHEST-SCORING AI MODEL YET",
@@ -6153,6 +6152,7 @@
     "$NVDA CEO Jensen Huang told @NoPriorsPod that Nvidia has hired intelligence veterans for the first time and plans to expand the team.",
     "CHIP & AI STOCKS ARE TRADING LOWER THIS MORNING: NASDAQ -1.2% S&P 500 -0.4% $LRCX -6.6% $AMD -5.7% $DELL -5.5% $NVDA -5.3% $ASML -4.8% $TSM -4.5% $MU -4.5% $INTC -4.0% $CRWV -4.0% $AVGO -3.9%",
     "Love seeing senior Anthropic team members call out Senators for obviously *terrible* AI policy ideas.",
-    "#Samsung’s 2nm #Exynos 2700 is official! New side-by-side packaging cuts thermal resistance by up to 20%. But what about memory?"
+    "#Samsung’s 2nm #Exynos 2700 is official! New side-by-side packaging cuts thermal resistance by up to 20%. But what about memory?",
+    "$ASML still plans to increase production capacity for its DUV immersion chipmaking tools by 30% in 2027 despite Congress passing the MATCH Act. Also considering increasing capacity in 2028 beyond the previously announced 30%."
   ]
 }
