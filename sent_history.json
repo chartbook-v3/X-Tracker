@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128496773387964811",
     "2128497761511477371",
     "2128498356489974269",
     "2128501530097488321",
@@ -2999,10 +2998,10 @@
     "2135440950050832814",
     "2135451845967634938",
     "2135439912044536164",
-    "2135455971493441626"
+    "2135455971493441626",
+    "2135439231380242661"
   ],
   "title_hashes": [
-    "7d4f8e489e2dc68b",
     "36157f1145c484bc",
     "c3a8976e0747a124",
     "839256e06468e724",
@@ -6001,10 +6000,10 @@
     "1f7f3ec74311a19c",
     "4adad2c5cbc996ed",
     "57e3cb3ae0a609d4",
-    "092ff3be98d4870d"
+    "092ff3be98d4870d",
+    "12cf0e126aa2e27d"
   ],
   "recent_titles": [
-    "We built Binary ExploitBench to see how much a security patch reveals. Given only the binaries before and after a fix, GPT-6.2 Cyber developed a working exploit in nearly every case.",
     "Meanwhile, DRAM lead times have shortened for a third straight week, to 14 weeks, but the market remains Tight. Spot and contract pricing are also worth watching heading into 1Q27. Full read: Weekly Radar 015 🔗 (2/2)",
     "THE FTC IS SUING ROBLOX $RBLX, ACCUSING IT OF MISLEADING PARENTS ABOUT HOW SAFE IT IS FOR KIDS - Reuters",
     "we're working to create the best cyber models for not just finding bugs but for fixing them too. gpt-6.2 cyber (available in daybreak red) sets a new state-of-the-art for bug finding, including being a step function better at binary analysis (critical for analyzing and s",
@@ -6153,6 +6152,7 @@
     "Goldman seems to be catching on to the idea that “software is DEAD” 👀 Long semis & short software is back on deck going into 27 folks… $CRM $NOW $PLTR",
     "Neuralink Blindsight is ready for the first human implant, just awaiting FDA approval. It is capable of restoring sight to people who are completely blind and has already been working for 5 years in monkeys.",
     "The US Money Supply grew 6.2% over the last year, the biggest YoY increase since April 2022. After a brief hiatus, money printing is back.",
-    "Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities."
+    "Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.",
+    "It’s a cousin to the inverted yield curve narrative of 2022-23. An inverted yield curve could reflect market expectations of future Fed cuts because of a recession or future Fed cuts because of successful disinflation."
   ]
 }
