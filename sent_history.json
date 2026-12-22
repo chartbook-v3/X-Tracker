@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128334486140326110",
-    "2128344665791598969",
     "2128346213632348333",
     "2128354776698192372",
     "2128363075258781980",
@@ -2999,13 +2997,11 @@
     "2135405126164553876",
     "2135412586627633216",
     "2135424453416726780",
-    "2135432373697384719"
+    "2135432373697384719",
+    "2135433598224195809",
+    "2135433885542658195"
   ],
   "title_hashes": [
-    "0fa2bf94c4bbc0ef",
-    "fea2fd867e95ce72",
-    "cfed2708b16d73c3",
-    "7f769bd3ab08ef24",
     "4042eb817031c6a5",
     "7ea86db1f1618fee",
     "a3d571a5b0e8236c",
@@ -6001,11 +5997,13 @@
     "121f841bc9a22919",
     "4d8f605344b0a389",
     "8729c35c7d9e91d8",
-    "f6610b5c0dfe7558"
+    "f6610b5c0dfe7558",
+    "c57748effe60f8fb",
+    "e1b1d714613c67d6",
+    "7492a234d652bafb",
+    "85e539d7bb6d5006"
   ],
   "recent_titles": [
-    "Anthropic’s Claude now lets anyone create 3D models of real-world objects simply by describing them through a new tool on 3D Builds.",
-    "$UBER plans to match the $1,000 federal contribution to Trump Accounts for eligible children of its most active drivers and couriers, for a total of $2,000. Uber is also in talks with Treasury to give contractors the same tax benefits as employees.",
     "Claude Opus 5.6 and Claude Sonnet 5.6 from @AnthropicAI are live on OpenRouter!",
     "🚨 MUSE LAUNCH ALERT 🚨 muse 🤝 muse we’re launching muse network! connect your muses to get things done together. you choose who to connect with and what to share and approve all interactions.",
     "Financial institutions are set to rotate back into stocks: US pension funds are set to buy +$63 billion of US equities by month-end, marking the 2nd-largest monthly purchase estimate on record, according to Goldman Sachs.",
@@ -6153,6 +6151,8 @@
     "Top startups that first raised money in 2022 or later hit $1 billion valuations in a median 1.6 years, compared with seven years for those first funded before 2016.",
     "More used servers equipped with Nvidia’s advanced Blackwell chips have been showing up on China’s black market in recent months, according to people involved in the trade.",
     "BREAKING: S&P Global has downgraded Nvidia, $NVDA, from AA to AA- with a negative outlook, citing \"potential export-control violations\" and \"executive oversight.\" S&P cites \"material weaknesses\" in internal controls, deficiencies in executive oversight, and",
-    "GTE has rolled out a new onboarding experience for Edge, its AGENTIC TRADING TOOL that can analyze markets, track traders’ positions and build custom dashboards from a single prompt. The update also makes it easier to deposit funds and place trades."
+    "GTE has rolled out a new onboarding experience for Edge, its AGENTIC TRADING TOOL that can analyze markets, track traders’ positions and build custom dashboards from a single prompt. The update also makes it easier to deposit funds and place trades.",
+    "Why are open models critical for the future of AI? @JensenHuang joins Sarah and Gavin on @NoPriorsPod to discuss American AI leadership, why open models matter, and how NVIDIA is strengthening safeguards to protect its technology.",
+    "If the S&P 500 $SPY ends December in the RED, it'll be the first time since 1941 that it fell in September, October, November and December. Has only happened 3 times before: 1930, 1937 & 1941"
   ]
 }
