@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128154950920528143",
     "2128377390011191429",
     "2128235361063371100",
     "2128383114523123984",
@@ -2999,11 +2998,10 @@
     "2135383040184533218",
     "2135379682451448120",
     "2135386810553626777",
-    "2135390856316334462"
+    "2135390856316334462",
+    "2135390020714308077"
   ],
   "title_hashes": [
-    "5746ab0193420dc3",
-    "4588538d8988b036",
     "edc930f5b846e7bc",
     "c6272603ce9320f6",
     "bf79f53ba864bd77",
@@ -6001,10 +5999,11 @@
     "7f319300f3da0556",
     "cfa311c36d57133d",
     "f3dc2ae98b124892",
-    "89a0949fc62e7193"
+    "89a0949fc62e7193",
+    "20a911f63bb05e67",
+    "e6b8af16751323df"
   ],
   "recent_titles": [
-    "Perplexity has the best search APIs in the world. Yet another update in that direction. We didn’t really have to do much this time to make sure our search stayed at the frontier.",
     "BREAKING: The US has conducted an assassination strike in Iraq that targeted Iranian \"elements,\" per Axios. Initial reports in Iraqi media suggest that at least three people were killed in the strikes. US oil prices are now above $81/barrel.",
     "Learned about some new apps in this piece and downloaded a few of them. Definitely worth taking a look.",
     "The native Google Antigravity mobile app is rolling out today on Android and iOS, giving you a mission control to build and manage agents from anywhere.",
@@ -6153,6 +6152,7 @@
     "US labor demand is rapidly deteriorating: New job postings on Indeed fell -14% YoY in the week ending December 4th, to the lowest level since the 2020 pandemic. MoM, this metric dropped -15%, its biggest MoM decline since April 2020.",
     "Inflation rates rose throughout most of the world in 2026, leading to a 180 degree reversal in central bank policy (from mostly easing in 2024-25 to mostly tightening in 2026).",
     "XBOX SIGN-IN HAS BEEN BROKEN FOR MORE THAN FOUR HOURS",
-    "US 🇺🇸 CONSUMER CONFIDENCE (DEC): ACTUAL: 92.2 (EST. 102, PRIOR 102.4) THAT'S THE BIGGEST ONE-MONTH DROP IN MORE THAN FIVE YEARS"
+    "US 🇺🇸 CONSUMER CONFIDENCE (DEC): ACTUAL: 92.2 (EST. 102, PRIOR 102.4) THAT'S THE BIGGEST ONE-MONTH DROP IN MORE THAN FIVE YEARS",
+    "You’ve met AMD Ryzen AI Halo. Now let’s see what you can do with it. 😎 Find your starting point with step-by-step guides from the AMD AI Developer Playbooks."
   ]
 }
