@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128241754440900615",
-    "2128242169328648414",
     "2128246497338954174",
     "2128260511196397679",
     "2128240749078868222",
@@ -2999,13 +2997,11 @@
     "2135071853471580419",
     "2135229193868996662",
     "2135232860722528407",
-    "2135171029219549441"
+    "2135171029219549441",
+    "2135243576674328758",
+    "2135246488980639990"
   ],
   "title_hashes": [
-    "e7f2a6de401815a9",
-    "52570b695e3dbeeb",
-    "5a8f280b049436cd",
-    "fefe0bdb50d6b89e",
     "10e573e2310f8425",
     "3a82a445355354f2",
     "29355c2ca0b31a6a",
@@ -6001,11 +5997,13 @@
     "1d6ce10ae8b6bc59",
     "564e7ce77af77293",
     "67d199c87aad3505",
-    "0a94bb2094da3036"
+    "0a94bb2094da3036",
+    "3dcdd0174ddceb9c",
+    "c9e7c922bf2e6167",
+    "b56c3fdd2b4bf48e",
+    "a1ac68acad799447"
   ],
   "recent_titles": [
-    "BREAKING: OpenAI is granting \"select companies\" access to its most powerful unreleased AI models as part of a new initiative called \"Voyager,\" per Bloomberg.",
-    "OpenAI will also pull the ladder up",
     "You can Download the game here (Mac and Windows, about 1.8 GB): It's an early preview, so it may not run on every computer.",
     "OpenAI built two video games entirely from scratch in just two weeks using its new AI model, GPT-Ada, and you can download one of them now.",
     "With this latest announcement, isn’t OpenAI essentially laying the groundwork for an entirely new tier of customers, distinct from its existing B2C market?",
@@ -6153,6 +6151,8 @@
     "The U.S. House of Representatives has passed a bill aimed at further restricting China's access to advanced AI capabilities.",
     "TrendForce said in its latest report that it expects the DRAM market to shift into mild oversupply in 2027 due to a downward revision to its server demand forecast. *I do not agree with this view.",
     "The dawn of singularity is upon us",
-    "AI labs keep facing backlash over how they announce big decisions. A crisis communications adviser who has worked with founders for 20 years explains why: “Founder-led companies, they typically have very strong points of view."
+    "AI labs keep facing backlash over how they announce big decisions. A crisis communications adviser who has worked with founders for 20 years explains why: “Founder-led companies, they typically have very strong points of view.",
+    "FT: Anthropic expects meaningful levels of recursive self-improvement — or AI systems that can build and improve themselves without human intervention — by as soon as next summer, according to internal estimates.",
+    "The 1.8T looped model finishes training this week. It’s legit. The 3.6T looped starts training end of week."
   ]
 }
