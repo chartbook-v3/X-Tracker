@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128186088044872173",
     "2128181740170629510",
     "2128205631903629757",
     "2128208848460849199",
@@ -2999,11 +2998,10 @@
     "2135128609803411524",
     "2135158223045071010",
     "2135160682014486577",
-    "2135080387130917166"
+    "2135080387130917166",
+    "2135095495827791963"
   ],
   "title_hashes": [
-    "917cb9e11a481421",
-    "302c8dcfb6472165",
     "bc01578ae78e09a6",
     "705bb673806328b5",
     "7051e36e64a51f9c",
@@ -6001,10 +5999,11 @@
     "cddc9303f434ce35",
     "f30c12dce35e3e5a",
     "0b43573146bc39c7",
-    "2dfe94c6dcc45727"
+    "2dfe94c6dcc45727",
+    "47c7cff94d3eb636",
+    "66a9dd57de512fe2"
   ],
   "recent_titles": [
-    "JPMorgan $JPM is HALTING work on several tech projects to defend against cyberattacks powered by AI tools like Artex. CEO Jamie Dimon also told some executives this fall to be prepared to cut back on nonessential travel amid a cybersecurity crisis.",
     "Cantor Fitzgerald DOWNGRADED $NBIS to Neutral from Overweight, expecting data center delays to push Q4 revenue below the low end of company guidance and potentially jeopardize its $12B-$13B revenue target for 2027.",
     "HDD lead times have reached 52 weeks, more than three times the balanced level of 16 weeks. Hyperscalers have finalized their 2028 HDD supply agreements but still face a shortfall that year. (1/2)",
     "check out muse glimmer 1.5!",
@@ -6153,6 +6152,7 @@
     "SubQ Savant 1.5 from @subquadratic is now live on OpenRouter at 50% off. Savant 1.5 brings a 4M-token context window with lower latency, more reliable tool calling, and better performance on long-running coding tasks.",
     "Thank you, @cohere, for partnering with us to make confidential inference the norm across the AI ecosystem.",
     "Nvidia CEO Huang says free, open AI models should handle 99% of cybersecurity work to create an “asymmetry of capability.” A single attacking AI model should face “swarms of free models.",
-    "Washington gave overseas data center operators until Feb. 17 to get approval to keep supplying advanced AI computing power to Chinese companies."
+    "Washington gave overseas data center operators until Feb. 17 to get approval to keep supplying advanced AI computing power to Chinese companies.",
+    "Across OpenRouter, 90% of prompt tokens on Auto Router and Auto Code are read from cache, so routing stays cost-efficient. Every model choice respects your guardrails, ZDR, and BYOK settings. Available on Business and Enterprise plans."
   ]
 }
