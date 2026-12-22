@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2128384670551146590",
-    "2128344664877203867",
-    "2128409144797573426",
     "2128415745357099393",
     "2128416386242523512",
     "2128190001448124465",
@@ -2999,13 +2996,12 @@
     "2135408717898076440",
     "2135411044046835886",
     "2135412190756942092",
-    "2135408416424431818"
+    "2135408416424431818",
+    "2135414355638563304",
+    "2135414387011915933",
+    "2135413992436748494"
   ],
   "title_hashes": [
-    "0c24278f96cb0e2b",
-    "a26076ba1bc2033c",
-    "8dbc084f72e645c1",
-    "dd3e054c144303e3",
     "32d6ab16d497ddd9",
     "0ba847784e3e7f3a",
     "d1801c22ae48ea99",
@@ -6001,12 +5997,13 @@
     "6ae99ef3d9621747",
     "8bd386c8f666bde6",
     "2e02a3740abb4303",
-    "e10f5c5217855df7"
+    "e10f5c5217855df7",
+    "4e5cddefce7d69e6",
+    "23a5bcd3756fa73a",
+    "7a3e044c71ed63f9",
+    "1c09fc0965e1ba90"
   ],
   "recent_titles": [
-    "prompt to product:",
-    "ANTHROPIC $ANT JUST LAUNCHED CLAUDE OPUS 5.6 AND SONNET 5.6, THE VERGE REPORTS",
-    "OpenAI added about as much AI usage in a single week as all of ChatGPT was handling last July, thanks to GPT-6.3 Astra.",
     "BREAKING: Global seaborne crude oil and condensate imports surged to a record 47.5 million barrels per day in November, according to Kpler. According to Vortexa, these imports rose to a record 45.5 million barrels per day last month.",
     "JEFFERIES $JEF HAS CUT 11 JOBS ACROSS US RATES AND AGENCY BOND TRADING, INCLUDING TWO MANAGING DIRECTORS, BLOOMBERG REPORTS",
     "Anthropic's $ANT new Claude Opus 5.6 is now the TOP-scoring AI model on Artificial Analysis' Intelligence Index, at half the price of the model it beat.",
@@ -6153,6 +6150,9 @@
     "🗳️SpaceX paid $60 billion for Cursor, yet Grok’s usage share fell as users picked Claude. What’s the lesson? The industry said Grok simply isn't good enough.",
     "Please inform friends & family about this",
     "Obvious just launched AutoMerge, an AI tool that automatically reviews and approves low-risk code changes without human intervention, even if other AI agents wrote the code.",
-    "Most read reports on @DiligenceStack of 2026. Not the list I would have predicted for sure!"
+    "Most read reports on @DiligenceStack of 2026. Not the list I would have predicted for sure!",
+    "Model Y is the best-selling car in the world, despite costing more than the cars in second and third place",
+    "$GOOGL’s Waymo just released its 2026 numbers - 420M+ lifetime driverless miles - 7,000+ vehicles in its fleet - 15 cities, up from 5 a year ago - 925,000+ weekly rides, up from 400K+ in Feb",
+    "Tesla went from zero to 2M cars/year, SpaceX delivers ~90% of total Earth payload to orbit and will soon exceed 2M phased array Starlink terminals per month"
   ]
 }
