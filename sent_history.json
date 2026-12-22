@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128551052429635794",
-    "2128534615040340212",
     "2128546562112663878",
     "2128353575755825574",
     "2128544886693736453",
@@ -2999,13 +2997,11 @@
     "2135502733197418743",
     "2135502136100217302",
     "2135430915149201565",
-    "2135510416738689175"
+    "2135510416738689175",
+    "2135390029140697505",
+    "2135504447056871490"
   ],
   "title_hashes": [
-    "faddc22b5472d3be",
-    "46429de64fe045d6",
-    "63ce49f27649462f",
-    "6f551520cb8a2083",
     "952f15856d4b24e6",
     "23e8acf797e55b61",
     "fb20dd1951dc6522",
@@ -6001,11 +5997,13 @@
     "1dc308027ff45c42",
     "2bbbe8aeac2ab847",
     "ae115d9c7d78e7f6",
-    "c88cebf7646d8443"
+    "c88cebf7646d8443",
+    "267d44328193a55d",
+    "4056d3a1f3b7d9db",
+    "0b6d8af4de412c05",
+    "b7ad725f8919ee60"
   ],
   "recent_titles": [
-    "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that:",
-    "The Information | TITV | December 21, 2026",
     "Man, it feels so damn good to just write like a madman first thing in the morning before all my ideas evaporate.",
     "Enterprise software stocks could face another tough year as AI puts pressure on corporate software budgets. Some expect the sell-off to continue in 2027, putting more pressure on software companies to merge or sell to AI firms.",
     "SOUTH KOREA 🇰🇷 JUST RAISED ITS 2027 GDP GROWTH FORECAST TO 3.9% FROM 2.2%, WHICH WOULD BE THE FASTEST GROWTH SINCE 2021",
@@ -6153,6 +6151,8 @@
     "Turn Opus 5.6 into a film director with the OpenRouter MCP.",
     "Learn more about developing with the Antigravity mobile app.",
     "The stringent third-party security process is Stripe's own TPRM review. Several hyperscalers and frontier labs have not passed it.",
-    "Based on what Trump is saying and what Lutnick said during the Senate hearing, it seems like there is a secret agreement between the US and China that the US won’t impose any further export controls on chips."
+    "Based on what Trump is saying and what Lutnick said during the Senate hearing, it seems like there is a secret agreement between the US and China that the US won’t impose any further export controls on chips.",
+    "OpenAI’s first device is part of a planned hardware lineup that has made some investors nervous as the company approaches a potential IPO. Read more details:",
+    "If you Anthropic’s new Claude Opus 5.6 for pre-training research, you’ll be switched to a weaker model."
   ]
 }
