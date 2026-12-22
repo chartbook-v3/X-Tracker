@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128227700875972892",
     "2128234480670544267",
     "2128234534420484258",
     "2128235894683648028",
@@ -2999,11 +2998,10 @@
     "2135071852418814170",
     "2135196958167847315",
     "2135194860768641250",
-    "2135210947665125883"
+    "2135210947665125883",
+    "2135014054569660857"
   ],
   "title_hashes": [
-    "e49c2e0ee65a3d79",
-    "460d7348b70eef60",
     "f52eafb9b9d7bb32",
     "072544d332597ef1",
     "f8a70be00d502680",
@@ -6001,10 +5999,11 @@
     "89c20f60da193dff",
     "767f17f4ccbd6d99",
     "3db90f2551852f04",
-    "fef606c381ffbc28"
+    "fef606c381ffbc28",
+    "93e4b678b505d6e2",
+    "d153c01a2014319c"
   ],
   "recent_titles": [
-    "$MSTR SOLD $630 MILLION OF ITS OWN STOCK LAST WEEK. ONLY 11% OF THAT WENT INTO BITCOIN $328M: BUYING BACK ITS STRC PREFERRED STOCK $233M: CASH $68M: 1,500 BITCOIN ITS 855,000 BITCOIN ARE NOW WORTH ABOUT $26",
     "OPENAI UNVEILS GPT-ADA, A NEW AI MODEL THAT CAN DESIGN CHIPS AND OPERATE ROBOTS The public won’t have access to it yet.",
     "AT&T, T-MOBILE & VERIZON HAVE CHOSEN $ASTS AS THE FIRST SATELLITE PARTNER FOR THEIR JOINT VENTURE TO END CELL PHONE DEAD ZONES",
     "Some companies have discussed paying OpenAI or Anthropic $100 million or more for access to AI models unavailable to the public, Axios reports.",
@@ -6153,6 +6152,7 @@
     "SOUTH KOREA 🇰🇷 JUST RAISED ITS 2027 GDP GROWTH FORECAST TO 3.9% FROM 2.2%, WHICH WOULD BE THE FASTEST GROWTH SINCE 2021",
     "Retail investors are trading more than ever: Daily retail turnover in US single stocks has averaged +$15.9 billion so far in 2026, its highest annual reading on record.",
     "check out more from Tarek on muse network!",
-    "Increases in both Starship payload capacity and Starlink satellite bandwidth will take this to ~100Tb/flight in 2028"
+    "Increases in both Starship payload capacity and Starlink satellite bandwidth will take this to ~100Tb/flight in 2028",
+    "💾 Demand Uncertainty Raises 2028 #DRAM Price Decline Risk. Consumer devices are near price tolerance limits, and North American CSPs are absorbing Chinese CSPs' demand cuts."
   ]
 }
