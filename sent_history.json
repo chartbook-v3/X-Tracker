@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128487969137078336",
     "2128492198392221942",
     "2128472235862368589",
     "2128492720851194020",
@@ -2999,11 +2998,10 @@
     "2135444323844128847",
     "2135447373996560892",
     "2135442804109418978",
-    "2135450804199043284"
+    "2135450804199043284",
+    "2135450353516630415"
   ],
   "title_hashes": [
-    "4608a495c1d09dca",
-    "4977b9e260ef9108",
     "9e53065e49cb6cbc",
     "46cf5829f3688871",
     "3e012371a03b4890",
@@ -6001,10 +5999,11 @@
     "7e2aa0f324f1b702",
     "40aca8f3ddaa5d53",
     "2afc134529cfbe14",
-    "9e5f16217cb239e3"
+    "9e5f16217cb239e3",
+    "04f0309b22d10ee5",
+    "4fd4cad175f3beb0"
   ],
   "recent_titles": [
-    "Shares of 3D design software maker Autodesk $ADSK fell as much as 3.8% after Anthropic unveiled a Claude tool that lets users create 3D models from text prompts.",
     "connections really are all around. just ask muse.",
     "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.",
     "During initial testing of GPT-6.2 Cyber, @gdb prompted the model to find an exploit in a popular device running up-to-date software.",
@@ -6153,6 +6152,7 @@
     "You can code with Perplexity on Windows machines.",
     "The FDA is warning about SharkNinja’s $SN CryoGlow LED face masks following reports of eye damage, vision problems, burns and scarring. The FDA doesn’t yet know what’s causing these injuries or how often they occur. No recall has been announced.",
     "gpt-6.2 cyber is very strong:",
-    "Neuralink is many leagues ahead of any other brain interface technology. It is designed to be invisible, flush with your skull and inductively charged, so that no one would know you had one, unless you told them."
+    "Neuralink is many leagues ahead of any other brain interface technology. It is designed to be invisible, flush with your skull and inductively charged, so that no one would know you had one, unless you told them.",
+    "AI workloads continue to evolve. Infrastructure needs to evolve with them."
   ]
 }
