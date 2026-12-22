@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128522313272631424",
     "2128530392869425664",
     "2128534512808456242",
     "2128536736003481743",
@@ -2999,11 +2998,10 @@
     "2135479184222769204",
     "2135474741268173099",
     "2135481496249204923",
-    "2135480209608700206"
+    "2135480209608700206",
+    "2135484983644926322"
   ],
   "title_hashes": [
-    "58900f892eda2cf6",
-    "4582202f4940e217",
     "e5f1f05c1aa7bee7",
     "605f26485a473f0c",
     "612dd0ab6d39e303",
@@ -6001,10 +5999,11 @@
     "0d4c53f2dd2b9196",
     "e491c2b0c48c489a",
     "b49cf9fe749db5db",
-    "f8f863dba6a2f75b"
+    "f8f863dba6a2f75b",
+    "26a680682807af9c",
+    "22c3692c219cd74d"
   ],
   "recent_titles": [
-    "Each Starlink V3 satellite has >10X the bandwidth of V2",
     "i think they wanna drown Ada",
     "Just awesome.",
     "Good conversation. Reflections *and* actions. Jensen is back.",
@@ -6153,6 +6152,7 @@
     "BREAKING: Bitcoin surges above $47,000 and ETH rises above $1,500 as $110 million worth of levered shorts are liquidated in 60 minutes.",
     "24 years of incredibly hard work by an amazing team",
     "Anthropic $ANT just published 222 cryptography research notes written by Claude, including studies on protecting Bitcoin $BTC and Zcash $ZEC from quantum computers.",
-    "Thank you, Brian Sozzi, for the interesting conversation this morning. #economy #markets @YahooFinance @BrianSozzi"
+    "Thank you, Brian Sozzi, for the interesting conversation this morning. #economy #markets @YahooFinance @BrianSozzi",
+    "KB HOME $KBH Q4’26 EARNINGS HIGHLIGHTS 🔹 Revenue: $1.54B (Est. $1.56B) 🔴; -9% YoY 🔹 EPS: $1.07 (Est."
   ]
 }
