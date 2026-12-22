@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128525919627391365",
     "2128527171966693655",
     "2128525957765976489",
     "2128527216514380136",
@@ -2999,11 +2998,10 @@
     "2135467350652747817",
     "2135466171248025862",
     "2135466166076477716",
-    "2135466216458469736"
+    "2135466216458469736",
+    "2135470149126033592"
   ],
   "title_hashes": [
-    "13c7e232a07d3486",
-    "2769175aa60631da",
     "0a07aa23d6fc360b",
     "d4834bb2999cf502",
     "268134e18e3ab101",
@@ -6001,10 +5999,11 @@
     "7a60cf2302200997",
     "5ccfabcfb6cc9571",
     "79c9778d70b45adc",
-    "cd135156ace003c3"
+    "cd135156ace003c3",
+    "1847ac9ede8e40fa",
+    "044b272e9902094a"
   ],
   "recent_titles": [
-    "Stripe is bringing a familiar online shopping model to AI agents: retailers can pay a commission when an agent sends them a sale.",
     "Starship now in orbit",
     "backrooms are better with friends build and share spaces in muse.",
     "Scan → Patch → Test → Ship Attackers can analyze a firmware update the moment it goes live.",
@@ -6153,6 +6152,7 @@
     "The AI datacenter power chain will be a key theme we will analyze in 2027. We are early innings in true rack scale datacenter architecture design and all MW are not equal. A differentiated MW =$$.",
     "We’ve added two new datasets to ChatGPT for Financial Services. Compare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations.",
     "With Company Screeners, investors can quickly build a shortlist of companies that match their investment criteria. Search for companies with positive operating margins and annual revenue growth above 10%.",
-    "We’re updating our Excel, Word, and PowerPoint add-ins with shared ChatGPT history. Watch an analyst review an earnings call in ChatGPT, then pick up the conversation in Excel to see how slower revenue growth would affect the company’s valuation."
+    "We’re updating our Excel, Word, and PowerPoint add-ins with shared ChatGPT history. Watch an analyst review an earnings call in ChatGPT, then pick up the conversation in Excel to see how slower revenue growth would affect the company’s valuation.",
+    "It's been a long time since I've spoken at CES. More than 10 years since gave a wearables industry keynote! However, being on the official speaker list puts you on an entirely different solicitation list. 😅"
   ]
 }
