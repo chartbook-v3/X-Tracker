@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128520801557311511",
     "2128519707951341864",
     "2128519789110833408",
     "2128525919627391365",
@@ -2999,11 +2998,10 @@
     "2135462133370687559",
     "2135465970013499459",
     "2135466129850249397",
-    "2135467350652747817"
+    "2135467350652747817",
+    "2135466171248025862"
   ],
   "title_hashes": [
-    "e71526a5fc265b8d",
-    "5f33405b92189617",
     "2aaed6da1d5ff261",
     "23825ec06ab92de9",
     "f2a391d9fc97cacc",
@@ -6001,10 +5999,11 @@
     "1f0f4a3186d0030d",
     "f16c41530c1f3827",
     "98370c860e334a1d",
-    "7ef47da37f2b9f96"
+    "7ef47da37f2b9f96",
+    "c2dac4848ce22feb",
+    "a0595b51c35817db"
   ],
   "recent_titles": [
-    "THE HOUSE UNANIMOUSLY PASSED THE AI CHIP EXPORT BILL, 331-0 Here's what's in it: 1. It bans sales of the most powerful AI chips to China and other restricted countries. 2.",
     "The first guardrail should be against regulatory capture by one or two secretive providers of proprietary AI systems.",
     "Fourth catch today",
     "Stripe is bringing a familiar online shopping model to AI agents: retailers can pay a commission when an agent sends them a sale.",
@@ -6153,6 +6152,7 @@
     "SpaceX $SPCX just CAUGHT Starship with mechanical arms as it came back from orbit. Flight 16's booster was caught the same way Monday. It's the FIRST TIME anyone has brought back an entire orbital rocket from one flight.",
     "Today marks the first time in history that an orbital rocket has been recovered in its entirety!! Both ship and booster are in good shape and will be reflown.",
     "ChatGPT for Financial Services just got a big upgrade, pairing GPT-6.3 Astra’s stronger financial reasoning with new tools for investment research and analysis.",
-    "The AI datacenter power chain will be a key theme we will analyze in 2027. We are early innings in true rack scale datacenter architecture design and all MW are not equal. A differentiated MW =$$."
+    "The AI datacenter power chain will be a key theme we will analyze in 2027. We are early innings in true rack scale datacenter architecture design and all MW are not equal. A differentiated MW =$$.",
+    "We’ve added two new datasets to ChatGPT for Financial Services. Compare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations."
   ]
 }
