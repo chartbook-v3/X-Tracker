@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128503466175922676",
-    "2128502440089821184",
     "2128510457518432282",
     "2128317584328331375",
     "2128504661753663696",
@@ -2999,12 +2997,11 @@
     "2135459659687600268",
     "2135462991357501864",
     "2135448600595546371",
-    "2135463985864720628"
+    "2135463985864720628",
+    "2135464224642195931",
+    "2135462133370687559"
   ],
   "title_hashes": [
-    "f3e78d7f304b1d5e",
-    "62b56b02ee0d4ffa",
-    "a242eeb09b3c4ce4",
     "fb57e41087354bd4",
     "1988c00f465cacde",
     "537e7bbe6869b837",
@@ -6001,11 +5998,12 @@
     "25138ffaa7b3b0ba",
     "f02b15008ba070cd",
     "8c468e3449fd260a",
-    "bdc063ca62235472"
+    "bdc063ca62235472",
+    "e7a59f54e3cc4677",
+    "c37ebfb83eeff39e",
+    "5422d1f06cc648b0"
   ],
   "recent_titles": [
-    "We caught the Booster!! 🚀🚀❤️❤️",
-    "JPMorgan expects investment-grade companies to borrow $450 Billion for AI in 2027, up from nearly $300B in 2026, and sees financing AI chip purchases as the bond market’s biggest challenge.",
     "K3 or bust!",
     "No need to nationalize. Just promote open source / open weight AI foundation models.",
     "Deeply grateful to @altcap for making this a reality. And of course, Elon and Michael Dell for their generous donations! Best new public policy of my lifetime.",
@@ -6153,6 +6151,8 @@
     "$GOOGL admits it had \"real gaps\" when AI coding took off. So it rebuilt how it trains Gemini. Since October, paid subscriptions to Google's top AI plan have more than doubled, and Gemini app use is at an all-time high.",
     "Nike has discussed ending LeBron James’ lifetime endorsement deal if he keeps his stake in the Futures Basketball League, a rival to Nike’s own youth league, Bloomberg reports. James is in talks to give up his stake.",
     "Kimi is having problems securing compute after the new Commerce rules But a big whale will drop in the next 40 days (before CNY)",
-    "BREAKING: Nike, $NKE, has held discussions about \"cutting ties\" with LeBron James and ending his \"lifetime\" deal over his involvement in the Futures Basketball League, per Bloomberg."
+    "BREAKING: Nike, $NKE, has held discussions about \"cutting ties\" with LeBron James and ending his \"lifetime\" deal over his involvement in the Futures Basketball League, per Bloomberg.",
+    "Perplexity Computer can now spin up on-demand cloud GPU instances, allowing you to train AI models, do GPU rendering or develop video games on the cloud.",
+    "SpaceX $SPCX just CAUGHT Starship with mechanical arms as it came back from orbit. Flight 16's booster was caught the same way Monday. It's the FIRST TIME anyone has brought back an entire orbital rocket from one flight."
   ]
 }
