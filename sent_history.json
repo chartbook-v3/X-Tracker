@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128553242657206326",
     "2128553546211799266",
     "2128551052429635794",
     "2128534615040340212",
@@ -2999,11 +2998,10 @@
     "2135499112468345152",
     "2135496491523535063",
     "2135502733197418743",
-    "2135502136100217302"
+    "2135502136100217302",
+    "2135430915149201565"
   ],
   "title_hashes": [
-    "7294d0b944f7e93f",
-    "7cd16179ff60086e",
     "a7aad51b1a80f70b",
     "40255476f914387c",
     "faddc22b5472d3be",
@@ -6001,10 +5999,11 @@
     "4ae02c8fb14577b6",
     "c226a7ff0bc3202a",
     "fd29a2c85ff526dc",
-    "429e7d9225223b7b"
+    "429e7d9225223b7b",
+    "1dc308027ff45c42",
+    "2bbbe8aeac2ab847"
   ],
   "recent_titles": [
-    "A Pentagon directive requires U.S. military bases to be able to operate independently of the power grid. Optivolt says its first installation has led to advanced talks with other bases, with contracts expected in the first half of 2027.",
     "OpenAI’s first device is part of a planned hardware lineup that has made some investors nervous as the company approaches a potential IPO. Read more in today's AI Agenda: Not a subscriber?",
     "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that:",
     "The Information | TITV | December 21, 2026",
@@ -6153,6 +6152,7 @@
     "The AI memory shortage might not ease until 2030. “We just don’t have enough memory.",
     "We built Bite Size Town with GPT-Ada in Unreal Engine with guidance from our work with artists and developers at Epic Games.",
     "Turn Opus 5.6 into a film director with the OpenRouter MCP.",
-    "Learn more about developing with the Antigravity mobile app."
+    "Learn more about developing with the Antigravity mobile app.",
+    "The stringent third-party security process is Stripe's own TPRM review. Several hyperscalers and frontier labs have not passed it."
   ]
 }
