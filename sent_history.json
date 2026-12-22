@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128527171966693655",
     "2128525957765976489",
     "2128527216514380136",
     "2128519301858738389",
@@ -2999,11 +2998,10 @@
     "2135466171248025862",
     "2135466166076477716",
     "2135466216458469736",
-    "2135470149126033592"
+    "2135470149126033592",
+    "2135473577311002936"
   ],
   "title_hashes": [
-    "0a07aa23d6fc360b",
-    "d4834bb2999cf502",
     "268134e18e3ab101",
     "f4a7b2e224b8907d",
     "9ea92e06a684ca09",
@@ -6001,10 +5999,11 @@
     "79c9778d70b45adc",
     "cd135156ace003c3",
     "1847ac9ede8e40fa",
-    "044b272e9902094a"
+    "044b272e9902094a",
+    "5ce09341ba91526a",
+    "aa69406b4e879387"
   ],
   "recent_titles": [
-    "Starship now in orbit",
     "backrooms are better with friends build and share spaces in muse.",
     "Scan → Patch → Test → Ship Attackers can analyze a firmware update the moment it goes live.",
     "I'm not anti-LLMs. They are super useful. I use them every day like everyone else.",
@@ -6153,6 +6152,7 @@
     "We’ve added two new datasets to ChatGPT for Financial Services. Compare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations.",
     "With Company Screeners, investors can quickly build a shortlist of companies that match their investment criteria. Search for companies with positive operating margins and annual revenue growth above 10%.",
     "We’re updating our Excel, Word, and PowerPoint add-ins with shared ChatGPT history. Watch an analyst review an earnings call in ChatGPT, then pick up the conversation in Excel to see how slower revenue growth would affect the company’s valuation.",
-    "It's been a long time since I've spoken at CES. More than 10 years since gave a wearables industry keynote! However, being on the official speaker list puts you on an entirely different solicitation list. 😅"
+    "It's been a long time since I've spoken at CES. More than 10 years since gave a wearables industry keynote! However, being on the official speaker list puts you on an entirely different solicitation list. 😅",
+    "Cadence $CDNS is down 13%, on pace for its WORST day since 2008. Synopsys $SNPS is down nearly 11%. The two dominate chip design software."
   ]
 }
