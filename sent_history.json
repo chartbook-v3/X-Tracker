@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128326972946162045",
     "2128319771779473409",
     "2128332133638779191",
     "2128331825252823318",
@@ -2999,11 +2998,10 @@
     "2135352783490433411",
     "2135344796726157595",
     "2135356839323976129",
-    "2135358110869192964"
+    "2135358110869192964",
+    "2135361867346518334"
   ],
   "title_hashes": [
-    "86707857024ee4ce",
-    "08ed8cfd2fea5fef",
     "7957a4c2a8316a24",
     "ec7ca0e6f6f54842",
     "0f025e2a2299527c",
@@ -6001,10 +5999,11 @@
     "96f79fce623ba403",
     "4e146dec0b3c94a9",
     "59762ffa5c518247",
-    "bef6ef216069cc42"
+    "bef6ef216069cc42",
+    "5ca7439c342852f6",
+    "d43395e58ebf4d10"
   ],
   "recent_titles": [
-    "GPT-Ada and other internal models represent a leap in AI capability. AI is unlocking scientific discovery and new kinds of invention.",
     "OPENAI'S UNRELEASED GPT-ADA IS ITS HIGHEST-SCORING AI MODEL YET",
     "Excited for what 2027 will bring 🍾🥂",
     "One OpenAI engineer used GPT-Ada to build a working prototype of a JavaScript engine from scratch in just two days, written entirely in safe Rust.",
@@ -6153,6 +6152,7 @@
     "Love seeing senior Anthropic team members call out Senators for obviously *terrible* AI policy ideas.",
     "#Samsung’s 2nm #Exynos 2700 is official! New side-by-side packaging cuts thermal resistance by up to 20%. But what about memory?",
     "$ASML still plans to increase production capacity for its DUV immersion chipmaking tools by 30% in 2027 despite Congress passing the MATCH Act. Also considering increasing capacity in 2028 beyond the previously announced 30%.",
-    "$NVDA CEO Jensen Huang says there’s a misconception that he makes all the decisions at Nvidia, when in reality, the 60 executives on his management team make most of their decisions independently. He calls Nvidia a “CEO-cultivating organization.”"
+    "$NVDA CEO Jensen Huang says there’s a misconception that he makes all the decisions at Nvidia, when in reality, the 60 executives on his management team make most of their decisions independently. He calls Nvidia a “CEO-cultivating organization.”",
+    "U.S. CRUDE OIL JUMPS 3.5% 🛢️ Iran’s Revolutionary Guard Navy says 4 tankers caught fire following explosions near the Strait of Hormuz this morning. That hasn't been confirmed yet."
   ]
 }
