@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128137041762533531",
     "2128140116573241756",
     "2128230439781625890",
     "2128378345796902940",
@@ -2999,11 +2998,10 @@
     "2135396209225519410",
     "2135397448004649319",
     "2135397482360398296",
-    "2135366442635972819"
+    "2135366442635972819",
+    "2135405262496534776"
   ],
   "title_hashes": [
-    "6abce0b579f1df7d",
-    "a45a08b6b57cd2af",
     "c5d1a68d5d0b4b45",
     "f690363a49f9e8bb",
     "6db52e7ccd18b2c0",
@@ -6001,10 +5999,11 @@
     "46b17add06fa2208",
     "712ac6b99f4c67ca",
     "c5f55c94459231ba",
-    "7c288fd308a71086"
+    "7c288fd308a71086",
+    "2cec00ff4ad533dd",
+    "0b05b634829cb986"
   ],
   "recent_titles": [
-    "Neon inside Perplexity harness mogs",
     "THE AVERAGE AMERICAN 🇺🇸 SAYS IT WOULD TAKE AT LEAST $90,016 A YEAR TO ACCEPT A NEW JOB, A RECORD HIGH: NY FED SURVEY",
     "many engineers i know began programming because they wanted to build games. with GPT-Ada, game development feels on the cusp of a renaissance, becoming much more accessible for beginners and raising the ceiling of ambition for professionals: https:/",
     "Jensen Huang of $NVDA sends this email to all employees “I’m all in” 🤯",
@@ -6153,6 +6152,7 @@
     "Why U.S. consumer confidence just sank to 92.2 from 102.4, according to the Conference Board 1. Stock market losses 2. The Fed signaling higher rates 3.",
     "BREAKING: The number of tokenized equity products with over $1 million in onchain supply has surged to a record 423.",
     "The US House voted 331–0 to pass the Export Controls Modernization Act of 2026 (S. 6088). This development lends early support to my previous assessment.",
-    "Bernstein note was solid @Srasgon"
+    "Bernstein note was solid @Srasgon",
+    "You can break even gambling in 2026 and still owe the IRS thousands. Say you win $100,000 and lose $100,000. You made nothing."
   ]
 }
