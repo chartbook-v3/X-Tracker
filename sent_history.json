@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128226560830550124",
-    "2128329678633287903",
     "2128332148298174930",
     "2128333858798186982",
     "2128334486140326110",
@@ -2999,13 +2997,11 @@
     "2135101833114751055",
     "2135422122269004141",
     "2135420581931786598",
-    "2135422058850816395"
+    "2135422058850816395",
+    "2135405126164553876",
+    "2135412586627633216"
   ],
   "title_hashes": [
-    "40dad96ef7667764",
-    "e1c057e312107030",
-    "d914c7c62cecb0e7",
-    "dcb0182086266cc3",
     "66414ac57c5c6c73",
     "653acb7f13be0d04",
     "c7a55208154b4873",
@@ -6001,11 +5997,13 @@
     "1865409e96492ae6",
     "b821e1f316cc7b5f",
     "5fc8907149a50022",
-    "62ee431003f287ba"
+    "62ee431003f287ba",
+    "e8d19af4e8502563",
+    "5a140a5cddd79dfc",
+    "c671c46c107eba8c",
+    "121f841bc9a22919"
   ],
   "recent_titles": [
-    "Trump says regular contributions could grow each child’s Trump Account to $100,000 or more by the time they turn 18.",
-    "Trump thanks Robinhood CEO @vladtenev for working with Treasury on the app, then says, “Nice-looking guy. Good hair. He’s got good hair.”",
     "Trump jokes, “I’m gonna start using Uber instead of Secret Service. That’s how much I like ’em.”",
     "Bessent says every U.S. company should think about doing what SpaceX did and give stock to American kids. He says $SPCX's gift amounts to 0.5% of the company.",
     "Anthropic’s Claude now lets anyone create 3D models of real-world objects simply by describing them through a new tool on 3D Builds.",
@@ -6153,6 +6151,8 @@
     "Open-source AI is essential for cybersecurity, episode 1001:",
     "BREAKING: S&P CUTS $NVDA'S CREDIT RATING TO \"AA-\" FROM \"AA\" S&P SAYS THE BUSINESS IS STRONG. ITS WORRY IS HOW NVIDIA IS RUN, PLUS POSSIBLE EXPORT VIOLATIONS & ONGOING INVESTIGATIONS IT COULD CUT AGAIN IF THE P",
     "Our CSO survey report on cyber insights, intentions, and more. This will be a regular addition to our CIO/CTO survey we do twice a year. The one we did in Spring was why we did our first cyber in the age of AI report in June.",
-    "Tesla self-driving is awesome"
+    "Tesla self-driving is awesome",
+    "Top startups that first raised money in 2022 or later hit $1 billion valuations in a median 1.6 years, compared with seven years for those first funded before 2016.",
+    "More used servers equipped with Nvidia’s advanced Blackwell chips have been showing up on China’s black market in recent months, according to people involved in the trade."
   ]
 }
