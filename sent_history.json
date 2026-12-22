@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128246497338954174",
-    "2128260511196397679",
     "2128240749078868222",
     "2128267975392211056",
     "2128263011617903027",
@@ -2999,11 +2997,11 @@
     "2135232860722528407",
     "2135171029219549441",
     "2135243576674328758",
-    "2135246488980639990"
+    "2135246488980639990",
+    "2135252921277177887",
+    "2135247217934176670"
   ],
   "title_hashes": [
-    "10e573e2310f8425",
-    "3a82a445355354f2",
     "29355c2ca0b31a6a",
     "63d5c0f579dd0fe0",
     "270a2b494515e747",
@@ -6001,11 +5999,11 @@
     "3dcdd0174ddceb9c",
     "c9e7c922bf2e6167",
     "b56c3fdd2b4bf48e",
-    "a1ac68acad799447"
+    "a1ac68acad799447",
+    "0efbe25f194b1ce5",
+    "c1511aff5a583974"
   ],
   "recent_titles": [
-    "You can Download the game here (Mac and Windows, about 1.8 GB): It's an early preview, so it may not run on every computer.",
-    "OpenAI built two video games entirely from scratch in just two weeks using its new AI model, GPT-Ada, and you can download one of them now.",
     "With this latest announcement, isn’t OpenAI essentially laying the groundwork for an entirely new tier of customers, distinct from its existing B2C market?",
     "China shipped #gallium to the U.S. for the first time since June 2023, while its worldwide gallium exports surged 783% MoM. A sign of easing supply constraints for GaAs and #GaN, or a one-off? 💡More: 🔗",
     "A very, very capable new model. We want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.",
@@ -6153,6 +6151,8 @@
     "The dawn of singularity is upon us",
     "AI labs keep facing backlash over how they announce big decisions. A crisis communications adviser who has worked with founders for 20 years explains why: “Founder-led companies, they typically have very strong points of view.",
     "FT: Anthropic expects meaningful levels of recursive self-improvement — or AI systems that can build and improve themselves without human intervention — by as soon as next summer, according to internal estimates.",
-    "The 1.8T looped model finishes training this week. It’s legit. The 3.6T looped starts training end of week."
+    "The 1.8T looped model finishes training this week. It’s legit. The 3.6T looped starts training end of week.",
+    "Made on Earth by humans",
+    "It think that’s quite likely at this point, but the rest of the communications industry will grow too, just much slower than SpaceX"
   ]
 }
