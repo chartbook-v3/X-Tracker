@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128245275915333679",
-    "2128500776112619576",
     "2128503466175922676",
     "2128502440089821184",
     "2128510457518432282",
@@ -2999,13 +2997,11 @@
     "2135439231380242661",
     "2135458930222379502",
     "2135459659687600268",
-    "2135462991357501864"
+    "2135462991357501864",
+    "2135448600595546371",
+    "2135463985864720628"
   ],
   "title_hashes": [
-    "d56dd6b138eca10a",
-    "4fad71c4442e0fb0",
-    "4ea6492626ddbe41",
-    "00556ae38accf665",
     "f3e78d7f304b1d5e",
     "62b56b02ee0d4ffa",
     "a242eeb09b3c4ce4",
@@ -6001,11 +5997,13 @@
     "988847910fc0bd34",
     "335d705aa98197bb",
     "b8cc7d78063b14f5",
-    "489bf72fc4cf6a24"
+    "489bf72fc4cf6a24",
+    "25138ffaa7b3b0ba",
+    "f02b15008ba070cd",
+    "8c468e3449fd260a",
+    "bdc063ca62235472"
   ],
   "recent_titles": [
-    "SpaceX $SPCX just launched Starship on its 16th test flight. It’s attempting to catch both stages with its launch tower on the same mission, something no one has ever done. The plan is to catch the Super Heavy booster first, then Starship on Tuesday.",
-    "leave the AI Studio Playground prompt bar idle for a few seconds and see what happens also: Explore on the left now breaks out Playground, Images, Video, Audio, and Decisions on hover",
     "We caught the Booster!! 🚀🚀❤️❤️",
     "JPMorgan expects investment-grade companies to borrow $450 Billion for AI in 2027, up from nearly $300B in 2026, and sees financing AI chip purchases as the bond market’s biggest challenge.",
     "K3 or bust!",
@@ -6153,6 +6151,8 @@
     "It’s a cousin to the inverted yield curve narrative of 2022-23. An inverted yield curve could reflect market expectations of future Fed cuts because of a recession or future Fed cuts because of successful disinflation.",
     "BREAKING: Moderna, $MRNA, is up +733% so far in 2026, on track to be the best-performing S&P 500 stock of the year.",
     "$GOOGL admits it had \"real gaps\" when AI coding took off. So it rebuilt how it trains Gemini. Since October, paid subscriptions to Google's top AI plan have more than doubled, and Gemini app use is at an all-time high.",
-    "Nike has discussed ending LeBron James’ lifetime endorsement deal if he keeps his stake in the Futures Basketball League, a rival to Nike’s own youth league, Bloomberg reports. James is in talks to give up his stake."
+    "Nike has discussed ending LeBron James’ lifetime endorsement deal if he keeps his stake in the Futures Basketball League, a rival to Nike’s own youth league, Bloomberg reports. James is in talks to give up his stake.",
+    "Kimi is having problems securing compute after the new Commerce rules But a big whale will drop in the next 40 days (before CNY)",
+    "BREAKING: Nike, $NKE, has held discussions about \"cutting ties\" with LeBron James and ending his \"lifetime\" deal over his involvement in the Futures Basketball League, per Bloomberg."
   ]
 }
