@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128181740170629510",
     "2128205631903629757",
     "2128208848460849199",
     "2128209385264693384",
@@ -2999,10 +2998,10 @@
     "2135158223045071010",
     "2135160682014486577",
     "2135080387130917166",
-    "2135095495827791963"
+    "2135095495827791963",
+    "2135107365473022258"
   ],
   "title_hashes": [
-    "bc01578ae78e09a6",
     "705bb673806328b5",
     "7051e36e64a51f9c",
     "3ac2d49b41d06f91",
@@ -6001,10 +6000,10 @@
     "0b43573146bc39c7",
     "2dfe94c6dcc45727",
     "47c7cff94d3eb636",
-    "66a9dd57de512fe2"
+    "66a9dd57de512fe2",
+    "2d2d8738c83f8e83"
   ],
   "recent_titles": [
-    "Cantor Fitzgerald DOWNGRADED $NBIS to Neutral from Overweight, expecting data center delays to push Q4 revenue below the low end of company guidance and potentially jeopardize its $12B-$13B revenue target for 2027.",
     "HDD lead times have reached 52 weeks, more than three times the balanced level of 16 weeks. Hyperscalers have finalized their 2028 HDD supply agreements but still face a shortfall that year. (1/2)",
     "check out muse glimmer 1.5!",
     "DAN IVES' TOP 5 TECH STOCKS FOR 2027: MICROSOFT PALANTIR APPLE CROWDSTRIKE AMAZON",
@@ -6153,6 +6152,7 @@
     "Thank you, @cohere, for partnering with us to make confidential inference the norm across the AI ecosystem.",
     "Nvidia CEO Huang says free, open AI models should handle 99% of cybersecurity work to create an “asymmetry of capability.” A single attacking AI model should face “swarms of free models.",
     "Washington gave overseas data center operators until Feb. 17 to get approval to keep supplying advanced AI computing power to Chinese companies.",
-    "Across OpenRouter, 90% of prompt tokens on Auto Router and Auto Code are read from cache, so routing stays cost-efficient. Every model choice respects your guardrails, ZDR, and BYOK settings. Available on Business and Enterprise plans."
+    "Across OpenRouter, 90% of prompt tokens on Auto Router and Auto Code are read from cache, so routing stays cost-efficient. Every model choice respects your guardrails, ZDR, and BYOK settings. Available on Business and Enterprise plans.",
+    "And more details on how we built muse network here:"
   ]
 }
