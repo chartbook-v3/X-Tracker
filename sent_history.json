@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128519707951341864",
-    "2128519789110833408",
     "2128525919627391365",
     "2128527171966693655",
     "2128525957765976489",
@@ -2999,13 +2997,11 @@
     "2135465970013499459",
     "2135466129850249397",
     "2135467350652747817",
-    "2135466171248025862"
+    "2135466171248025862",
+    "2135466166076477716",
+    "2135466216458469736"
   ],
   "title_hashes": [
-    "2aaed6da1d5ff261",
-    "23825ec06ab92de9",
-    "f2a391d9fc97cacc",
-    "9fa90684a35ae3a2",
     "13c7e232a07d3486",
     "2769175aa60631da",
     "0a07aa23d6fc360b",
@@ -6001,11 +5997,13 @@
     "98370c860e334a1d",
     "7ef47da37f2b9f96",
     "c2dac4848ce22feb",
-    "a0595b51c35817db"
+    "a0595b51c35817db",
+    "7a60cf2302200997",
+    "5ccfabcfb6cc9571",
+    "79c9778d70b45adc",
+    "cd135156ace003c3"
   ],
   "recent_titles": [
-    "The first guardrail should be against regulatory capture by one or two secretive providers of proprietary AI systems.",
-    "Fourth catch today",
     "Stripe is bringing a familiar online shopping model to AI agents: retailers can pay a commission when an agent sends them a sale.",
     "Starship now in orbit",
     "backrooms are better with friends build and share spaces in muse.",
@@ -6153,6 +6151,8 @@
     "Today marks the first time in history that an orbital rocket has been recovered in its entirety!! Both ship and booster are in good shape and will be reflown.",
     "ChatGPT for Financial Services just got a big upgrade, pairing GPT-6.3 Astra’s stronger financial reasoning with new tools for investment research and analysis.",
     "The AI datacenter power chain will be a key theme we will analyze in 2027. We are early innings in true rack scale datacenter architecture design and all MW are not equal. A differentiated MW =$$.",
-    "We’ve added two new datasets to ChatGPT for Financial Services. Compare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations."
+    "We’ve added two new datasets to ChatGPT for Financial Services. Compare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations.",
+    "With Company Screeners, investors can quickly build a shortlist of companies that match their investment criteria. Search for companies with positive operating margins and annual revenue growth above 10%.",
+    "We’re updating our Excel, Word, and PowerPoint add-ins with shared ChatGPT history. Watch an analyst review an earnings call in ChatGPT, then pick up the conversation in Excel to see how slower revenue growth would affect the company’s valuation."
   ]
 }
