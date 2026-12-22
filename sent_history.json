@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128535017294893497",
     "2128523063184781474",
     "2128535351807578333",
     "2128536731867869624",
@@ -2999,11 +2998,10 @@
     "2135486492986470827",
     "2135487889765273933",
     "2135488417626829005",
-    "2135484514860487143"
+    "2135484514860487143",
+    "2135489397856616814"
   ],
   "title_hashes": [
-    "00d4704039bfd53a",
-    "7cd80c964ead8538",
     "2f1925fed9b8f429",
     "dbbc9f5c4a243235",
     "c2b9695e946cd2c9",
@@ -6001,10 +5999,11 @@
     "74b2a7db454bf93f",
     "0bab1fc4a9e174cb",
     "f9c5771bef19ea6f",
-    "cc908fa624538dd0"
+    "cc908fa624538dd0",
+    "087ce0db6bb6d608",
+    "66f3600992be974f"
   ],
   "recent_titles": [
-    "What make catching both Starship and its booster so profoundly important is that full reusability is the fundamental breakthrough necessary for humanity to become a multiplanet species",
     "SubQ Savant 1.5 from @subquadratic is now live on OpenRouter at 50% off. Savant 1.5 brings a 4M-token context window with lower latency, more reliable tool calling, and better performance on long-running coding tasks.",
     "Thank you, @cohere, for partnering with us to make confidential inference the norm across the AI ecosystem.",
     "Nvidia CEO Huang says free, open AI models should handle 99% of cybersecurity work to create an “asymmetry of capability.” A single attacking AI model should face “swarms of free models.",
@@ -6153,6 +6152,7 @@
     "Brookfield is selling a 90% stake in three Pennsylvania hydropower plants for about $3 billion, a year after $GOOGL signed 20-year power agreements with two of them.",
     "The largest U.S. power grid just fell 16,313 megawatts short of its target, roughly the capacity of 16 nuclear reactors. That's even at record prices, in a $16.2 billion auction to secure electricity for 67 million Americans.",
     "We have a Model Training Teammate now in Perplexity.",
-    "Santa isn’t coming"
+    "Santa isn’t coming",
+    "How did I ever live without the Apple Cloth. Next 1B business for Apple."
   ]
 }
