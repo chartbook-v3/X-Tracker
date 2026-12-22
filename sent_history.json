@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128553546211799266",
     "2128551052429635794",
     "2128534615040340212",
     "2128546562112663878",
@@ -2999,11 +2998,10 @@
     "2135496491523535063",
     "2135502733197418743",
     "2135502136100217302",
-    "2135430915149201565"
+    "2135430915149201565",
+    "2135510416738689175"
   ],
   "title_hashes": [
-    "a7aad51b1a80f70b",
-    "40255476f914387c",
     "faddc22b5472d3be",
     "46429de64fe045d6",
     "63ce49f27649462f",
@@ -6001,10 +5999,11 @@
     "fd29a2c85ff526dc",
     "429e7d9225223b7b",
     "1dc308027ff45c42",
-    "2bbbe8aeac2ab847"
+    "2bbbe8aeac2ab847",
+    "ae115d9c7d78e7f6",
+    "c88cebf7646d8443"
   ],
   "recent_titles": [
-    "OpenAI’s first device is part of a planned hardware lineup that has made some investors nervous as the company approaches a potential IPO. Read more in today's AI Agenda: Not a subscriber?",
     "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that:",
     "The Information | TITV | December 21, 2026",
     "Man, it feels so damn good to just write like a madman first thing in the morning before all my ideas evaporate.",
@@ -6153,6 +6152,7 @@
     "We built Bite Size Town with GPT-Ada in Unreal Engine with guidance from our work with artists and developers at Epic Games.",
     "Turn Opus 5.6 into a film director with the OpenRouter MCP.",
     "Learn more about developing with the Antigravity mobile app.",
-    "The stringent third-party security process is Stripe's own TPRM review. Several hyperscalers and frontier labs have not passed it."
+    "The stringent third-party security process is Stripe's own TPRM review. Several hyperscalers and frontier labs have not passed it.",
+    "Based on what Trump is saying and what Lutnick said during the Senate hearing, it seems like there is a secret agreement between the US and China that the US won’t impose any further export controls on chips."
   ]
 }
