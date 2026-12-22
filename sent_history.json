@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128239701803053386",
     "2128241754440900615",
     "2128242169328648414",
     "2128246497338954174",
@@ -2999,11 +2998,10 @@
     "2135228681727660306",
     "2135071853471580419",
     "2135229193868996662",
-    "2135232860722528407"
+    "2135232860722528407",
+    "2135171029219549441"
   ],
   "title_hashes": [
-    "82a3e8ac44c2347c",
-    "2890c8aa0da73c1c",
     "e7f2a6de401815a9",
     "52570b695e3dbeeb",
     "5a8f280b049436cd",
@@ -6001,10 +5999,11 @@
     "bea9a13e111e103d",
     "ce69050fec3b12e7",
     "1d6ce10ae8b6bc59",
-    "564e7ce77af77293"
+    "564e7ce77af77293",
+    "67d199c87aad3505",
+    "0a94bb2094da3036"
   ],
   "recent_titles": [
-    "GPT-Ada has gone through our full suite of safety, security, and alignment testing, including with third parties, and comes with built-in safeguards like all of our broadly available models.",
     "BREAKING: OpenAI is granting \"select companies\" access to its most powerful unreleased AI models as part of a new initiative called \"Voyager,\" per Bloomberg.",
     "OpenAI will also pull the ladder up",
     "You can Download the game here (Mac and Windows, about 1.8 GB): It's an early preview, so it may not run on every computer.",
@@ -6153,6 +6152,7 @@
     "#HBM’s profit share could rebound, helping memory giants cushion the impact of conventional memory price swings.",
     "The U.S. House of Representatives has passed a bill aimed at further restricting China's access to advanced AI capabilities.",
     "TrendForce said in its latest report that it expects the DRAM market to shift into mild oversupply in 2027 due to a downward revision to its server demand forecast. *I do not agree with this view.",
-    "The dawn of singularity is upon us"
+    "The dawn of singularity is upon us",
+    "AI labs keep facing backlash over how they announce big decisions. A crisis communications adviser who has worked with founders for 20 years explains why: “Founder-led companies, they typically have very strong points of view."
   ]
 }
