@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128388655459004626",
     "2128391336529436701",
     "2128384670551146590",
     "2128344664877203867",
@@ -2999,10 +2998,10 @@
     "2135406745329774777",
     "2135408803726377043",
     "2135408717898076440",
-    "2135411044046835886"
+    "2135411044046835886",
+    "2135412190756942092"
   ],
   "title_hashes": [
-    "8c284ae34a750b5f",
     "e9d9dbc770591d26",
     "1d320a6179f94e26",
     "0c24278f96cb0e2b",
@@ -6001,10 +6000,10 @@
     "a7b74554cf38074c",
     "da40f4f4ba69c416",
     "205fd49c08c95770",
-    "6ae99ef3d9621747"
+    "6ae99ef3d9621747",
+    "8bd386c8f666bde6"
   ],
   "recent_titles": [
-    "developers are loving GPT-6.3 Astra",
     "American kids with active Trump Accounts have started receiving two free SpaceX $SPCX shares each, one from Elon Musk and one from SpaceX. That's worth about $308 per child, or roughly $2.8 billion across 9.2 million accounts.",
     "prompt to product:",
     "ANTHROPIC $ANT JUST LAUNCHED CLAUDE OPUS 5.6 AND SONNET 5.6, THE VERGE REPORTS",
@@ -6153,6 +6152,7 @@
     "General Motors $GM has partnered with $GOOGL Cloud to build a Gemini-powered OnStar AI assistant that works even without a cell signal. Drivers can control vehicle settings, climate and entertainment by voice.",
     "Figure just unveiled The Loop, where one humanoid robot’s mistake can help 399 others learn in just 5 minutes. The robots share their successes & failures while loading dishwashers.",
     "🗳️SpaceX paid $60 billion for Cursor, yet Grok’s usage share fell as users picked Claude. What’s the lesson? The industry said Grok simply isn't good enough.",
-    "Please inform friends & family about this"
+    "Please inform friends & family about this",
+    "Obvious just launched AutoMerge, an AI tool that automatically reviews and approves low-risk code changes without human intervention, even if other AI agents wrote the code."
   ]
 }
