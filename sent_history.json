@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128287054958342556",
-    "2128187465252909417",
     "2128281510004580374",
     "2128288755643482138",
     "2128270740847796344",
@@ -2999,13 +2997,11 @@
     "2135332692053135637",
     "2135333251887907157",
     "2135333901585531385",
-    "2135334532199194683"
+    "2135334532199194683",
+    "2135336809962012997",
+    "2135337395893727409"
   ],
   "title_hashes": [
-    "f77a52e27c403b64",
-    "f25bb3f83bb971b5",
-    "8ae32af0393fb548",
-    "ade73ba654626dfd",
     "655ff7916219c470",
     "5e33a31298aa3265",
     "40486eb32832b7d1",
@@ -6001,11 +5997,13 @@
     "40dbc10017633465",
     "8322bf25336d3ed6",
     "6fdafe5574539890",
-    "59cab48a256858fd"
+    "59cab48a256858fd",
+    "65a5887a798bcd0f",
+    "f4cbd2fbfbfacd83",
+    "84c606f5a890c6da",
+    "2edd9000b075e46f"
   ],
   "recent_titles": [
-    "BREAKING: Anthropic stock, $ANT, extends losses to nearly -10% on the day after surging +27.5% last week. Anthropic officially joined the Nasdaq 100 today.",
-    "Labs will stop releasing their best models through API and just productize them and sell them to a few entities",
     "Starting with a written description, a Voyager model built this rally car scene in Blender, down to the way reflections shift as the driver turns their head.",
     "6 months...",
     "LOCKED",
@@ -6153,6 +6151,8 @@
     "$NVDA CEO Jensen Huang says he and the board developed an “interim chief operating team” in case he’s suddenly unable to lead. The team would keep Nvidia running and deliver quarterly results “without missing a heartbeat.”",
     "Israel has signed a six-year deal worth roughly $780 million with Nebius $NBIS for access to $NVDA AI computing power at an overseas data center, Globes reports.",
     "$NVDA CEO Jensen Huang says renting out AI chips could make Nvidia one of the world’s LARGEST recurring revenue businesses.",
-    "Jensen Huang’s first podcast interview since his reinstatement as Nvidia CEO just dropped on @NoPriorsPod with @saranormous and @GavinSBaker."
+    "Jensen Huang’s first podcast interview since his reinstatement as Nvidia CEO just dropped on @NoPriorsPod with @saranormous and @GavinSBaker.",
+    "“I’m 100% back,” Jensen Huang said following his reinstatement as Nvidia CEO. Huang says he’s determined to become “the best father I can be, the best husband I can be, and the best leader I can be.”",
+    "The EU 🇪🇺 says it’s ready to take “necessary steps” to protect its interests against a U.S. chip bill that could restrict $ASML’s sales to China, Reuters reports."
   ]
 }
