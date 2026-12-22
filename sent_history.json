@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128267975392211056",
     "2128263011617903027",
     "2128267464538489146",
     "2128272228483568008",
@@ -2999,11 +2998,10 @@
     "2135246488980639990",
     "2135252921277177887",
     "2135247217934176670",
-    "2135177818921124207"
+    "2135177818921124207",
+    "2135269197449974267"
   ],
   "title_hashes": [
-    "270a2b494515e747",
-    "60fca2e64ad18e98",
     "9cdcc76c33f13e0a",
     "c28ea9ef905fcf3c",
     "79f3402c50a4009d",
@@ -6001,10 +5999,11 @@
     "0efbe25f194b1ce5",
     "c1511aff5a583974",
     "750587bbde1f8a94",
-    "7bcffff290bff0f8"
+    "7bcffff290bff0f8",
+    "22d5f6cf37e5aea2",
+    "768c90105645313d"
   ],
   "recent_titles": [
-    "China shipped #gallium to the U.S. for the first time since June 2023, while its worldwide gallium exports surged 783% MoM. A sign of easing supply constraints for GaAs and #GaN, or a one-off? 💡More: 🔗",
     "A very, very capable new model. We want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.",
     "The Biological Computing Company just unveiled Mischief 2, an AI model that can generate a 5-second video with stereo audio in just 2.2 seconds for 10 cents. To make it possible, researchers took inspiration from living rat brain cells.",
     "BREAKING: The S&P 500 rises +0.9% at the open, adding +$600 billion in market cap. This officially puts the S&P 500 up +7% from Wednesday's low.",
@@ -6153,6 +6152,7 @@
     "The 1.8T looped model finishes training this week. It’s legit. The 3.6T looped starts training end of week.",
     "Made on Earth by humans",
     "It think that’s quite likely at this point, but the rest of the communications industry will grow too, just much slower than SpaceX",
-    "If they pay attention to this they are the ones who are not serious. Also, I'm an academic. I'm allowed."
+    "If they pay attention to this they are the ones who are not serious. Also, I'm an academic. I'm allowed.",
+    "Today's Key Events (All EST) — 12/22/2026 08:15: US ADP Wkly Employment Change 10:00: US CB Consumer Confidence Before Open 👇 08:30: Paychex (PAYX) After Hours 👇 16:10: KB Home (KBH)"
   ]
 }
