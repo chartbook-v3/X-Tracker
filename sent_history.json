@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2128190564457742791",
-    "2128421415821173115",
-    "2128427106317275553",
     "2128428939098157144",
     "2128180218489708650",
     "2128226560830550124",
@@ -2999,13 +2996,12 @@
     "2135415104653176839",
     "2135419409540010092",
     "2135420729021661268",
-    "2135412324685287765"
+    "2135412324685287765",
+    "2135095523657007329",
+    "2135101833114751055",
+    "2135422122269004141"
   ],
   "title_hashes": [
-    "c9acdeebaa7d9dd2",
-    "2cdd8d7fc2a81200",
-    "efd428ce047bfae7",
-    "9b8bdc8901c061d1",
     "cbf7081179e78e72",
     "c0f44567691b3645",
     "6a3c4a673460acf5",
@@ -6001,12 +5997,13 @@
     "d9993171979b2fb5",
     "49cc50b0247175b8",
     "fb393f26a0971219",
-    "97e31b266e1af564"
+    "97e31b266e1af564",
+    "d813eb4481028ecc",
+    "7df76c002662622b",
+    "8b05f280b79d6086",
+    "1865409e96492ae6"
   ],
   "recent_titles": [
-    "Anthropic $ANT says it delayed the release of Claude Opus 5.6 over concerns that, without safeguards, it could help develop new chemical or biological weapons.",
-    "V4.1 Flash 1214 is a very strong model at cyber",
-    "Here's what Anthropic's $ANT new Claude Opus 5.6 may refuse to work on: • Most cybersecurity work • Some advanced biology research • Most cryptography research • Research on training new AI models",
     "Trump says the U.S. Treasury has set up over 70 million Trump Accounts for eligible American children.",
     "Anthropic is giving Claude subscribers up to double the usage through January 3. Most people who were already on an eligible paid plan by 10 AM PT today also get one free reset of their limits.",
     "Trump says regular contributions could grow each child’s Trump Account to $100,000 or more by the time they turn 18.",
@@ -6153,6 +6150,9 @@
     "These posts are so value-destructive for Anthropic. And obviously terrible for the country.",
     "Today would be the 16th time this year that chip stocks dropped 5% or more in a single day. It's the most in any year since the dot-com crash. Interestingly, the semiconductor index $SOX is still up 35% this year.",
     "History points to a strong 2027: The S&P 500 has returned +14.0% on average in Year 3 of the Presidential cycle since 1928, the strongest performance of any year. The index has finished higher in 19 of the 24 pre-election years, or 79.2% of the time.",
-    "Perplexity Teammates for Legal can monitor slack channels, and continuously monitor changes to documents, do redlines and handle contracts end to end."
+    "Perplexity Teammates for Legal can monitor slack channels, and continuously monitor changes to documents, do redlines and handle contracts end to end.",
+    "So, Model 7 is the Mythos variant 🤔",
+    "Open-source AI is essential for cybersecurity, episode 1001:",
+    "BREAKING: S&P CUTS $NVDA'S CREDIT RATING TO \"AA-\" FROM \"AA\" S&P SAYS THE BUSINESS IS STRONG. ITS WORRY IS HOW NVIDIA IS RUN, PLUS POSSIBLE EXPORT VIOLATIONS & ONGOING INVESTIGATIONS IT COULD CUT AGAIN IF THE P"
   ]
 }
