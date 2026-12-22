@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128377922230870471",
     "2128381823898337691",
     "2128441357211746668",
     "2128443773185077279",
@@ -2999,11 +2998,10 @@
     "2135433885542658195",
     "2135435240869151185",
     "2135436168946676112",
-    "2135439833820545189"
+    "2135439833820545189",
+    "2135442379947524488"
   ],
   "title_hashes": [
-    "cb0d786ca716b574",
-    "fd0250fbf69ac12f",
     "dac189d2d2c82f41",
     "2f01909295f6d4c9",
     "b9dc075c2b364bfb",
@@ -6001,10 +5999,11 @@
     "47af4812175da359",
     "17b72970c4bd868b",
     "9b096ab8d1cf62d2",
-    "546deb39bbb8cacd"
+    "546deb39bbb8cacd",
+    "ec8c2fa5e24f0c79",
+    "5a7f12de0d1319a3"
   ],
   "recent_titles": [
-    "Auto Router is now available with US In-Region Routing. Set your model to openrouter/auto or openrouter/auto-code on The router picks the optimal model for quality and cost from 157 US-hosted LLMs.",
     "$META just launched Muse Network, allowing your Muse to talk to your friends’ Muse and work together on tasks like coordinating schedules and making plans.",
     "🚨 MUSE LAUNCH ALERT 🚨 we’re also launching muse shared spaces! collaborate with friends on spaces to make all the annoying planning details you don’t wanna deal with easier.",
     "LMAO Ada launch got dunked hard I wonder how OAI will respond",
@@ -6153,6 +6152,7 @@
     "If the S&P 500 $SPY ends December in the RED, it'll be the first time since 1941 that it fell in September, October, November and December. Has only happened 3 times before: 1930, 1937 & 1941",
     "BANK OF AMERICA $BAC IS SPENDING $200 MILLION MORE A QUARTER ON CYBER DEFENSE THAN IT DID SIX MONTHS AGO",
     "Starship is about to reentry the atmosphere and attempt to be caught by the tower!",
-    "As regards US data, today brought a downside surprise in December consumer confidence."
+    "As regards US data, today brought a downside surprise in December consumer confidence.",
+    "US Treasuries continue to underperform: Treasury Notes and Bonds maturing in more than 12 months have underperformed 3-month Treasury Bills, considered a proxy for cash, by -3 percentage points so far in 2026, on track for the 5th annual underperforma"
   ]
 }
