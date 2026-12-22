@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128536733155479702",
     "2128539122499195309",
     "2128535017294893497",
     "2128523063184781474",
@@ -2999,10 +2998,10 @@
     "2135484983644926322",
     "2135467897841745991",
     "2135486492986470827",
-    "2135487889765273933"
+    "2135487889765273933",
+    "2135488417626829005"
   ],
   "title_hashes": [
-    "09f6cc79bdc8bb92",
     "86613919382b8eb9",
     "00d4704039bfd53a",
     "7cd80c964ead8538",
@@ -6001,10 +6000,10 @@
     "344f75f6fc1dc251",
     "41c761791a6d0c1c",
     "74b2a7db454bf93f",
-    "0bab1fc4a9e174cb"
+    "0bab1fc4a9e174cb",
+    "f9c5771bef19ea6f"
   ],
   "recent_titles": [
-    "Big Tech is flooding bond markets with debt: Microsoft, $MSFT, Oracle, $ORCL, Meta, $META, Amazon, $AMZN, and Alphabet, $GOOGL, have issued a combined $428 billion in corporate bonds since January 2025.",
     "Perplexity Decider is the best decision model in the industry.",
     "What make catching both Starship and its booster so profoundly important is that full reusability is the fundamental breakthrough necessary for humanity to become a multiplanet species",
     "SubQ Savant 1.5 from @subquadratic is now live on OpenRouter at 50% off. Savant 1.5 brings a 4M-token context window with lower latency, more reliable tool calling, and better performance on long-running coding tasks.",
@@ -6153,6 +6152,7 @@
     "KB HOME $KBH Q4’26 EARNINGS HIGHLIGHTS 🔹 Revenue: $1.54B (Est. $1.56B) 🔴; -9% YoY 🔹 EPS: $1.07 (Est.",
     "Consumer won't be what funds this, but there will be economic funnels that agentic for consumer benefits.",
     "Brookfield is selling a 90% stake in three Pennsylvania hydropower plants for about $3 billion, a year after $GOOGL signed 20-year power agreements with two of them.",
-    "The largest U.S. power grid just fell 16,313 megawatts short of its target, roughly the capacity of 16 nuclear reactors. That's even at record prices, in a $16.2 billion auction to secure electricity for 67 million Americans."
+    "The largest U.S. power grid just fell 16,313 megawatts short of its target, roughly the capacity of 16 nuclear reactors. That's even at record prices, in a $16.2 billion auction to secure electricity for 67 million Americans.",
+    "We have a Model Training Teammate now in Perplexity."
   ]
 }
