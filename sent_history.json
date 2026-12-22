@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128504661753663696",
     "2128520801557311511",
     "2128519707951341864",
     "2128519789110833408",
@@ -2999,11 +2998,10 @@
     "2135464224642195931",
     "2135462133370687559",
     "2135465970013499459",
-    "2135466129850249397"
+    "2135466129850249397",
+    "2135467350652747817"
   ],
   "title_hashes": [
-    "8dd0ae5e43c3534d",
-    "26a87f18f194e5ee",
     "e71526a5fc265b8d",
     "5f33405b92189617",
     "2aaed6da1d5ff261",
@@ -6001,10 +5999,11 @@
     "2d53c8d45a919f5a",
     "c0f249a5e5d3e555",
     "1f0f4a3186d0030d",
-    "f16c41530c1f3827"
+    "f16c41530c1f3827",
+    "98370c860e334a1d",
+    "7ef47da37f2b9f96"
   ],
   "recent_titles": [
-    "Deeply grateful to @altcap for making this a reality. And of course, Elon and Michael Dell for their generous donations! Best new public policy of my lifetime.",
     "THE HOUSE UNANIMOUSLY PASSED THE AI CHIP EXPORT BILL, 331-0 Here's what's in it: 1. It bans sales of the most powerful AI chips to China and other restricted countries. 2.",
     "The first guardrail should be against regulatory capture by one or two secretive providers of proprietary AI systems.",
     "Fourth catch today",
@@ -6153,6 +6152,7 @@
     "Perplexity Computer can now spin up on-demand cloud GPU instances, allowing you to train AI models, do GPU rendering or develop video games on the cloud.",
     "SpaceX $SPCX just CAUGHT Starship with mechanical arms as it came back from orbit. Flight 16's booster was caught the same way Monday. It's the FIRST TIME anyone has brought back an entire orbital rocket from one flight.",
     "Today marks the first time in history that an orbital rocket has been recovered in its entirety!! Both ship and booster are in good shape and will be reflown.",
-    "ChatGPT for Financial Services just got a big upgrade, pairing GPT-6.3 Astra’s stronger financial reasoning with new tools for investment research and analysis."
+    "ChatGPT for Financial Services just got a big upgrade, pairing GPT-6.3 Astra’s stronger financial reasoning with new tools for investment research and analysis.",
+    "The AI datacenter power chain will be a key theme we will analyze in 2027. We are early innings in true rack scale datacenter architecture design and all MW are not equal. A differentiated MW =$$."
   ]
 }
