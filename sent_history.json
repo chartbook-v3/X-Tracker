@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128251682588938651",
-    "2128255447685599626",
     "2128260277032595489",
     "2128239701803053386",
     "2128241754440900615",
@@ -2999,11 +2997,11 @@
     "2135213753599984097",
     "2135071851307212970",
     "2135219403591659608",
-    "2135228681727660306"
+    "2135228681727660306",
+    "2135071853471580419",
+    "2135229193868996662"
   ],
   "title_hashes": [
-    "ef50e83f7983463c",
-    "530b7459c113c487",
     "5f85e68204c4c505",
     "82a3e8ac44c2347c",
     "2890c8aa0da73c1c",
@@ -6001,10 +5999,11 @@
     "a3adbb329bfaf690",
     "87c767da0fd3d736",
     "0060501af612ced6",
-    "bea9a13e111e103d"
+    "bea9a13e111e103d",
+    "ce69050fec3b12e7",
+    "1d6ce10ae8b6bc59"
   ],
   "recent_titles": [
-    "Partners will be able to use GPT-Ada in Codex, the API, and through our partner platforms. They can also work with our researchers on experiments using models still in development.",
     "We’re sharing more early results from our own usage and from our partners applying GPT-Ada and other in-development frontier capabilities. We gave a Voyager model a written spec and asked it to design a CPU from scratch.",
     "GPT-Ada has gone through our full suite of safety, security, and alignment testing, including with third parties, and comes with built-in safeguards like all of our broadly available models.",
     "BREAKING: OpenAI is granting \"select companies\" access to its most powerful unreleased AI models as part of a new initiative called \"Voyager,\" per Bloomberg.",
@@ -6153,6 +6152,7 @@
     "Jensen Huang of $NVDA: i am deeply humbled by his mistakes but k am channeling what I’ve learned into being a better father, husband and leader. And I am 100% BACK.",
     "Amidst the Lakers blockbuster season, I missed that there’s no sign of any Vision Pro immersive games this season for them or any other team. Weird decision for a device the VR businesses, paid influencers and Reddit says is a huge hit.",
     "#HBM’s profit share could rebound, helping memory giants cushion the impact of conventional memory price swings.",
-    "The U.S. House of Representatives has passed a bill aimed at further restricting China's access to advanced AI capabilities."
+    "The U.S. House of Representatives has passed a bill aimed at further restricting China's access to advanced AI capabilities.",
+    "TrendForce said in its latest report that it expects the DRAM market to shift into mild oversupply in 2027 due to a downward revision to its server demand forecast. *I do not agree with this view."
   ]
 }
