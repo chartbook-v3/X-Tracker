@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128423550977774037",
     "2128190564457742791",
     "2128421415821173115",
     "2128427106317275553",
@@ -2999,10 +2998,10 @@
     "2135413992436748494",
     "2135415104653176839",
     "2135419409540010092",
-    "2135420729021661268"
+    "2135420729021661268",
+    "2135412324685287765"
   ],
   "title_hashes": [
-    "69a60a8f34dc156e",
     "c9acdeebaa7d9dd2",
     "2cdd8d7fc2a81200",
     "efd428ce047bfae7",
@@ -6001,10 +6000,10 @@
     "2a116002da100719",
     "d9993171979b2fb5",
     "49cc50b0247175b8",
-    "fb393f26a0971219"
+    "fb393f26a0971219",
+    "97e31b266e1af564"
   ],
   "recent_titles": [
-    "Open-source AI is essential for cybersecurity. The reason Deepseek found more vulnerabilities than Mythos or Astra is because it runs at a lower margin so the $1000 goes much, much further for the customer.",
     "Anthropic $ANT says it delayed the release of Claude Opus 5.6 over concerns that, without safeguards, it could help develop new chemical or biological weapons.",
     "V4.1 Flash 1214 is a very strong model at cyber",
     "Here's what Anthropic's $ANT new Claude Opus 5.6 may refuse to work on: • Most cybersecurity work • Some advanced biology research • Most cryptography research • Research on training new AI models",
@@ -6153,6 +6152,7 @@
     "Tesla went from zero to 2M cars/year, SpaceX delivers ~90% of total Earth payload to orbit and will soon exceed 2M phased array Starlink terminals per month",
     "These posts are so value-destructive for Anthropic. And obviously terrible for the country.",
     "Today would be the 16th time this year that chip stocks dropped 5% or more in a single day. It's the most in any year since the dot-com crash. Interestingly, the semiconductor index $SOX is still up 35% this year.",
-    "History points to a strong 2027: The S&P 500 has returned +14.0% on average in Year 3 of the Presidential cycle since 1928, the strongest performance of any year. The index has finished higher in 19 of the 24 pre-election years, or 79.2% of the time."
+    "History points to a strong 2027: The S&P 500 has returned +14.0% on average in Year 3 of the Presidential cycle since 1928, the strongest performance of any year. The index has finished higher in 19 of the 24 pre-election years, or 79.2% of the time.",
+    "Perplexity Teammates for Legal can monitor slack channels, and continuously monitor changes to documents, do redlines and handle contracts end to end."
   ]
 }
