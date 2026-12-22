@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128270740847796344",
     "2128270382352543803",
     "2128292590781149629",
     "2128284538665332740",
@@ -2999,11 +2998,10 @@
     "2135336809962012997",
     "2135337395893727409",
     "2135337620809113818",
-    "2135337631508746724"
+    "2135337631508746724",
+    "2135340908317196539"
   ],
   "title_hashes": [
-    "db7f2271caa71a90",
-    "32754d75ce14979d",
     "28854c7e3fe2a9ab",
     "081f4e68dc39824c",
     "622d2bf67e301883",
@@ -6001,10 +5999,11 @@
     "d582d32fdf035a35",
     "8bf1d3b8f0676ca1",
     "6bc02b0e60a9b399",
-    "9b57188fef634889"
+    "9b57188fef634889",
+    "ad255ec84f8f2fec",
+    "4214a646fe59fc70"
   ],
   "recent_titles": [
-    "LOCKED",
     "Global R&D spending was over $3.3T in 2025 AI labs can easily eat 20%-30% of this by 2030 Huge TAM",
     "Even with high cache hit rates, can get to real upside to what seems like “consensus” December NNARR for a private company. Kinda funny to write it out.",
     "NEBIUS $NBIS FALLS 7% AFTER CANTOR DOWNGRADES IT TO NEUTRAL",
@@ -6153,6 +6152,7 @@
     "“I’m 100% back,” Jensen Huang said following his reinstatement as Nvidia CEO. Huang says he’s determined to become “the best father I can be, the best husband I can be, and the best leader I can be.”",
     "The EU 🇪🇺 says it’s ready to take “necessary steps” to protect its interests against a U.S. chip bill that could restrict $ASML’s sales to China, Reuters reports.",
     "$NVDA CEO Jensen Huang says general-purpose AI models like those from OpenAI and Anthropic “can’t compete” with what he calls “super specialized intelligence” on specific tasks.",
-    "This is a bit of a tangent, but I recently heard an interesting take from an expert. They brought up GPT-6.3 Astra and made the following point."
+    "This is a bit of a tangent, but I recently heard an interesting take from an expert. They brought up GPT-6.3 Astra and made the following point.",
+    "Anthropic expects AI to be able to build and improve future versions of itself as early as summer 2027, the FT reports, citing internal projections."
   ]
 }
