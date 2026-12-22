@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128323127016841536",
     "2128326972946162045",
     "2128319771779473409",
     "2128332133638779191",
@@ -2999,11 +2998,10 @@
     "2135352405709738345",
     "2135352783490433411",
     "2135344796726157595",
-    "2135356839323976129"
+    "2135356839323976129",
+    "2135358110869192964"
   ],
   "title_hashes": [
-    "1cf0b255b66e908d",
-    "2e0149b65284d15b",
     "86707857024ee4ce",
     "08ed8cfd2fea5fef",
     "7957a4c2a8316a24",
@@ -6001,10 +5999,11 @@
     "7bf4244b6a10dfce",
     "19b1c34ff90d0c13",
     "96f79fce623ba403",
-    "4e146dec0b3c94a9"
+    "4e146dec0b3c94a9",
+    "59762ffa5c518247",
+    "bef6ef216069cc42"
   ],
   "recent_titles": [
-    "I hear a lot of people talking about how they're prepping for the worst-case AI scenarios But who's prepping for the best case?",
     "GPT-Ada and other internal models represent a leap in AI capability. AI is unlocking scientific discovery and new kinds of invention.",
     "OPENAI'S UNRELEASED GPT-ADA IS ITS HIGHEST-SCORING AI MODEL YET",
     "Excited for what 2027 will bring 🍾🥂",
@@ -6153,6 +6152,7 @@
     "CHIP & AI STOCKS ARE TRADING LOWER THIS MORNING: NASDAQ -1.2% S&P 500 -0.4% $LRCX -6.6% $AMD -5.7% $DELL -5.5% $NVDA -5.3% $ASML -4.8% $TSM -4.5% $MU -4.5% $INTC -4.0% $CRWV -4.0% $AVGO -3.9%",
     "Love seeing senior Anthropic team members call out Senators for obviously *terrible* AI policy ideas.",
     "#Samsung’s 2nm #Exynos 2700 is official! New side-by-side packaging cuts thermal resistance by up to 20%. But what about memory?",
-    "$ASML still plans to increase production capacity for its DUV immersion chipmaking tools by 30% in 2027 despite Congress passing the MATCH Act. Also considering increasing capacity in 2028 beyond the previously announced 30%."
+    "$ASML still plans to increase production capacity for its DUV immersion chipmaking tools by 30% in 2027 despite Congress passing the MATCH Act. Also considering increasing capacity in 2028 beyond the previously announced 30%.",
+    "$NVDA CEO Jensen Huang says there’s a misconception that he makes all the decisions at Nvidia, when in reality, the 60 executives on his management team make most of their decisions independently. He calls Nvidia a “CEO-cultivating organization.”"
   ]
 }
