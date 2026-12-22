@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2128358091607642482",
-    "2128241305461702727",
-    "2128358917470318873",
     "2128359622419362100",
     "2128359354445553969",
     "2128364304336671126",
@@ -2999,12 +2996,12 @@
     "2135367142090621097",
     "2135370615628706151",
     "2135348120024424872",
-    "2135369217431990622"
+    "2135369217431990622",
+    "2135375063474180534",
+    "2135375034050871355",
+    "2135375777659228604"
   ],
   "title_hashes": [
-    "00b8a8673b14c773",
-    "1188e0c86ac12948",
-    "c9750971aa20dce4",
     "3bb7c01a1f6be31d",
     "02181e5c5180e44c",
     "72997a4da68c1c19",
@@ -6001,11 +5998,12 @@
     "f4a14fa455c31c78",
     "cb5ad3eaaa814ed2",
     "6c08996ea4dfa7b0",
-    "b05246be18514870"
+    "b05246be18514870",
+    "960438105ecdd1ce",
+    "7f40a3dfc7a377c1",
+    "d4d5404a6cc543ce"
   ],
   "recent_titles": [
-    "Luma AI just launched Luma Build, letting you create your own video editors, photo editing apps and 3D design tools simply by describing what you want. Its AI agents build the entire tool for you, with no coding required.",
-    "As we close 2026 we had quite the year @creativestrat launching @DiligenceStack to a top Substack bringing our industry analysis (which used to be highly exclusive) to a wider audience.",
     "It would be a positive, as we inevitably move toward every platform player (and humanoid players) will need to design silicon for differentiation, for design to get somewhat easier.",
     "Cursor’s automatic model selection often steered developers to Grok, but Jellyfish’s chief scientist says the model’s subsequent decline reflects users “reasserting [their] preferences.” Read more:",
     "New U.S. limits on access to advanced Nvidia chips are reshaping data center deals in Southeast Asia. Qatar’s largest telecom operator paused talks to buy Indonesian sites from BDx after the rules made their commercial prospects less certain.",
@@ -6153,6 +6151,8 @@
     "$GILD +4% The FDA granted accelerated approval to Gilead’s Zenddmya, a one-time treatment for advanced multiple myeloma, a blood cancer. In the trial, 96% of patients responded and 76% had a complete response.",
     "Nvidia CEO Jensen Huang wants America to account for 90% of the world’s AI models, clouds and data centers.",
     "Commoditization of IP",
-    "Two notable global macroeconomic data points this morning... Better fiscal news out of the UK: The November deficit of £8.7 billion came in below both the OBR and consensus forecasts."
+    "Two notable global macroeconomic data points this morning... Better fiscal news out of the UK: The November deficit of £8.7 billion came in below both the OBR and consensus forecasts.",
+    "The tighter restrictions on US tech exports approved by Congress are one of the three highly likely consequences of the Jensen Huang saga that I identified a few weeks ago (the other two being a string of political and corporate investigations, and pressure on",
+    "The average monthly payment on a new car in the U.S. 🇺🇸 is expected to hit a record $855 in December. The average purchase price is also on track to reach an all-time high of $47,828: J.D. Power"
   ]
 }
