@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128332148298174930",
     "2128333858798186982",
     "2128334486140326110",
     "2128344665791598969",
@@ -2999,11 +2998,10 @@
     "2135420581931786598",
     "2135422058850816395",
     "2135405126164553876",
-    "2135412586627633216"
+    "2135412586627633216",
+    "2135424453416726780"
   ],
   "title_hashes": [
-    "66414ac57c5c6c73",
-    "653acb7f13be0d04",
     "c7a55208154b4873",
     "0fa2bf94c4bbc0ef",
     "fea2fd867e95ce72",
@@ -6001,10 +5999,11 @@
     "e8d19af4e8502563",
     "5a140a5cddd79dfc",
     "c671c46c107eba8c",
-    "121f841bc9a22919"
+    "121f841bc9a22919",
+    "4d8f605344b0a389",
+    "8729c35c7d9e91d8"
   ],
   "recent_titles": [
-    "Trump jokes, “I’m gonna start using Uber instead of Secret Service. That’s how much I like ’em.”",
     "Bessent says every U.S. company should think about doing what SpaceX did and give stock to American kids. He says $SPCX's gift amounts to 0.5% of the company.",
     "Anthropic’s Claude now lets anyone create 3D models of real-world objects simply by describing them through a new tool on 3D Builds.",
     "$UBER plans to match the $1,000 federal contribution to Trump Accounts for eligible children of its most active drivers and couriers, for a total of $2,000. Uber is also in talks with Treasury to give contractors the same tax benefits as employees.",
@@ -6153,6 +6152,7 @@
     "Our CSO survey report on cyber insights, intentions, and more. This will be a regular addition to our CIO/CTO survey we do twice a year. The one we did in Spring was why we did our first cyber in the age of AI report in June.",
     "Tesla self-driving is awesome",
     "Top startups that first raised money in 2022 or later hit $1 billion valuations in a median 1.6 years, compared with seven years for those first funded before 2016.",
-    "More used servers equipped with Nvidia’s advanced Blackwell chips have been showing up on China’s black market in recent months, according to people involved in the trade."
+    "More used servers equipped with Nvidia’s advanced Blackwell chips have been showing up on China’s black market in recent months, according to people involved in the trade.",
+    "BREAKING: S&P Global has downgraded Nvidia, $NVDA, from AA to AA- with a negative outlook, citing \"potential export-control violations\" and \"executive oversight.\" S&P cites \"material weaknesses\" in internal controls, deficiencies in executive oversight, and"
   ]
 }
