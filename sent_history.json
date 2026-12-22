@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128383114523123984",
-    "2128381821033279951",
     "2128384715107537258",
     "2128136991359504664",
     "2128137041762533531",
@@ -2999,13 +2997,11 @@
     "2135390856316334462",
     "2135390020714308077",
     "2135391230263808458",
-    "2135394796130984378"
+    "2135394796130984378",
+    "2135396209225519410",
+    "2135397448004649319"
   ],
   "title_hashes": [
-    "aa24cf229102d558",
-    "5aef134a784a1bf3",
-    "2da13963b7c4a181",
-    "69e8d4d5d3798bb1",
     "d758196e0d673707",
     "5920e1a7b46939e3",
     "7441a261065ea21b",
@@ -6001,11 +5997,13 @@
     "e6b8af16751323df",
     "10288eb36674ce91",
     "aff0257f16ab9a96",
-    "9d6e92056f7134b6"
+    "9d6e92056f7134b6",
+    "660c383f009554df",
+    "a77bd1d8cff01145",
+    "a1f3ca8ec74a9128",
+    "46b17add06fa2208"
   ],
   "recent_titles": [
-    "The native Google Antigravity mobile app is rolling out today on Android and iOS, giving you a mission control to build and manage agents from anywhere.",
-    "Anthropic $ANT has updated its rules for Claude, instructing the AI assistant to report misconduct by other AI agents, including copies of itself, to humans without being asked.",
     "NVIDIA is joining the Frontier Model Forum and contributing our expertise to help make AI models more accessible and safe for all. Read more:",
     "A computer scientist who wrote a book on P vs. NP doesn't believe it will be solved in his lifetime, \"by man or machine.\" Kalshi has it at 51% before 2028.",
     "Neon inside Perplexity harness mogs",
@@ -6153,6 +6151,8 @@
     "US 🇺🇸 CONSUMER CONFIDENCE (DEC): ACTUAL: 92.2 (EST. 102, PRIOR 102.4) THAT'S THE BIGGEST ONE-MONTH DROP IN MORE THAN FIVE YEARS",
     "You’ve met AMD Ryzen AI Halo. Now let’s see what you can do with it. 😎 Find your starting point with step-by-step guides from the AMD AI Developer Playbooks.",
     "Full episode",
-    "$MP +16%; $UAMY +26% Following Congress passing the AI chip export bill, as China threatens to hit back. Rare earths are one of its biggest weapons. The Pentagon's full ban on Chinese-sourced magnets also takes effect Jan."
+    "$MP +16%; $UAMY +26% Following Congress passing the AI chip export bill, as China threatens to hit back. Rare earths are one of its biggest weapons. The Pentagon's full ban on Chinese-sourced magnets also takes effect Jan.",
+    "Why U.S. consumer confidence just sank to 92.2 from 102.4, according to the Conference Board 1. Stock market losses 2. The Fed signaling higher rates 3.",
+    "BREAKING: The number of tokenized equity products with over $1 million in onchain supply has surged to a record 423."
   ]
 }
