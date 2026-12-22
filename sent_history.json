@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128548445610995988",
     "2128550175950135454",
     "2128553242657206326",
     "2128553546211799266",
@@ -2999,10 +2998,10 @@
     "2135496302599553261",
     "2135496525019255147",
     "2135499112468345152",
-    "2135496491523535063"
+    "2135496491523535063",
+    "2135502733197418743"
   ],
   "title_hashes": [
-    "cb9be3b0e08eed6f",
     "a20c265c0072fa27",
     "b29cad6bcc573d9f",
     "7294d0b944f7e93f",
@@ -6001,10 +6000,10 @@
     "9bf3171b15d86d6b",
     "b648d07ee581a689",
     "de68642f794350de",
-    "4ae02c8fb14577b6"
+    "4ae02c8fb14577b6",
+    "c226a7ff0bc3202a"
   ],
   "recent_titles": [
-    "US job creation is increasingly disconnected from economic growth: Real GDP grew +2.3% YoY in Q3 2026, posting its 15th consecutive quarterly reading at or above +2.0%.",
     "Imagine being a kid, watching a @SpaceX rocket launch and saying, “I own a piece of that!” 🚀 Thank you @elonmusk for making that dream a reality for America’s children. 🇺🇸",
     "A Pentagon directive requires U.S. military bases to be able to operate independently of the power grid. Optivolt says its first installation has led to advanced talks with other bases, with contracts expected in the first half of 2027.",
     "OpenAI’s first device is part of a planned hardware lineup that has made some investors nervous as the company approaches a potential IPO. Read more in today's AI Agenda: Not a subscriber?",
@@ -6153,6 +6152,7 @@
     "How does Skye, the star of CRITTERZ, shake herself dry after a swim? We used GPT-Ada in Codex to build Character Studio, a tool that lets artists fine-tune character movements.",
     "How would a ferret jump in a spacesuit? How would bubbles swim? We used GPT-Ada to turn concept art into 3D characters and fine-tune how they move.",
     "The AI memory shortage might not ease until 2030. “We just don’t have enough memory.",
-    "We built Bite Size Town with GPT-Ada in Unreal Engine with guidance from our work with artists and developers at Epic Games."
+    "We built Bite Size Town with GPT-Ada in Unreal Engine with guidance from our work with artists and developers at Epic Games.",
+    "Turn Opus 5.6 into a film director with the OpenRouter MCP."
   ]
 }
