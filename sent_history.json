@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128292590781149629",
     "2128284538665332740",
     "2128284377268515188",
     "2128311041998127119",
@@ -2999,11 +2998,10 @@
     "2135337620809113818",
     "2135337631508746724",
     "2135340908317196539",
-    "2135341722494537857"
+    "2135341722494537857",
+    "2135346911796437203"
   ],
   "title_hashes": [
-    "081f4e68dc39824c",
-    "622d2bf67e301883",
     "760f4bb124266ea7",
     "17c0d5231498b6b7",
     "86941d62d67a3e27",
@@ -6001,10 +5999,11 @@
     "9b57188fef634889",
     "ad255ec84f8f2fec",
     "4214a646fe59fc70",
-    "847ad54d89ce1eb9"
+    "847ad54d89ce1eb9",
+    "e66bd9d0364e4612",
+    "18b27e5875521104"
   ],
   "recent_titles": [
-    "Even with high cache hit rates, can get to real upside to what seems like “consensus” December NNARR for a private company. Kinda funny to write it out.",
     "NEBIUS $NBIS FALLS 7% AFTER CANTOR DOWNGRADES IT TO NEUTRAL",
     "BofA on Anthropic seeking $17B of $NVDA chips and $ARM partnership and $META & $GOOGL growing competition: “growing adoption of lower-cost open models which could pressure pricing and value capture” $ANT -10%",
     "CLOUDFLARE $NET JUST HIT A RECORD HIGH; UP ALMOST 100% THIS YEAR",
@@ -6153,6 +6152,7 @@
     "$NVDA CEO Jensen Huang says general-purpose AI models like those from OpenAI and Anthropic “can’t compete” with what he calls “super specialized intelligence” on specific tasks.",
     "This is a bit of a tangent, but I recently heard an interesting take from an expert. They brought up GPT-6.3 Astra and made the following point.",
     "Anthropic expects AI to be able to build and improve future versions of itself as early as summer 2027, the FT reports, citing internal projections.",
-    "The FDA has granted priority review to Moderna $MRNA and Merck’s $MRK personalized mRNA cancer vaccine for melanoma, with a decision expected by June 28, 2027."
+    "The FDA has granted priority review to Moderna $MRNA and Merck’s $MRK personalized mRNA cancer vaccine for melanoma, with a decision expected by June 28, 2027.",
+    "Anthropic $ANT says it successfully tested a 14-day \"speed limit\" on AI self-improvement Just 0.3% of its new model's compute use went to building more capable AI, DOWN from about 12% for its last model"
   ]
 }
