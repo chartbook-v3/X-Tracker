@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2128332133638779191",
-    "2128331825252823318",
-    "2128332932259742148",
     "2128337212819357795",
     "2128337913591321020",
     "2128337936542253340",
@@ -2999,11 +2996,12 @@
     "2135356839323976129",
     "2135358110869192964",
     "2135361867346518334",
-    "2135362104857366989"
+    "2135362104857366989",
+    "2135021888191824161",
+    "2135366608218415508",
+    "2135366094638497956"
   ],
   "title_hashes": [
-    "ec7ca0e6f6f54842",
-    "0f025e2a2299527c",
     "3fea606d8de68b3c",
     "07c0b81a31362559",
     "fb1a065e1bc61ea0",
@@ -6001,11 +5999,11 @@
     "bef6ef216069cc42",
     "5ca7439c342852f6",
     "d43395e58ebf4d10",
-    "da155691fb228b0a"
+    "da155691fb228b0a",
+    "18f30fa74bf019bc",
+    "c6c162cf2a54da57"
   ],
   "recent_titles": [
-    "Excited for what 2027 will bring 🍾🥂",
-    "One OpenAI engineer used GPT-Ada to build a working prototype of a JavaScript engine from scratch in just two days, written entirely in safe Rust.",
     "BREAKING: The semiconductor ETF, $SMH, attracted +$600 million worth of inflows last week. This follows +$1.7 billion worth of inflows in the previous week, marking a sharp reversal from -$3.9 billion in outflows in the week ending December 4th.",
     "Please let me know if you encounter any problems with receiving the SpaceX shares for your children and I will address them right away",
     "Every month, as more children are signed up with accounts, they will each receive two SpaceX shares",
@@ -6153,6 +6151,8 @@
     "$ASML still plans to increase production capacity for its DUV immersion chipmaking tools by 30% in 2027 despite Congress passing the MATCH Act. Also considering increasing capacity in 2028 beyond the previously announced 30%.",
     "$NVDA CEO Jensen Huang says there’s a misconception that he makes all the decisions at Nvidia, when in reality, the 60 executives on his management team make most of their decisions independently. He calls Nvidia a “CEO-cultivating organization.”",
     "U.S. CRUDE OIL JUMPS 3.5% 🛢️ Iran’s Revolutionary Guard Navy says 4 tankers caught fire following explosions near the Strait of Hormuz this morning. That hasn't been confirmed yet.",
-    "Wishing everyone a happy, healthy, and safe New Year! 🎉"
+    "Wishing everyone a happy, healthy, and safe New Year! 🎉",
+    "More context from @AravSrinivas via @OtherSider59",
+    "BREAKING: US oil prices surge +5% toward $85/barrel and Nasdaq 100 futures fall -1.7% amid reports that the US has assassinated Iranian \"elements\" in Iraq and that four oil tankers have come under fire from Iran's IRGC in the Strait of Hormuz today."
   ]
 }
