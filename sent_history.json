@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128190001448124465",
     "2128423550977774037",
     "2128190564457742791",
     "2128421415821173115",
@@ -2999,11 +2998,10 @@
     "2135414387011915933",
     "2135413992436748494",
     "2135415104653176839",
-    "2135419409540010092"
+    "2135419409540010092",
+    "2135420729021661268"
   ],
   "title_hashes": [
-    "1f61df7bfdae6b5f",
-    "6a71c00ec3c3dc13",
     "69a60a8f34dc156e",
     "c9acdeebaa7d9dd2",
     "2cdd8d7fc2a81200",
@@ -6001,10 +5999,11 @@
     "c5d367e024a4c4fb",
     "faef749e8ce488fc",
     "2a116002da100719",
-    "d9993171979b2fb5"
+    "d9993171979b2fb5",
+    "49cc50b0247175b8",
+    "fb393f26a0971219"
   ],
   "recent_titles": [
-    "Anthropic's $ANT new Claude Opus 5.6 is now the TOP-scoring AI model on Artificial Analysis' Intelligence Index, at half the price of the model it beat.",
     "Open-source AI is essential for cybersecurity. The reason Deepseek found more vulnerabilities than Mythos or Astra is because it runs at a lower margin so the $1000 goes much, much further for the customer.",
     "Anthropic $ANT says it delayed the release of Claude Opus 5.6 over concerns that, without safeguards, it could help develop new chemical or biological weapons.",
     "V4.1 Flash 1214 is a very strong model at cyber",
@@ -6153,6 +6152,7 @@
     "$GOOGL’s Waymo just released its 2026 numbers - 420M+ lifetime driverless miles - 7,000+ vehicles in its fleet - 15 cities, up from 5 a year ago - 925,000+ weekly rides, up from 400K+ in Feb",
     "Tesla went from zero to 2M cars/year, SpaceX delivers ~90% of total Earth payload to orbit and will soon exceed 2M phased array Starlink terminals per month",
     "These posts are so value-destructive for Anthropic. And obviously terrible for the country.",
-    "Today would be the 16th time this year that chip stocks dropped 5% or more in a single day. It's the most in any year since the dot-com crash. Interestingly, the semiconductor index $SOX is still up 35% this year."
+    "Today would be the 16th time this year that chip stocks dropped 5% or more in a single day. It's the most in any year since the dot-com crash. Interestingly, the semiconductor index $SOX is still up 35% this year.",
+    "History points to a strong 2027: The S&P 500 has returned +14.0% on average in Year 3 of the Presidential cycle since 1928, the strongest performance of any year. The index has finished higher in 19 of the 24 pre-election years, or 79.2% of the time."
   ]
 }
