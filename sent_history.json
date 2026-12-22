@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128274415137984837",
     "2128274711641747576",
     "2128275305320399293",
     "2128279527923315143",
@@ -2999,11 +2998,10 @@
     "2135269197449974267",
     "2135277548028547262",
     "2135293707792560304",
-    "2135289128036237433"
+    "2135289128036237433",
+    "2135325506178531350"
   ],
   "title_hashes": [
-    "cdd5b5c49c774d06",
-    "f18b14ee3115572d",
     "5795994da355e484",
     "bdd26657f8ca0f6a",
     "e46917e738294ae6",
@@ -6001,10 +5999,11 @@
     "768c90105645313d",
     "c6d0500694ed0912",
     "32a6928b81bd4ef6",
-    "8e004040597f5129"
+    "8e004040597f5129",
+    "d0004572cf8af4ea",
+    "1657dda9586f7d1c"
   ],
   "recent_titles": [
-    "GPT-Ada controlled a robot doing household and manufacturing tasks. We were surprised at how well it handled tasks and objects it had never seen during training.",
     "AMAZON TEAMS UP WITH INSTINCT TO LET YOU SHOP BY TEXT Instinct becomes the first third-party personal AI assistant to officially integrate with Amazon’s shopping platform.",
     "Access to OpenAI Voyager will depend on the problems organizations are looking to solve and the capabilities they need. We plan to expand access and bring some of these capabilities to our broadly available models over time.",
     "The sum of OpenAI, Anthropic, Google, Grok and Muse ARR looks like it has accelerated significantly in December. Astra 6.3 having the same token volume in a week as all of ChatGPT in July is wild. All the other labs seem to have stayed strong.",
@@ -6153,6 +6152,7 @@
     "Today's Key Events (All EST) — 12/22/2026 08:15: US ADP Wkly Employment Change 10:00: US CB Consumer Confidence Before Open 👇 08:30: Paychex (PAYX) After Hours 👇 16:10: KB Home (KBH)",
     "the tokens must flow",
     "Wait, their entire supply is already sold out through 2035?",
-    "YMTC is offloading it"
+    "YMTC is offloading it",
+    "$INTC SECURES AI CHIP COMMITMENTS WORTH UP TO $22 BILLION IN CHINA ByteDance, Alibaba and Tencent are among Chinese companies that have committed to buying more than 2 million Intel Crescent Island AI chips, Reuters reports."
   ]
 }
