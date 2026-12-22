@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128484444998664623",
     "2128487969137078336",
     "2128492198392221942",
     "2128472235862368589",
@@ -2999,11 +2998,10 @@
     "2135442777353678869",
     "2135444323844128847",
     "2135447373996560892",
-    "2135442804109418978"
+    "2135442804109418978",
+    "2135450804199043284"
   ],
   "title_hashes": [
-    "16ef6efe9566006a",
-    "88d42207f4206664",
     "4608a495c1d09dca",
     "4977b9e260ef9108",
     "9e53065e49cb6cbc",
@@ -6001,10 +5999,11 @@
     "84753b5d1cc59b41",
     "50e97c31a5ce966f",
     "7e2aa0f324f1b702",
-    "40aca8f3ddaa5d53"
+    "40aca8f3ddaa5d53",
+    "2afc134529cfbe14",
+    "9e5f16217cb239e3"
   ],
   "recent_titles": [
-    "OPENAI JUST RELEASED GPT-6.2 CYBER: It's built to find security flaws, prove they can be used in an attack, and then fix them. In OpenAI's test, it turned known Chrome bugs into working attacks 82.7% of the time.",
     "Shares of 3D design software maker Autodesk $ADSK fell as much as 3.8% after Anthropic unveiled a Claude tool that lets users create 3D models from text prompts.",
     "connections really are all around. just ask muse.",
     "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.",
@@ -6153,6 +6152,7 @@
     "OpenAI is charging select customers for access to GPT-Ada, its most advanced model. The limited release offers a glimpse of how AI labs might distribute their most capable models as safety and security concerns grow.",
     "You can code with Perplexity on Windows machines.",
     "The FDA is warning about SharkNinja’s $SN CryoGlow LED face masks following reports of eye damage, vision problems, burns and scarring. The FDA doesn’t yet know what’s causing these injuries or how often they occur. No recall has been announced.",
-    "gpt-6.2 cyber is very strong:"
+    "gpt-6.2 cyber is very strong:",
+    "Neuralink is many leagues ahead of any other brain interface technology. It is designed to be invisible, flush with your skull and inductively charged, so that no one would know you had one, unless you told them."
   ]
 }
