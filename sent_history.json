@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128501530097488321",
     "2128245275915333679",
     "2128500776112619576",
     "2128503466175922676",
@@ -2999,11 +2998,10 @@
     "2135455971493441626",
     "2135439231380242661",
     "2135458930222379502",
-    "2135459659687600268"
+    "2135459659687600268",
+    "2135462991357501864"
   ],
   "title_hashes": [
-    "969a1ac48e45fd9c",
-    "310e3652d0b85f52",
     "d56dd6b138eca10a",
     "4fad71c4442e0fb0",
     "4ea6492626ddbe41",
@@ -6001,10 +5999,11 @@
     "e66e9390657b0b1d",
     "32262cdeb76afcc3",
     "988847910fc0bd34",
-    "335d705aa98197bb"
+    "335d705aa98197bb",
+    "b8cc7d78063b14f5",
+    "489bf72fc4cf6a24"
   ],
   "recent_titles": [
-    "we're working to create the best cyber models for not just finding bugs but for fixing them too. gpt-6.2 cyber (available in daybreak red) sets a new state-of-the-art for bug finding, including being a step function better at binary analysis (critical for analyzing and s",
     "SpaceX $SPCX just launched Starship on its 16th test flight. It’s attempting to catch both stages with its launch tower on the same mission, something no one has ever done. The plan is to catch the Super Heavy booster first, then Starship on Tuesday.",
     "leave the AI Studio Playground prompt bar idle for a few seconds and see what happens also: Explore on the left now breaks out Playground, Images, Video, Audio, and Decisions on hover",
     "We caught the Booster!! 🚀🚀❤️❤️",
@@ -6153,6 +6152,7 @@
     "Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.",
     "It’s a cousin to the inverted yield curve narrative of 2022-23. An inverted yield curve could reflect market expectations of future Fed cuts because of a recession or future Fed cuts because of successful disinflation.",
     "BREAKING: Moderna, $MRNA, is up +733% so far in 2026, on track to be the best-performing S&P 500 stock of the year.",
-    "$GOOGL admits it had \"real gaps\" when AI coding took off. So it rebuilt how it trains Gemini. Since October, paid subscriptions to Google's top AI plan have more than doubled, and Gemini app use is at an all-time high."
+    "$GOOGL admits it had \"real gaps\" when AI coding took off. So it rebuilt how it trains Gemini. Since October, paid subscriptions to Google's top AI plan have more than doubled, and Gemini app use is at an all-time high.",
+    "Nike has discussed ending LeBron James’ lifetime endorsement deal if he keeps his stake in the Futures Basketball League, a rival to Nike’s own youth league, Bloomberg reports. James is in talks to give up his stake."
   ]
 }
