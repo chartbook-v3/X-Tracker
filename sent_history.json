@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128235894683648028",
-    "2128248766792618217",
     "2128248903640465600",
     "2128251682588938651",
     "2128255447685599626",
@@ -2999,10 +2997,11 @@
     "2135210947665125883",
     "2135014054569660857",
     "2135215308105220286",
-    "2135213753599984097"
+    "2135213753599984097",
+    "2135071851307212970",
+    "2135219403591659608"
   ],
   "title_hashes": [
-    "f8a70be00d502680",
     "f7126eec1960484b",
     "3cc5e84402b1690b",
     "ef50e83f7983463c",
@@ -6001,10 +6000,10 @@
     "93e4b678b505d6e2",
     "d153c01a2014319c",
     "fcc7ae4faff4e01a",
-    "a3adbb329bfaf690"
+    "a3adbb329bfaf690",
+    "87c767da0fd3d736"
   ],
   "recent_titles": [
-    "Some companies have discussed paying OpenAI or Anthropic $100 million or more for access to AI models unavailable to the public, Axios reports.",
     "We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
     "Partners will be able to use GPT-Ada in Codex, the API, and through our partner platforms. They can also work with our researchers on experiments using models still in development.",
     "We’re sharing more early results from our own usage and from our partners applying GPT-Ada and other in-development frontier capabilities. We gave a Voyager model a written spec and asked it to design a CPU from scratch.",
@@ -6153,6 +6152,7 @@
     "Increases in both Starship payload capacity and Starlink satellite bandwidth will take this to ~100Tb/flight in 2028",
     "💾 Demand Uncertainty Raises 2028 #DRAM Price Decline Risk. Consumer devices are near price tolerance limits, and North American CSPs are absorbing Chinese CSPs' demand cuts.",
     "Jensen Huang of $NVDA: i am deeply humbled by his mistakes but k am channeling what I’ve learned into being a better father, husband and leader. And I am 100% BACK.",
-    "Amidst the Lakers blockbuster season, I missed that there’s no sign of any Vision Pro immersive games this season for them or any other team. Weird decision for a device the VR businesses, paid influencers and Reddit says is a huge hit."
+    "Amidst the Lakers blockbuster season, I missed that there’s no sign of any Vision Pro immersive games this season for them or any other team. Weird decision for a device the VR businesses, paid influencers and Reddit says is a huge hit.",
+    "#HBM’s profit share could rebound, helping memory giants cushion the impact of conventional memory price swings."
   ]
 }
