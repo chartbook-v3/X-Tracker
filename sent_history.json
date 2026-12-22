@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128415745357099393",
     "2128416386242523512",
     "2128190001448124465",
     "2128423550977774037",
@@ -2999,11 +2998,10 @@
     "2135408416424431818",
     "2135414355638563304",
     "2135414387011915933",
-    "2135413992436748494"
+    "2135413992436748494",
+    "2135415104653176839"
   ],
   "title_hashes": [
-    "32d6ab16d497ddd9",
-    "0ba847784e3e7f3a",
     "d1801c22ae48ea99",
     "0778fa6274009da4",
     "1f61df7bfdae6b5f",
@@ -6001,10 +5999,11 @@
     "4e5cddefce7d69e6",
     "23a5bcd3756fa73a",
     "7a3e044c71ed63f9",
-    "1c09fc0965e1ba90"
+    "1c09fc0965e1ba90",
+    "c5d367e024a4c4fb",
+    "faef749e8ce488fc"
   ],
   "recent_titles": [
-    "BREAKING: Global seaborne crude oil and condensate imports surged to a record 47.5 million barrels per day in November, according to Kpler. According to Vortexa, these imports rose to a record 45.5 million barrels per day last month.",
     "JEFFERIES $JEF HAS CUT 11 JOBS ACROSS US RATES AND AGENCY BOND TRADING, INCLUDING TWO MANAGING DIRECTORS, BLOOMBERG REPORTS",
     "Anthropic's $ANT new Claude Opus 5.6 is now the TOP-scoring AI model on Artificial Analysis' Intelligence Index, at half the price of the model it beat.",
     "Open-source AI is essential for cybersecurity. The reason Deepseek found more vulnerabilities than Mythos or Astra is because it runs at a lower margin so the $1000 goes much, much further for the customer.",
@@ -6153,6 +6152,7 @@
     "Most read reports on @DiligenceStack of 2026. Not the list I would have predicted for sure!",
     "Model Y is the best-selling car in the world, despite costing more than the cars in second and third place",
     "$GOOGL’s Waymo just released its 2026 numbers - 420M+ lifetime driverless miles - 7,000+ vehicles in its fleet - 15 cities, up from 5 a year ago - 925,000+ weekly rides, up from 400K+ in Feb",
-    "Tesla went from zero to 2M cars/year, SpaceX delivers ~90% of total Earth payload to orbit and will soon exceed 2M phased array Starlink terminals per month"
+    "Tesla went from zero to 2M cars/year, SpaceX delivers ~90% of total Earth payload to orbit and will soon exceed 2M phased array Starlink terminals per month",
+    "These posts are so value-destructive for Anthropic. And obviously terrible for the country."
   ]
 }
