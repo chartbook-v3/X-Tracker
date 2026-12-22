@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128492198392221942",
-    "2128472235862368589",
     "2128492720851194020",
     "2128487213575147610",
     "2128496773387964811",
@@ -2999,13 +2997,11 @@
     "2135447373996560892",
     "2135442804109418978",
     "2135450804199043284",
-    "2135450353516630415"
+    "2135450353516630415",
+    "2135440950050832814",
+    "2135451845967634938"
   ],
   "title_hashes": [
-    "9e53065e49cb6cbc",
-    "46cf5829f3688871",
-    "3e012371a03b4890",
-    "f1a5ed6fb8eca355",
     "5506b4e938738604",
     "d14251b3ac703ac4",
     "2fb497a17eafa9ec",
@@ -6001,11 +5997,13 @@
     "2afc134529cfbe14",
     "9e5f16217cb239e3",
     "04f0309b22d10ee5",
-    "4fd4cad175f3beb0"
+    "4fd4cad175f3beb0",
+    "cdd0bcc489603613",
+    "521a88065b43b2d5",
+    "b902aca1dd037795",
+    "678e6d3b080e1204"
   ],
   "recent_titles": [
-    "connections really are all around. just ask muse.",
-    "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.",
     "During initial testing of GPT-6.2 Cyber, @gdb prompted the model to find an exploit in a popular device running up-to-date software.",
     "DEMOCRATS PLAN TO BRING BACK OBAMACARE SUBSIDIES IN THEIR FIRST MONTH IN CONTROL OF CONGRESS: WSJ $OSCR $CI",
     "We built Binary ExploitBench to see how much a security patch reveals. Given only the binaries before and after a fix, GPT-6.2 Cyber developed a working exploit in nearly every case.",
@@ -6153,6 +6151,8 @@
     "The FDA is warning about SharkNinja’s $SN CryoGlow LED face masks following reports of eye damage, vision problems, burns and scarring. The FDA doesn’t yet know what’s causing these injuries or how often they occur. No recall has been announced.",
     "gpt-6.2 cyber is very strong:",
     "Neuralink is many leagues ahead of any other brain interface technology. It is designed to be invisible, flush with your skull and inductively charged, so that no one would know you had one, unless you told them.",
-    "AI workloads continue to evolve. Infrastructure needs to evolve with them."
+    "AI workloads continue to evolve. Infrastructure needs to evolve with them.",
+    "Goldman seems to be catching on to the idea that “software is DEAD” 👀 Long semis & short software is back on deck going into 27 folks… $CRM $NOW $PLTR",
+    "Neuralink Blindsight is ready for the first human implant, just awaiting FDA approval. It is capable of restoring sight to people who are completely blind and has already been working for 5 years in monkeys."
   ]
 }
