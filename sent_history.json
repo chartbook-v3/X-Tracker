@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128562849987588214",
-    "2128571464567947761",
     "2128574875677737452",
     "2128577481846219103",
     "2128571329943334950",
@@ -2999,12 +2997,11 @@
     "2135516318959059256",
     "2135516885139513853",
     "2135502140407689594",
-    "2135516587696546101"
+    "2135516587696546101",
+    "2135513529050386783",
+    "2135517108444488034"
   ],
   "title_hashes": [
-    "78ed48fac2b2c933",
-    "215e27f4aab2f163",
-    "6f54cc517f98028f",
     "2a7359d6f25b6ae0",
     "d55d199ab841a04c",
     "af279a3c74bc2ac0",
@@ -6001,11 +5998,12 @@
     "9ec850542e574ec2",
     "cf40b4b25b333dcd",
     "4f4c8f804876adba",
-    "c43ee33ab48bffec"
+    "c43ee33ab48bffec",
+    "d64a8dc9b9593eee",
+    "f8532c212ad0aa2b",
+    "93a3bfa778328189"
   ],
   "recent_titles": [
-    "Retail investors are trading more than ever: Daily retail turnover in US single stocks has averaged +$15.9 billion so far in 2026, its highest annual reading on record.",
-    "check out more from Tarek on muse network!",
     "Increases in both Starship payload capacity and Starlink satellite bandwidth will take this to ~100Tb/flight in 2028",
     "💾 Demand Uncertainty Raises 2028 #DRAM Price Decline Risk. Consumer devices are near price tolerance limits, and North American CSPs are absorbing Chinese CSPs' demand cuts.",
     "Jensen Huang of $NVDA: i am deeply humbled by his mistakes but k am channeling what I’ve learned into being a better father, husband and leader. And I am 100% BACK.",
@@ -6153,6 +6151,8 @@
     "If you Anthropic’s new Claude Opus 5.6 for pre-training research, you’ll be switched to a weaker model.",
     "KIS: Order cuts in China are currently creating some noise in the memory market. - In past cycles, order cuts by some customers would ease supply tightness, triggering a broader wave of inventory destocking among buyers.",
     "Americans are shopping online more than ever: US nonstore retail sales surged +11.7% YoY in November, to a record $128.9 billion. This marks the largest YoY increase since July 2022, and the 2nd-largest since April 2021.",
-    "All hardware, all software, all services, need to be refreshed/remade in the AI era."
+    "All hardware, all software, all services, need to be refreshed/remade in the AI era.",
+    "Trump on Isreal Eisenkot: He looks like a nice man to me! I hear he's plenty tough, too! No regime change in Iran?",
+    "we've been investing in making GPT-6.3 Astra great for financial services applications, including financial reasoning, research, and judgment:"
   ]
 }
