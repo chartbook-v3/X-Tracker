@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128248903640465600",
     "2128251682588938651",
     "2128255447685599626",
     "2128260277032595489",
@@ -2999,11 +2998,10 @@
     "2135215308105220286",
     "2135213753599984097",
     "2135071851307212970",
-    "2135219403591659608"
+    "2135219403591659608",
+    "2135228681727660306"
   ],
   "title_hashes": [
-    "f7126eec1960484b",
-    "3cc5e84402b1690b",
     "ef50e83f7983463c",
     "530b7459c113c487",
     "5f85e68204c4c505",
@@ -6001,10 +5999,11 @@
     "d153c01a2014319c",
     "fcc7ae4faff4e01a",
     "a3adbb329bfaf690",
-    "87c767da0fd3d736"
+    "87c767da0fd3d736",
+    "0060501af612ced6",
+    "bea9a13e111e103d"
   ],
   "recent_titles": [
-    "We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
     "Partners will be able to use GPT-Ada in Codex, the API, and through our partner platforms. They can also work with our researchers on experiments using models still in development.",
     "We’re sharing more early results from our own usage and from our partners applying GPT-Ada and other in-development frontier capabilities. We gave a Voyager model a written spec and asked it to design a CPU from scratch.",
     "GPT-Ada has gone through our full suite of safety, security, and alignment testing, including with third parties, and comes with built-in safeguards like all of our broadly available models.",
@@ -6153,6 +6152,7 @@
     "💾 Demand Uncertainty Raises 2028 #DRAM Price Decline Risk. Consumer devices are near price tolerance limits, and North American CSPs are absorbing Chinese CSPs' demand cuts.",
     "Jensen Huang of $NVDA: i am deeply humbled by his mistakes but k am channeling what I’ve learned into being a better father, husband and leader. And I am 100% BACK.",
     "Amidst the Lakers blockbuster season, I missed that there’s no sign of any Vision Pro immersive games this season for them or any other team. Weird decision for a device the VR businesses, paid influencers and Reddit says is a huge hit.",
-    "#HBM’s profit share could rebound, helping memory giants cushion the impact of conventional memory price swings."
+    "#HBM’s profit share could rebound, helping memory giants cushion the impact of conventional memory price swings.",
+    "The U.S. House of Representatives has passed a bill aimed at further restricting China's access to advanced AI capabilities."
   ]
 }
