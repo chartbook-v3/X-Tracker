@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128546562112663878",
-    "2128353575755825574",
     "2128544886693736453",
     "2128566267380736350",
     "2128562849987588214",
@@ -2999,13 +2997,11 @@
     "2135430915149201565",
     "2135510416738689175",
     "2135390029140697505",
-    "2135504447056871490"
+    "2135504447056871490",
+    "2135516318959059256",
+    "2135516885139513853"
   ],
   "title_hashes": [
-    "952f15856d4b24e6",
-    "23e8acf797e55b61",
-    "fb20dd1951dc6522",
-    "612cacee0450db64",
     "4b751a172c602660",
     "78ed48fac2b2c933",
     "215e27f4aab2f163",
@@ -6001,11 +5997,13 @@
     "267d44328193a55d",
     "4056d3a1f3b7d9db",
     "0b6d8af4de412c05",
-    "b7ad725f8919ee60"
+    "b7ad725f8919ee60",
+    "48d976100462d9ac",
+    "9ec850542e574ec2",
+    "cf40b4b25b333dcd",
+    "4f4c8f804876adba"
   ],
   "recent_titles": [
-    "Man, it feels so damn good to just write like a madman first thing in the morning before all my ideas evaporate.",
-    "Enterprise software stocks could face another tough year as AI puts pressure on corporate software budgets. Some expect the sell-off to continue in 2027, putting more pressure on software companies to merge or sell to AI firms.",
     "SOUTH KOREA 🇰🇷 JUST RAISED ITS 2027 GDP GROWTH FORECAST TO 3.9% FROM 2.2%, WHICH WOULD BE THE FASTEST GROWTH SINCE 2021",
     "Retail investors are trading more than ever: Daily retail turnover in US single stocks has averaged +$15.9 billion so far in 2026, its highest annual reading on record.",
     "check out more from Tarek on muse network!",
@@ -6153,6 +6151,8 @@
     "The stringent third-party security process is Stripe's own TPRM review. Several hyperscalers and frontier labs have not passed it.",
     "Based on what Trump is saying and what Lutnick said during the Senate hearing, it seems like there is a secret agreement between the US and China that the US won’t impose any further export controls on chips.",
     "OpenAI’s first device is part of a planned hardware lineup that has made some investors nervous as the company approaches a potential IPO. Read more details:",
-    "If you Anthropic’s new Claude Opus 5.6 for pre-training research, you’ll be switched to a weaker model."
+    "If you Anthropic’s new Claude Opus 5.6 for pre-training research, you’ll be switched to a weaker model.",
+    "KIS: Order cuts in China are currently creating some noise in the memory market. - In past cycles, order cuts by some customers would ease supply tightness, triggering a broader wave of inventory destocking among buyers.",
+    "Americans are shopping online more than ever: US nonstore retail sales surged +11.7% YoY in November, to a record $128.9 billion. This marks the largest YoY increase since July 2022, and the 2nd-largest since April 2021."
   ]
 }
