@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128746614563258680",
-    "2128753697047859488",
     "2128517221513326933",
     "2128517543023571214",
     "2128517997191135393",
@@ -2999,13 +2997,11 @@
     "2135793133971792120",
     "2135804887783125390",
     "2135803973450010651",
-    "2135805341401329983"
+    "2135805341401329983",
+    "2135797697374236937",
+    "2135805370060677271"
   ],
   "title_hashes": [
-    "8534f1048a4cd1a4",
-    "c5412976a0d2b9a2",
-    "c4900f761a5e78ba",
-    "ba9ba716b4930ae3",
     "5600d20de2767709",
     "d318b100477c1312",
     "37658162decfd34e",
@@ -6001,11 +5997,13 @@
     "d31d472053c0fb0e",
     "c65e3ca57b0db413",
     "0c98190dbed605d7",
-    "4100baabfb12b3ef"
+    "4100baabfb12b3ef",
+    "e7f5e221052ebeb2",
+    "406f409f478c5d45",
+    "662e7f0dc67663ea",
+    "8594e4f1dfa5ba66"
   ],
   "recent_titles": [
-    "Brookfield is selling a 90% stake in three Pennsylvania hydropower plants for about $3 billion, a year after $GOOGL signed 20-year power agreements with two of them.",
-    "The largest U.S. power grid just fell 16,313 megawatts short of its target, roughly the capacity of 16 nuclear reactors. That's even at record prices, in a $16.2 billion auction to secure electricity for 67 million Americans.",
     "We have a Model Training Teammate now in Perplexity.",
     "Santa isn’t coming",
     "How did I ever live without the Apple Cloth. Next 1B business for Apple.",
@@ -6153,6 +6151,8 @@
     "Reasoning meets sound. GPT-Ada can match sound effects to the action on screen, down to the timing and physics of each movement. Artists can use prompts to experiment with different sounds, then fine-tune individual details by hand.",
     "Altimeter CEO Brad Gerstner told CNBC his fund BOUGHT BACK into CoreWeave $CRWV and added to its Nvidia $NVDA position after both stocks got “too cheap to ignore.”",
     "Ada-human collabs on animation:",
-    "Just three Starship early production flights, carrying about half standard load, exceeded payload to orbit of all other rockets, apart from Falcon"
+    "Just three Starship early production flights, carrying about half standard load, exceeded payload to orbit of all other rockets, apart from Falcon",
+    "From breaking the exascale barrier to opening new frontiers in AI-powered science.",
+    "This S&P downgrade is another headwind to Nvidia's willingness and ability to continue playing the role of \"AI's central bank.\" This will likely result in greater dispersion over time in the funding conditions of AI-related companies."
   ]
 }
