@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2128860558334279763",
-    "2128863166427783492",
-    "2128852934251217289",
     "2128865683492450607",
     "2128867034301694144",
     "2128868427930472734",
@@ -2999,15 +2996,12 @@
     "2135850454823104718",
     "2135843138275352797",
     "2135747133496086654",
-    "2135854034812878911"
+    "2135854034812878911",
+    "2135746011565863218",
+    "2135727561019731997",
+    "2135856467228156409"
   ],
   "title_hashes": [
-    "9de71fcae6d36619",
-    "78d901127b3c545d",
-    "cdc1af692641dc43",
-    "52336bf9c0985e35",
-    "8cf37afa7fc47e51",
-    "4e55467625db5be2",
     "a91ae792eceb7150",
     "1ff53e9b010d9ae4",
     "a645544a18055d6d",
@@ -6001,12 +5995,15 @@
     "6746158f6a4480f8",
     "e54148dab7ba09dd",
     "3466c274cf393521",
-    "dcdfbbc1d092a81c"
+    "dcdfbbc1d092a81c",
+    "65bc2440678b0aee",
+    "845a4beebcc56109",
+    "32d5d1f297deaa49",
+    "27a6a0a69c3319fd",
+    "16e6ca27f7b102dd",
+    "1a62ddc74b16bc93"
   ],
   "recent_titles": [
-    "Really fun experiment. The dialog is pretty accurate informative. My voice (and accent) are faithfully reproduced.",
-    "Trump on the AI chip export bill: \"That could drive these stocks down very substantially, which isn't good for us because we're making chips.\"",
-    "Kioxia CEO: We’re in talks with customers about NAND supply volumes for 2029 and 2030 Kioxia CEO: We cannot rule out slowing the pace of NAND CapEx",
     "Legal teams are measuring AI’s value by how much work they can handle, how quickly they can turn it around and how much time they can spend on strategic deals, says @WeAreLegora Chief Legal Officer Erika Fisher.",
     "The Information | TITV | December 22, 2026",
     "Robinhood $HOOD expects all crypto on its platform to be quantum-resistant by the end of 2027. By March 31, it'll upgrade its systems and move customers' Bitcoin & Ethereum to safer addresses.",
@@ -6153,6 +6150,9 @@
     "From a guide to raising kids in the AI age to a 400-year history of the yakuza, here are 20 great books to read over the holidays. Full guide:",
     "Tom Lee responds to this criticism that he’s getting rich while $BMNR is getting crushed.",
     "Huawei, I repeat, *Huawei* said that selling older GPUs to China was slowing them down. The Chinese labs said that selling older GPUs to China was slowing Huawei down.",
-    "Trump says the U.S. 🇺🇸 and China 🇨🇳 will “avoid further escalation” during their trade truce, which runs through July 10."
+    "Trump says the U.S. 🇺🇸 and China 🇨🇳 will “avoid further escalation” during their trade truce, which runs through July 10.",
+    "Economically irrelevant for Nvidia at worst. At best, shifting wafer allocation from lower ASP, lower margin RTX 6000s to Rubins could be economically advantageous to them.",
+    "No - I don’t benefit in any way personally or professionally from China investments or sales and nor do I take money directly or indirectly from the CCP or via its grace. Can just look at the 13f. First time for everything.",
+    "Trump says the U.S. will keep its most advanced chips, like $NVDA's Blackwell, and sell chips “at a little bit lower level” worldwide."
   ]
 }
