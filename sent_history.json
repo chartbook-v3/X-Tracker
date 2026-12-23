@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128582563128385672",
-    "2128597342056014012",
     "2128604032272883998",
     "2128591952270729370",
     "2128597722643251458",
@@ -2999,13 +2997,11 @@
     "2135539976330977712",
     "2135538139204829592",
     "2135450427122500071",
-    "2135435218940985479"
+    "2135435218940985479",
+    "2135547131109036265",
+    "2135540982674260262"
   ],
   "title_hashes": [
-    "b5a2e502348106d7",
-    "cb33bccad48bf9d7",
-    "491ea78acf9d8d22",
-    "6e42a24e1c84e6d6",
     "8331d15fbab5fcad",
     "cfacf063a44289dc",
     "ca2bc77add7290ba",
@@ -6001,11 +5997,13 @@
     "ea7e1b95891023b3",
     "56b411bea4b91a0b",
     "b5d848812eb9b851",
-    "4646c14fdfea3b59"
+    "4646c14fdfea3b59",
+    "54190df9629b2da9",
+    "30c231e26c2fba22",
+    "aacc133460a6ddd2",
+    "2a72aa331501a73f"
   ],
   "recent_titles": [
-    "YMTC is offloading it",
-    "$INTC SECURES AI CHIP COMMITMENTS WORTH UP TO $22 BILLION IN CHINA ByteDance, Alibaba and Tencent are among Chinese companies that have committed to buying more than 2 million Intel Crescent Island AI chips, Reuters reports.",
     "NVIDIA SUPPLIER IBIDEN IS NEARLY FULLY BOOKED THROUGH 2035 Japan’s Ibiden, which makes the substrates that connect AI chips to circuit boards inside servers, says the earliest it can accommodate new customers is 2035.",
     "According to Korean media reports, Samsung is working with Broadcom on panel-level packaging (PLP).",
     "$NVDA CEO Jensen Huang says he and the board developed an “interim chief operating team” in case he’s suddenly unable to lead. The team would keep Nvidia running and deliver quarterly results “without missing a heartbeat.”",
@@ -6153,6 +6151,8 @@
     "Trump on the AI chip export bill: \"That could drive these stocks down very substantially, which isn't good for us because we're making chips.\"",
     "Kioxia CEO: We’re in talks with customers about NAND supply volumes for 2029 and 2030 Kioxia CEO: We cannot rule out slowing the pace of NAND CapEx",
     "Legal teams are measuring AI’s value by how much work they can handle, how quickly they can turn it around and how much time they can spend on strategic deals, says @WeAreLegora Chief Legal Officer Erika Fisher.",
-    "The Information | TITV | December 22, 2026"
+    "The Information | TITV | December 22, 2026",
+    "Robinhood $HOOD expects all crypto on its platform to be quantum-resistant by the end of 2027. By March 31, it'll upgrade its systems and move customers' Bitcoin & Ethereum to safer addresses.",
+    "Why does the fight over Anthropic’s Claude limits feel so high-stakes to both sides? “Anthropic is talking about these models and these capabilities are so dangerous."
   ]
 }
