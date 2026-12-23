@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128648895085555964",
     "2128626345533948243",
     "2128536743968473448",
     "2128655272940101676",
@@ -2999,11 +2998,10 @@
     "2135495321727721555",
     "2135519914299359625",
     "2135616438014460124",
-    "2135623994590024162"
+    "2135623994590024162",
+    "2135631495133802642"
   ],
   "title_hashes": [
-    "3513ed092364364c",
-    "78c75e2ef00766bc",
     "7fb6d6c37c192370",
     "94346dff96691949",
     "c06d47e4202f4db6",
@@ -6001,10 +5999,11 @@
     "228f76dd9a05715d",
     "16ddc3bbffbed81a",
     "1a43187e805b8b38",
-    "1a437668154022d2"
+    "1a437668154022d2",
+    "4fa928ebe8d26727",
+    "0d88fbabf73db7a1"
   ],
   "recent_titles": [
-    "$NVDA CEO Jensen Huang says there’s a misconception that he makes all the decisions at Nvidia, when in reality, the 60 executives on his management team make most of their decisions independently. He calls Nvidia a “CEO-cultivating organization.”",
     "U.S. CRUDE OIL JUMPS 3.5% 🛢️ Iran’s Revolutionary Guard Navy says 4 tankers caught fire following explosions near the Strait of Hormuz this morning. That hasn't been confirmed yet.",
     "Wishing everyone a happy, healthy, and safe New Year! 🎉",
     "More context from @AravSrinivas via @OtherSider59",
@@ -6153,6 +6152,7 @@
     "Of course. That doesn't mean they have human-level intelligence. They are superhuman in some domains (an increasingly large number, thankfully).",
     "This was done by Gradium. I did nothing.",
     "【DRAM Selling Pressure Mounts as DDR5 2Gx8 Spot Prices Slide 16% Since Early December】 In late December, pressure from year-end financial settlements and inventory clearance among some sellers has led spot buyers to anticipate further price decline",
-    "【NAND Spot Market Shows Signs of Bottoming as 512Gb TLC Wafer Prices Fall from US$22 to US$9】 The spot market shows signs of bottoming after earlier panic selling. 512Gb wafer prices have fallen from a high of US$22 to around US$9."
+    "【NAND Spot Market Shows Signs of Bottoming as 512Gb TLC Wafer Prices Fall from US$22 to US$9】 The spot market shows signs of bottoming after earlier panic selling. 512Gb wafer prices have fallen from a high of US$22 to around US$9.",
+    "Today's Key Events (All EST) — 12/23/2026 07:00: US MBA Mortgage Applications 08:30: US Durable Goods Orders 08:30: US PCE Price Index 08:30: US Initial Jobless Claims 08:30: US Final GDP q/q 10:00: US New Home Sales 13:00: US Baker Hughes T"
   ]
 }
