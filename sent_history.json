@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128868427930472734",
     "2128870033157738777",
     "2128879171405258983",
     "2128881113292476764",
@@ -2999,11 +2998,10 @@
     "2135727561019731997",
     "2135856467228156409",
     "2135816114085204176",
-    "2135725733221974134"
+    "2135725733221974134",
+    "2135506833104400860"
   ],
   "title_hashes": [
-    "4960355d1dce063e",
-    "7807dd91dfb13e78",
     "587c64a94842f6f9",
     "d91f6d8710b12bab",
     "f691e724f3318a9f",
@@ -6001,10 +5999,11 @@
     "3228d842a8e1d7a2",
     "515008987c76c5ca",
     "f847c45eca6d1057",
-    "72d315982e477c1b"
+    "72d315982e477c1b",
+    "d13d6950f72193df",
+    "4f26ca0992b741f7"
   ],
   "recent_titles": [
-    "Robinhood $HOOD expects all crypto on its platform to be quantum-resistant by the end of 2027. By March 31, it'll upgrade its systems and move customers' Bitcoin & Ethereum to safer addresses.",
     "Why does the fight over Anthropic’s Claude limits feel so high-stakes to both sides? “Anthropic is talking about these models and these capabilities are so dangerous.",
     "2027 will be super weird",
     "Larger dies strain yields, pushing networking #ASICs toward #Chiplets.",
@@ -6153,6 +6152,7 @@
     "No - I don’t benefit in any way personally or professionally from China investments or sales and nor do I take money directly or indirectly from the CCP or via its grace. Can just look at the 13f. First time for everything.",
     "Trump says the U.S. will keep its most advanced chips, like $NVDA's Blackwell, and sell chips “at a little bit lower level” worldwide.",
     "Training and encoder to produce representations of input samples without reconstruction (AKA joint embedding architectures),and without supervision, is a very, very old idea. There are numerous ways to do this.",
-    "Timing is everything in life. This was just the wrong timing. I oppose both this *and* the CCP in every way."
+    "Timing is everything in life. This was just the wrong timing. I oppose both this *and* the CCP in every way.",
+    "Batch and prompt caching stack. Batch cuts per-token rates by 50%, and on most major providers batch cached reads cost 50% less than standard cached reads. Bundling requests with a shared prefix keeps caches warm across the job."
   ]
 }
