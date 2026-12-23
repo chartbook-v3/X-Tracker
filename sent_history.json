@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128634289826988095",
     "2128293821943562597",
     "2128636020346483147",
     "2128640290038669466",
@@ -2999,11 +2998,10 @@
     "2135578200243831117",
     "2135582665231450118",
     "2135581938681303060",
-    "2135591518824169605"
+    "2135591518824169605",
+    "2135597949434618176"
   ],
   "title_hashes": [
-    "2fa6788dde13d7d9",
-    "29e67f1b168b8f11",
     "93a897800ad4a31c",
     "44e4eab339dd4109",
     "14d5238e8a4465e8",
@@ -6001,10 +5999,11 @@
     "85b7d657e4150a7d",
     "392dc0ec39a32dd2",
     "451d41a25ad3dd72",
-    "21484da954572dfd"
+    "21484da954572dfd",
+    "41a61f65648321f9",
+    "9adae583430b9c04"
   ],
   "recent_titles": [
-    "$NVDA CEO Jensen Huang told @NoPriorsPod that Nvidia has hired intelligence veterans for the first time and plans to expand the team.",
     "CHIP & AI STOCKS ARE TRADING LOWER THIS MORNING: NASDAQ -1.2% S&P 500 -0.4% $LRCX -6.6% $AMD -5.7% $DELL -5.5% $NVDA -5.3% $ASML -4.8% $TSM -4.5% $MU -4.5% $INTC -4.0% $CRWV -4.0% $AVGO -3.9%",
     "Love seeing senior Anthropic team members call out Senators for obviously *terrible* AI policy ideas.",
     "#Samsung’s 2nm #Exynos 2700 is official! New side-by-side packaging cuts thermal resistance by up to 20%. But what about memory?",
@@ -6153,6 +6152,7 @@
     "Can we get @CommunityNotes on this FUD? And on the @nytimes that needs to add and editorial edition pointing out their mistaken information ?",
     "Beijing is reportedly taking stock of #CXMT and #YMTC’s #DUV equipment and critical spare parts amid tightening export controls. Can their existing reserves sustain their ambitious expansion plans?",
     "Death, Taxes, and Printing Money...",
-    "With this @nytimes NVIDIA FUD Intel and AMD right now."
+    "With this @nytimes NVIDIA FUD Intel and AMD right now.",
+    "It makes me sad to think about all the people in my grandpa’s generation who won’t get to see AGI. If only they’d held on for a few more years, maybe we could’ve figured something out."
   ]
 }
