@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128618822261243933",
     "2128614053752770658",
     "2128632619307045194",
     "2128633482310262811",
@@ -2999,11 +2998,10 @@
     "2135566533699236190",
     "2135567485671751917",
     "2135567734645862561",
-    "2135579452675674192"
+    "2135579452675674192",
+    "2135578200243831117"
   ],
   "title_hashes": [
-    "0f8bbbd60718f0db",
-    "3cbec73bf8309cb9",
     "cb2490edbb3e04f3",
     "3a4a64d960479bac",
     "06a9727fd1333fda",
@@ -6001,10 +5999,11 @@
     "37f67cb76f0f309c",
     "f2398b6dd96de57a",
     "e3fab00756d291b3",
-    "7d5f8b43a8e306b5"
+    "7d5f8b43a8e306b5",
+    "ebd94c6b117373c0",
+    "85b7d657e4150a7d"
   ],
   "recent_titles": [
-    "This is a bit of a tangent, but I recently heard an interesting take from an expert. They brought up GPT-6.3 Astra and made the following point.",
     "Anthropic expects AI to be able to build and improve future versions of itself as early as summer 2027, the FT reports, citing internal projections.",
     "The FDA has granted priority review to Moderna $MRNA and Merck’s $MRK personalized mRNA cancer vaccine for melanoma, with a decision expected by June 28, 2027.",
     "Anthropic $ANT says it successfully tested a 14-day \"speed limit\" on AI self-improvement Just 0.3% of its new model's compute use went to building more capable AI, DOWN from about 12% for its last model",
@@ -6153,6 +6152,7 @@
     "Another misleading NYT hit piece. The chips found in Iranian drones are Jetson Orin and Jetson Thor — mass-market commercial items you can buy on Amazon, eBay, and other retail outlets.",
     "The US stock market is in its own league. Total public equity market capitalization of the US stock market is up to $76.3 trillion. This is nearly 4 times the size of developed Europe's market and almost 4 times China and Hong Kong combined.",
     "Human output bandwidth a extremely low",
-    "What you can create with Perplexity using agent swarms that can rent cloud GPUs is Unreal. This combines the best of Opus 5.6 and Astra 6.3 inside Perplexity Computer connected to cloud GPUs."
+    "What you can create with Perplexity using agent swarms that can rent cloud GPUs is Unreal. This combines the best of Opus 5.6 and Astra 6.3 inside Perplexity Computer connected to cloud GPUs.",
+    "Can we get @CommunityNotes on this FUD? And on the @nytimes that needs to add and editorial edition pointing out their mistaken information ?"
   ]
 }
