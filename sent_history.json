@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128621598852649293",
-    "2128621937421136278",
     "2128549880666661150",
     "2128621693795205176",
     "2128618822261243933",
@@ -2999,13 +2997,11 @@
     "2135405231412277756",
     "2135555043671540001",
     "2135562065960137127",
-    "2135563076351185127"
+    "2135563076351185127",
+    "2135566533699236190",
+    "2135567485671751917"
   ],
   "title_hashes": [
-    "75c46a1bc61dd4d7",
-    "de820372c01ccfe3",
-    "cb9dbf8fcf68c6c5",
-    "e017c05607413d3e",
     "60a77fb7888a7ee1",
     "2fc0361b8b5eb854",
     "0f8bbbd60718f0db",
@@ -6001,11 +5997,13 @@
     "3aa322ad81fa2a2d",
     "66283cc080b9e62f",
     "a5aff5910b34077b",
-    "f444c359159cfcc6"
+    "f444c359159cfcc6",
+    "d6f50c42ed25f168",
+    "211b3141211abb4b",
+    "37f67cb76f0f309c",
+    "f2398b6dd96de57a"
   ],
   "recent_titles": [
-    "Jensen Huang’s first podcast interview since his reinstatement as Nvidia CEO just dropped on @NoPriorsPod with @saranormous and @GavinSBaker.",
-    "“I’m 100% back,” Jensen Huang said following his reinstatement as Nvidia CEO. Huang says he’s determined to become “the best father I can be, the best husband I can be, and the best leader I can be.”",
     "The EU 🇪🇺 says it’s ready to take “necessary steps” to protect its interests against a U.S. chip bill that could restrict $ASML’s sales to China, Reuters reports.",
     "$NVDA CEO Jensen Huang says general-purpose AI models like those from OpenAI and Anthropic “can’t compete” with what he calls “super specialized intelligence” on specific tasks.",
     "This is a bit of a tangent, but I recently heard an interesting take from an expert. They brought up GPT-6.3 Astra and made the following point.",
@@ -6153,6 +6151,8 @@
     "Larger dies strain yields, pushing networking #ASICs toward #Chiplets.",
     "BREAKING: US import prices for computers, peripherals, and semiconductors surged +31.1% YoY in November, the largest annual increase on record in data going back to the 1990s. This also marks their 3rd consecutive YoY increase of at least +20.0%.",
     "Doesn’t sound like the humans are fully in control",
-    "SpaceX began with a Mariachi Band party"
+    "SpaceX began with a Mariachi Band party",
+    "Another misleading NYT hit piece. The chips found in Iranian drones are Jetson Orin and Jetson Thor — mass-market commercial items you can buy on Amazon, eBay, and other retail outlets.",
+    "The US stock market is in its own league. Total public equity market capitalization of the US stock market is up to $76.3 trillion. This is nearly 4 times the size of developed Europe's market and almost 4 times China and Hong Kong combined."
   ]
 }
