@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128574875677737452",
-    "2128577481846219103",
     "2128571329943334950",
     "2128346455891222668",
     "2128580034936087028",
@@ -2999,12 +2997,11 @@
     "2135502140407689594",
     "2135516587696546101",
     "2135513529050386783",
-    "2135517108444488034"
+    "2135517108444488034",
+    "2135506808592818628",
+    "2135519650092114033"
   ],
   "title_hashes": [
-    "2a7359d6f25b6ae0",
-    "d55d199ab841a04c",
-    "af279a3c74bc2ac0",
     "e0dcb2ad780a8400",
     "58d77a9610720062",
     "a8b34df693842ace",
@@ -6001,11 +5998,12 @@
     "c43ee33ab48bffec",
     "d64a8dc9b9593eee",
     "f8532c212ad0aa2b",
-    "93a3bfa778328189"
+    "93a3bfa778328189",
+    "a21456b64413be78",
+    "7f737a3ae82927d5",
+    "30f633f146833026"
   ],
   "recent_titles": [
-    "Increases in both Starship payload capacity and Starlink satellite bandwidth will take this to ~100Tb/flight in 2028",
-    "💾 Demand Uncertainty Raises 2028 #DRAM Price Decline Risk. Consumer devices are near price tolerance limits, and North American CSPs are absorbing Chinese CSPs' demand cuts.",
     "Jensen Huang of $NVDA: i am deeply humbled by his mistakes but k am channeling what I’ve learned into being a better father, husband and leader. And I am 100% BACK.",
     "Amidst the Lakers blockbuster season, I missed that there’s no sign of any Vision Pro immersive games this season for them or any other team. Weird decision for a device the VR businesses, paid influencers and Reddit says is a huge hit.",
     "#HBM’s profit share could rebound, helping memory giants cushion the impact of conventional memory price swings.",
@@ -6153,6 +6151,8 @@
     "Americans are shopping online more than ever: US nonstore retail sales surged +11.7% YoY in November, to a record $128.9 billion. This marks the largest YoY increase since July 2022, and the 2nd-largest since April 2021.",
     "All hardware, all software, all services, need to be refreshed/remade in the AI era.",
     "Trump on Isreal Eisenkot: He looks like a nice man to me! I hear he's plenty tough, too! No regime change in Iran?",
-    "we've been investing in making GPT-6.3 Astra great for financial services applications, including financial reasoning, research, and judgment:"
+    "we've been investing in making GPT-6.3 Astra great for financial services applications, including financial reasoning, research, and judgment:",
+    "The OpenRouter Batch API has processed 984.6M requests and 3.10T tokens across 137 models and 13 providers since our September beta.",
+    "I just booked my flights to Hefei and Shenzhen! I’ll be there in late January."
   ]
 }
