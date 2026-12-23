@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128851047166996592",
     "2128852615861879020",
     "2128844311580303532",
     "2128853757396144327",
@@ -2999,11 +2998,10 @@
     "2135849454976811128",
     "2135850216113004775",
     "2135850050165014921",
-    "2135851485993054334"
+    "2135851485993054334",
+    "2135852122466083142"
   ],
   "title_hashes": [
-    "48bf4fc5dc00058a",
-    "0ac7e1953590d811",
     "1395ff75e5bb006e",
     "f6ffe2b1f46dbcdb",
     "cb9de07c7b12791c",
@@ -6001,10 +5999,11 @@
     "709e1a4f41277cef",
     "968424704a91b1b0",
     "b6a0427812655bfa",
-    "ef01d50645aae8c3"
+    "ef01d50645aae8c3",
+    "6c224db7aed5a532",
+    "06d1be0ea651d8db"
   ],
   "recent_titles": [
-    "Markets are a game of expectations versus reality.",
     "Will OpenAI and Anthropic stop releasing their best AI models?",
     "Wall Street has been getting creative in putting together complex megafinancings to purchase the chips used by major AI companies.",
     "JIM CRAMER'S 5 STOCKS TO GIVE YOUR KIDS FOR CHRISTMAS 🎁 1. SPACEX 2. ANTHROPIC 3.",
@@ -6153,6 +6152,7 @@
     "TRUMP ON IRAN: \"HOPEFULLY THEY'LL BEHAVE, OTHERWISE WE'LL JUST FINISH IT OFF. THEY'RE AT THE END OF THE LINE\"",
     "TRUMP ON THE $1.4 TRILLION FARM BILL HE'S ABOUT TO SIGN: \"I NEVER HEARD THAT. IF I HEARD THAT, I PROBABLY WOULDN'T HAVE APPROVED IT. THAT'S A LOT\" HE SAYS HE JUST SAW THE PRICE ON TV",
     "Why won't Jensen Huang name a successor at Nvidia? \"I don't understand why you couldn't, you know, tell the board very privately. Look, if anything happens to me, here's a name.",
-    "Trump on AI: “It’s not artificial. It’s super. It’s too super sometimes."
+    "Trump on AI: “It’s not artificial. It’s super. It’s too super sometimes.",
+    "Trump just told Commerce Secretary Howard Lutnick the stock market went “up 2,000 points since you testified... it went up like a rocket.” He says CNBC called it the “Lutnick bounce.”"
   ]
 }
