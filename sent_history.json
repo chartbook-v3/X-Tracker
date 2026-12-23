@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128697704825987218",
-    "2128702177032159501",
     "2128699528920371393",
     "2128718691068231761",
     "2128714546273726913",
@@ -2999,13 +2997,11 @@
     "2135730539675996460",
     "2135732098883604872",
     "2135730540900692023",
-    "2135733392922853391"
+    "2135733392922853391",
+    "2135732062552560042",
+    "2135733117952438341"
   ],
   "title_hashes": [
-    "3eb21c428a5cb07d",
-    "333eab369f5dadd0",
-    "91fec8b8198b53ed",
-    "f47a2931da7093af",
     "a74816dd29a8b157",
     "ada3425bca1bb50d",
     "a423ec2dafde5613",
@@ -6001,11 +5997,13 @@
     "a983d30e6968531b",
     "c492a999f550324d",
     "303985da18d45adc",
-    "470188813fd25e6b"
+    "470188813fd25e6b",
+    "f41bed78b37c4ff4",
+    "6006398580f4b4e4",
+    "8a4acf143acf798a",
+    "4947279b6489abe0"
   ],
   "recent_titles": [
-    "Today would be the 16th time this year that chip stocks dropped 5% or more in a single day. It's the most in any year since the dot-com crash. Interestingly, the semiconductor index $SOX is still up 35% this year.",
-    "History points to a strong 2027: The S&P 500 has returned +14.0% on average in Year 3 of the Presidential cycle since 1928, the strongest performance of any year. The index has finished higher in 19 of the 24 pre-election years, or 79.2% of the time.",
     "Perplexity Teammates for Legal can monitor slack channels, and continuously monitor changes to documents, do redlines and handle contracts end to end.",
     "So, Model 7 is the Mythos variant 🤔",
     "Open-source AI is essential for cybersecurity, episode 1001:",
@@ -6153,6 +6151,8 @@
     "BREAKING: US November PCE inflation, the Fed's preferred inflation metric, comes in at 3.8%, its 2nd-highest level since April 2023. Core PCE inflation rose to 3.4%, above expectations of 3.3%.",
     "SOFTBANK CEO SEES $25 TRILLION IN ANNUAL PROFITS FROM AI & ROBOTICS BY 2040 Asked whether AI will ever make enough money to pay for all the chips and data centers, Masayoshi Son replied, “I definitely think so.” He expects the industry to gro",
     "In terms of the “word for 2026” for the global economy and markets, it’s actually three at this end: resilience, volatility, and dispersion. • Resilience: The US-led global economy proved impressively resilient in the face of one adverse exogenous shock after anot",
-    "ALTRIA $MO & JAPAN TOBACCO JUST MADE THEIR \"BEST & FINAL\" BID FOR BRITAIN'S 🇬🇧 IMPERIAL BRANDS, WORTH UP TO $40 BILLION"
+    "ALTRIA $MO & JAPAN TOBACCO JUST MADE THEIR \"BEST & FINAL\" BID FOR BRITAIN'S 🇬🇧 IMPERIAL BRANDS, WORTH UP TO $40 BILLION",
+    "The core PCE price index rose 0.25% in November (3% annualized rate), pushing the 12-month reading to 3.4%, a three year high.",
+    "The main takeaways from the just-released US economic data: Core PCE inflation came in line with consensus forecasts, while headline inflation was slightly hotter. The labor market remains robust, as does personal spending."
   ]
 }
