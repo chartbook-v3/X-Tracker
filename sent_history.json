@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128698021462286458",
     "2128698636259270657",
     "2128699063738540294",
     "2128697704825987218",
@@ -2999,11 +2998,10 @@
     "2135726823795527892",
     "2135729955170623536",
     "2135730130697994664",
-    "2135730539675996460"
+    "2135730539675996460",
+    "2135732098883604872"
   ],
   "title_hashes": [
-    "25a6f08c9a60d873",
-    "d52f0982bfb87d92",
     "e5465eb433beddfb",
     "4f855a35fa0c7df8",
     "879a171fa3c5b00b",
@@ -6001,10 +5999,11 @@
     "253cb9405be4ec34",
     "6460679987bcd292",
     "01800c89faa4b1e7",
-    "fb530f5aadcf535e"
+    "fb530f5aadcf535e",
+    "9e4b96c11045fd39",
+    "a983d30e6968531b"
   ],
   "recent_titles": [
-    "$GOOGL’s Waymo just released its 2026 numbers - 420M+ lifetime driverless miles - 7,000+ vehicles in its fleet - 15 cities, up from 5 a year ago - 925,000+ weekly rides, up from 400K+ in Feb",
     "Tesla went from zero to 2M cars/year, SpaceX delivers ~90% of total Earth payload to orbit and will soon exceed 2M phased array Starlink terminals per month",
     "These posts are so value-destructive for Anthropic. And obviously terrible for the country.",
     "Today would be the 16th time this year that chip stocks dropped 5% or more in a single day. It's the most in any year since the dot-com crash. Interestingly, the semiconductor index $SOX is still up 35% this year.",
@@ -6153,6 +6152,7 @@
     "A near-record 121 million Americans are traveling for the holidays, and today should be one of the busiest days, AAA says Here's when traffic is expected to peak today, with some drives taking up to 155% longer than usual, and the best and worst times to driv",
     "US PCE / GDP DATA: Core PCE YoY: 3.4% (Est. 3.4%, Prior 3.3%) Core PCE MoM: 0.2% (Est. 0.2%, Prior 0.3%) PCE YoY: 3.8% (Est.",
     "Initial Claims: 181K (Est. 190K, Prior 181K) Continuing Claims: 1.652M (Prior 1.671M) Durable Goods MoM: -1.6% (Est. -0.7%, Prior 0.1%) Ex-Transport MoM: -0.2% (Est. 0.4%, Prior 0.5%) Core Capital Goods MoM: -1.5% (Prior 1.1%)",
-    "BREAKING: US November PCE inflation, the Fed's preferred inflation metric, comes in at 3.8%, its 2nd-highest level since April 2023. Core PCE inflation rose to 3.4%, above expectations of 3.3%."
+    "BREAKING: US November PCE inflation, the Fed's preferred inflation metric, comes in at 3.8%, its 2nd-highest level since April 2023. Core PCE inflation rose to 3.4%, above expectations of 3.3%.",
+    "SOFTBANK CEO SEES $25 TRILLION IN ANNUAL PROFITS FROM AI & ROBOTICS BY 2040 Asked whether AI will ever make enough money to pay for all the chips and data centers, Masayoshi Son replied, “I definitely think so.” He expects the industry to gro"
   ]
 }
