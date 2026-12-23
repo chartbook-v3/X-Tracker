@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128768075621409189",
     "2128769332998267367",
     "2128772334953910486",
     "2128791297641312704",
@@ -2999,11 +2998,10 @@
     "2135811702771835382",
     "2135812276401909928",
     "2135819821530882557",
-    "2135796652879552550"
+    "2135796652879552550",
+    "2135820261102370913"
   ],
   "title_hashes": [
-    "6b4439c5f6796e11",
-    "a9c91ea7bfee5ba8",
     "0e8c850e20b70e98",
     "eb7b258b1290fba3",
     "839252e4135eaf63",
@@ -6001,10 +5999,11 @@
     "f5cb45d8e52a1dc1",
     "7a5bcb3ad842479c",
     "ffd16212e985c1f8",
-    "765054dd2ab1081a"
+    "765054dd2ab1081a",
+    "47c67d307a3a0084",
+    "0a6a603ff377b7e6"
   ],
   "recent_titles": [
-    "The stringent third-party security process is Stripe's own TPRM review. Several hyperscalers and frontier labs have not passed it.",
     "Based on what Trump is saying and what Lutnick said during the Senate hearing, it seems like there is a secret agreement between the US and China that the US won’t impose any further export controls on chips.",
     "OpenAI’s first device is part of a planned hardware lineup that has made some investors nervous as the company approaches a potential IPO. Read more details:",
     "If you Anthropic’s new Claude Opus 5.6 for pre-training research, you’ll be switched to a weaker model.",
@@ -6153,6 +6152,7 @@
     "Must watch interview by Brad Gerstner for Anthropic and OpenAI investors: *AI REGULATION: CITES ROBUST REGULATORY ENVIRONMENT IN WASHINGTON *COMMERCE DEPT: OVERSEES AI MODELS PRIOR TO PUBLIC RELEASE *STRONG COOP",
     "*GERSTNER: NEVER COUNT ELON MUSK OUT IN THE AI RACE *GERSTNER: I HAVE TO GIVE ELON HIS FLOWERS $SPCX",
     "Americans are more invested in stocks than ever: The median value of US consumers' stock market investments is up to a record $354,000. These investments include single stocks, mutual funds, and retirement accounts such as 401(k)s or IRAs.",
-    "Watch Gemini Live Duplex 1 play GeoGuessr live with @jjacky on OpenRouter’s Realtime API. It got within 2.5 miles of a rural road in Japan by reading the trees, roofs and road signs. Here’s how we built it:"
+    "Watch Gemini Live Duplex 1 play GeoGuessr live with @jjacky on OpenRouter’s Realtime API. It got within 2.5 miles of a rural road in Japan by reading the trees, roofs and road signs. Here’s how we built it:",
+    "Wall Street is pouring billions into financing the chips that power AI."
   ]
 }
