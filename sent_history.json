@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128653373792719123",
     "2128653380184936670",
     "2128653377081135347",
     "2128653384119161209",
@@ -2999,11 +2998,10 @@
     "2135786262237987205",
     "2135786392093675857",
     "2135774946635005985",
-    "2135793003688288338"
+    "2135793003688288338",
+    "2135793171737215448"
   ],
   "title_hashes": [
-    "d048fec307aba358",
-    "90bc5050f11281fe",
     "979116e5037e033d",
     "54942ab93bd5f94e",
     "ebe271097bd2087f",
@@ -6001,10 +5999,11 @@
     "6e2f767a11b77f41",
     "84455d3e78df7499",
     "6c330120f8b1022f",
-    "e69210ef10a04e62"
+    "e69210ef10a04e62",
+    "730d03557841eb39",
+    "b86c0a879810b35d"
   ],
   "recent_titles": [
-    "Today marks the first time in history that an orbital rocket has been recovered in its entirety!! Both ship and booster are in good shape and will be reflown.",
     "ChatGPT for Financial Services just got a big upgrade, pairing GPT-6.3 Astra’s stronger financial reasoning with new tools for investment research and analysis.",
     "The AI datacenter power chain will be a key theme we will analyze in 2027. We are early innings in true rack scale datacenter architecture design and all MW are not equal. A differentiated MW =$$.",
     "We’ve added two new datasets to ChatGPT for Financial Services. Compare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations.",
@@ -6153,6 +6152,7 @@
     "BREAKING: Bitcoin is down -43% so far in Q4 2026, on track for its worst quarterly performance since Q2 2022. This follows a +43% gain in Q3, its best quarterly performance since Q4 2024. Bitcoin has now closed lower in 4 of the last 5 quarters.",
     "Tesla $TSLA just DELIVERED its first Cybercab to a customer, and the car drove itself there from the factory in Austin. It has no steering wheel and no pedals. It costs $29,990, plus a required $299 a month.",
     "This is really a core part of chip wars. China is accelerating the acquisition of lithography capacity precisely as the US moves to constrain the productive life of that capacity.",
-    "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models."
+    "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.",
+    "GPT-Ada can use code to simulate how objects move and interact, even as they break apart. As this space station tumbles through Jupiter’s clouds, watch the joint flash red. The sail’s motion at the moment it breaks free determines how it spins away."
   ]
 }
