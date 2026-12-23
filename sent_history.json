@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128584872960888950",
     "2128584877616533619",
     "2128584875733385289",
     "2128584880418324604",
@@ -2999,11 +2998,10 @@
     "2135763670911369289",
     "2135769855626531288",
     "2135770588623114351",
-    "2135754177779585307"
+    "2135754177779585307",
+    "2135773775983702097"
   ],
   "title_hashes": [
-    "afc373d642490a26",
-    "b99b4f0d3e21347d",
     "1dbd433c7c609ccd",
     "7b3c83c4dbd6a6d5",
     "9d2749acdbe57be5",
@@ -6001,10 +5999,11 @@
     "c3a20e0b4c77ab1f",
     "71f55ae21e810571",
     "842efadd0f64c43b",
-    "8db3f490e221c6e1"
+    "8db3f490e221c6e1",
+    "43c9d2c601a383db",
+    "08d1e908f7b48923"
   ],
   "recent_titles": [
-    "AI workloads continue to evolve. Infrastructure needs to evolve with them.",
     "Goldman seems to be catching on to the idea that “software is DEAD” 👀 Long semis & short software is back on deck going into 27 folks… $CRM $NOW $PLTR",
     "Neuralink Blindsight is ready for the first human implant, just awaiting FDA approval. It is capable of restoring sight to people who are completely blind and has already been working for 5 years in monkeys.",
     "The US Money Supply grew 6.2% over the last year, the biggest YoY increase since April 2022. After a brief hiatus, money printing is back.",
@@ -6153,6 +6152,7 @@
     "Pod is up here and on the YouTubes and all audio players. Enjoy!",
     "Truth is the first casualty in war",
     "SpaceX $SPCX says it restricted Starlink service for terminals moving over 80 mph in Ukraine 🇺🇦 in October to curb unauthorized drone use. It later lifted the cap on Ukraine’s contracted lines but kept it in Russian-controlled areas.",
-    "We all know the U.S. and China can’t fully decouple, right? Do the esteemed members of the United States Congress really think China won’t hit back if the U.S. keeps throwing punches?"
+    "We all know the U.S. and China can’t fully decouple, right? Do the esteemed members of the United States Congress really think China won’t hit back if the U.S. keeps throwing punches?",
+    "Perplexity Computer recreated Voyager 1’s journey from its 1977 launch to interstellar space in a 120-second cinematic film using raw C++ and Vulkan, without a game engine."
   ]
 }
