@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128844980341084671",
     "2128703828820443219",
     "2128845448265990201",
     "2128846567838998573",
@@ -2999,10 +2998,10 @@
     "2135842402263015519",
     "2135842755725406583",
     "2135842243454079107",
-    "2135844027501056008"
+    "2135844027501056008",
+    "2135843066640744874"
   ],
   "title_hashes": [
-    "4dc05458095418fa",
     "ef350a07d1e3c243",
     "e4a8306ebdce6be6",
     "a6a664771f022240",
@@ -6001,10 +6000,10 @@
     "27e5ab53ae38d6d9",
     "c38d2b2baac39e6d",
     "809625b5a2c64f19",
-    "655976cdbf11028c"
+    "655976cdbf11028c",
+    "c221acc65e151eb9"
   ],
   "recent_titles": [
-    "I just booked my flights to Hefei and Shenzhen! I’ll be there in late January.",
     "Batch pipelines no longer need custom polling loops or provider-specific file formats.",
     "Congrats @earendilworks team! Proud to be powering inference on Radius.",
     "You can now ask your agent to top up your OpenRouter balance without leaving the chat. Pay with OUSD, other stablecoins, or cards. Powered by the Machine Payments Protocol (MPP) from @tempo and @stripe.",
@@ -6153,6 +6152,7 @@
     "Treasury Secretary Scott Bessent says the U.S.-China relationship is “the strongest it has ever been” and that extending the trade truce avoids “unnecessary disruption to the economy.”",
     "Sam Altman wants a new U.S. agency that could limit how smart AI is allowed to get so people “stay in control of the future.” He says AI is already smarter than people “in some important ways.” OpenAI says it has “substantially slowed” its own progress to focus",
     "Export Control bill won't pass???",
-    "BREAKING: The Nasdaq 100 rises +1.1% and the S&P 500 posts its highest close since December 3rd as AI stocks rally. US stocks added +$700 billion worth of market cap today."
+    "BREAKING: The Nasdaq 100 rises +1.1% and the S&P 500 posts its highest close since December 3rd as AI stocks rally. US stocks added +$700 billion worth of market cap today.",
+    "Use Perplexity Teammates to check for your post quantum readiness."
   ]
 }
