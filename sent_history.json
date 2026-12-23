@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128772334953910486",
     "2128791297641312704",
     "2128729739741233590",
     "2128796425622552680",
@@ -2999,11 +2998,10 @@
     "2135819821530882557",
     "2135796652879552550",
     "2135820261102370913",
-    "2135824214779162674"
+    "2135824214779162674",
+    "2135831337936265483"
   ],
   "title_hashes": [
-    "839252e4135eaf63",
-    "4bd4da48fed1903f",
     "c23efdc35bda7ad5",
     "104dc767ebf8faf0",
     "f0da8b6f85116692",
@@ -6001,10 +5999,11 @@
     "47c67d307a3a0084",
     "0a6a603ff377b7e6",
     "1fcfc2f05dbdfde3",
-    "6023b154ec0506c0"
+    "6023b154ec0506c0",
+    "9adab9129e73a7f0",
+    "45a1f709671a521b"
   ],
   "recent_titles": [
-    "OpenAI’s first device is part of a planned hardware lineup that has made some investors nervous as the company approaches a potential IPO. Read more details:",
     "If you Anthropic’s new Claude Opus 5.6 for pre-training research, you’ll be switched to a weaker model.",
     "KIS: Order cuts in China are currently creating some noise in the memory market. - In past cycles, order cuts by some customers would ease supply tightness, triggering a broader wave of inventory destocking among buyers.",
     "Americans are shopping online more than ever: US nonstore retail sales surged +11.7% YoY in November, to a record $128.9 billion. This marks the largest YoY increase since July 2022, and the 2nd-largest since April 2021.",
@@ -6153,6 +6152,7 @@
     "Americans are more invested in stocks than ever: The median value of US consumers' stock market investments is up to a record $354,000. These investments include single stocks, mutual funds, and retirement accounts such as 401(k)s or IRAs.",
     "Watch Gemini Live Duplex 1 play GeoGuessr live with @jjacky on OpenRouter’s Realtime API. It got within 2.5 miles of a rural road in Japan by reading the trees, roofs and road signs. Here’s how we built it:",
     "Wall Street is pouring billions into financing the chips that power AI.",
-    "I’m sorry but if you’re bearish AI after you look at this, i don’t know what to even tell you…keep buying Nike and AT&T. This is just the beginning btw. We didn’t even start."
+    "I’m sorry but if you’re bearish AI after you look at this, i don’t know what to even tell you…keep buying Nike and AT&T. This is just the beginning btw. We didn’t even start.",
+    "Antigravity came a long way in year one, from early builds to agents across your phone, desktop, and CLI. Hundreds of releases in, there's still a lot more we want to build in 2027."
   ]
 }
