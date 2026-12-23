@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128681422991040986",
-    "2128681426409456115",
     "2128682941895319958",
     "2128692140079562979",
     "2128729737656992009",
@@ -2999,13 +2997,11 @@
     "2135794946208846268",
     "2135799417542525201",
     "2135801361346535581",
-    "2135801513297727897"
+    "2135801513297727897",
+    "2135800263390949591",
+    "2135801913690271838"
   ],
   "title_hashes": [
-    "e8ecc1bfcc6de916",
-    "be6b394830031410",
-    "dfe98904ee665a65",
-    "50d05e8d8ccca0a3",
     "862a1e9ac79be564",
     "f68700671d86ab2e",
     "18aa1d374e2426ec",
@@ -6001,11 +5997,13 @@
     "b2d1734a66229e51",
     "e4a742406f9eb404",
     "f7595d1a334762f7",
-    "3e2f83c6436b1e90"
+    "3e2f83c6436b1e90",
+    "6e28044e378da8e8",
+    "833d3c8dd72fdba2",
+    "037c4fe944fbce9c",
+    "8103e3438951ee45"
   ],
   "recent_titles": [
-    "BREAKING: Bitcoin surges above $47,000 and ETH rises above $1,500 as $110 million worth of levered shorts are liquidated in 60 minutes.",
-    "24 years of incredibly hard work by an amazing team",
     "Anthropic $ANT just published 222 cryptography research notes written by Claude, including studies on protecting Bitcoin $BTC and Zcash $ZEC from quantum computers.",
     "Thank you, Brian Sozzi, for the interesting conversation this morning. #economy #markets @YahooFinance @BrianSozzi",
     "KB HOME $KBH Q4’26 EARNINGS HIGHLIGHTS 🔹 Revenue: $1.54B (Est. $1.56B) 🔴; -9% YoY 🔹 EPS: $1.07 (Est.",
@@ -6153,6 +6151,8 @@
     "China is self-sufficient in high-purity quartz Trump will first go after all the Chinese fabless players (Xiaomi and all the auto companies fabricating their chips at TSMC and Sammy etc) and EDA tools",
     "NEW Power On Podcast: In the final episode of Power On for 2026, I'm joined by @vladsavov and @chriswelch to look back at 2026 and preview Apple's gigantic 2027. Apple Podcasts: Spotify: YouTube:",
     "BREAKING: The Magnificent 7 ETF, $MAGS, has underperformed the S&P 500 Equal-Weight ETF, $RSP, by -9.5 percentage points so far in Q4 2026, on track for its largest quarterly underperformance since Q1 2026.",
-    "OPENAI COULD OWE AT LEAST $90 BILLION FOR COMPUTING POWER NEXT YEAR, AND $120 BILLION TO $160 BILLION IN 2028 - The Information"
+    "OPENAI COULD OWE AT LEAST $90 BILLION FOR COMPUTING POWER NEXT YEAR, AND $120 BILLION TO $160 BILLION IN 2028 - The Information",
+    "LOL They will flood the market in 2028",
+    "We look ahead to Apple's packed 2027, including the iPhone 20, iPhone Duo 2, new entry iPhones and Macs, glasses, AirPods with cameras, tabletop robot and major Apple Watch updates. Apple: Spotify: YouTu"
   ]
 }
