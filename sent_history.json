@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128723592926118079",
     "2128727663288426797",
     "2128724675572400425",
     "2128726958242460047",
@@ -2999,11 +2998,10 @@
     "2135733117952438341",
     "2135733307019264306",
     "2135738176937578888",
-    "2135739059972502003"
+    "2135739059972502003",
+    "2135738789205102689"
   ],
   "title_hashes": [
-    "94713070216366b8",
-    "fac2560a3769dc37",
     "4f2b09260787dbd2",
     "8dbf3dac0b8c2c07",
     "2a36f38bca2854a4",
@@ -6001,10 +5999,11 @@
     "4d5b1d92876c9b34",
     "594113b6059630e5",
     "a7592badc25de479",
-    "080b9fa7c193a8ae"
+    "080b9fa7c193a8ae",
+    "3e7d63dc940602e3",
+    "a3d73d08636e0c3c"
   ],
   "recent_titles": [
-    "BREAKING: S&P CUTS $NVDA'S CREDIT RATING TO \"AA-\" FROM \"AA\" S&P SAYS THE BUSINESS IS STRONG. ITS WORRY IS HOW NVIDIA IS RUN, PLUS POSSIBLE EXPORT VIOLATIONS & ONGOING INVESTIGATIONS IT COULD CUT AGAIN IF THE P",
     "Our CSO survey report on cyber insights, intentions, and more. This will be a regular addition to our CIO/CTO survey we do twice a year. The one we did in Spring was why we did our first cyber in the age of AI report in June.",
     "Tesla self-driving is awesome",
     "Top startups that first raised money in 2022 or later hit $1 billion valuations in a median 1.6 years, compared with seven years for those first funded before 2016.",
@@ -6153,6 +6152,7 @@
     "The main takeaways from the just-released US economic data: Core PCE inflation came in line with consensus forecasts, while headline inflation was slightly hotter. The labor market remains robust, as does personal spending.",
     "56% of the 177 PCE price categories in the Dallas Fed's trimmed mean measure had price increases of at least 3% on a year-over-year basis in November, the most so far this year and the highest such share since mid-2023.",
     "Palo Alto Networks $PANW is buying Terra Security, a startup whose AI agents act like hackers to find a company’s weak spots before real hackers do.",
-    "BREAKING: The Consumer Confidence Index dropped -10.2 points in December, to 92.2, its largest monthly decline since August 2023. This also marks its 2nd-largest monthly drop since the 2020 pandemic."
+    "BREAKING: The Consumer Confidence Index dropped -10.2 points in December, to 92.2, its largest monthly decline since August 2023. This also marks its 2nd-largest monthly drop since the 2020 pandemic.",
+    "🔬 More Vendors Enter TGV Foundry as Mass Production Nears. NVIDIA's reported evaluation of glass substrates for AI chips has drawn industry attention."
   ]
 }
