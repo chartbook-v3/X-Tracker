@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128583660668682687",
-    "2128582556442669301",
     "2128571619237138797",
     "2128575376754667619",
     "2128582554756501684",
@@ -2999,13 +2997,11 @@
     "2135519650092114033",
     "2135506821100245350",
     "2135416348033634773",
-    "2135423956790513925"
+    "2135423956790513925",
+    "2135417884537164045",
+    "2135442739059994787"
   ],
   "title_hashes": [
-    "5977be84777b6880",
-    "c714be685e05a3ae",
-    "f4b9005e25797821",
-    "5468202babdcf30f",
     "2aaa3c97ba5e8260",
     "b147ba4a4878b04e",
     "7ab0a34aac15480b",
@@ -6001,11 +5997,13 @@
     "606e06c54347c1b6",
     "71b036f5e9721265",
     "373f66cd6de70619",
-    "cf3a68f1a032bac1"
+    "cf3a68f1a032bac1",
+    "793b3a4dd7e87666",
+    "c5766d897503b2f6",
+    "654f997f721fbd25",
+    "1f096d177d5f964e"
   ],
   "recent_titles": [
-    "The U.S. House of Representatives has passed a bill aimed at further restricting China's access to advanced AI capabilities.",
-    "TrendForce said in its latest report that it expects the DRAM market to shift into mild oversupply in 2027 due to a downward revision to its server demand forecast. *I do not agree with this view.",
     "The dawn of singularity is upon us",
     "AI labs keep facing backlash over how they announce big decisions. A crisis communications adviser who has worked with founders for 20 years explains why: “Founder-led companies, they typically have very strong points of view.",
     "FT: Anthropic expects meaningful levels of recursive self-improvement — or AI systems that can build and improve themselves without human intervention — by as soon as next summer, according to internal estimates.",
@@ -6153,6 +6151,8 @@
     "I just booked my flights to Hefei and Shenzhen! I’ll be there in late January.",
     "Batch pipelines no longer need custom polling loops or provider-specific file formats.",
     "Congrats @earendilworks team! Proud to be powering inference on Radius.",
-    "You can now ask your agent to top up your OpenRouter balance without leaving the chat. Pay with OUSD, other stablecoins, or cards. Powered by the Machine Payments Protocol (MPP) from @tempo and @stripe."
+    "You can now ask your agent to top up your OpenRouter balance without leaving the chat. Pay with OUSD, other stablecoins, or cards. Powered by the Machine Payments Protocol (MPP) from @tempo and @stripe.",
+    "Many benchmarks compare new models at the xhigh reasoning level - but most users never touch xhigh. The vast majority of requests across the leading closed-weight models flow to effort levels below xhigh and max.",
+    "@inworld's voice models are in our Realtime API alpha too. Stream speech with TTS-2 and TTS-2 Flash, or transcribe live audio with STT-1.5 for voice agents, customer support, and live captions. All three are free through Dec 31."
   ]
 }
