@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128703828820443219",
-    "2128845448265990201",
     "2128846567838998573",
     "2128847271483830404",
     "2128848825380995439",
@@ -2999,11 +2997,11 @@
     "2135842755725406583",
     "2135842243454079107",
     "2135844027501056008",
-    "2135843066640744874"
+    "2135843066640744874",
+    "2135830319697899806",
+    "2135847761677574518"
   ],
   "title_hashes": [
-    "ef350a07d1e3c243",
-    "e4a8306ebdce6be6",
     "a6a664771f022240",
     "b442a8c17fc11b21",
     "50e17535098289a9",
@@ -6001,10 +5999,11 @@
     "c38d2b2baac39e6d",
     "809625b5a2c64f19",
     "655976cdbf11028c",
-    "c221acc65e151eb9"
+    "c221acc65e151eb9",
+    "0700a4612334e50f",
+    "9a64ff75a2b238ca"
   ],
   "recent_titles": [
-    "Batch pipelines no longer need custom polling loops or provider-specific file formats.",
     "Congrats @earendilworks team! Proud to be powering inference on Radius.",
     "You can now ask your agent to top up your OpenRouter balance without leaving the chat. Pay with OUSD, other stablecoins, or cards. Powered by the Machine Payments Protocol (MPP) from @tempo and @stripe.",
     "Many benchmarks compare new models at the xhigh reasoning level - but most users never touch xhigh. The vast majority of requests across the leading closed-weight models flow to effort levels below xhigh and max.",
@@ -6153,6 +6152,7 @@
     "Sam Altman wants a new U.S. agency that could limit how smart AI is allowed to get so people “stay in control of the future.” He says AI is already smarter than people “in some important ways.” OpenAI says it has “substantially slowed” its own progress to focus",
     "Export Control bill won't pass???",
     "BREAKING: The Nasdaq 100 rises +1.1% and the S&P 500 posts its highest close since December 3rd as AI stocks rally. US stocks added +$700 billion worth of market cap today.",
-    "Use Perplexity Teammates to check for your post quantum readiness."
+    "Use Perplexity Teammates to check for your post quantum readiness.",
+    "1/ Realtime speech from @inworld is 100% free on OpenRouter until December 31: TTS-2, TTS-2 Flash, and STT-1.5. - 500+ languages & dialects on TTS-2 - Natural-language delivery direction & expressive non-verbals - As low as 50ms first audio on Flash +"
   ]
 }
