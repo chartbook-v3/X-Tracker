@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128575376754667619",
     "2128582554756501684",
     "2128591371556507648",
     "2128593241419452556",
@@ -2999,11 +2998,10 @@
     "2135423956790513925",
     "2135417884537164045",
     "2135442739059994787",
-    "2135530920094405045"
+    "2135530920094405045",
+    "2135525900577812737"
   ],
   "title_hashes": [
-    "7ab0a34aac15480b",
-    "ee36fe1776769bb6",
     "d2e2fd33322d8e62",
     "2ac14b43f5e9ea99",
     "4c9c158b7b7090ae",
@@ -6001,10 +5999,11 @@
     "654f997f721fbd25",
     "1f096d177d5f964e",
     "605ed5ed70496b1d",
-    "fc8ee50fca675682"
+    "fc8ee50fca675682",
+    "aa0d2d54a0056cc0",
+    "1e459df728c0dfc1"
   ],
   "recent_titles": [
-    "AI labs keep facing backlash over how they announce big decisions. A crisis communications adviser who has worked with founders for 20 years explains why: “Founder-led companies, they typically have very strong points of view.",
     "FT: Anthropic expects meaningful levels of recursive self-improvement — or AI systems that can build and improve themselves without human intervention — by as soon as next summer, according to internal estimates.",
     "The 1.8T looped model finishes training this week. It’s legit. The 3.6T looped starts training end of week.",
     "Made on Earth by humans",
@@ -6153,6 +6152,7 @@
     "You can now ask your agent to top up your OpenRouter balance without leaving the chat. Pay with OUSD, other stablecoins, or cards. Powered by the Machine Payments Protocol (MPP) from @tempo and @stripe.",
     "Many benchmarks compare new models at the xhigh reasoning level - but most users never touch xhigh. The vast majority of requests across the leading closed-weight models flow to effort levels below xhigh and max.",
     "@inworld's voice models are in our Realtime API alpha too. Stream speech with TTS-2 and TTS-2 Flash, or transcribe live audio with STT-1.5 for voice agents, customer support, and live captions. All three are free through Dec 31.",
-    "Markets are a game of expectations versus reality."
+    "Markets are a game of expectations versus reality.",
+    "Will OpenAI and Anthropic stop releasing their best AI models?"
   ]
 }
