@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128549880666661150",
     "2128621693795205176",
     "2128618822261243933",
     "2128614053752770658",
@@ -2999,10 +2998,10 @@
     "2135562065960137127",
     "2135563076351185127",
     "2135566533699236190",
-    "2135567485671751917"
+    "2135567485671751917",
+    "2135567734645862561"
   ],
   "title_hashes": [
-    "60a77fb7888a7ee1",
     "2fc0361b8b5eb854",
     "0f8bbbd60718f0db",
     "3cbec73bf8309cb9",
@@ -6001,10 +6000,10 @@
     "d6f50c42ed25f168",
     "211b3141211abb4b",
     "37f67cb76f0f309c",
-    "f2398b6dd96de57a"
+    "f2398b6dd96de57a",
+    "e3fab00756d291b3"
   ],
   "recent_titles": [
-    "The EU 🇪🇺 says it’s ready to take “necessary steps” to protect its interests against a U.S. chip bill that could restrict $ASML’s sales to China, Reuters reports.",
     "$NVDA CEO Jensen Huang says general-purpose AI models like those from OpenAI and Anthropic “can’t compete” with what he calls “super specialized intelligence” on specific tasks.",
     "This is a bit of a tangent, but I recently heard an interesting take from an expert. They brought up GPT-6.3 Astra and made the following point.",
     "Anthropic expects AI to be able to build and improve future versions of itself as early as summer 2027, the FT reports, citing internal projections.",
@@ -6153,6 +6152,7 @@
     "Doesn’t sound like the humans are fully in control",
     "SpaceX began with a Mariachi Band party",
     "Another misleading NYT hit piece. The chips found in Iranian drones are Jetson Orin and Jetson Thor — mass-market commercial items you can buy on Amazon, eBay, and other retail outlets.",
-    "The US stock market is in its own league. Total public equity market capitalization of the US stock market is up to $76.3 trillion. This is nearly 4 times the size of developed Europe's market and almost 4 times China and Hong Kong combined."
+    "The US stock market is in its own league. Total public equity market capitalization of the US stock market is up to $76.3 trillion. This is nearly 4 times the size of developed Europe's market and almost 4 times China and Hong Kong combined.",
+    "Human output bandwidth a extremely low"
   ]
 }
