@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128539457683132831",
-    "2128577231622480334",
     "2128579458374185433",
     "2128600065333670134",
     "2128694263995322698",
@@ -2999,11 +2997,11 @@
     "2135802972882042935",
     "2135804489617834385",
     "2135805792700035265",
-    "2135806193591550006"
+    "2135806193591550006",
+    "2135806633389523194",
+    "2135807600482742397"
   ],
   "title_hashes": [
-    "53566a414eec3683",
-    "3081848487f7ec7f",
     "08db6737e3b08e45",
     "11b595f63cd84d35",
     "c94ab093ae5bc2fe",
@@ -6001,11 +5999,11 @@
     "ece7ae66bd6d1947",
     "1a4b63116aeecb05",
     "27edf6a9fe0a9785",
-    "7c7c157aadaf3a14"
+    "7c7c157aadaf3a14",
+    "9367d9dbe16455c8",
+    "13e7c2cc9770f112"
   ],
   "recent_titles": [
-    "GPT-Ada is world-class at game development. In just two weeks, we built two games with GPT-Ada, the first model in the OpenAI Voyager program. Faster prototyping allows developers to have more time to explore their creative ideas in parallel.",
-    "CRITTERZ is an animated film currently in production. Working with Native Foreign and Amersia, we used GPT-Ada to turn footage and concept art from the film into a game where you can swim and glide around the film’s island.",
     "How does Skye, the star of CRITTERZ, shake herself dry after a swim? We used GPT-Ada in Codex to build Character Studio, a tool that lets artists fine-tune character movements.",
     "How would a ferret jump in a spacesuit? How would bubbles swim? We used GPT-Ada to turn concept art into 3D characters and fine-tune how they move.",
     "The AI memory shortage might not ease until 2030. “We just don’t have enough memory.",
@@ -6153,6 +6151,8 @@
     "Supply chain mastery going to be a key competitive advantage the next few years in every vector of tech.",
     "So many incredible humans at SpaceX",
     "Happens all the time in South Africa",
-    "Many machines are needed to make the machines to make the machines …"
+    "Many machines are needed to make the machines to make the machines …",
+    "beautiful results from humans working with GPT-Ada:",
+    "Be sure to claim accounts for your kids!"
   ]
 }
