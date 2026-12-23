@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128653363697049916",
     "2128653369824977359",
     "2128653373792719123",
     "2128653380184936670",
@@ -2999,11 +2998,10 @@
     "2135784277367533998",
     "2135764043117822203",
     "2135786262237987205",
-    "2135786392093675857"
+    "2135786392093675857",
+    "2135774946635005985"
   ],
   "title_hashes": [
-    "0ee051be206c11c2",
-    "faea7318da992ff9",
     "491239a6edd00a77",
     "d048fec307aba358",
     "90bc5050f11281fe",
@@ -6001,10 +5999,11 @@
     "b57906360ea80349",
     "1a61bae25fdac475",
     "6619f0599d5b4317",
-    "6e2f767a11b77f41"
+    "6e2f767a11b77f41",
+    "84455d3e78df7499",
+    "6c330120f8b1022f"
   ],
   "recent_titles": [
-    "Perplexity Computer can now spin up on-demand cloud GPU instances, allowing you to train AI models, do GPU rendering or develop video games on the cloud.",
     "SpaceX $SPCX just CAUGHT Starship with mechanical arms as it came back from orbit. Flight 16's booster was caught the same way Monday. It's the FIRST TIME anyone has brought back an entire orbital rocket from one flight.",
     "Today marks the first time in history that an orbital rocket has been recovered in its entirety!! Both ship and booster are in good shape and will be reflown.",
     "ChatGPT for Financial Services just got a big upgrade, pairing GPT-6.3 Astra’s stronger financial reasoning with new tools for investment research and analysis.",
@@ -6153,6 +6152,7 @@
     "First Cybercab delivery to an external customer",
     "Top startups used to take seven years to hit a $1 billion valuation. Now the fastest are doing it in 1.6.",
     "BREAKING: Bitcoin is down -43% so far in Q4 2026, on track for its worst quarterly performance since Q2 2022. This follows a +43% gain in Q3, its best quarterly performance since Q4 2024. Bitcoin has now closed lower in 4 of the last 5 quarters.",
-    "Tesla $TSLA just DELIVERED its first Cybercab to a customer, and the car drove itself there from the factory in Austin. It has no steering wheel and no pedals. It costs $29,990, plus a required $299 a month."
+    "Tesla $TSLA just DELIVERED its first Cybercab to a customer, and the car drove itself there from the factory in Austin. It has no steering wheel and no pedals. It costs $29,990, plus a required $299 a month.",
+    "This is really a core part of chip wars. China is accelerating the acquisition of lithography capacity precisely as the US moves to constrain the productive life of that capacity."
   ]
 }
