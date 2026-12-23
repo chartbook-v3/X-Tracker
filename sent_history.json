@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128865683492450607",
     "2128867034301694144",
     "2128868427930472734",
     "2128870033157738777",
@@ -2999,11 +2998,10 @@
     "2135854034812878911",
     "2135746011565863218",
     "2135727561019731997",
-    "2135856467228156409"
+    "2135856467228156409",
+    "2135816114085204176"
   ],
   "title_hashes": [
-    "a91ae792eceb7150",
-    "1ff53e9b010d9ae4",
     "a645544a18055d6d",
     "07b913c83cdb8069",
     "4960355d1dce063e",
@@ -6001,10 +5999,11 @@
     "32d5d1f297deaa49",
     "27a6a0a69c3319fd",
     "16e6ca27f7b102dd",
-    "1a62ddc74b16bc93"
+    "1a62ddc74b16bc93",
+    "3228d842a8e1d7a2",
+    "515008987c76c5ca"
   ],
   "recent_titles": [
-    "Legal teams are measuring AI’s value by how much work they can handle, how quickly they can turn it around and how much time they can spend on strategic deals, says @WeAreLegora Chief Legal Officer Erika Fisher.",
     "The Information | TITV | December 22, 2026",
     "Robinhood $HOOD expects all crypto on its platform to be quantum-resistant by the end of 2027. By March 31, it'll upgrade its systems and move customers' Bitcoin & Ethereum to safer addresses.",
     "Why does the fight over Anthropic’s Claude limits feel so high-stakes to both sides? “Anthropic is talking about these models and these capabilities are so dangerous.",
@@ -6153,6 +6152,7 @@
     "Trump says the U.S. 🇺🇸 and China 🇨🇳 will “avoid further escalation” during their trade truce, which runs through July 10.",
     "Economically irrelevant for Nvidia at worst. At best, shifting wafer allocation from lower ASP, lower margin RTX 6000s to Rubins could be economically advantageous to them.",
     "No - I don’t benefit in any way personally or professionally from China investments or sales and nor do I take money directly or indirectly from the CCP or via its grace. Can just look at the 13f. First time for everything.",
-    "Trump says the U.S. will keep its most advanced chips, like $NVDA's Blackwell, and sell chips “at a little bit lower level” worldwide."
+    "Trump says the U.S. will keep its most advanced chips, like $NVDA's Blackwell, and sell chips “at a little bit lower level” worldwide.",
+    "Training and encoder to produce representations of input samples without reconstruction (AKA joint embedding architectures),and without supervision, is a very, very old idea. There are numerous ways to do this."
   ]
 }
