@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128885562673185243",
     "2128886591087120669",
     "2128887021469106329",
     "2128887553600389309",
@@ -2999,11 +2998,10 @@
     "2135862780469055810",
     "2135861814315335979",
     "2135862795124289848",
-    "2135863671989674491"
+    "2135863671989674491",
+    "2135869591737991341"
   ],
   "title_hashes": [
-    "0b46588e162a1f8a",
-    "1195d64317e1c0b7",
     "2c6901fdba247a35",
     "e49f392e9ec083f1",
     "ed45ff3f042ff9f9",
@@ -6001,10 +5999,11 @@
     "2e7fd2179da37a88",
     "a2cd17a5a61b82cf",
     "05942c27689dda76",
-    "1db8e39e7627a436"
+    "1db8e39e7627a436",
+    "e6d18d5316b47b4e",
+    "1fd5b9772ce739df"
   ],
   "recent_titles": [
-    "Doesn’t sound like the humans are fully in control",
     "SpaceX began with a Mariachi Band party",
     "Another misleading NYT hit piece. The chips found in Iranian drones are Jetson Orin and Jetson Thor — mass-market commercial items you can buy on Amazon, eBay, and other retail outlets.",
     "The US stock market is in its own league. Total public equity market capitalization of the US stock market is up to $76.3 trillion. This is nearly 4 times the size of developed Europe's market and almost 4 times China and Hong Kong combined.",
@@ -6153,6 +6152,7 @@
     "China’s IPO activity is collapsing: Chinese IPO applications dropped -94% in H2 2026, to 15, the lowest half-year reading since at least 2022. This is also -92% below the average recorded since the start of 2023.",
     "Salesforce's AI toll could backfire. \"Their clients want to get their data out of those apps and put them into a database.",
     "Robinhood just gave CEO Vlad Tenev a pay package that could be worth $17.3 billion.",
-    "\"On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on co"
+    "\"On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on co",
+    "SK HYNIX IS PUTTING $10 BILLION IN CASH INTO A NEW OUTSIDE FUND THAT WILL INVEST IN AI & CHIPS. IT WANTS A SHARE OF AI'S GROWTH, BUT HASN'T SAID WHAT THE FUND WILL BUY. THE MONEY GOES IN THROUGH 2027."
   ]
 }
