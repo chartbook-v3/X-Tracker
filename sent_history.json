@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128643833634468190",
     "2128620767097290873",
     "2128648558496882962",
     "2128660880120303865",
@@ -2999,11 +2998,10 @@
     "2135369586341990731",
     "2135636807824126178",
     "2135634877911539775",
-    "2135635351045808604"
+    "2135635351045808604",
+    "2135659746946621724"
   ],
   "title_hashes": [
-    "9d82df05b28b38af",
-    "699c869fb08687a6",
     "9ceeec6c6d3776f9",
     "e9da32609ec85614",
     "37af708dff02c6a6",
@@ -6001,10 +5999,11 @@
     "31aef5062e7bf69e",
     "5bc2b3dd42e9167a",
     "ffe739e375ba4025",
-    "7bfa261c3670171c"
+    "7bfa261c3670171c",
+    "a78d8687642a5f3e",
+    "b2950349894ecd24"
   ],
   "recent_titles": [
-    "$GILD +4% The FDA granted accelerated approval to Gilead’s Zenddmya, a one-time treatment for advanced multiple myeloma, a blood cancer. In the trial, 96% of patients responded and 76% had a complete response.",
     "Nvidia CEO Jensen Huang wants America to account for 90% of the world’s AI models, clouds and data centers.",
     "Commoditization of IP",
     "Two notable global macroeconomic data points this morning... Better fiscal news out of the UK: The November deficit of £8.7 billion came in below both the OBR and consensus forecasts.",
@@ -6153,6 +6152,7 @@
     "Their old business model will remain the majority of GPU sales (simple math given size of hyperscalers) and they control the rate at which they lease their GPUs.",
     "how we've been building out our safety case process for every workload in our research environment:",
     "Sounds like the humans aren’t entirely in control",
-    "It’s not just on farms. Gruesome murders happen even more frequently in the cities."
+    "It’s not just on farms. Gruesome murders happen even more frequently in the cities.",
+    "Reuters: China is weighing sweeping retaliatory measures, including a blanket ban on rare earth exports, in case a U.S. bill restricting semiconductor exports to China becomes law. The bill has already cleared Congress."
   ]
 }
