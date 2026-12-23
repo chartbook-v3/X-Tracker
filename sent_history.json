@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128536743968473448",
     "2128655272940101676",
     "2128611390533345568",
     "2128643833634468190",
@@ -2999,10 +2998,10 @@
     "2135616438014460124",
     "2135623994590024162",
     "2135631495133802642",
-    "2135369586341990731"
+    "2135369586341990731",
+    "2135636807824126178"
   ],
   "title_hashes": [
-    "c06d47e4202f4db6",
     "2e136e0423c64067",
     "8804346b250e3fd4",
     "9d82df05b28b38af",
@@ -6001,10 +6000,10 @@
     "4fa928ebe8d26727",
     "0d88fbabf73db7a1",
     "265c56ac802d96d2",
-    "31aef5062e7bf69e"
+    "31aef5062e7bf69e",
+    "5bc2b3dd42e9167a"
   ],
   "recent_titles": [
-    "Wishing everyone a happy, healthy, and safe New Year! 🎉",
     "More context from @AravSrinivas via @OtherSider59",
     "BREAKING: US oil prices surge +5% toward $85/barrel and Nasdaq 100 futures fall -1.7% amid reports that the US has assassinated Iranian \"elements\" in Iraq and that four oil tankers have come under fire from Iran's IRGC in the Strait of Hormuz today.",
     "$GILD +4% The FDA granted accelerated approval to Gilead’s Zenddmya, a one-time treatment for advanced multiple myeloma, a blood cancer. In the trial, 96% of patients responded and 76% had a complete response.",
@@ -6153,6 +6152,7 @@
     "【DRAM Selling Pressure Mounts as DDR5 2Gx8 Spot Prices Slide 16% Since Early December】 In late December, pressure from year-end financial settlements and inventory clearance among some sellers has led spot buyers to anticipate further price decline",
     "【NAND Spot Market Shows Signs of Bottoming as 512Gb TLC Wafer Prices Fall from US$22 to US$9】 The spot market shows signs of bottoming after earlier panic selling. 512Gb wafer prices have fallen from a high of US$22 to around US$9.",
     "Today's Key Events (All EST) — 12/23/2026 07:00: US MBA Mortgage Applications 08:30: US Durable Goods Orders 08:30: US PCE Price Index 08:30: US Initial Jobless Claims 08:30: US Final GDP q/q 10:00: US New Home Sales 13:00: US Baker Hughes T",
-    "Their old business model will remain the majority of GPU sales (simple math given size of hyperscalers) and they control the rate at which they lease their GPUs."
+    "Their old business model will remain the majority of GPU sales (simple math given size of hyperscalers) and they control the rate at which they lease their GPUs.",
+    "how we've been building out our safety case process for every workload in our research environment:"
   ]
 }
