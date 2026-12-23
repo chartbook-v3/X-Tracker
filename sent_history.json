@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128653384119161209",
     "2128667649391611940",
     "2128535003415839212",
     "2128667652797477156",
@@ -2999,11 +2998,10 @@
     "2135793003688288338",
     "2135793171737215448",
     "2135793038618436025",
-    "2135794243004502515"
+    "2135794243004502515",
+    "2135774966721232955"
   ],
   "title_hashes": [
-    "ca81e4492b8fcee0",
-    "2adc982d79345d90",
     "c3f6cfcc98c65e3f",
     "cdc084e2812c424a",
     "d8590c81539a708a",
@@ -6001,10 +5999,11 @@
     "b86c0a879810b35d",
     "71905ff4d212301c",
     "c54ef936b91c6cd8",
-    "84de58f637483a92"
+    "84de58f637483a92",
+    "5d6ea4a3dfbbe86c",
+    "a99b7c8243f15444"
   ],
   "recent_titles": [
-    "We’ve added two new datasets to ChatGPT for Financial Services. Compare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations.",
     "With Company Screeners, investors can quickly build a shortlist of companies that match their investment criteria. Search for companies with positive operating margins and annual revenue growth above 10%.",
     "We’re updating our Excel, Word, and PowerPoint add-ins with shared ChatGPT history. Watch an analyst review an earnings call in ChatGPT, then pick up the conversation in Excel to see how slower revenue growth would affect the company’s valuation.",
     "It's been a long time since I've spoken at CES. More than 10 years since gave a wearables industry keynote! However, being on the official speaker list puts you on an entirely different solicitation list. 😅",
@@ -6153,6 +6152,7 @@
     "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.",
     "GPT-Ada can use code to simulate how objects move and interact, even as they break apart. As this space station tumbles through Jupiter’s clouds, watch the joint flash red. The sail’s motion at the moment it breaks free determines how it spins away.",
     "There’s a surprising amount of physics behind a single moment—like a scarf blowing in the wind.",
-    "Made by humans before digital super intelligence"
+    "Made by humans before digital super intelligence",
+    "Seven years of data from our 50 Most Promising Startups list shows recent picks reaching unicorn status in one third the time of prior periods and exiting predominantly via acquisitions. Read more:"
   ]
 }
