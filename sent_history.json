@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128870033157738777",
     "2128879171405258983",
     "2128881113292476764",
     "2128872653775913213",
@@ -2999,11 +2998,10 @@
     "2135856467228156409",
     "2135816114085204176",
     "2135725733221974134",
-    "2135506833104400860"
+    "2135506833104400860",
+    "2135862780469055810"
   ],
   "title_hashes": [
-    "587c64a94842f6f9",
-    "d91f6d8710b12bab",
     "f691e724f3318a9f",
     "9c198c3774bc6908",
     "82941e78ca0f0c49",
@@ -6001,10 +5999,11 @@
     "f847c45eca6d1057",
     "72d315982e477c1b",
     "d13d6950f72193df",
-    "4f26ca0992b741f7"
+    "4f26ca0992b741f7",
+    "32d252a7f2c0419d",
+    "b5c164ce290ec8b6"
   ],
   "recent_titles": [
-    "Why does the fight over Anthropic’s Claude limits feel so high-stakes to both sides? “Anthropic is talking about these models and these capabilities are so dangerous.",
     "2027 will be super weird",
     "Larger dies strain yields, pushing networking #ASICs toward #Chiplets.",
     "BREAKING: US import prices for computers, peripherals, and semiconductors surged +31.1% YoY in November, the largest annual increase on record in data going back to the 1990s. This also marks their 3rd consecutive YoY increase of at least +20.0%.",
@@ -6153,6 +6152,7 @@
     "Trump says the U.S. will keep its most advanced chips, like $NVDA's Blackwell, and sell chips “at a little bit lower level” worldwide.",
     "Training and encoder to produce representations of input samples without reconstruction (AKA joint embedding architectures),and without supervision, is a very, very old idea. There are numerous ways to do this.",
     "Timing is everything in life. This was just the wrong timing. I oppose both this *and* the CCP in every way.",
-    "Batch and prompt caching stack. Batch cuts per-token rates by 50%, and on most major providers batch cached reads cost 50% less than standard cached reads. Bundling requests with a shared prefix keeps caches warm across the job."
+    "Batch and prompt caching stack. Batch cuts per-token rates by 50%, and on most major providers batch cached reads cost 50% less than standard cached reads. Bundling requests with a shared prefix keeps caches warm across the job.",
+    "China’s IPO activity is collapsing: Chinese IPO applications dropped -94% in H2 2026, to 15, the lowest half-year reading since at least 2022. This is also -92% below the average recorded since the start of 2023."
   ]
 }
