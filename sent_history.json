@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128680012224385359",
     "2128678966169137263",
     "2128684150437851280",
     "2128683362172940302",
@@ -2999,10 +2998,10 @@
     "2135684347734745411",
     "2135689270455374112",
     "2135692324806267036",
-    "2135696000576835665"
+    "2135696000576835665",
+    "2135697676612378966"
   ],
   "title_hashes": [
-    "61ef5d67239b950f",
     "77ae736e4fa6a416",
     "ba3b86446344945f",
     "0531b4ea0024d178",
@@ -6001,10 +6000,10 @@
     "559d1fa177bc3955",
     "6946bca574a1d930",
     "d4099bfc6c2725b0",
-    "e58a7fda79898e47"
+    "e58a7fda79898e47",
+    "055453b7049b8cd4"
   ],
   "recent_titles": [
-    "Full episode",
     "$MP +16%; $UAMY +26% Following Congress passing the AI chip export bill, as China threatens to hit back. Rare earths are one of its biggest weapons. The Pentagon's full ban on Chinese-sourced magnets also takes effect Jan.",
     "Why U.S. consumer confidence just sank to 92.2 from 102.4, according to the Conference Board 1. Stock market losses 2. The Fed signaling higher rates 3.",
     "BREAKING: The number of tokenized equity products with over $1 million in onchain supply has surged to a record 423.",
@@ -6153,6 +6152,7 @@
     "Most translations of the November PPI and CPI have this morning's core PCE printing at around 0.24%. That could be enough to put the 12-month reading at 3.4%, which would be a three-year high.",
     "Some security leaders who thought they had years to replace today’s encryption are quietly preparing for the possibility they have less than six months, Axios reports.",
     "THE US WAS ADVISED TO BLACKLIST CHINA'S 🇨🇳 DEEPSEEK LAST YEAR BUT NEVER DID. LUTNICK SAYS NAMES WERE HELD BACK OVER FEARS OF RETALIATION: WSJ",
-    "A researcher gave OpenAI’s GPT-6.3 Astra a phone recording of a pen moving across paper, and despite having no prior samples from the writer, it CORRECTLY reconstructed the entire sentence: “Everything was null and void”"
+    "A researcher gave OpenAI’s GPT-6.3 Astra a phone recording of a pen moving across paper, and despite having no prior samples from the writer, it CORRECTLY reconstructed the entire sentence: “Everything was null and void”",
+    "SoftBank CEO Masayoshi Son says AI and robots will make up 40% of the world's economy by 2040, with around $25 trillion in profits, and calls his belief in technology \"like a religion\""
   ]
 }
