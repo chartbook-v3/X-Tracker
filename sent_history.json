@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128700101208293507",
     "2128701075276677388",
     "2128702377754816973",
     "2128704400285671667",
@@ -2999,11 +2998,10 @@
     "2135692671146664248",
     "2135709742148223479",
     "2135707145773482009",
-    "2135714458680832083"
+    "2135714458680832083",
+    "2135723444352270713"
   ],
   "title_hashes": [
-    "352834de6b8a4d66",
-    "2d0260a1a840ba88",
     "95a3bed2f2d78cc9",
     "2d9ff127129a9e1d",
     "2e3486bbbc1ccbee",
@@ -6001,10 +5999,11 @@
     "b394e88ad3f01829",
     "a0a8f9b25e82adda",
     "e7d7616761a27aad",
-    "548600cf131058d8"
+    "548600cf131058d8",
+    "ce2ea59a03225f18",
+    "e3541479de146270"
   ],
   "recent_titles": [
-    "General Motors $GM has partnered with $GOOGL Cloud to build a Gemini-powered OnStar AI assistant that works even without a cell signal. Drivers can control vehicle settings, climate and entertainment by voice.",
     "Figure just unveiled The Loop, where one humanoid robot’s mistake can help 399 others learn in just 5 minutes. The robots share their successes & failures while loading dishwashers.",
     "🗳️SpaceX paid $60 billion for Cursor, yet Grok’s usage share fell as users picked Claude. What’s the lesson? The industry said Grok simply isn't good enough.",
     "Please inform friends & family about this",
@@ -6153,6 +6152,7 @@
     "Trump doesn't want escalation...",
     "US 🇺🇸 MORTGAGE APPLICATIONS JUST FELL 6% IN A WEEK Applications to buy a home: -5.9% Applications to refinance: -5% Average 30-year rate: 7.30%, from 7.32% Homebuyers are facing a typical mortgage payment of $2,216 a month.",
     "#Samsung is reportedly working with #Broadcom on panel-level packaging for next-gen AI chips and eyeing a second production line.",
-    "It is called “open-source.” Free, safe and transparent."
+    "It is called “open-source.” Free, safe and transparent.",
+    "Completely support restricting EUV sales to China, but the MATCH act’s restrictions on DUV sales in particular are ill-conceived *today* Shows minimal awareness of China’s ability to retaliate in a variety of ways."
   ]
 }
