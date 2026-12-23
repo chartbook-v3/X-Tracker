@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128853757396144327",
-    "2128849724727775629",
     "2128860558334279763",
     "2128863166427783492",
     "2128852934251217289",
@@ -2999,12 +2997,11 @@
     "2135851485993054334",
     "2135852122466083142",
     "2135850454823104718",
-    "2135843138275352797"
+    "2135843138275352797",
+    "2135747133496086654",
+    "2135854034812878911"
   ],
   "title_hashes": [
-    "979068166773ebf7",
-    "10714d749061b4cb",
-    "098eeeae9e80cfb7",
     "9de71fcae6d36619",
     "78d901127b3c545d",
     "cdc1af692641dc43",
@@ -6001,11 +5998,12 @@
     "a0ebc84fb8bd7ee4",
     "712407d6b68d76d3",
     "477235298bd55e66",
-    "6746158f6a4480f8"
+    "6746158f6a4480f8",
+    "e54148dab7ba09dd",
+    "3466c274cf393521",
+    "dcdfbbc1d092a81c"
   ],
   "recent_titles": [
-    "JIM CRAMER'S 5 STOCKS TO GIVE YOUR KIDS FOR CHRISTMAS 🎁 1. SPACEX 2. ANTHROPIC 3.",
-    "Wildly uninformed about what’s restricted and what’s not and able to be purchased on any open market. Cmon @nytimes.",
     "Really fun experiment. The dialog is pretty accurate informative. My voice (and accent) are faithfully reproduced.",
     "Trump on the AI chip export bill: \"That could drive these stocks down very substantially, which isn't good for us because we're making chips.\"",
     "Kioxia CEO: We’re in talks with customers about NAND supply volumes for 2029 and 2030 Kioxia CEO: We cannot rule out slowing the pace of NAND CapEx",
@@ -6153,6 +6151,8 @@
     "Trump on AI: “It’s not artificial. It’s super. It’s too super sometimes.",
     "Trump just told Commerce Secretary Howard Lutnick the stock market went “up 2,000 points since you testified... it went up like a rocket.” He says CNBC called it the “Lutnick bounce.”",
     "From a guide to raising kids in the AI age to a 400-year history of the yakuza, here are 20 great books to read over the holidays. Full guide:",
-    "Tom Lee responds to this criticism that he’s getting rich while $BMNR is getting crushed."
+    "Tom Lee responds to this criticism that he’s getting rich while $BMNR is getting crushed.",
+    "Huawei, I repeat, *Huawei* said that selling older GPUs to China was slowing them down. The Chinese labs said that selling older GPUs to China was slowing Huawei down.",
+    "Trump says the U.S. 🇺🇸 and China 🇨🇳 will “avoid further escalation” during their trade truce, which runs through July 10."
   ]
 }
