@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2128639334551351440",
-    "2128653360329093465",
-    "2128653366721212689",
     "2128653363697049916",
     "2128653369824977359",
     "2128653373792719123",
@@ -2999,15 +2996,12 @@
     "2135752791746547870",
     "2135764494077100081",
     "2135783941118550124",
-    "2135784277367533998"
+    "2135784277367533998",
+    "2135764043117822203",
+    "2135786262237987205",
+    "2135786392093675857"
   ],
   "title_hashes": [
-    "d5021ee32f885099",
-    "968fe0bb7b280f6e",
-    "16cf052daf129a64",
-    "ea528289d07d2d5d",
-    "2fa8304ece3ca9ab",
-    "cd78948754197802",
     "0ee051be206c11c2",
     "faea7318da992ff9",
     "491239a6edd00a77",
@@ -6001,12 +5995,15 @@
     "452217558fdbc4ce",
     "83660457301c04e9",
     "c6c94b648e2668b8",
-    "467889e11ea97568"
+    "467889e11ea97568",
+    "cc4803fdfd148d98",
+    "0b9a20c5929c184d",
+    "b57906360ea80349",
+    "1a61bae25fdac475",
+    "6619f0599d5b4317",
+    "6e2f767a11b77f41"
   ],
   "recent_titles": [
-    "Nike has discussed ending LeBron James’ lifetime endorsement deal if he keeps his stake in the Futures Basketball League, a rival to Nike’s own youth league, Bloomberg reports. James is in talks to give up his stake.",
-    "Kimi is having problems securing compute after the new Commerce rules But a big whale will drop in the next 40 days (before CNY)",
-    "BREAKING: Nike, $NKE, has held discussions about \"cutting ties\" with LeBron James and ending his \"lifetime\" deal over his involvement in the Futures Basketball League, per Bloomberg.",
     "Perplexity Computer can now spin up on-demand cloud GPU instances, allowing you to train AI models, do GPU rendering or develop video games on the cloud.",
     "SpaceX $SPCX just CAUGHT Starship with mechanical arms as it came back from orbit. Flight 16's booster was caught the same way Monday. It's the FIRST TIME anyone has brought back an entire orbital rocket from one flight.",
     "Today marks the first time in history that an orbital rocket has been recovered in its entirety!! Both ship and booster are in good shape and will be reflown.",
@@ -6153,6 +6150,9 @@
     "$ASML is planning a lobbying push to change the US AI chip bill, CNBC reports Its main goal is to keep servicing the machines it already sold to China 🇨🇳, which cost up to $100 million each.",
     "Everyone knows this lol",
     "Anduril has grown from a $1 billion startup in 2019 to one of America's most valuable defense companies. At $90 billion, it's worth more than Northrop Grumman, maker of the B-21 stealth bomber.",
-    "First Cybercab delivery to an external customer"
+    "First Cybercab delivery to an external customer",
+    "Top startups used to take seven years to hit a $1 billion valuation. Now the fastest are doing it in 1.6.",
+    "BREAKING: Bitcoin is down -43% so far in Q4 2026, on track for its worst quarterly performance since Q2 2022. This follows a +43% gain in Q3, its best quarterly performance since Q4 2024. Bitcoin has now closed lower in 4 of the last 5 quarters.",
+    "Tesla $TSLA just DELIVERED its first Cybercab to a customer, and the car drove itself there from the factory in Austin. It has no steering wheel and no pedals. It costs $29,990, plus a required $299 a month."
   ]
 }
