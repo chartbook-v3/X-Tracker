@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128846567838998573",
     "2128847271483830404",
     "2128848825380995439",
     "2128849168248824084",
@@ -2999,10 +2998,10 @@
     "2135844027501056008",
     "2135843066640744874",
     "2135830319697899806",
-    "2135847761677574518"
+    "2135847761677574518",
+    "2135849454976811128"
   ],
   "title_hashes": [
-    "a6a664771f022240",
     "b442a8c17fc11b21",
     "50e17535098289a9",
     "b2d353824f1a2118",
@@ -6001,10 +6000,10 @@
     "655976cdbf11028c",
     "c221acc65e151eb9",
     "0700a4612334e50f",
-    "9a64ff75a2b238ca"
+    "9a64ff75a2b238ca",
+    "238ec624b7a3e497"
   ],
   "recent_titles": [
-    "Congrats @earendilworks team! Proud to be powering inference on Radius.",
     "You can now ask your agent to top up your OpenRouter balance without leaving the chat. Pay with OUSD, other stablecoins, or cards. Powered by the Machine Payments Protocol (MPP) from @tempo and @stripe.",
     "Many benchmarks compare new models at the xhigh reasoning level - but most users never touch xhigh. The vast majority of requests across the leading closed-weight models flow to effort levels below xhigh and max.",
     "@inworld's voice models are in our Realtime API alpha too. Stream speech with TTS-2 and TTS-2 Flash, or transcribe live audio with STT-1.5 for voice agents, customer support, and live captions. All three are free through Dec 31.",
@@ -6153,6 +6152,7 @@
     "Export Control bill won't pass???",
     "BREAKING: The Nasdaq 100 rises +1.1% and the S&P 500 posts its highest close since December 3rd as AI stocks rally. US stocks added +$700 billion worth of market cap today.",
     "Use Perplexity Teammates to check for your post quantum readiness.",
-    "1/ Realtime speech from @inworld is 100% free on OpenRouter until December 31: TTS-2, TTS-2 Flash, and STT-1.5. - 500+ languages & dialects on TTS-2 - Natural-language delivery direction & expressive non-verbals - As low as 50ms first audio on Flash +"
+    "1/ Realtime speech from @inworld is 100% free on OpenRouter until December 31: TTS-2, TTS-2 Flash, and STT-1.5. - 500+ languages & dialects on TTS-2 - Natural-language delivery direction & expressive non-verbals - As low as 50ms first audio on Flash +",
+    "TRUMP ON IRAN: \"HOPEFULLY THEY'LL BEHAVE, OTHERWISE WE'LL JUST FINISH IT OFF. THEY'RE AT THE END OF THE LINE\""
   ]
 }
