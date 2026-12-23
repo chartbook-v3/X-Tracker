@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128597848690511975",
-    "2128601953714249849",
     "2128582563128385672",
     "2128597342056014012",
     "2128604032272883998",
@@ -2999,12 +2997,11 @@
     "2135528689496691025",
     "2135493058099622163",
     "2135539976330977712",
-    "2135538139204829592"
+    "2135538139204829592",
+    "2135450427122500071",
+    "2135435218940985479"
   ],
   "title_hashes": [
-    "0ba342aa350764a3",
-    "730770d99c181a4e",
-    "4033ee9fa4040875",
     "b5a2e502348106d7",
     "cb33bccad48bf9d7",
     "491ea78acf9d8d22",
@@ -6001,11 +5998,12 @@
     "50272a32b0e18517",
     "1eb7d6fc5d5a4181",
     "747b89ce74e3c20b",
-    "ea7e1b95891023b3"
+    "ea7e1b95891023b3",
+    "56b411bea4b91a0b",
+    "b5d848812eb9b851",
+    "4646c14fdfea3b59"
   ],
   "recent_titles": [
-    "the tokens must flow",
-    "Wait, their entire supply is already sold out through 2035?",
     "YMTC is offloading it",
     "$INTC SECURES AI CHIP COMMITMENTS WORTH UP TO $22 BILLION IN CHINA ByteDance, Alibaba and Tencent are among Chinese companies that have committed to buying more than 2 million Intel Crescent Island AI chips, Reuters reports.",
     "NVIDIA SUPPLIER IBIDEN IS NEARLY FULLY BOOKED THROUGH 2035 Japan’s Ibiden, which makes the substrates that connect AI chips to circuit boards inside servers, says the earliest it can accommodate new customers is 2035.",
@@ -6153,6 +6151,8 @@
     "Wildly uninformed about what’s restricted and what’s not and able to be purchased on any open market. Cmon @nytimes.",
     "Really fun experiment. The dialog is pretty accurate informative. My voice (and accent) are faithfully reproduced.",
     "Trump on the AI chip export bill: \"That could drive these stocks down very substantially, which isn't good for us because we're making chips.\"",
-    "Kioxia CEO: We’re in talks with customers about NAND supply volumes for 2029 and 2030 Kioxia CEO: We cannot rule out slowing the pace of NAND CapEx"
+    "Kioxia CEO: We’re in talks with customers about NAND supply volumes for 2029 and 2030 Kioxia CEO: We cannot rule out slowing the pace of NAND CapEx",
+    "Legal teams are measuring AI’s value by how much work they can handle, how quickly they can turn it around and how much time they can spend on strategic deals, says @WeAreLegora Chief Legal Officer Erika Fisher.",
+    "The Information | TITV | December 22, 2026"
   ]
 }
