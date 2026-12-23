@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128890294150300148",
-    "2128886239763849640",
     "2128892784778109103",
     "2128891957984559345",
     "2128896490370114014",
@@ -2999,13 +2997,11 @@
     "2135881275240313232",
     "2135880973057396906",
     "2135882773382762871",
-    "2135882884821192821"
+    "2135882884821192821",
+    "2135876743009562693",
+    "2135875670882570513"
   ],
   "title_hashes": [
-    "180b6ec77edfcf70",
-    "f2611ec888c3ad88",
-    "f364cfc59fee6d52",
-    "d67340cc5df49112",
     "feacb7f2950408b7",
     "ac398b32262bb183",
     "ddd5f8388f1f0fff",
@@ -6001,11 +5997,13 @@
     "b16221f1001bef83",
     "7e62af38814cfa62",
     "867abeeaf3fb3bfb",
-    "4705a41f6b6ebbac"
+    "4705a41f6b6ebbac",
+    "d412026796bf7367",
+    "c76a142e67caf615",
+    "b358593902692ed7",
+    "4ab4f762fffce603"
   ],
   "recent_titles": [
-    "Can we get @CommunityNotes on this FUD? And on the @nytimes that needs to add and editorial edition pointing out their mistaken information ?",
-    "Beijing is reportedly taking stock of #CXMT and #YMTC’s #DUV equipment and critical spare parts amid tightening export controls. Can their existing reserves sustain their ambitious expansion plans?",
     "Death, Taxes, and Printing Money...",
     "With this @nytimes NVIDIA FUD Intel and AMD right now.",
     "It makes me sad to think about all the people in my grandpa’s generation who won’t get to see AGI. If only they’d held on for a few more years, maybe we could’ve figured something out.",
@@ -6153,6 +6151,8 @@
     "OpenAI plans to open its first Canadian 🇨🇦 office in Toronto, leasing more than 8,000 square feet of space with room for over 100 employees. The company plans to hire several dozen people initially.",
     "Founders: A criminal actor is impersonating a16z partners to book meetings with you.",
     "TRUMP: \"THE BIGGEST PROBLEM WE HAVE ISN'T CHINA 🇨🇳, IT'S THE FED, AND THEIR RIDICULOUS INTEREST RATE HIKES!\"",
-    "BREAKING: President Trump says the Fed is a bigger “problem” than China."
+    "BREAKING: President Trump says the Fed is a bigger “problem” than China.",
+    "\"Service licenses for everybody\" So, I'm not sure it makes much strategic sense for China to allow ASML to continue servicing its existing DUV fleet if the Export Control Bill passes and all new immersion DUV shipments to China are blocked.",
+    "Perplexity Computer connected to cloud GPUs built a 90-second film of Brunelleschi’s dome rising over Florence from 1418 to 1471. Fable 5.2 orchestrated a team of nine Astra 6.3 subagents."
   ]
 }
