@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128726958242460047",
-    "2128713488415752612",
     "2128733679535223141",
     "2128735704809345319",
     "2128731114110108096",
@@ -2999,13 +2997,11 @@
     "2135739059972502003",
     "2135738789205102689",
     "2135736005865124051",
-    "2135743579733840132"
+    "2135743579733840132",
+    "2135743998417379615",
+    "2135739312364835277"
   ],
   "title_hashes": [
-    "0f7b69131666abb5",
-    "f32f4d38cf90267f",
-    "a1740a2e1a3da219",
-    "72ce7c4e038acae0",
     "9469be0a9570665b",
     "e947ca96eed94897",
     "32afc15e60c1aa65",
@@ -6001,11 +5997,13 @@
     "a3d73d08636e0c3c",
     "0fa1b2aaff12d60e",
     "ac5499e0ef4115d5",
-    "da7c0c8580d03d24"
+    "da7c0c8580d03d24",
+    "1a177c1535939c0a",
+    "122b8f1df53cf4be",
+    "5a1cd63d2f2fc1c4",
+    "c3a20656307932da"
   ],
   "recent_titles": [
-    "Top startups that first raised money in 2022 or later hit $1 billion valuations in a median 1.6 years, compared with seven years for those first funded before 2016.",
-    "More used servers equipped with Nvidia’s advanced Blackwell chips have been showing up on China’s black market in recent months, according to people involved in the trade.",
     "BREAKING: S&P Global has downgraded Nvidia, $NVDA, from AA to AA- with a negative outlook, citing \"potential export-control violations\" and \"executive oversight.\" S&P cites \"material weaknesses\" in internal controls, deficiencies in executive oversight, and",
     "GTE has rolled out a new onboarding experience for Edge, its AGENTIC TRADING TOOL that can analyze markets, track traders’ positions and build custom dashboards from a single prompt. The update also makes it easier to deposit funds and place trades.",
     "Why are open models critical for the future of AI? @JensenHuang joins Sarah and Gavin on @NoPriorsPod to discuss American AI leadership, why open models matter, and how NVIDIA is strengthening safeguards to protect its technology.",
@@ -6153,6 +6151,8 @@
     "BREAKING: The Consumer Confidence Index dropped -10.2 points in December, to 92.2, its largest monthly decline since August 2023. This also marks its 2nd-largest monthly drop since the 2020 pandemic.",
     "🔬 More Vendors Enter TGV Foundry as Mass Production Nears. NVIDIA's reported evaluation of glass substrates for AI chips has drawn industry attention.",
     "truly wild.",
-    "Trump likely vetoes the bill and cooler heads prevail. Fact that the super liberal EU is opposed for the right reasons should help the Democrats come to their senses. Imagine how bad a policy has to be for the EU to support Trump."
+    "Trump likely vetoes the bill and cooler heads prevail. Fact that the super liberal EU is opposed for the right reasons should help the Democrats come to their senses. Imagine how bad a policy has to be for the EU to support Trump.",
+    "The Fed's preferred measure of inflation (Core PCE) moved up to 3.4% in November, its highest level in three years. This was the 69th consecutive month above the Fed's 2% target.",
+    "Barclays’s recommendations for their institutional investors going into 2027. Great insights and read on the AI trade!!"
   ]
 }
