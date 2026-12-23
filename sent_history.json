@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128682941895319958",
     "2128692140079562979",
     "2128729737656992009",
     "2128740662032179318",
@@ -2999,11 +2998,10 @@
     "2135801361346535581",
     "2135801513297727897",
     "2135800263390949591",
-    "2135801913690271838"
+    "2135801913690271838",
+    "2135793133971792120"
   ],
   "title_hashes": [
-    "862a1e9ac79be564",
-    "f68700671d86ab2e",
     "18aa1d374e2426ec",
     "54b2010df21117bd",
     "ff2af04b2b8cba4f",
@@ -6001,10 +5999,11 @@
     "6e28044e378da8e8",
     "833d3c8dd72fdba2",
     "037c4fe944fbce9c",
-    "8103e3438951ee45"
+    "8103e3438951ee45",
+    "274b9cb070399313",
+    "d31d472053c0fb0e"
   ],
   "recent_titles": [
-    "Anthropic $ANT just published 222 cryptography research notes written by Claude, including studies on protecting Bitcoin $BTC and Zcash $ZEC from quantum computers.",
     "Thank you, Brian Sozzi, for the interesting conversation this morning. #economy #markets @YahooFinance @BrianSozzi",
     "KB HOME $KBH Q4’26 EARNINGS HIGHLIGHTS 🔹 Revenue: $1.54B (Est. $1.56B) 🔴; -9% YoY 🔹 EPS: $1.07 (Est.",
     "Consumer won't be what funds this, but there will be economic funnels that agentic for consumer benefits.",
@@ -6153,6 +6152,7 @@
     "BREAKING: The Magnificent 7 ETF, $MAGS, has underperformed the S&P 500 Equal-Weight ETF, $RSP, by -9.5 percentage points so far in Q4 2026, on track for its largest quarterly underperformance since Q1 2026.",
     "OPENAI COULD OWE AT LEAST $90 BILLION FOR COMPUTING POWER NEXT YEAR, AND $120 BILLION TO $160 BILLION IN 2028 - The Information",
     "LOL They will flood the market in 2028",
-    "We look ahead to Apple's packed 2027, including the iPhone 20, iPhone Duo 2, new entry iPhones and Macs, glasses, AirPods with cameras, tabletop robot and major Apple Watch updates. Apple: Spotify: YouTu"
+    "We look ahead to Apple's packed 2027, including the iPhone 20, iPhone Duo 2, new entry iPhones and Macs, glasses, AirPods with cameras, tabletop robot and major Apple Watch updates. Apple: Spotify: YouTu",
+    "Reasoning meets sound. GPT-Ada can match sound effects to the action on screen, down to the timing and physics of each movement. Artists can use prompts to experiment with different sounds, then fine-tune individual details by hand."
   ]
 }
