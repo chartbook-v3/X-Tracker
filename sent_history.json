@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128584880418324604",
-    "2128584883341766789",
     "2128637238359511222",
     "2128637241517814085",
     "2128637244546130018",
@@ -2999,13 +2997,11 @@
     "2135754177779585307",
     "2135773775983702097",
     "2135714176236707848",
-    "2135777174116589917"
+    "2135777174116589917",
+    "2135767097846489583",
+    "2135777711620755743"
   ],
   "title_hashes": [
-    "f54c25695f3464f4",
-    "bfa5c43088698bd9",
-    "62801f0673e467ea",
-    "c6152b80fa03861d",
     "483445b64cc9a405",
     "dfe9e3f0523235be",
     "2f291dd799580154",
@@ -6001,11 +5997,13 @@
     "08d1e908f7b48923",
     "dc4bc5defad4c6ee",
     "4456c9d961520856",
-    "0f6fd68828412588"
+    "0f6fd68828412588",
+    "449fe4380af5cdb4",
+    "3cf42678a22a64f7",
+    "82a0afaebff194fb",
+    "a509d9551fd29b8a"
   ],
   "recent_titles": [
-    "The US Money Supply grew 6.2% over the last year, the biggest YoY increase since April 2022. After a brief hiatus, money printing is back.",
-    "Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.",
     "It’s a cousin to the inverted yield curve narrative of 2022-23. An inverted yield curve could reflect market expectations of future Fed cuts because of a recession or future Fed cuts because of successful disinflation.",
     "BREAKING: Moderna, $MRNA, is up +733% so far in 2026, on track to be the best-performing S&P 500 stock of the year.",
     "$GOOGL admits it had \"real gaps\" when AI coding took off. So it rebuilt how it trains Gemini. Since October, paid subscriptions to Google's top AI plan have more than doubled, and Gemini app use is at an all-time high.",
@@ -6153,6 +6151,8 @@
     "We all know the U.S. and China can’t fully decouple, right? Do the esteemed members of the United States Congress really think China won’t hit back if the U.S. keeps throwing punches?",
     "Perplexity Computer recreated Voyager 1’s journey from its 1977 launch to interstellar space in a 120-second cinematic film using raw C++ and Vulkan, without a game engine.",
     "Chinese WFE subcomponent suppliers will experience very explosive revenue growth next year Some will literally grow revenue by 300%-500% next year",
-    "Catching Super Heavy"
+    "Catching Super Heavy",
+    "Your friendly reminder the technology supply chain is a deeply global connected web. We warned of this potential outcome months ago. Hopefully it's just posturing.",
+    "$ASML is planning a lobbying push to change the US AI chip bill, CNBC reports Its main goal is to keep servicing the machines it already sold to China 🇨🇳, which cost up to $100 million each."
   ]
 }
