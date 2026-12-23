@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128591952270729370",
     "2128597722643251458",
     "2128617789136982094",
     "2128621909709603140",
@@ -2999,11 +2998,10 @@
     "2135435218940985479",
     "2135547131109036265",
     "2135540982674260262",
-    "2135549533555662937"
+    "2135549533555662937",
+    "2135405231412277756"
   ],
   "title_hashes": [
-    "cfacf063a44289dc",
-    "ca2bc77add7290ba",
     "5de0bda418b00379",
     "bc2042329b113448",
     "37602c8ad0afd86d",
@@ -6001,10 +5999,11 @@
     "30c231e26c2fba22",
     "aacc133460a6ddd2",
     "2a72aa331501a73f",
-    "97a8c5634f04dce4"
+    "97a8c5634f04dce4",
+    "93303cc9f4dc558c",
+    "6cc5c2e2e34ab635"
   ],
   "recent_titles": [
-    "According to Korean media reports, Samsung is working with Broadcom on panel-level packaging (PLP).",
     "$NVDA CEO Jensen Huang says he and the board developed an “interim chief operating team” in case he’s suddenly unable to lead. The team would keep Nvidia running and deliver quarterly results “without missing a heartbeat.”",
     "Israel has signed a six-year deal worth roughly $780 million with Nebius $NBIS for access to $NVDA AI computing power at an overseas data center, Globes reports.",
     "$NVDA CEO Jensen Huang says renting out AI chips could make Nvidia one of the world’s LARGEST recurring revenue businesses.",
@@ -6153,6 +6152,7 @@
     "The Information | TITV | December 22, 2026",
     "Robinhood $HOOD expects all crypto on its platform to be quantum-resistant by the end of 2027. By March 31, it'll upgrade its systems and move customers' Bitcoin & Ethereum to safer addresses.",
     "Why does the fight over Anthropic’s Claude limits feel so high-stakes to both sides? “Anthropic is talking about these models and these capabilities are so dangerous.",
-    "2027 will be super weird"
+    "2027 will be super weird",
+    "Larger dies strain yields, pushing networking #ASICs toward #Chiplets."
   ]
 }
