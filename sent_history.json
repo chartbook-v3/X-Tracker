@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128605632261697772",
-    "2128697257188802729",
     "2128589107299565891",
     "2128698021462286458",
     "2128698636259270657",
@@ -2999,13 +2997,11 @@
     "2135723444352270713",
     "2135723440946778507",
     "2135725164117549558",
-    "2135726823795527892"
+    "2135726823795527892",
+    "2135729955170623536",
+    "2135730130697994664"
   ],
   "title_hashes": [
-    "e49c133ba4bbcd0d",
-    "b727be4d2535ec0c",
-    "589030e3c1075d5e",
-    "09280361fb7d63fc",
     "9066d251c965d6f9",
     "8dca183edcb47e00",
     "25a6f08c9a60d873",
@@ -6001,11 +5997,13 @@
     "2acf31ce417de98b",
     "d5da7c76080df28c",
     "f0aa126b2fda69a0",
-    "efd1c0d1af343d78"
+    "efd1c0d1af343d78",
+    "f9acc2fc7e3339ca",
+    "77fb6a146aa485ab",
+    "253cb9405be4ec34",
+    "6460679987bcd292"
   ],
   "recent_titles": [
-    "Obvious just launched AutoMerge, an AI tool that automatically reviews and approves low-risk code changes without human intervention, even if other AI agents wrote the code.",
-    "Most read reports on @DiligenceStack of 2026. Not the list I would have predicted for sure!",
     "Model Y is the best-selling car in the world, despite costing more than the cars in second and third place",
     "$GOOGL’s Waymo just released its 2026 numbers - 420M+ lifetime driverless miles - 7,000+ vehicles in its fleet - 15 cities, up from 5 a year ago - 925,000+ weekly rides, up from 400K+ in Feb",
     "Tesla went from zero to 2M cars/year, SpaceX delivers ~90% of total Earth payload to orbit and will soon exceed 2M phased array Starlink terminals per month",
@@ -6153,6 +6151,8 @@
     "Completely support restricting EUV sales to China, but the MATCH act’s restrictions on DUV sales in particular are ill-conceived *today* Shows minimal awareness of China’s ability to retaliate in a variety of ways.",
     "Rare for the EU and Japan, our allies, to join China in condemning American policies. Generally only happens when America has made an obvious mistake.",
     "A big economic data day for the US.",
-    "A near-record 121 million Americans are traveling for the holidays, and today should be one of the busiest days, AAA says Here's when traffic is expected to peak today, with some drives taking up to 155% longer than usual, and the best and worst times to driv"
+    "A near-record 121 million Americans are traveling for the holidays, and today should be one of the busiest days, AAA says Here's when traffic is expected to peak today, with some drives taking up to 155% longer than usual, and the best and worst times to driv",
+    "US PCE / GDP DATA: Core PCE YoY: 3.4% (Est. 3.4%, Prior 3.3%) Core PCE MoM: 0.2% (Est. 0.2%, Prior 0.3%) PCE YoY: 3.8% (Est.",
+    "Initial Claims: 181K (Est. 190K, Prior 181K) Continuing Claims: 1.652M (Prior 1.671M) Durable Goods MoM: -1.6% (Est. -0.7%, Prior 0.1%) Ex-Transport MoM: -0.2% (Est. 0.4%, Prior 0.5%) Core Capital Goods MoM: -1.5% (Prior 1.1%)"
   ]
 }
