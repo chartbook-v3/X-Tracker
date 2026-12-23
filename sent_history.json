@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2128694263995322698",
-    "2128761109532287270",
-    "2128762814672368020",
     "2128764796111884568",
     "2128768075621409189",
     "2128769332998267367",
@@ -2999,15 +2996,12 @@
     "2135806633389523194",
     "2135807600482742397",
     "2135796664715911325",
-    "2135816230259101738"
+    "2135816230259101738",
+    "2135811702771835382",
+    "2135812276401909928",
+    "2135819821530882557"
   ],
   "title_hashes": [
-    "68f47938315be255",
-    "14d63f13adddce8f",
-    "bf011c33784c62ba",
-    "e970b19c66e6b2e0",
-    "1288356d1899ece3",
-    "1945ddce7e35b1ad",
     "1102e58bfc936a77",
     "6f0e1a97763bebeb",
     "6b4439c5f6796e11",
@@ -6001,12 +5995,15 @@
     "13e7c2cc9770f112",
     "042d5150ed2e4056",
     "9ec9c4f8b14835f6",
-    "974e411ac147ea42"
+    "974e411ac147ea42",
+    "17c9db98b04e70c9",
+    "54d9c3b72dc88e16",
+    "75b941a32c662236",
+    "2c5ce784ab66fad7",
+    "f5cb45d8e52a1dc1",
+    "7a5bcb3ad842479c"
   ],
   "recent_titles": [
-    "The AI memory shortage might not ease until 2030. “We just don’t have enough memory.",
-    "We built Bite Size Town with GPT-Ada in Unreal Engine with guidance from our work with artists and developers at Epic Games.",
-    "Turn Opus 5.6 into a film director with the OpenRouter MCP.",
     "Learn more about developing with the Antigravity mobile app.",
     "The stringent third-party security process is Stripe's own TPRM review. Several hyperscalers and frontier labs have not passed it.",
     "Based on what Trump is saying and what Lutnick said during the Senate hearing, it seems like there is a secret agreement between the US and China that the US won’t impose any further export controls on chips.",
@@ -6153,6 +6150,9 @@
     "beautiful results from humans working with GPT-Ada:",
     "Be sure to claim accounts for your kids!",
     "This demo was built in Swift with Ori Code and the OpenRouter MCP. It keeps one WebSocket open to OpenRouter’s Realtime API, sends a screenshot every second plus a live mic stream, and the model talks back over the same connection.",
-    "The US economy grew in all 50 states last quarter for the FIRST TIME since 2020, with total GDP growing at a 4.3% annual rate."
+    "The US economy grew in all 50 states last quarter for the FIRST TIME since 2020, with total GDP growing at a 4.3% annual rate.",
+    "Must watch interview by Brad Gerstner for Anthropic and OpenAI investors: *AI REGULATION: CITES ROBUST REGULATORY ENVIRONMENT IN WASHINGTON *COMMERCE DEPT: OVERSEES AI MODELS PRIOR TO PUBLIC RELEASE *STRONG COOP",
+    "*GERSTNER: NEVER COUNT ELON MUSK OUT IN THE AI RACE *GERSTNER: I HAVE TO GIVE ELON HIS FLOWERS $SPCX",
+    "Americans are more invested in stocks than ever: The median value of US consumers' stock market investments is up to a record $354,000. These investments include single stocks, mutual funds, and retirement accounts such as 401(k)s or IRAs."
   ]
 }
