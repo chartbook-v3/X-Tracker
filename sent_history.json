@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2128536294901051665",
-    "2128536297946132710",
-    "2128536300521418856",
     "2128536303117762887",
     "2128584872960888950",
     "2128584877616533619",
@@ -2999,13 +2996,12 @@
     "2135763611784225106",
     "2135734165832187910",
     "2135765467042320864",
-    "2135767550029959505"
+    "2135767550029959505",
+    "2135763670911369289",
+    "2135769855626531288",
+    "2135770588623114351"
   ],
   "title_hashes": [
-    "90bfec3d706352fa",
-    "39c0d3a3a8d8b446",
-    "a9232f828721ef35",
-    "46983680851357e6",
     "20917d16e43b0bab",
     "ba213d3dd6b41c4a",
     "afc373d642490a26",
@@ -6001,12 +5997,13 @@
     "7d8159a0f6536959",
     "527b2f3fe6afbae6",
     "76e4e01b8ac36d00",
-    "0acba1b0969814ef"
+    "0acba1b0969814ef",
+    "de71c73f30ab9bc5",
+    "3760db076d14a8cc",
+    "c3a20e0b4c77ab1f",
+    "71f55ae21e810571"
   ],
   "recent_titles": [
-    "You can code with Perplexity on Windows machines.",
-    "The FDA is warning about SharkNinja’s $SN CryoGlow LED face masks following reports of eye damage, vision problems, burns and scarring. The FDA doesn’t yet know what’s causing these injuries or how often they occur. No recall has been announced.",
-    "gpt-6.2 cyber is very strong:",
     "Neuralink is many leagues ahead of any other brain interface technology. It is designed to be invisible, flush with your skull and inductively charged, so that no one would know you had one, unless you told them.",
     "AI workloads continue to evolve. Infrastructure needs to evolve with them.",
     "Goldman seems to be catching on to the idea that “software is DEAD” 👀 Long semis & short software is back on deck going into 27 folks… $CRM $NOW $PLTR",
@@ -6153,6 +6150,9 @@
     "BREAKING: Anthropic stock, $ANT, surges nearly +10% and SpaceX, $SPCX, rises over +6% as investors continue buying the dip in AI stocks.",
     "Core goods inflation, which was around zero before the pandemic and briefly returned to that rate in 2024, was up 2.4% for the year ended November.",
     "The Trump Accounts app is now the No. 1 free app on Apple's US App Store.",
-    "U.S. officials have investigated whether Nvidia servers sold by Dell were diverted to China, The Information has learned. Officials have also looked into servers sold by Taiwanese manufacturers Gigabyte and Asustek."
+    "U.S. officials have investigated whether Nvidia servers sold by Dell were diverted to China, The Information has learned. Officials have also looked into servers sold by Taiwanese manufacturers Gigabyte and Asustek.",
+    "Pod is up here and on the YouTubes and all audio players. Enjoy!",
+    "Truth is the first casualty in war",
+    "SpaceX $SPCX says it restricted Starlink service for terminals moving over 80 mph in Ukraine 🇺🇦 in October to curb unauthorized drone use. It later lifted the cap on Ukraine’s contracted lines but kept it in Russian-controlled areas."
   ]
 }
