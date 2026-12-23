@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128579458374185433",
     "2128600065333670134",
     "2128694263995322698",
     "2128761109532287270",
@@ -2999,11 +2998,10 @@
     "2135805792700035265",
     "2135806193591550006",
     "2135806633389523194",
-    "2135807600482742397"
+    "2135807600482742397",
+    "2135796664715911325"
   ],
   "title_hashes": [
-    "08db6737e3b08e45",
-    "11b595f63cd84d35",
     "c94ab093ae5bc2fe",
     "68f47938315be255",
     "14d63f13adddce8f",
@@ -6001,10 +5999,11 @@
     "27edf6a9fe0a9785",
     "7c7c157aadaf3a14",
     "9367d9dbe16455c8",
-    "13e7c2cc9770f112"
+    "13e7c2cc9770f112",
+    "042d5150ed2e4056",
+    "9ec9c4f8b14835f6"
   ],
   "recent_titles": [
-    "How does Skye, the star of CRITTERZ, shake herself dry after a swim? We used GPT-Ada in Codex to build Character Studio, a tool that lets artists fine-tune character movements.",
     "How would a ferret jump in a spacesuit? How would bubbles swim? We used GPT-Ada to turn concept art into 3D characters and fine-tune how they move.",
     "The AI memory shortage might not ease until 2030. “We just don’t have enough memory.",
     "We built Bite Size Town with GPT-Ada in Unreal Engine with guidance from our work with artists and developers at Epic Games.",
@@ -6153,6 +6152,7 @@
     "Happens all the time in South Africa",
     "Many machines are needed to make the machines to make the machines …",
     "beautiful results from humans working with GPT-Ada:",
-    "Be sure to claim accounts for your kids!"
+    "Be sure to claim accounts for your kids!",
+    "This demo was built in Swift with Ori Code and the OpenRouter MCP. It keeps one WebSocket open to OpenRouter’s Realtime API, sends a screenshot every second plus a live mic stream, and the model talks back over the same connection."
   ]
 }
