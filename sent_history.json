@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128764796111884568",
     "2128768075621409189",
     "2128769332998267367",
     "2128772334953910486",
@@ -2999,11 +2998,10 @@
     "2135816230259101738",
     "2135811702771835382",
     "2135812276401909928",
-    "2135819821530882557"
+    "2135819821530882557",
+    "2135796652879552550"
   ],
   "title_hashes": [
-    "1102e58bfc936a77",
-    "6f0e1a97763bebeb",
     "6b4439c5f6796e11",
     "a9c91ea7bfee5ba8",
     "0e8c850e20b70e98",
@@ -6001,10 +5999,11 @@
     "75b941a32c662236",
     "2c5ce784ab66fad7",
     "f5cb45d8e52a1dc1",
-    "7a5bcb3ad842479c"
+    "7a5bcb3ad842479c",
+    "ffd16212e985c1f8",
+    "765054dd2ab1081a"
   ],
   "recent_titles": [
-    "Learn more about developing with the Antigravity mobile app.",
     "The stringent third-party security process is Stripe's own TPRM review. Several hyperscalers and frontier labs have not passed it.",
     "Based on what Trump is saying and what Lutnick said during the Senate hearing, it seems like there is a secret agreement between the US and China that the US won’t impose any further export controls on chips.",
     "OpenAI’s first device is part of a planned hardware lineup that has made some investors nervous as the company approaches a potential IPO. Read more details:",
@@ -6153,6 +6152,7 @@
     "The US economy grew in all 50 states last quarter for the FIRST TIME since 2020, with total GDP growing at a 4.3% annual rate.",
     "Must watch interview by Brad Gerstner for Anthropic and OpenAI investors: *AI REGULATION: CITES ROBUST REGULATORY ENVIRONMENT IN WASHINGTON *COMMERCE DEPT: OVERSEES AI MODELS PRIOR TO PUBLIC RELEASE *STRONG COOP",
     "*GERSTNER: NEVER COUNT ELON MUSK OUT IN THE AI RACE *GERSTNER: I HAVE TO GIVE ELON HIS FLOWERS $SPCX",
-    "Americans are more invested in stocks than ever: The median value of US consumers' stock market investments is up to a record $354,000. These investments include single stocks, mutual funds, and retirement accounts such as 401(k)s or IRAs."
+    "Americans are more invested in stocks than ever: The median value of US consumers' stock market investments is up to a record $354,000. These investments include single stocks, mutual funds, and retirement accounts such as 401(k)s or IRAs.",
+    "Watch Gemini Live Duplex 1 play GeoGuessr live with @jjacky on OpenRouter’s Realtime API. It got within 2.5 miles of a rural road in Japan by reading the trees, roofs and road signs. Here’s how we built it:"
   ]
 }
