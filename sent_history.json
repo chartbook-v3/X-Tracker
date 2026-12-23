@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128621909709603140",
     "2128621598852649293",
     "2128621937421136278",
     "2128549880666661150",
@@ -2999,10 +2998,10 @@
     "2135549533555662937",
     "2135405231412277756",
     "2135555043671540001",
-    "2135562065960137127"
+    "2135562065960137127",
+    "2135563076351185127"
   ],
   "title_hashes": [
-    "2fe221c9a55e0a15",
     "75c46a1bc61dd4d7",
     "de820372c01ccfe3",
     "cb9dbf8fcf68c6c5",
@@ -6001,10 +6000,10 @@
     "6cc5c2e2e34ab635",
     "3aa322ad81fa2a2d",
     "66283cc080b9e62f",
-    "a5aff5910b34077b"
+    "a5aff5910b34077b",
+    "f444c359159cfcc6"
   ],
   "recent_titles": [
-    "$NVDA CEO Jensen Huang says renting out AI chips could make Nvidia one of the world’s LARGEST recurring revenue businesses.",
     "Jensen Huang’s first podcast interview since his reinstatement as Nvidia CEO just dropped on @NoPriorsPod with @saranormous and @GavinSBaker.",
     "“I’m 100% back,” Jensen Huang said following his reinstatement as Nvidia CEO. Huang says he’s determined to become “the best father I can be, the best husband I can be, and the best leader I can be.”",
     "The EU 🇪🇺 says it’s ready to take “necessary steps” to protect its interests against a U.S. chip bill that could restrict $ASML’s sales to China, Reuters reports.",
@@ -6153,6 +6152,7 @@
     "2027 will be super weird",
     "Larger dies strain yields, pushing networking #ASICs toward #Chiplets.",
     "BREAKING: US import prices for computers, peripherals, and semiconductors surged +31.1% YoY in November, the largest annual increase on record in data going back to the 1990s. This also marks their 3rd consecutive YoY increase of at least +20.0%.",
-    "Doesn’t sound like the humans are fully in control"
+    "Doesn’t sound like the humans are fully in control",
+    "SpaceX began with a Mariachi Band party"
   ]
 }
