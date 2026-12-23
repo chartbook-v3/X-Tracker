@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128582554756501684",
-    "2128591371556507648",
     "2128593241419452556",
     "2128322741853909191",
     "2128591877855436941",
@@ -2999,13 +2997,11 @@
     "2135417884537164045",
     "2135442739059994787",
     "2135530920094405045",
-    "2135525900577812737"
+    "2135525900577812737",
+    "2135457877947003319",
+    "2135534873695945181"
   ],
   "title_hashes": [
-    "d2e2fd33322d8e62",
-    "2ac14b43f5e9ea99",
-    "4c9c158b7b7090ae",
-    "9ff4e01754044859",
     "6c8a839cfff3112f",
     "bfa6ae713e090733",
     "0db09cf518467015",
@@ -6001,11 +5997,13 @@
     "605ed5ed70496b1d",
     "fc8ee50fca675682",
     "aa0d2d54a0056cc0",
-    "1e459df728c0dfc1"
+    "1e459df728c0dfc1",
+    "6e2bc089f8e40d78",
+    "e2a65285faa6ed75",
+    "b0bf32eb9f65f617",
+    "2b7f3709778302c6"
   ],
   "recent_titles": [
-    "FT: Anthropic expects meaningful levels of recursive self-improvement — or AI systems that can build and improve themselves without human intervention — by as soon as next summer, according to internal estimates.",
-    "The 1.8T looped model finishes training this week. It’s legit. The 3.6T looped starts training end of week.",
     "Made on Earth by humans",
     "It think that’s quite likely at this point, but the rest of the communications industry will grow too, just much slower than SpaceX",
     "If they pay attention to this they are the ones who are not serious. Also, I'm an academic. I'm allowed.",
@@ -6153,6 +6151,8 @@
     "Many benchmarks compare new models at the xhigh reasoning level - but most users never touch xhigh. The vast majority of requests across the leading closed-weight models flow to effort levels below xhigh and max.",
     "@inworld's voice models are in our Realtime API alpha too. Stream speech with TTS-2 and TTS-2 Flash, or transcribe live audio with STT-1.5 for voice agents, customer support, and live captions. All three are free through Dec 31.",
     "Markets are a game of expectations versus reality.",
-    "Will OpenAI and Anthropic stop releasing their best AI models?"
+    "Will OpenAI and Anthropic stop releasing their best AI models?",
+    "Wall Street has been getting creative in putting together complex megafinancings to purchase the chips used by major AI companies.",
+    "JIM CRAMER'S 5 STOCKS TO GIVE YOUR KIDS FOR CHRISTMAS 🎁 1. SPACEX 2. ANTHROPIC 3."
   ]
 }
