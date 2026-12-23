@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128848825380995439",
-    "2128849168248824084",
     "2128851047166996592",
     "2128852615861879020",
     "2128844311580303532",
@@ -2999,13 +2997,11 @@
     "2135830319697899806",
     "2135847761677574518",
     "2135849454976811128",
-    "2135850216113004775"
+    "2135850216113004775",
+    "2135850050165014921",
+    "2135851485993054334"
   ],
   "title_hashes": [
-    "b2d353824f1a2118",
-    "9e3be6962491d50d",
-    "22ee39277089575e",
-    "3b59581722e1ad04",
     "48bf4fc5dc00058a",
     "0ac7e1953590d811",
     "1395ff75e5bb006e",
@@ -6001,11 +5997,13 @@
     "9a64ff75a2b238ca",
     "238ec624b7a3e497",
     "e1e6f1cd540a5c83",
-    "34eb8715d2ed02de"
+    "34eb8715d2ed02de",
+    "709e1a4f41277cef",
+    "968424704a91b1b0",
+    "b6a0427812655bfa",
+    "ef01d50645aae8c3"
   ],
   "recent_titles": [
-    "Many benchmarks compare new models at the xhigh reasoning level - but most users never touch xhigh. The vast majority of requests across the leading closed-weight models flow to effort levels below xhigh and max.",
-    "@inworld's voice models are in our Realtime API alpha too. Stream speech with TTS-2 and TTS-2 Flash, or transcribe live audio with STT-1.5 for voice agents, customer support, and live captions. All three are free through Dec 31.",
     "Markets are a game of expectations versus reality.",
     "Will OpenAI and Anthropic stop releasing their best AI models?",
     "Wall Street has been getting creative in putting together complex megafinancings to purchase the chips used by major AI companies.",
@@ -6153,6 +6151,8 @@
     "Use Perplexity Teammates to check for your post quantum readiness.",
     "1/ Realtime speech from @inworld is 100% free on OpenRouter until December 31: TTS-2, TTS-2 Flash, and STT-1.5. - 500+ languages & dialects on TTS-2 - Natural-language delivery direction & expressive non-verbals - As low as 50ms first audio on Flash +",
     "TRUMP ON IRAN: \"HOPEFULLY THEY'LL BEHAVE, OTHERWISE WE'LL JUST FINISH IT OFF. THEY'RE AT THE END OF THE LINE\"",
-    "TRUMP ON THE $1.4 TRILLION FARM BILL HE'S ABOUT TO SIGN: \"I NEVER HEARD THAT. IF I HEARD THAT, I PROBABLY WOULDN'T HAVE APPROVED IT. THAT'S A LOT\" HE SAYS HE JUST SAW THE PRICE ON TV"
+    "TRUMP ON THE $1.4 TRILLION FARM BILL HE'S ABOUT TO SIGN: \"I NEVER HEARD THAT. IF I HEARD THAT, I PROBABLY WOULDN'T HAVE APPROVED IT. THAT'S A LOT\" HE SAYS HE JUST SAW THE PRICE ON TV",
+    "Why won't Jensen Huang name a successor at Nvidia? \"I don't understand why you couldn't, you know, tell the board very privately. Look, if anything happens to me, here's a name.",
+    "Trump on AI: “It’s not artificial. It’s super. It’s too super sometimes."
   ]
 }
