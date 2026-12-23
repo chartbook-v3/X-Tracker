@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128653380184936670",
-    "2128653377081135347",
     "2128653384119161209",
     "2128667649391611940",
     "2128535003415839212",
@@ -2999,12 +2997,11 @@
     "2135786392093675857",
     "2135774946635005985",
     "2135793003688288338",
-    "2135793171737215448"
+    "2135793171737215448",
+    "2135793038618436025",
+    "2135794243004502515"
   ],
   "title_hashes": [
-    "979116e5037e033d",
-    "54942ab93bd5f94e",
-    "ebe271097bd2087f",
     "ca81e4492b8fcee0",
     "2adc982d79345d90",
     "c3f6cfcc98c65e3f",
@@ -6001,11 +5998,12 @@
     "6c330120f8b1022f",
     "e69210ef10a04e62",
     "730d03557841eb39",
-    "b86c0a879810b35d"
+    "b86c0a879810b35d",
+    "71905ff4d212301c",
+    "c54ef936b91c6cd8",
+    "84de58f637483a92"
   ],
   "recent_titles": [
-    "ChatGPT for Financial Services just got a big upgrade, pairing GPT-6.3 Astra’s stronger financial reasoning with new tools for investment research and analysis.",
-    "The AI datacenter power chain will be a key theme we will analyze in 2027. We are early innings in true rack scale datacenter architecture design and all MW are not equal. A differentiated MW =$$.",
     "We’ve added two new datasets to ChatGPT for Financial Services. Compare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations.",
     "With Company Screeners, investors can quickly build a shortlist of companies that match their investment criteria. Search for companies with positive operating margins and annual revenue growth above 10%.",
     "We’re updating our Excel, Word, and PowerPoint add-ins with shared ChatGPT history. Watch an analyst review an earnings call in ChatGPT, then pick up the conversation in Excel to see how slower revenue growth would affect the company’s valuation.",
@@ -6153,6 +6151,8 @@
     "Tesla $TSLA just DELIVERED its first Cybercab to a customer, and the car drove itself there from the factory in Austin. It has no steering wheel and no pedals. It costs $29,990, plus a required $299 a month.",
     "This is really a core part of chip wars. China is accelerating the acquisition of lithography capacity precisely as the US moves to constrain the productive life of that capacity.",
     "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.",
-    "GPT-Ada can use code to simulate how objects move and interact, even as they break apart. As this space station tumbles through Jupiter’s clouds, watch the joint flash red. The sail’s motion at the moment it breaks free determines how it spins away."
+    "GPT-Ada can use code to simulate how objects move and interact, even as they break apart. As this space station tumbles through Jupiter’s clouds, watch the joint flash red. The sail’s motion at the moment it breaks free determines how it spins away.",
+    "There’s a surprising amount of physics behind a single moment—like a scarf blowing in the wind.",
+    "Made by humans before digital super intelligence"
   ]
 }
