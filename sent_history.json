@@ -1,9 +1,5 @@
 {
   "status_ids": [
-    "2128517221513326933",
-    "2128517543023571214",
-    "2128517997191135393",
-    "2128527009261465922",
     "2128539457683132831",
     "2128577231622480334",
     "2128579458374185433",
@@ -2999,14 +2995,13 @@
     "2135803973450010651",
     "2135805341401329983",
     "2135797697374236937",
-    "2135805370060677271"
+    "2135805370060677271",
+    "2135802972882042935",
+    "2135804489617834385",
+    "2135805792700035265",
+    "2135806193591550006"
   ],
   "title_hashes": [
-    "5600d20de2767709",
-    "d318b100477c1312",
-    "37658162decfd34e",
-    "53f8653eb506bbb8",
-    "520f3f55e9cb78ef",
     "53566a414eec3683",
     "3081848487f7ec7f",
     "08db6737e3b08e45",
@@ -6001,13 +5996,14 @@
     "e7f5e221052ebeb2",
     "406f409f478c5d45",
     "662e7f0dc67663ea",
-    "8594e4f1dfa5ba66"
+    "8594e4f1dfa5ba66",
+    "7164034ba5540676",
+    "ece7ae66bd6d1947",
+    "1a4b63116aeecb05",
+    "27edf6a9fe0a9785",
+    "7c7c157aadaf3a14"
   ],
   "recent_titles": [
-    "We have a Model Training Teammate now in Perplexity.",
-    "Santa isn’t coming",
-    "How did I ever live without the Apple Cloth. Next 1B business for Apple.",
-    "One hit piece after another",
     "GPT-Ada is world-class at game development. In just two weeks, we built two games with GPT-Ada, the first model in the OpenAI Voyager program. Faster prototyping allows developers to have more time to explore their creative ideas in parallel.",
     "CRITTERZ is an animated film currently in production. Working with Native Foreign and Amersia, we used GPT-Ada to turn footage and concept art from the film into a game where you can swim and glide around the film’s island.",
     "How does Skye, the star of CRITTERZ, shake herself dry after a swim? We used GPT-Ada in Codex to build Character Studio, a tool that lets artists fine-tune character movements.",
@@ -6153,6 +6149,10 @@
     "Ada-human collabs on animation:",
     "Just three Starship early production flights, carrying about half standard load, exceeded payload to orbit of all other rockets, apart from Falcon",
     "From breaking the exascale barrier to opening new frontiers in AI-powered science.",
-    "This S&P downgrade is another headwind to Nvidia's willingness and ability to continue playing the role of \"AI's central bank.\" This will likely result in greater dispersion over time in the funding conditions of AI-related companies."
+    "This S&P downgrade is another headwind to Nvidia's willingness and ability to continue playing the role of \"AI's central bank.\" This will likely result in greater dispersion over time in the funding conditions of AI-related companies.",
+    "Supply chain mastery going to be a key competitive advantage the next few years in every vector of tech.",
+    "So many incredible humans at SpaceX",
+    "Happens all the time in South Africa",
+    "Many machines are needed to make the machines to make the machines …"
   ]
 }
