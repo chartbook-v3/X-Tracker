@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128830129464078800",
     "2128844686378827875",
     "2128547395864789377",
     "2128844980341084671",
@@ -2999,11 +2998,10 @@
     "2135803702569009178",
     "2135841347328451045",
     "2135841878721589325",
-    "2135842402263015519"
+    "2135842402263015519",
+    "2135842755725406583"
   ],
   "title_hashes": [
-    "c3e4e877b325e55a",
-    "04e205431a08a365",
     "0194ff4b93a074be",
     "054ce199ffe64fc1",
     "5c273b39ecdf5432",
@@ -6001,10 +5999,11 @@
     "6923d46dfba9ce21",
     "bc0ecf92526f6857",
     "440ce3d3ecc1780f",
-    "266935a999dc384c"
+    "266935a999dc384c",
+    "5e7822c2981dfd1b",
+    "27e5ab53ae38d6d9"
   ],
   "recent_titles": [
-    "Trump on Isreal Eisenkot: He looks like a nice man to me! I hear he's plenty tough, too! No regime change in Iran?",
     "we've been investing in making GPT-6.3 Astra great for financial services applications, including financial reasoning, research, and judgment:",
     "The OpenRouter Batch API has processed 984.6M requests and 3.10T tokens across 137 models and 13 providers since our September beta.",
     "I just booked my flights to Hefei and Shenzhen! I’ll be there in late January.",
@@ -6153,6 +6152,7 @@
     "Exclusive: OpenAI faces a looming $90 billion compute bill from deals with Microsoft, Oracle, Amazon and others, adding pressure on the ChatGPT maker to go public as soon as next spring.",
     "States Before Pixels Large-scale Text-to-Video Generation in Representation Space paper:",
     "THE US 🇺🇸 & CHINA 🇨🇳 AGREED TO EXTEND THEIR TRADE TRUCE BY SIX MONTHS, TO JULY 10, 2027. UNDER THE TRUCE, THE US CUT TARIFFS & CHINA PAUSED ITS TOUGHEST RARE EARTH LIMITS",
-    "Treasury Secretary Scott Bessent says the U.S.-China relationship is “the strongest it has ever been” and that extending the trade truce avoids “unnecessary disruption to the economy.”"
+    "Treasury Secretary Scott Bessent says the U.S.-China relationship is “the strongest it has ever been” and that extending the trade truce avoids “unnecessary disruption to the economy.”",
+    "Sam Altman wants a new U.S. agency that could limit how smart AI is allowed to get so people “stay in control of the future.” He says AI is already smarter than people “in some important ways.” OpenAI says it has “substantially slowed” its own progress to focus"
   ]
 }
