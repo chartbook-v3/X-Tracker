@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128872653775913213",
     "2128885562673185243",
     "2128886591087120669",
     "2128887021469106329",
@@ -2999,11 +2998,10 @@
     "2135506833104400860",
     "2135862780469055810",
     "2135861814315335979",
-    "2135862795124289848"
+    "2135862795124289848",
+    "2135863671989674491"
   ],
   "title_hashes": [
-    "5546234157925e23",
-    "0c0fc6beeefcdb2c",
     "0b46588e162a1f8a",
     "1195d64317e1c0b7",
     "2c6901fdba247a35",
@@ -6001,10 +5999,11 @@
     "dd70d3f2e0f01ecc",
     "233383ca67435706",
     "2e7fd2179da37a88",
-    "a2cd17a5a61b82cf"
+    "a2cd17a5a61b82cf",
+    "05942c27689dda76",
+    "1db8e39e7627a436"
   ],
   "recent_titles": [
-    "BREAKING: US import prices for computers, peripherals, and semiconductors surged +31.1% YoY in November, the largest annual increase on record in data going back to the 1990s. This also marks their 3rd consecutive YoY increase of at least +20.0%.",
     "Doesn’t sound like the humans are fully in control",
     "SpaceX began with a Mariachi Band party",
     "Another misleading NYT hit piece. The chips found in Iranian drones are Jetson Orin and Jetson Thor — mass-market commercial items you can buy on Amazon, eBay, and other retail outlets.",
@@ -6153,6 +6152,7 @@
     "Batch and prompt caching stack. Batch cuts per-token rates by 50%, and on most major providers batch cached reads cost 50% less than standard cached reads. Bundling requests with a shared prefix keeps caches warm across the job.",
     "China’s IPO activity is collapsing: Chinese IPO applications dropped -94% in H2 2026, to 15, the lowest half-year reading since at least 2022. This is also -92% below the average recorded since the start of 2023.",
     "Salesforce's AI toll could backfire. \"Their clients want to get their data out of those apps and put them into a database.",
-    "Robinhood just gave CEO Vlad Tenev a pay package that could be worth $17.3 billion."
+    "Robinhood just gave CEO Vlad Tenev a pay package that could be worth $17.3 billion.",
+    "\"On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on co"
   ]
 }
