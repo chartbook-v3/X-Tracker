@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128614053752770658",
     "2128632619307045194",
     "2128633482310262811",
     "2128634289826988095",
@@ -2999,10 +2998,10 @@
     "2135567485671751917",
     "2135567734645862561",
     "2135579452675674192",
-    "2135578200243831117"
+    "2135578200243831117",
+    "2135582665231450118"
   ],
   "title_hashes": [
-    "cb2490edbb3e04f3",
     "3a4a64d960479bac",
     "06a9727fd1333fda",
     "2fa6788dde13d7d9",
@@ -6001,10 +6000,10 @@
     "e3fab00756d291b3",
     "7d5f8b43a8e306b5",
     "ebd94c6b117373c0",
-    "85b7d657e4150a7d"
+    "85b7d657e4150a7d",
+    "392dc0ec39a32dd2"
   ],
   "recent_titles": [
-    "Anthropic expects AI to be able to build and improve future versions of itself as early as summer 2027, the FT reports, citing internal projections.",
     "The FDA has granted priority review to Moderna $MRNA and Merck’s $MRK personalized mRNA cancer vaccine for melanoma, with a decision expected by June 28, 2027.",
     "Anthropic $ANT says it successfully tested a 14-day \"speed limit\" on AI self-improvement Just 0.3% of its new model's compute use went to building more capable AI, DOWN from about 12% for its last model",
     "$NVDA CEO Jensen Huang told @NoPriorsPod that Nvidia has hired intelligence veterans for the first time and plans to expand the team.",
@@ -6153,6 +6152,7 @@
     "The US stock market is in its own league. Total public equity market capitalization of the US stock market is up to $76.3 trillion. This is nearly 4 times the size of developed Europe's market and almost 4 times China and Hong Kong combined.",
     "Human output bandwidth a extremely low",
     "What you can create with Perplexity using agent swarms that can rent cloud GPUs is Unreal. This combines the best of Opus 5.6 and Astra 6.3 inside Perplexity Computer connected to cloud GPUs.",
-    "Can we get @CommunityNotes on this FUD? And on the @nytimes that needs to add and editorial edition pointing out their mistaken information ?"
+    "Can we get @CommunityNotes on this FUD? And on the @nytimes that needs to add and editorial edition pointing out their mistaken information ?",
+    "Beijing is reportedly taking stock of #CXMT and #YMTC’s #DUV equipment and critical spare parts amid tightening export controls. Can their existing reserves sustain their ambitious expansion plans?"
   ]
 }
