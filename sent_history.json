@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128677874848944273",
     "2128698935879622908",
     "2128700101208293507",
     "2128701075276677388",
@@ -2999,11 +2998,10 @@
     "2135700421608165620",
     "2135704257785655665",
     "2135692671146664248",
-    "2135709742148223479"
+    "2135709742148223479",
+    "2135707145773482009"
   ],
   "title_hashes": [
-    "9e133d5a4baa6fc9",
-    "4f0760eef3e5444f",
     "c2ac5cf4711fe34e",
     "6d2e9aebdddc8a15",
     "352834de6b8a4d66",
@@ -6001,10 +5999,11 @@
     "cfe35e4249359e3e",
     "c80db1c637bbca6f",
     "e9cc14dc835feef0",
-    "a4c102d4c71dabd7"
+    "a4c102d4c71dabd7",
+    "b394e88ad3f01829",
+    "a0a8f9b25e82adda"
   ],
   "recent_titles": [
-    "Bernstein note was solid @Srasgon",
     "You can break even gambling in 2026 and still owe the IRS thousands. Say you win $100,000 and lose $100,000. You made nothing.",
     "General Motors $GM has partnered with $GOOGL Cloud to build a Gemini-powered OnStar AI assistant that works even without a cell signal. Drivers can control vehicle settings, climate and entertainment by voice.",
     "Figure just unveiled The Loop, where one humanoid robot’s mistake can help 399 others learn in just 5 minutes. The robots share their successes & failures while loading dishwashers.",
@@ -6153,6 +6152,7 @@
     "The FDA will decide on a magic mushroom drug for depression by July 4, 2027 It accepted Compass Pathways’ $CMPS application for COMP360, a lab-made form of psilocybin.",
     "Dan Ives RAISED his SpaceX $SPCX price target to $250 from $225, with an Outperform rating, after it recovered an entire Starship for the first time \"The SpaceX raise rests on execution rather than a new story,\" Ives wrote Flight 16 is a big step toward cheaper",
     "Trump doesn't want escalation...",
-    "US 🇺🇸 MORTGAGE APPLICATIONS JUST FELL 6% IN A WEEK Applications to buy a home: -5.9% Applications to refinance: -5% Average 30-year rate: 7.30%, from 7.32% Homebuyers are facing a typical mortgage payment of $2,216 a month."
+    "US 🇺🇸 MORTGAGE APPLICATIONS JUST FELL 6% IN A WEEK Applications to buy a home: -5.9% Applications to refinance: -5% Average 30-year rate: 7.30%, from 7.32% Homebuyers are facing a typical mortgage payment of $2,216 a month.",
+    "#Samsung is reportedly working with #Broadcom on panel-level packaging for next-gen AI chips and eyeing a second production line."
   ]
 }
