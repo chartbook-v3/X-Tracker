@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128547395864789377",
     "2128844980341084671",
     "2128703828820443219",
     "2128845448265990201",
@@ -2999,11 +2998,10 @@
     "2135841878721589325",
     "2135842402263015519",
     "2135842755725406583",
-    "2135842243454079107"
+    "2135842243454079107",
+    "2135844027501056008"
   ],
   "title_hashes": [
-    "054ce199ffe64fc1",
-    "5c273b39ecdf5432",
     "4dc05458095418fa",
     "ef350a07d1e3c243",
     "e4a8306ebdce6be6",
@@ -6001,10 +5999,11 @@
     "266935a999dc384c",
     "5e7822c2981dfd1b",
     "27e5ab53ae38d6d9",
-    "c38d2b2baac39e6d"
+    "c38d2b2baac39e6d",
+    "809625b5a2c64f19",
+    "655976cdbf11028c"
   ],
   "recent_titles": [
-    "The OpenRouter Batch API has processed 984.6M requests and 3.10T tokens across 137 models and 13 providers since our September beta.",
     "I just booked my flights to Hefei and Shenzhen! I’ll be there in late January.",
     "Batch pipelines no longer need custom polling loops or provider-specific file formats.",
     "Congrats @earendilworks team! Proud to be powering inference on Radius.",
@@ -6153,6 +6152,7 @@
     "THE US 🇺🇸 & CHINA 🇨🇳 AGREED TO EXTEND THEIR TRADE TRUCE BY SIX MONTHS, TO JULY 10, 2027. UNDER THE TRUCE, THE US CUT TARIFFS & CHINA PAUSED ITS TOUGHEST RARE EARTH LIMITS",
     "Treasury Secretary Scott Bessent says the U.S.-China relationship is “the strongest it has ever been” and that extending the trade truce avoids “unnecessary disruption to the economy.”",
     "Sam Altman wants a new U.S. agency that could limit how smart AI is allowed to get so people “stay in control of the future.” He says AI is already smarter than people “in some important ways.” OpenAI says it has “substantially slowed” its own progress to focus",
-    "Export Control bill won't pass???"
+    "Export Control bill won't pass???",
+    "BREAKING: The Nasdaq 100 rises +1.1% and the S&P 500 posts its highest close since December 3rd as AI stocks rally. US stocks added +$700 billion worth of market cap today."
   ]
 }
