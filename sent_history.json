@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128879171405258983",
-    "2128881113292476764",
     "2128872653775913213",
     "2128885562673185243",
     "2128886591087120669",
@@ -2999,13 +2997,11 @@
     "2135816114085204176",
     "2135725733221974134",
     "2135506833104400860",
-    "2135862780469055810"
+    "2135862780469055810",
+    "2135861814315335979",
+    "2135862795124289848"
   ],
   "title_hashes": [
-    "f691e724f3318a9f",
-    "9c198c3774bc6908",
-    "82941e78ca0f0c49",
-    "fa501a0b5b34c743",
     "5546234157925e23",
     "0c0fc6beeefcdb2c",
     "0b46588e162a1f8a",
@@ -6001,11 +5997,13 @@
     "d13d6950f72193df",
     "4f26ca0992b741f7",
     "32d252a7f2c0419d",
-    "b5c164ce290ec8b6"
+    "b5c164ce290ec8b6",
+    "dd70d3f2e0f01ecc",
+    "233383ca67435706",
+    "2e7fd2179da37a88",
+    "a2cd17a5a61b82cf"
   ],
   "recent_titles": [
-    "2027 will be super weird",
-    "Larger dies strain yields, pushing networking #ASICs toward #Chiplets.",
     "BREAKING: US import prices for computers, peripherals, and semiconductors surged +31.1% YoY in November, the largest annual increase on record in data going back to the 1990s. This also marks their 3rd consecutive YoY increase of at least +20.0%.",
     "Doesn’t sound like the humans are fully in control",
     "SpaceX began with a Mariachi Band party",
@@ -6153,6 +6151,8 @@
     "Training and encoder to produce representations of input samples without reconstruction (AKA joint embedding architectures),and without supervision, is a very, very old idea. There are numerous ways to do this.",
     "Timing is everything in life. This was just the wrong timing. I oppose both this *and* the CCP in every way.",
     "Batch and prompt caching stack. Batch cuts per-token rates by 50%, and on most major providers batch cached reads cost 50% less than standard cached reads. Bundling requests with a shared prefix keeps caches warm across the job.",
-    "China’s IPO activity is collapsing: Chinese IPO applications dropped -94% in H2 2026, to 15, the lowest half-year reading since at least 2022. This is also -92% below the average recorded since the start of 2023."
+    "China’s IPO activity is collapsing: Chinese IPO applications dropped -94% in H2 2026, to 15, the lowest half-year reading since at least 2022. This is also -92% below the average recorded since the start of 2023.",
+    "Salesforce's AI toll could backfire. \"Their clients want to get their data out of those apps and put them into a database.",
+    "Robinhood just gave CEO Vlad Tenev a pay package that could be worth $17.3 billion."
   ]
 }
