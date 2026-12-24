@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129006817594294779",
     "2129008036211519884",
     "2129026226580795480",
     "2129024445419544921",
@@ -2999,11 +2998,10 @@
     "2136112623561347313",
     "2136116537589469635",
     "2136116944210469184",
-    "2136019483403923561"
+    "2136019483403923561",
+    "2136119272229523613"
   ],
   "title_hashes": [
-    "edb8cdfb6b1eedc1",
-    "3da960fbd9f688d3",
     "bae852eecd96d3e2",
     "a737f1f295b3a06f",
     "301f854eec16c0ef",
@@ -6001,10 +5999,11 @@
     "8b431af83f2b612e",
     "35f4e9d8696d7c1a",
     "ce62a375d8cf1f7d",
-    "a711765911c2ea38"
+    "a711765911c2ea38",
+    "966677484cf9e6fa",
+    "b62bf58ea5364c16"
   ],
   "recent_titles": [
-    "SpaceX $SPCX says it restricted Starlink service for terminals moving over 80 mph in Ukraine 🇺🇦 in October to curb unauthorized drone use. It later lifted the cap on Ukraine’s contracted lines but kept it in Russian-controlled areas.",
     "We all know the U.S. and China can’t fully decouple, right? Do the esteemed members of the United States Congress really think China won’t hit back if the U.S. keeps throwing punches?",
     "Perplexity Computer recreated Voyager 1’s journey from its 1977 launch to interstellar space in a 120-second cinematic film using raw C++ and Vulkan, without a game engine.",
     "Chinese WFE subcomponent suppliers will experience very explosive revenue growth next year Some will literally grow revenue by 300%-500% next year",
@@ -6153,6 +6152,7 @@
     "Flights to New York’s LaGuardia Airport are being held on the ground across the U.S. this Christmas Eve due to high winds. The FAA says the hold lasts until 11 a.m. ET.",
     "BREAKING: The S&P 500 rises another +0.7% to its highest level since November 16th and the Nasdaq 100 rises +0.8% as investors continue buying tech stocks. This puts the S&P 500 up +8% from its low and less than 6% away from a fresh record high.",
     "Anthropic $ANT just hit a RECORD HIGH of $160. It's now worth about $2.1 trillion and briefly passed SpaceX this morning for the first time. The stock has nearly doubled from its $83 IPO price.",
-    "wow the muse popup in tokyo really blew up! muse 🤝 japan"
+    "wow the muse popup in tokyo really blew up! muse 🤝 japan",
+    "$GOOGL's Logan Kilpatrick on sitting in on internal AI cybersecurity reviews: “It’s clear that we have the BEST MODELS in the world.”"
   ]
 }
