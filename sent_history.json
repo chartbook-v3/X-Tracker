@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129286759980941733",
     "2129282755578020014",
     "2129287327281508447",
     "2129286935181238744",
@@ -2999,11 +2998,10 @@
     "2136184550183280995",
     "2136222939192193417",
     "2136178662479151388",
-    "2136234006907883978"
+    "2136234006907883978",
+    "2136202696961171615"
   ],
   "title_hashes": [
-    "15a422769a9309ab",
-    "1f629b8b9879fa39",
     "ffbfdc7e4ac8772d",
     "0d42c15d86acd31e",
     "4d40a45b1b324c0d",
@@ -6001,10 +5999,11 @@
     "c35ff26fcf346b9b",
     "76ee9eba103ce70e",
     "f57ef58c97b27c8c",
-    "77ba3a405dd00787"
+    "77ba3a405dd00787",
+    "fa427184c56d167b",
+    "221f492ae0725c0b"
   ],
   "recent_titles": [
-    "Trump just told Commerce Secretary Howard Lutnick the stock market went “up 2,000 points since you testified... it went up like a rocket.” He says CNBC called it the “Lutnick bounce.”",
     "From a guide to raising kids in the AI age to a 400-year history of the yakuza, here are 20 great books to read over the holidays. Full guide:",
     "Tom Lee responds to this criticism that he’s getting rich while $BMNR is getting crushed.",
     "Huawei, I repeat, *Huawei* said that selling older GPUs to China was slowing them down. The Chinese labs said that selling older GPUs to China was slowing Huawei down.",
@@ -6153,6 +6152,7 @@
     "It's not merely \"very like a cult\". It is a full-fledged cult.",
     "China is making a lot of smart moves",
     "The EA community (the AI-paranoid branch), through Open Philanthropy, convinced Dario to leave OpenAI and create Anthropic. TheThey provided the initial investment.",
-    "A holiday surprise is waiting in the Antigravity app ✨"
+    "A holiday surprise is waiting in the Antigravity app ✨",
+    "New 🎁: The OpenRouter MCP now renders video, images, audio, and async jobs inline in Claude, Ori, and other MCP clients. Ask for a clip and it plays right in the chat, built on MCP Apps."
   ]
 }
