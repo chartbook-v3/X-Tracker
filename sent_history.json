@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128890823299449062",
-    "2128906869754241122",
     "2128913150842159309",
     "2128898494295626007",
     "2128914383111942193",
@@ -2999,13 +2997,11 @@
     "2135830331593011663",
     "2135897995761815832",
     "2135901327725334705",
-    "2135895729952653377"
+    "2135895729952653377",
+    "2135858054977454422",
+    "2135793096214683828"
   ],
   "title_hashes": [
-    "d56a702525ef178a",
-    "52869ef73f11f6b7",
-    "c5b7ef46e101815e",
-    "8722d3b47e0c418d",
     "820843ed74b42052",
     "df2e47d63ddc6240",
     "03201705cfed9996",
@@ -6001,11 +5997,13 @@
     "9f1d5839c5c976eb",
     "c7041d017d67a1f5",
     "c2c290ee8f6f0216",
-    "154738f1bfce67d7"
+    "154738f1bfce67d7",
+    "5cd054a8757d1c07",
+    "0a785e47f7ee90b5",
+    "e93fc3ccbe7a3fcd",
+    "192e5f50baced281"
   ],
   "recent_titles": [
-    "【NAND Spot Market Shows Signs of Bottoming as 512Gb TLC Wafer Prices Fall from US$22 to US$9】 The spot market shows signs of bottoming after earlier panic selling. 512Gb wafer prices have fallen from a high of US$22 to around US$9.",
-    "Today's Key Events (All EST) — 12/23/2026 07:00: US MBA Mortgage Applications 08:30: US Durable Goods Orders 08:30: US PCE Price Index 08:30: US Initial Jobless Claims 08:30: US Final GDP q/q 10:00: US New Home Sales 13:00: US Baker Hughes T",
     "Their old business model will remain the majority of GPU sales (simple math given size of hyperscalers) and they control the rate at which they lease their GPUs.",
     "how we've been building out our safety case process for every workload in our research environment:",
     "Sounds like the humans aren’t entirely in control",
@@ -6153,6 +6151,8 @@
     "2/ Free endpoints: - Inworld TTS-2 Realtime - Inworld TTS-2 Flash Realtime - Inworld STT-1.5 Realtime See more: Realtime Docs:",
     "Nissan shares jumped as much as 14.6% in Tokyo 🇯🇵 after Nikkei reported Toyota $TM could take a stake. There were so many buy orders that the stock couldn't open for about 12 minutes.",
     "Korean media report, citing a job posting, that SK hynix has begun developing technology that uses AI agents to automate chip design and verification.",
-    "Important context for EDA is the value of the IP not necessarily the tool. Semis is one area where you gotta pay the piper no matter what to design chips."
+    "Important context for EDA is the value of the IP not necessarily the tool. Semis is one area where you gotta pay the piper no matter what to design chips.",
+    "Anthropic just completed a 14-day period in which it held off on using its latest model to help develop its successors, testing one way to slow AI progress.",
+    "With GPT-Ada, artists can iterate as a scene takes shape. In one of our animations, we asked GPT-Ada to turn a dinosaur into a much shorter Triceratops."
   ]
 }
