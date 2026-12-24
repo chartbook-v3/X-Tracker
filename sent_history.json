@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129214327794151844",
     "2129227837572108731",
     "2129214725128946026",
     "2129235237691412976",
@@ -2999,11 +2998,10 @@
     "2136165877812953337",
     "2136167833604362558",
     "2136157255808819545",
-    "2136146558328643686"
+    "2136146558328643686",
+    "2136169840314650908"
   ],
   "title_hashes": [
-    "edf5a64c8d5ddc50",
-    "6403ffd2d5e92155",
     "7caae483c6e303ea",
     "e2aeb2872fbd44c9",
     "67d9ea400753b276",
@@ -6001,10 +5999,11 @@
     "ff9d3b2fb806e846",
     "85913d7caeb681aa",
     "6721a360a6927ba8",
-    "21f838d710916011"
+    "21f838d710916011",
+    "b2504db917b89905",
+    "59088aee3d53c955"
   ],
   "recent_titles": [
-    "Be sure to claim accounts for your kids!",
     "This demo was built in Swift with Ori Code and the OpenRouter MCP. It keeps one WebSocket open to OpenRouter’s Realtime API, sends a screenshot every second plus a live mic stream, and the model talks back over the same connection.",
     "The US economy grew in all 50 states last quarter for the FIRST TIME since 2020, with total GDP growing at a 4.3% annual rate.",
     "Must watch interview by Brad Gerstner for Anthropic and OpenAI investors: *AI REGULATION: CITES ROBUST REGULATORY ENVIRONMENT IN WASHINGTON *COMMERCE DEPT: OVERSEES AI MODELS PRIOR TO PUBLIC RELEASE *STRONG COOP",
@@ -6153,6 +6152,7 @@
     "ChatGPT Live Video for cooking:",
     "Perplexity Computer connected to cloud GPUs recreated six everyday moments in extreme macro, from graphite breaking away as a pencil writes to a matchstick igniting.",
     "Good look back on the device that in many ways foreshadowed the iPhone and economic powerhouse that is the App Store.",
-    "Available for Windows app users too!"
+    "Available for Windows app users too!",
+    "Bro collecting billionaires like infinity stones Let’s use that money to buy semis"
   ]
 }
