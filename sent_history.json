@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2129245725938643287",
-    "2129248977014988852",
     "2129238004443009475",
     "2129250006544810041",
     "2129256484471267602",
@@ -2999,12 +2997,11 @@
     "2136185542198890970",
     "2136175155596423590",
     "2136187959221305353",
-    "2136145664623157290"
+    "2136145664623157290",
+    "2136194240736637220",
+    "2136199349940211724"
   ],
   "title_hashes": [
-    "e7e2c775e11e1465",
-    "6bc0f1b34aac93d0",
-    "728a49c40ad62814",
     "21aa64fe0a9e28ab",
     "bfc036b00c0df9e5",
     "b50bfc8e3a868caf",
@@ -6001,11 +5998,12 @@
     "aa53230e919a889f",
     "5e00beaa7fcdd164",
     "7437dd868e50b16a",
-    "987b3f23e5de98c3"
+    "987b3f23e5de98c3",
+    "bd21d767c590928e",
+    "8449cdc43ec9328d",
+    "a6abbc416d5e763d"
   ],
   "recent_titles": [
-    "Watch Gemini Live Duplex 1 play GeoGuessr live with @jjacky on OpenRouter’s Realtime API. It got within 2.5 miles of a rural road in Japan by reading the trees, roofs and road signs. Here’s how we built it:",
-    "Wall Street is pouring billions into financing the chips that power AI.",
     "I’m sorry but if you’re bearish AI after you look at this, i don’t know what to even tell you…keep buying Nike and AT&T. This is just the beginning btw. We didn’t even start.",
     "Antigravity came a long way in year one, from early builds to agents across your phone, desktop, and CLI. Hundreds of releases in, there's still a lot more we want to build in 2027.",
     "Exclusive: OpenAI faces a looming $90 billion compute bill from deals with Microsoft, Oracle, Amazon and others, adding pressure on the ChatGPT maker to go public as soon as next spring.",
@@ -6153,6 +6151,8 @@
     "The AI revolution is reshaping global equity markets: AI CapEx-related stocks now account for 85% of Taiwan's equity market, the highest proportion among any major world stock market or region.",
     "Exclusive: Anthropic, OpenAI and other leading AI developers are working with the Trump administration on a framework for reporting dangerous incidents, such as when OpenAI lost control of its technology and it hacked Hugging Face.",
     "skydive frees your body and mind from your keyboard and mouse",
-    "Thanks for the reply."
+    "Thanks for the reply.",
+    "The 59% decline in the $VIX over the last 5 weeks is the biggest volatility crash in history.",
+    "Perplexity Teammates are excellent at program management"
   ]
 }
