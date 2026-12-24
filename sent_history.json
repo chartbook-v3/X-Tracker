@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129050298069172524",
     "2129062045111013451",
     "2129063133750906880",
     "2129067580887380270",
@@ -2999,10 +2998,10 @@
     "2136135079894393031",
     "2136137127520043098",
     "2136137460971413892",
-    "2136137325390233644"
+    "2136137325390233644",
+    "2136138076024140104"
   ],
   "title_hashes": [
-    "8f4ed5a23801c52d",
     "c3b7e7a0d66cbc0a",
     "f0b49fdce4f64c52",
     "cb355d8de1ec23b2",
@@ -6001,10 +6000,10 @@
     "e724c289ca743197",
     "d5365b6b383e972f",
     "a6d5d49d5632b582",
-    "f6007ba545f5d011"
+    "f6007ba545f5d011",
+    "cf9ea3b4bf8386d3"
   ],
   "recent_titles": [
-    "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.",
     "GPT-Ada can use code to simulate how objects move and interact, even as they break apart. As this space station tumbles through Jupiter’s clouds, watch the joint flash red. The sail’s motion at the moment it breaks free determines how it spins away.",
     "There’s a surprising amount of physics behind a single moment—like a scarf blowing in the wind.",
     "Made by humans before digital super intelligence",
@@ -6153,6 +6152,7 @@
     "Nomura thoughts going into 2027. Great read!",
     "1/ Introducing OpenRouter's 3D Generation API (Alpha): generate 3D assets from text or images through one API. We're launching with Tencent: HY 3D 3.6 by @TencentHunyuan. More models coming soon.",
     "Twice as many people die every year in Japan as are born. Japan is dying, as are many other countries.",
-    "Generac $GNRC +7% Following a U.S. Department of Energy proposal that would exempt generators used solely for backup power at data centers from restrictions on foreign-made grid equipment."
+    "Generac $GNRC +7% Following a U.S. Department of Energy proposal that would exempt generators used solely for backup power at data centers from restrictions on foreign-made grid equipment.",
+    "200 Miles per gallon equivalent might be possible for Cybercab"
   ]
 }
