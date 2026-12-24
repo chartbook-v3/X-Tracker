@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129265343679893960",
     "2129280423226380508",
     "2129231993304920487",
     "2129268072532128092",
@@ -2999,11 +2998,10 @@
     "2136177561524953533",
     "2136210994770927956",
     "2136188510814212429",
-    "2136222634945790377"
+    "2136222634945790377",
+    "2136183709728465319"
   ],
   "title_hashes": [
-    "6cf185ef16e028f4",
-    "971ad12d724823c4",
     "8ef8db2dc07f1aa2",
     "b8f0b83d67704df3",
     "6bf3395d253a7950",
@@ -6001,10 +5999,11 @@
     "3ca503bb83ba89d4",
     "7d8bad95ef98f997",
     "10027e5e6c67254a",
-    "44db8ec1d7fb9e4a"
+    "44db8ec1d7fb9e4a",
+    "0f1bd24836a4c6f6",
+    "7bbee256794e586a"
   ],
   "recent_titles": [
-    "1/ Realtime speech from @inworld is 100% free on OpenRouter until December 31: TTS-2, TTS-2 Flash, and STT-1.5. - 500+ languages & dialects on TTS-2 - Natural-language delivery direction & expressive non-verbals - As low as 50ms first audio on Flash +",
     "TRUMP ON IRAN: \"HOPEFULLY THEY'LL BEHAVE, OTHERWISE WE'LL JUST FINISH IT OFF. THEY'RE AT THE END OF THE LINE\"",
     "TRUMP ON THE $1.4 TRILLION FARM BILL HE'S ABOUT TO SIGN: \"I NEVER HEARD THAT. IF I HEARD THAT, I PROBABLY WOULDN'T HAVE APPROVED IT. THAT'S A LOT\" HE SAYS HE JUST SAW THE PRICE ON TV",
     "Why won't Jensen Huang name a successor at Nvidia? \"I don't understand why you couldn't, you know, tell the board very privately. Look, if anything happens to me, here's a name.",
@@ -6153,6 +6152,7 @@
     "is a card-carrying Good Person who dedicated his career to human rights and is well worth having a discussion with (and following on social networks).",
     "Welcome to the future!",
     "You keep reframing risks Anthropic is taking as part of a broader pattern. There may be some truth to that, and you should write that report.",
-    "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas."
+    "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.",
+    "I have made a number of very precise statements in numerous talks (written on slides) and less technical panels and interviews."
   ]
 }
