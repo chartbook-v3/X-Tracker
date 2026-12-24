@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2129040464829698437",
-    "2129040608648204730",
-    "2129054886444621999",
     "2129050298069172524",
     "2129062045111013451",
     "2129063133750906880",
@@ -2999,13 +2996,12 @@
     "2136132846595330188",
     "2136132475189649528",
     "2136119946681995524",
-    "2136135079894393031"
+    "2136135079894393031",
+    "2136137127520043098",
+    "2136137460971413892",
+    "2136137325390233644"
   ],
   "title_hashes": [
-    "80420845a85b52ab",
-    "e7002aeefc728295",
-    "14b681b38369e8cb",
-    "22545fa116042836",
     "8f4ed5a23801c52d",
     "c3b7e7a0d66cbc0a",
     "f0b49fdce4f64c52",
@@ -6001,11 +5997,13 @@
     "3eddb5425fee9bde",
     "ff2f599d943190dd",
     "3aad48da35f3d632",
-    "ec883b03cca4a235"
+    "ec883b03cca4a235",
+    "e724c289ca743197",
+    "d5365b6b383e972f",
+    "a6d5d49d5632b582",
+    "f6007ba545f5d011"
   ],
   "recent_titles": [
-    "Tesla $TSLA just DELIVERED its first Cybercab to a customer, and the car drove itself there from the factory in Austin. It has no steering wheel and no pedals. It costs $29,990, plus a required $299 a month.",
-    "This is really a core part of chip wars. China is accelerating the acquisition of lithography capacity precisely as the US moves to constrain the productive life of that capacity.",
     "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.",
     "GPT-Ada can use code to simulate how objects move and interact, even as they break apart. As this space station tumbles through Jupiter’s clouds, watch the joint flash red. The sail’s motion at the moment it breaks free determines how it spins away.",
     "There’s a surprising amount of physics behind a single moment—like a scarf blowing in the wind.",
@@ -6153,6 +6151,8 @@
     "Xerox $XRX has about doubled in five trading days: AI-assisted cyberattacks are rising at a record pace, up 91-fold from July to November per CrowdStrike, so traders started bidding up the stock on speculation that offices are printing key records again",
     "The leader of METR’s Anthropic study says: “this is not on track. I feel like the AI industry is producing risk faster than we can assess it.” This is a deflection of responsibility.",
     "Nomura thoughts going into 2027. Great read!",
-    "1/ Introducing OpenRouter's 3D Generation API (Alpha): generate 3D assets from text or images through one API. We're launching with Tencent: HY 3D 3.6 by @TencentHunyuan. More models coming soon."
+    "1/ Introducing OpenRouter's 3D Generation API (Alpha): generate 3D assets from text or images through one API. We're launching with Tencent: HY 3D 3.6 by @TencentHunyuan. More models coming soon.",
+    "Twice as many people die every year in Japan as are born. Japan is dying, as are many other countries.",
+    "Generac $GNRC +7% Following a U.S. Department of Energy proposal that would exempt generators used solely for backup power at data centers from restrictions on foreign-made grid equipment."
   ]
 }
