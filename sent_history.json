@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129009222620729826",
     "2129008347261112768",
     "2129010486175748460",
     "2129007711018762646",
@@ -2999,11 +2998,10 @@
     "2136087775560835170",
     "2136079963627385313",
     "2136091183441146213",
-    "2136091187832606725"
+    "2136091187832606725",
+    "2136101784091545662"
   ],
   "title_hashes": [
-    "10891b2cfe4d2dbc",
-    "ea5e64a7f97850e7",
     "caced0e8aca48525",
     "46ef3434903310f7",
     "b90c46d82d443d07",
@@ -6001,10 +5999,11 @@
     "7fa9be1a2cf91e50",
     "8d17bb7c8acc8052",
     "12c2e7f4d16bcd9d",
-    "103e97a4570f9dda"
+    "103e97a4570f9dda",
+    "674095cca40bae65",
+    "c67453db03d744b5"
   ],
   "recent_titles": [
-    "Bankers and lawyers are set to make more than $220 million from Marvell's $115 billion takeover of Lumentum.",
     "What was the frontier 11 months ago, is now open-weight and runs on a high-end laptop.",
     "BREAKING: Anthropic stock, $ANT, surges nearly +10% and SpaceX, $SPCX, rises over +6% as investors continue buying the dip in AI stocks.",
     "Core goods inflation, which was around zero before the pandemic and briefly returned to that rate in 2024, was up 2.4% for the year ended November.",
@@ -6153,6 +6152,7 @@
     "From the WSJ, \"Four Charts That Defined Investing This Year.\" #economy #markets @WSJ",
     "Correct. JEPA is a framework, a paradigm, a class of methods. It's an architecture for self-supervised learning.",
     "$META wanted its AI to take on Google, a court filing shows. It saw Meta AI as \"well positioned to disrupt\" Google for research, recommendations and how-to questions.",
-    "More details: the filing is from Entrepreneur magazine, which is suing Meta over copyright."
+    "More details: the filing is from Entrepreneur magazine, which is suing Meta over copyright.",
+    "Nvidia and SpaceX’s AI unit joined the Frontier Model Forum, founded by OpenAI, Anthropic, Google and Microsoft. The group is working with the White House on voluntary AI safety standards."
   ]
 }
