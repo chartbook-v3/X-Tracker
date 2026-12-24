@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128931318352560163",
-    "2128937271537861069",
     "2128941408497332415",
     "2128942479470645543",
     "2128941754313269431",
@@ -2999,11 +2997,11 @@
     "2135926319779311984",
     "2135933759795122352",
     "2135767803864948819",
-    "2135924659363487814"
+    "2135924659363487814",
+    "2135950184710574230",
+    "2135950015873081560"
   ],
   "title_hashes": [
-    "2c9647d4d7c2b506",
-    "5dfe99b48147ee96",
     "0ab69c03a82a0d5d",
     "9a2c2a35f90c05d7",
     "231fc1c7eebb0ca3",
@@ -6001,10 +5999,11 @@
     "2739cdfa126d3693",
     "6d378fbfc7f1942c",
     "70dd5631c7534c9f",
-    "c4a9700dbf48c168"
+    "c4a9700dbf48c168",
+    "a61bc8e9fd0f8a39",
+    "d730b159107d09e8"
   ],
   "recent_titles": [
-    "Most translations of the November PPI and CPI have this morning's core PCE printing at around 0.24%. That could be enough to put the 12-month reading at 3.4%, which would be a three-year high.",
     "Some security leaders who thought they had years to replace today’s encryption are quietly preparing for the possibility they have less than six months, Axios reports.",
     "THE US WAS ADVISED TO BLACKLIST CHINA'S 🇨🇳 DEEPSEEK LAST YEAR BUT NEVER DID. LUTNICK SAYS NAMES WERE HELD BACK OVER FEARS OF RETALIATION: WSJ",
     "A researcher gave OpenAI’s GPT-6.3 Astra a phone recording of a pen moving across paper, and despite having no prior samples from the writer, it CORRECTLY reconstructed the entire sentence: “Everything was null and void”",
@@ -6153,6 +6152,7 @@
     "That’s 4.4% below consensus... (based on FnGuide data)",
     "Grok @Bot rocks",
     "Tighter U.S. export controls cut the 2027 AI server shipment growth forecast to 28–29% YoY.",
-    "We said all this in July ;)"
+    "We said all this in July ;)",
+    "KOREAN MEDIA: GLASS SUBSTRATE DEVELOPED BY SAMSUNG ELECTRO-MECHANICS FOR SEMICONDUCTOR PACKAGING PASSES BROADCOM’S INITIAL RELIABILITY TESTS Korean media report that a glass substrate developed by Samsung El"
   ]
 }
