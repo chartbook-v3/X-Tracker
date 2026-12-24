@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129005329593913698",
     "2129009868380279120",
     "2129010838014943402",
     "2129009222620729826",
@@ -2999,11 +2998,10 @@
     "2136081414743564365",
     "2136083293183336845",
     "2136086682898411622",
-    "2136087775560835170"
+    "2136087775560835170",
+    "2136079963627385313"
   ],
   "title_hashes": [
-    "948121b80cdf3dcb",
-    "1fa0b784e6e50e9d",
     "28ee071984d935c0",
     "29f6c4ac976ae6b4",
     "0ea7c338023ab182",
@@ -6001,10 +5999,11 @@
     "c752b630401a9b7c",
     "319744485d59f1f7",
     "e3e100df1cc593b0",
-    "83858dbdcb966857"
+    "83858dbdcb966857",
+    "be4e9e66bda09b92",
+    "106c2c9ba97dfbff"
   ],
   "recent_titles": [
-    "BREAKING: Non-dealer net long positioning in US equity futures is up to a record $371 billion. This measure captures asset managers, hedge funds, Commodity Trading Advisors (CTAs), and other institutional investors.",
     "Spacex $SPCX +5% Following yesterday's first full Starship recovery and analyst calls today: Dan Ives: $250 PT, Calls it \"the landlord of the AI buildout\" Stifel: target raised to $225 from $190 Erste: upgraded to Buy on AI growth",
     "A big “thank you” to Eleni Giokos for this morning’s interesting conversation. #economy #markets #cnn @cnn @cnni @EleniGiokos",
     "Bankers and lawyers are set to make more than $220 million from Marvell's $115 billion takeover of Lumentum.",
@@ -6153,6 +6152,7 @@
     "GOLDMAN SACHS $GS IS BUYING 81.5% OF TMAP, SOUTH KOREA'S 🇰🇷 TOP NAVIGATION APP, FOR ABOUT $449 MILLION; ROUGHLY 3 IN 10 SOUTH KOREANS USE IT EVERY MONTH",
     "ARES TO BUY $XIFR FOR $11/UNIT IN CASH That's about $1 billion for all the publicly traded units.",
     "\"BYTEDANCE’S FORMER AI HEAD WU YONGHUI TO LEAVE CO\" Google Brain alumni didn't help",
-    "From the WSJ, \"Four Charts That Defined Investing This Year.\" #economy #markets @WSJ"
+    "From the WSJ, \"Four Charts That Defined Investing This Year.\" #economy #markets @WSJ",
+    "Correct. JEPA is a framework, a paradigm, a class of methods. It's an architecture for self-supervised learning."
   ]
 }
