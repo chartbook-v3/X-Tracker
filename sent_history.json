@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129037300768362636",
     "2129044588325183870",
     "2129040464829698437",
     "2129040608648204730",
@@ -2999,11 +2998,10 @@
     "2136129993675546828",
     "2136132685282304267",
     "2136132846595330188",
-    "2136132475189649528"
+    "2136132475189649528",
+    "2136119946681995524"
   ],
   "title_hashes": [
-    "992ab87603c4d184",
-    "704b6c944866b445",
     "fa02e46a64637456",
     "8fd1cd0445b89a63",
     "80420845a85b52ab",
@@ -6001,10 +5999,11 @@
     "f59e6a9f587fc1ec",
     "4b13d0ded895ca65",
     "1cd1c18d55845e8b",
-    "3e6cb11bba035feb"
+    "3e6cb11bba035feb",
+    "3eddb5425fee9bde",
+    "ff2f599d943190dd"
   ],
   "recent_titles": [
-    "Top startups used to take seven years to hit a $1 billion valuation. Now the fastest are doing it in 1.6.",
     "BREAKING: Bitcoin is down -43% so far in Q4 2026, on track for its worst quarterly performance since Q2 2022. This follows a +43% gain in Q3, its best quarterly performance since Q4 2024. Bitcoin has now closed lower in 4 of the last 5 quarters.",
     "Tesla $TSLA just DELIVERED its first Cybercab to a customer, and the car drove itself there from the factory in Austin. It has no steering wheel and no pedals. It costs $29,990, plus a required $299 a month.",
     "This is really a core part of chip wars. China is accelerating the acquisition of lithography capacity precisely as the US moves to constrain the productive life of that capacity.",
@@ -6153,6 +6152,7 @@
     "As the big three DRAM suppliers expand HBM capacity, Samsung could reclaim the revenue lead in 2027.",
     "Moderna $MRNA and Recordati reported positive results for an experimental mRNA drug that helps the body produce a missing enzyme.",
     "Xerox $XRX has about doubled in five trading days: AI-assisted cyberattacks are rising at a record pace, up 91-fold from July to November per CrowdStrike, so traders started bidding up the stock on speculation that offices are printing key records again",
-    "The leader of METR’s Anthropic study says: “this is not on track. I feel like the AI industry is producing risk faster than we can assess it.” This is a deflection of responsibility."
+    "The leader of METR’s Anthropic study says: “this is not on track. I feel like the AI industry is producing risk faster than we can assess it.” This is a deflection of responsibility.",
+    "Nomura thoughts going into 2027. Great read!"
   ]
 }
