@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128973842202959910",
     "2128973830400233791",
     "2129036032079269990",
     "2129039046647415044",
@@ -2999,11 +2998,10 @@
     "2136122226059751884",
     "2136111692413059203",
     "2136125341815247016",
-    "2136130086554484736"
+    "2136130086554484736",
+    "2136129993675546828"
   ],
   "title_hashes": [
-    "913ca5ff9af79d84",
-    "a10bce72f949d496",
     "7f227269d779dba3",
     "a92db5e08e969092",
     "8b1bc738ceae2531",
@@ -6001,10 +5999,11 @@
     "95ca725f80616f62",
     "572acc2e4ba5fc4f",
     "34f2c661b65943c9",
-    "686c0b6de3235c51"
+    "686c0b6de3235c51",
+    "476cd804b1c3b8f9",
+    "7d16be0fea3c02d3"
   ],
   "recent_titles": [
-    "$ASML is planning a lobbying push to change the US AI chip bill, CNBC reports Its main goal is to keep servicing the machines it already sold to China 🇨🇳, which cost up to $100 million each.",
     "Everyone knows this lol",
     "Anduril has grown from a $1 billion startup in 2019 to one of America's most valuable defense companies. At $90 billion, it's worth more than Northrop Grumman, maker of the B-21 stealth bomber.",
     "First Cybercab delivery to an external customer",
@@ -6153,6 +6152,7 @@
     "BREAKING: Bitcoin rises above $49,000 and ETH nears $1,600 as dip buyers continue to rotate into crypto. $100 million worth of levered shorts have been liquidated over the last 60 minutes.",
     "Following the example of other AI executives, Sam Altman is proposing \"a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its ben",
     "BREAKING: Anthropic stock, $ANT, hits a fresh record high of $160/share, now worth $2.1 trillion. Anthropic is now officially larger than SpaceX, making it the 6th most valuable public company in the world.",
-    "FLIGHTS TO NEWARK AIRPORT ARE NOW DELAYED BY AN AVERAGE OF 3.6 HOURS THIS CHRISTMAS EVE BECAUSE OF HIGH WINDS SOME DELAYS TOP 11 HOURS, AND THEY'RE SET TO LAST UNTIL MIDNIGHT, THE FAA SAYS LAGUARDIA A"
+    "FLIGHTS TO NEWARK AIRPORT ARE NOW DELAYED BY AN AVERAGE OF 3.6 HOURS THIS CHRISTMAS EVE BECAUSE OF HIGH WINDS SOME DELAYS TOP 11 HOURS, AND THEY'RE SET TO LAST UNTIL MIDNIGHT, THE FAA SAYS LAGUARDIA A",
+    "As the big three DRAM suppliers expand HBM capacity, Samsung could reclaim the revenue lead in 2027."
   ]
 }
