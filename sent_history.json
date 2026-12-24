@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129226970374234555",
     "2129268121307414610",
     "2129272339019780468",
     "2129231159032754363",
@@ -2999,10 +2998,10 @@
     "2136207078473781292",
     "2136160242581053544",
     "2136216629285683400",
-    "2136218463387501036"
+    "2136218463387501036",
+    "2136208301167972412"
   ],
   "title_hashes": [
-    "546133634d0e8ae6",
     "68d0d95f26fdc395",
     "e984c76b0aefde0e",
     "04620bd0439b90e6",
@@ -6001,10 +6000,10 @@
     "4319461d1c7d86ef",
     "d39ef16e8c235db9",
     "7a87a172a2c37d97",
-    "3969b3fd97964751"
+    "3969b3fd97964751",
+    "fb7519f23164ccb9"
   ],
   "recent_titles": [
-    "Treasury Secretary Scott Bessent says the U.S.-China relationship is “the strongest it has ever been” and that extending the trade truce avoids “unnecessary disruption to the economy.”",
     "Sam Altman wants a new U.S. agency that could limit how smart AI is allowed to get so people “stay in control of the future.” He says AI is already smarter than people “in some important ways.” OpenAI says it has “substantially slowed” its own progress to focus",
     "Export Control bill won't pass???",
     "BREAKING: The Nasdaq 100 rises +1.1% and the S&P 500 posts its highest close since December 3rd as AI stocks rally. US stocks added +$700 billion worth of market cap today.",
@@ -6153,6 +6152,7 @@
     "Just tap where you want you car to go!",
     "1/ Two new benchmarks on OpenRouter: Personality and MisalignmentBench. A leaderboard tells you which model scores highest. These tell you how a model writes, and whether it holds up as an agent on long tasks.",
     "Most of China’s incremental energy growth came from solar and coal fell below 50% of power generated in 2026",
-    "BREAKING: US new home sales dropped -11.1% in November, to an annualized rate of 562,000 units, the lowest since September 2022. This marks the largest monthly decline since January 2026."
+    "BREAKING: US new home sales dropped -11.1% in November, to an annualized rate of 562,000 units, the lowest since September 2022. This marks the largest monthly decline since January 2026.",
+    "Why does the media keep hiding these stories?"
   ]
 }
