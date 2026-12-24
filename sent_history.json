@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129019335100477683",
     "2129020812846125450",
     "2129009889611583614",
     "2129006817594294779",
@@ -2999,11 +2998,10 @@
     "2136103268367626644",
     "2136099730333548685",
     "2136090792074543275",
-    "2136112623561347313"
+    "2136112623561347313",
+    "2136116537589469635"
   ],
   "title_hashes": [
-    "31721225b80fb42a",
-    "183d38fb21c9b33d",
     "980ac6b10c44157b",
     "54483d2f3ee32fc0",
     "d8da668d396934f2",
@@ -6001,10 +5999,11 @@
     "88fe19cc01ae0c39",
     "a402956296c1e5aa",
     "51ef528f235f9c32",
-    "6896d8c36a4f9e4d"
+    "6896d8c36a4f9e4d",
+    "3e99ef53f61878b1",
+    "5e6760cf02ccb905"
   ],
   "recent_titles": [
-    "U.S. officials have investigated whether Nvidia servers sold by Dell were diverted to China, The Information has learned. Officials have also looked into servers sold by Taiwanese manufacturers Gigabyte and Asustek.",
     "Pod is up here and on the YouTubes and all audio players. Enjoy!",
     "Truth is the first casualty in war",
     "SpaceX $SPCX says it restricted Starlink service for terminals moving over 80 mph in Ukraine 🇺🇦 in October to curb unauthorized drone use. It later lifted the cap on Ukraine’s contracted lines but kept it in Russian-controlled areas.",
@@ -6153,6 +6152,7 @@
     "BofA on cybersecurity names as AI agents are hacking into critical systems so easily: $PANW $CRWD $NET $OKTA",
     "OpenAI and Microsoft are both partners and rivals. @reidhoffman, who has served on both boards, calls that \"co-opetition\": \"That competition is ultimately good for innovation, good for industry and good for society...",
     "Not really. It's all part of Anthropic's EA-fueled marketing plan. \"Look!",
-    "Flights to New York’s LaGuardia Airport are being held on the ground across the U.S. this Christmas Eve due to high winds. The FAA says the hold lasts until 11 a.m. ET."
+    "Flights to New York’s LaGuardia Airport are being held on the ground across the U.S. this Christmas Eve due to high winds. The FAA says the hold lasts until 11 a.m. ET.",
+    "BREAKING: The S&P 500 rises another +0.7% to its highest level since November 16th and the Nasdaq 100 rises +0.8% as investors continue buying tech stocks. This puts the S&P 500 up +8% from its low and less than 6% away from a fresh record high."
   ]
 }
