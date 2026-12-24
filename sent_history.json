@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2129227837572108731",
-    "2129214725128946026",
     "2129235237691412976",
     "2129217593877696993",
     "2129214295841915363",
@@ -2999,12 +2997,11 @@
     "2136167833604362558",
     "2136157255808819545",
     "2136146558328643686",
-    "2136169840314650908"
+    "2136169840314650908",
+    "2136180653519724637",
+    "2136185542198890970"
   ],
   "title_hashes": [
-    "7caae483c6e303ea",
-    "e2aeb2872fbd44c9",
-    "67d9ea400753b276",
     "3f69026b65ba64a2",
     "5486f3ea456eb2a0",
     "bb97b2fad148a156",
@@ -6001,11 +5998,12 @@
     "6721a360a6927ba8",
     "21f838d710916011",
     "b2504db917b89905",
-    "59088aee3d53c955"
+    "59088aee3d53c955",
+    "3042f3ac5cc9785f",
+    "6e665113940ca2e3",
+    "f1e1b7ff4de5cc0d"
   ],
   "recent_titles": [
-    "This demo was built in Swift with Ori Code and the OpenRouter MCP. It keeps one WebSocket open to OpenRouter’s Realtime API, sends a screenshot every second plus a live mic stream, and the model talks back over the same connection.",
-    "The US economy grew in all 50 states last quarter for the FIRST TIME since 2020, with total GDP growing at a 4.3% annual rate.",
     "Must watch interview by Brad Gerstner for Anthropic and OpenAI investors: *AI REGULATION: CITES ROBUST REGULATORY ENVIRONMENT IN WASHINGTON *COMMERCE DEPT: OVERSEES AI MODELS PRIOR TO PUBLIC RELEASE *STRONG COOP",
     "*GERSTNER: NEVER COUNT ELON MUSK OUT IN THE AI RACE *GERSTNER: I HAVE TO GIVE ELON HIS FLOWERS $SPCX",
     "Americans are more invested in stocks than ever: The median value of US consumers' stock market investments is up to a record $354,000. These investments include single stocks, mutual funds, and retirement accounts such as 401(k)s or IRAs.",
@@ -6153,6 +6151,8 @@
     "Perplexity Computer connected to cloud GPUs recreated six everyday moments in extreme macro, from graphite breaking away as a pencil writes to a matchstick igniting.",
     "Good look back on the device that in many ways foreshadowed the iPhone and economic powerhouse that is the App Store.",
     "Available for Windows app users too!",
-    "Bro collecting billionaires like infinity stones Let’s use that money to buy semis"
+    "Bro collecting billionaires like infinity stones Let’s use that money to buy semis",
+    "Ngl Serenity deserves a life in prison for this and for destroying so many livelihoods this year…",
+    "The AI revolution is reshaping global equity markets: AI CapEx-related stocks now account for 85% of Taiwan's equity market, the highest proportion among any major world stock market or region."
   ]
 }
