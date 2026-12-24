@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129231159032754363",
     "2129275970515263620",
     "2129265343679893960",
     "2129280423226380508",
@@ -2999,11 +2998,10 @@
     "2136218463387501036",
     "2136208301167972412",
     "2136177561524953533",
-    "2136210994770927956"
+    "2136210994770927956",
+    "2136188510814212429"
   ],
   "title_hashes": [
-    "04620bd0439b90e6",
-    "83a67515d59403ad",
     "8b81260484f161c2",
     "ab87bda6de0f27af",
     "6cf185ef16e028f4",
@@ -6001,10 +5999,11 @@
     "3969b3fd97964751",
     "fb7519f23164ccb9",
     "330d4557c62dbc20",
-    "59797213c94768a5"
+    "59797213c94768a5",
+    "3ca503bb83ba89d4",
+    "7d8bad95ef98f997"
   ],
   "recent_titles": [
-    "BREAKING: The Nasdaq 100 rises +1.1% and the S&P 500 posts its highest close since December 3rd as AI stocks rally. US stocks added +$700 billion worth of market cap today.",
     "Use Perplexity Teammates to check for your post quantum readiness.",
     "1/ Realtime speech from @inworld is 100% free on OpenRouter until December 31: TTS-2, TTS-2 Flash, and STT-1.5. - 500+ languages & dialects on TTS-2 - Natural-language delivery direction & expressive non-verbals - As low as 50ms first audio on Flash +",
     "TRUMP ON IRAN: \"HOPEFULLY THEY'LL BEHAVE, OTHERWISE WE'LL JUST FINISH IT OFF. THEY'RE AT THE END OF THE LINE\"",
@@ -6153,6 +6152,7 @@
     "BREAKING: US new home sales dropped -11.1% in November, to an annualized rate of 562,000 units, the lowest since September 2022. This marks the largest monthly decline since January 2026.",
     "Why does the media keep hiding these stories?",
     "is a card-carrying Good Person who dedicated his career to human rights and is well worth having a discussion with (and following on social networks).",
-    "Welcome to the future!"
+    "Welcome to the future!",
+    "You keep reframing risks Anthropic is taking as part of a broader pattern. There may be some truth to that, and you should write that report."
   ]
 }
