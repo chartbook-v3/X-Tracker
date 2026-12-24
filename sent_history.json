@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129044588325183870",
     "2129040464829698437",
     "2129040608648204730",
     "2129054886444621999",
@@ -2999,11 +2998,10 @@
     "2136132685282304267",
     "2136132846595330188",
     "2136132475189649528",
-    "2136119946681995524"
+    "2136119946681995524",
+    "2136135079894393031"
   ],
   "title_hashes": [
-    "fa02e46a64637456",
-    "8fd1cd0445b89a63",
     "80420845a85b52ab",
     "e7002aeefc728295",
     "14b681b38369e8cb",
@@ -6001,10 +5999,11 @@
     "1cd1c18d55845e8b",
     "3e6cb11bba035feb",
     "3eddb5425fee9bde",
-    "ff2f599d943190dd"
+    "ff2f599d943190dd",
+    "3aad48da35f3d632",
+    "ec883b03cca4a235"
   ],
   "recent_titles": [
-    "BREAKING: Bitcoin is down -43% so far in Q4 2026, on track for its worst quarterly performance since Q2 2022. This follows a +43% gain in Q3, its best quarterly performance since Q4 2024. Bitcoin has now closed lower in 4 of the last 5 quarters.",
     "Tesla $TSLA just DELIVERED its first Cybercab to a customer, and the car drove itself there from the factory in Austin. It has no steering wheel and no pedals. It costs $29,990, plus a required $299 a month.",
     "This is really a core part of chip wars. China is accelerating the acquisition of lithography capacity precisely as the US moves to constrain the productive life of that capacity.",
     "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.",
@@ -6153,6 +6152,7 @@
     "Moderna $MRNA and Recordati reported positive results for an experimental mRNA drug that helps the body produce a missing enzyme.",
     "Xerox $XRX has about doubled in five trading days: AI-assisted cyberattacks are rising at a record pace, up 91-fold from July to November per CrowdStrike, so traders started bidding up the stock on speculation that offices are printing key records again",
     "The leader of METR’s Anthropic study says: “this is not on track. I feel like the AI industry is producing risk faster than we can assess it.” This is a deflection of responsibility.",
-    "Nomura thoughts going into 2027. Great read!"
+    "Nomura thoughts going into 2027. Great read!",
+    "1/ Introducing OpenRouter's 3D Generation API (Alpha): generate 3D assets from text or images through one API. We're launching with Tencent: HY 3D 3.6 by @TencentHunyuan. More models coming soon."
   ]
 }
