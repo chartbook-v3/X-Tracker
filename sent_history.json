@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2129125624283533502",
-    "2129065923449610249",
     "2129144635033530659",
     "2129191437514534993",
     "2129196708949012564",
@@ -2999,13 +2997,11 @@
     "2136155459761660224",
     "2136150650492997843",
     "2136156237918097814",
-    "2135809909837205915"
+    "2135809909837205915",
+    "2136160066604605708",
+    "2136161364934525027"
   ],
   "title_hashes": [
-    "86bda8f17b0c820e",
-    "49d055adfc329961",
-    "fd2d9687ce84429f",
-    "fa5617f0393971fd",
     "80dcbe19cb5318ba",
     "4951da36ee91a57b",
     "786ede49d79c4870",
@@ -6001,11 +5997,13 @@
     "f063f51d6b6d7637",
     "8b25fb7b114ac48f",
     "aa0c9c9481170c8c",
-    "48f88ca647f739e5"
+    "48f88ca647f739e5",
+    "8aaff42e35264e6c",
+    "2c6c520f44c1d0ea",
+    "ec03c24e1ad5f5e1",
+    "ba59d326bb647117"
   ],
   "recent_titles": [
-    "Just three Starship early production flights, carrying about half standard load, exceeded payload to orbit of all other rockets, apart from Falcon",
-    "From breaking the exascale barrier to opening new frontiers in AI-powered science.",
     "This S&P downgrade is another headwind to Nvidia's willingness and ability to continue playing the role of \"AI's central bank.\" This will likely result in greater dispersion over time in the funding conditions of AI-related companies.",
     "Supply chain mastery going to be a key competitive advantage the next few years in every vector of tech.",
     "So many incredible humans at SpaceX",
@@ -6153,6 +6151,8 @@
     "TRUMP SAYS HE WILL SIGN THE BILL RESTRICTING AI CHIP SALES TO CHINA 🇨🇳, NBC NEWS REPORTS \"I'M NOT GOING TO DO A VETO,\" HE SAID, EVEN THOUGH HE THINKS IT \"CAN CAUSE LOTS OF PROBLEMS\" CHINA HAS THREATENED \"RE",
     "If it were somehow possible to give away money and somehow end up with more, wouldn’t it make sense for me to give it all away right now?",
     "This week's look at the global economy and markets (links below) looks at how stocks delivered a strikingly calm “Santa Claus rally” despite a crowded slate of diverging macroeconomic data, new congressional tech-export restrictions awaiting President Trum",
-    "*GERSTNER: WE ADDED BACK NVIDIA AND COREWEAVE BECAUSE THEY HAD GOTTEN TOO CHEAP TO IGNORE $CRWV $NVDA"
+    "*GERSTNER: WE ADDED BACK NVIDIA AND COREWEAVE BECAUSE THEY HAD GOTTEN TOO CHEAP TO IGNORE $CRWV $NVDA",
+    "Exclusive: ByteDance's former AI chief, one of the researchers behind Google's Gemini models before he joined early last year, is leaving the company.",
+    "BREAKING: The S&P 500 officially posts its highest close since November 13th, now up +8% from its December 16th low. The index has now added +$5 trillion in market cap from its low seen 7 trading days ago."
   ]
 }
