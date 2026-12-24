@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128998025779663062",
     "2129002357438710157",
     "2129002813778780576",
     "2129005329593913698",
@@ -2999,11 +2998,10 @@
     "2136069396619510260",
     "2136072488765530493",
     "2136080261284856043",
-    "2136081414743564365"
+    "2136081414743564365",
+    "2136083293183336845"
   ],
   "title_hashes": [
-    "bb72b82e6a504bb9",
-    "91639ac326a59a19",
     "646c0250c7d4c0ed",
     "21990c185bb0608c",
     "7881f68c2633d613",
@@ -6001,10 +5999,11 @@
     "f2f30668f7f654e7",
     "f37220815ce0e801",
     "0ab359b22b3c49c3",
-    "87b85076a12c4192"
+    "87b85076a12c4192",
+    "db407d26ff7fea90",
+    "34e25a866b91e98b"
   ],
   "recent_titles": [
-    "U.S. 🇺🇸 new home sales fell to their LOWEST level since September 2022. Sales hit an annualized rate of 562,000 in November, below the 650,000 expected and down 26% YoY.",
     "Net positive for semiconductor incumbents with significant amounts of proprietary training data.",
     "AMD Ryzen AI Halo, putting in a little after-hours work. 🌙 Your AI agents can keep building, even when you’re ready to call it a day.",
     "BREAKING: Non-dealer net long positioning in US equity futures is up to a record $371 billion. This measure captures asset managers, hedge funds, Commodity Trading Advisors (CTAs), and other institutional investors.",
@@ -6153,6 +6152,7 @@
     "Data centers serving Chinese AI customers in Southeast Asia need BIS authorization by Feb 17, 2027. About 70% of China-linked capacity in Malaysia, Singapore, Indonesia and Thailand is not yet built.",
     "OpenAI is offering up to $423,000 a year plus stock for a role that suggests it’s planning its own retail stores ahead of its first hardware launch.",
     "China is expected to ship more than 50,000 humanoid robots this year, but fewer than 1 in 5 do real work like factory or warehouse jobs, the FT reports",
-    "GOLDMAN SACHS $GS IS BUYING 81.5% OF TMAP, SOUTH KOREA'S 🇰🇷 TOP NAVIGATION APP, FOR ABOUT $449 MILLION; ROUGHLY 3 IN 10 SOUTH KOREANS USE IT EVERY MONTH"
+    "GOLDMAN SACHS $GS IS BUYING 81.5% OF TMAP, SOUTH KOREA'S 🇰🇷 TOP NAVIGATION APP, FOR ABOUT $449 MILLION; ROUGHLY 3 IN 10 SOUTH KOREANS USE IT EVERY MONTH",
+    "ARES TO BUY $XIFR FOR $11/UNIT IN CASH That's about $1 billion for all the publicly traded units."
   ]
 }
