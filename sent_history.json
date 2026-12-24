@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129089796882739542",
     "2129197355522273627",
     "2129214327794151844",
     "2129227837572108731",
@@ -2999,11 +2998,10 @@
     "2136157058399695006",
     "2136163110419325377",
     "2136165877812953337",
-    "2136167833604362558"
+    "2136167833604362558",
+    "2136157255808819545"
   ],
   "title_hashes": [
-    "9953f1823c51f57b",
-    "dcec5e4dbfcc5f2f",
     "8966a4179c3c0e44",
     "edf5a64c8d5ddc50",
     "6403ffd2d5e92155",
@@ -6001,10 +5999,11 @@
     "656345566836ba9d",
     "2f9ab6b364332d7d",
     "0665ecd555a0fa9b",
-    "ff9d3b2fb806e846"
+    "ff9d3b2fb806e846",
+    "85913d7caeb681aa",
+    "6721a360a6927ba8"
   ],
   "recent_titles": [
-    "Many machines are needed to make the machines to make the machines …",
     "beautiful results from humans working with GPT-Ada:",
     "Be sure to claim accounts for your kids!",
     "This demo was built in Swift with Ori Code and the OpenRouter MCP. It keeps one WebSocket open to OpenRouter’s Realtime API, sends a screenshot every second plus a live mic stream, and the model talks back over the same connection.",
@@ -6153,6 +6152,7 @@
     "First of all, you are a traitor to the United States, by the simple definition of someone who puts the interests of another country above their own. An investigation should be made into who pays you. That won’t be pretty.",
     "Current market conditions remain exceptionally profitable for traders. Just days ago, we posted the below alert for our premium members with a bullish $SPX setup calling for 7400+ . Today, these longs are up +140 points.",
     "ChatGPT Live Video for cooking:",
-    "Perplexity Computer connected to cloud GPUs recreated six everyday moments in extreme macro, from graphite breaking away as a pencil writes to a matchstick igniting."
+    "Perplexity Computer connected to cloud GPUs recreated six everyday moments in extreme macro, from graphite breaking away as a pencil writes to a matchstick igniting.",
+    "Good look back on the device that in many ways foreshadowed the iPhone and economic powerhouse that is the App Store."
   ]
 }
