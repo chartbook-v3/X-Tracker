@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129263701010317638",
     "2129265016436334731",
     "2129226970374234555",
     "2129268121307414610",
@@ -2999,10 +2998,10 @@
     "2136199349940211724",
     "2136095691814367343",
     "2136207078473781292",
-    "2136160242581053544"
+    "2136160242581053544",
+    "2136216629285683400"
   ],
   "title_hashes": [
-    "0909d73bdc632cf2",
     "13f39bb8a618b746",
     "aa2866d9079b04fa",
     "546133634d0e8ae6",
@@ -6001,10 +6000,10 @@
     "7f233eb57c596aeb",
     "9f7003a734527078",
     "ea5811a4c7b32669",
-    "4319461d1c7d86ef"
+    "4319461d1c7d86ef",
+    "d39ef16e8c235db9"
   ],
   "recent_titles": [
-    "States Before Pixels Large-scale Text-to-Video Generation in Representation Space paper:",
     "THE US 🇺🇸 & CHINA 🇨🇳 AGREED TO EXTEND THEIR TRADE TRUCE BY SIX MONTHS, TO JULY 10, 2027. UNDER THE TRUCE, THE US CUT TARIFFS & CHINA PAUSED ITS TOUGHEST RARE EARTH LIMITS",
     "Treasury Secretary Scott Bessent says the U.S.-China relationship is “the strongest it has ever been” and that extending the trade truce avoids “unnecessary disruption to the economy.”",
     "Sam Altman wants a new U.S. agency that could limit how smart AI is allowed to get so people “stay in control of the future.” He says AI is already smarter than people “in some important ways.” OpenAI says it has “substantially slowed” its own progress to focus",
@@ -6153,6 +6152,7 @@
     "Perplexity Teammates are excellent at program management",
     "Simultaneously dark, luminously exciting, and hilarious times. Hyperventilating, apocalyptic lunatics are hilarious. Even when they are overpaid.",
     "Just tap where you want you car to go!",
-    "1/ Two new benchmarks on OpenRouter: Personality and MisalignmentBench. A leaderboard tells you which model scores highest. These tell you how a model writes, and whether it holds up as an agent on long tasks."
+    "1/ Two new benchmarks on OpenRouter: Personality and MisalignmentBench. A leaderboard tells you which model scores highest. These tell you how a model writes, and whether it holds up as an agent on long tasks.",
+    "Most of China’s incremental energy growth came from solar and coal fell below 50% of power generated in 2026"
   ]
 }
