@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129062045111013451",
     "2129063133750906880",
     "2129067580887380270",
     "2129054717129207939",
@@ -2999,10 +2998,10 @@
     "2136137127520043098",
     "2136137460971413892",
     "2136137325390233644",
-    "2136138076024140104"
+    "2136138076024140104",
+    "2136140672520593592"
   ],
   "title_hashes": [
-    "c3b7e7a0d66cbc0a",
     "f0b49fdce4f64c52",
     "cb355d8de1ec23b2",
     "5e1410a7292f1b2f",
@@ -6001,10 +6000,10 @@
     "d5365b6b383e972f",
     "a6d5d49d5632b582",
     "f6007ba545f5d011",
-    "cf9ea3b4bf8386d3"
+    "cf9ea3b4bf8386d3",
+    "06862559e700f8da"
   ],
   "recent_titles": [
-    "GPT-Ada can use code to simulate how objects move and interact, even as they break apart. As this space station tumbles through Jupiter’s clouds, watch the joint flash red. The sail’s motion at the moment it breaks free determines how it spins away.",
     "There’s a surprising amount of physics behind a single moment—like a scarf blowing in the wind.",
     "Made by humans before digital super intelligence",
     "Seven years of data from our 50 Most Promising Startups list shows recent picks reaching unicorn status in one third the time of prior periods and exiting predominantly via acquisitions. Read more:",
@@ -6153,6 +6152,7 @@
     "1/ Introducing OpenRouter's 3D Generation API (Alpha): generate 3D assets from text or images through one API. We're launching with Tencent: HY 3D 3.6 by @TencentHunyuan. More models coming soon.",
     "Twice as many people die every year in Japan as are born. Japan is dying, as are many other countries.",
     "Generac $GNRC +7% Following a U.S. Department of Energy proposal that would exempt generators used solely for backup power at data centers from restrictions on foreign-made grid equipment.",
-    "200 Miles per gallon equivalent might be possible for Cybercab"
+    "200 Miles per gallon equivalent might be possible for Cybercab",
+    "Trump could issue a new executive order on drones as soon as next week, Politico reports. The order would address Pentagon security concerns and come alongside a final FAA rule allowing more drones to fly beyond their pilots’ line of sight."
   ]
 }
