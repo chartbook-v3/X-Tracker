@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129214295841915363",
     "2129245725938643287",
     "2129248977014988852",
     "2129238004443009475",
@@ -2999,11 +2998,10 @@
     "2136180653519724637",
     "2136185542198890970",
     "2136175155596423590",
-    "2136187959221305353"
+    "2136187959221305353",
+    "2136145664623157290"
   ],
   "title_hashes": [
-    "7d4cabd65be17e6d",
-    "ed8b473ee98a43e8",
     "e7e2c775e11e1465",
     "6bc0f1b34aac93d0",
     "728a49c40ad62814",
@@ -6001,10 +5999,11 @@
     "f1e1b7ff4de5cc0d",
     "3a2642214b00c95d",
     "aa53230e919a889f",
-    "5e00beaa7fcdd164"
+    "5e00beaa7fcdd164",
+    "7437dd868e50b16a",
+    "987b3f23e5de98c3"
   ],
   "recent_titles": [
-    "Americans are more invested in stocks than ever: The median value of US consumers' stock market investments is up to a record $354,000. These investments include single stocks, mutual funds, and retirement accounts such as 401(k)s or IRAs.",
     "Watch Gemini Live Duplex 1 play GeoGuessr live with @jjacky on OpenRouter’s Realtime API. It got within 2.5 miles of a rural road in Japan by reading the trees, roofs and road signs. Here’s how we built it:",
     "Wall Street is pouring billions into financing the chips that power AI.",
     "I’m sorry but if you’re bearish AI after you look at this, i don’t know what to even tell you…keep buying Nike and AT&T. This is just the beginning btw. We didn’t even start.",
@@ -6153,6 +6152,7 @@
     "Ngl Serenity deserves a life in prison for this and for destroying so many livelihoods this year…",
     "The AI revolution is reshaping global equity markets: AI CapEx-related stocks now account for 85% of Taiwan's equity market, the highest proportion among any major world stock market or region.",
     "Exclusive: Anthropic, OpenAI and other leading AI developers are working with the Trump administration on a framework for reporting dangerous incidents, such as when OpenAI lost control of its technology and it hacked Hugging Face.",
-    "skydive frees your body and mind from your keyboard and mouse"
+    "skydive frees your body and mind from your keyboard and mouse",
+    "Thanks for the reply."
   ]
 }
