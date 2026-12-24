@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128913150842159309",
-    "2128898494295626007",
     "2128914383111942193",
     "2128915487631225258",
     "2128920187894444453",
@@ -2999,12 +2997,11 @@
     "2135901327725334705",
     "2135895729952653377",
     "2135858054977454422",
-    "2135793096214683828"
+    "2135793096214683828",
+    "2135797606525645161",
+    "2135835358440903154"
   ],
   "title_hashes": [
-    "820843ed74b42052",
-    "df2e47d63ddc6240",
-    "03201705cfed9996",
     "c748687ad370694f",
     "a46bb04ddfea024a",
     "ea0ee7be7fa103ad",
@@ -6001,11 +5998,12 @@
     "5cd054a8757d1c07",
     "0a785e47f7ee90b5",
     "e93fc3ccbe7a3fcd",
-    "192e5f50baced281"
+    "192e5f50baced281",
+    "e7eb4d0897ebdbc3",
+    "4f97aaa010762dc2",
+    "3721288afec425d6"
   ],
   "recent_titles": [
-    "Their old business model will remain the majority of GPU sales (simple math given size of hyperscalers) and they control the rate at which they lease their GPUs.",
-    "how we've been building out our safety case process for every workload in our research environment:",
     "Sounds like the humans aren’t entirely in control",
     "It’s not just on farms. Gruesome murders happen even more frequently in the cities.",
     "Reuters: China is weighing sweeping retaliatory measures, including a blanket ban on rare earth exports, in case a U.S. bill restricting semiconductor exports to China becomes law. The bill has already cleared Congress.",
@@ -6153,6 +6151,8 @@
     "Korean media report, citing a job posting, that SK hynix has begun developing technology that uses AI agents to automate chip design and verification.",
     "Important context for EDA is the value of the IP not necessarily the tool. Semis is one area where you gotta pay the piper no matter what to design chips.",
     "Anthropic just completed a 14-day period in which it held off on using its latest model to help develop its successors, testing one way to slow AI progress.",
-    "With GPT-Ada, artists can iterate as a scene takes shape. In one of our animations, we asked GPT-Ada to turn a dinosaur into a much shorter Triceratops."
+    "With GPT-Ada, artists can iterate as a scene takes shape. In one of our animations, we asked GPT-Ada to turn a dinosaur into a much shorter Triceratops.",
+    "The Information | TITV | December 23, 2026",
+    "Elon Musk's plan to combine SpaceX and Tesla and Meta's $2 billion acquisition of AI agent startup Manus were among the big tech deals that fell apart this year. Disputes over price, regulators in China and a tougher credit market sank them."
   ]
 }
