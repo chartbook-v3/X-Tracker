@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128912238547173797",
     "2128937274415231065",
     "2128931318352560163",
     "2128937271537861069",
@@ -2999,11 +2998,10 @@
     "2135922019778854989",
     "2135924451888058836",
     "2135926319779311984",
-    "2135933759795122352"
+    "2135933759795122352",
+    "2135767803864948819"
   ],
   "title_hashes": [
-    "4faa22735d8bbcf6",
-    "304a5873da65e0dd",
     "9f039ee866408622",
     "2c9647d4d7c2b506",
     "5dfe99b48147ee96",
@@ -6001,10 +5999,11 @@
     "876e02d9902dd910",
     "a22e545bceb49c8a",
     "3a5c0695633a3afa",
-    "2739cdfa126d3693"
+    "2739cdfa126d3693",
+    "6d378fbfc7f1942c",
+    "70dd5631c7534c9f"
   ],
   "recent_titles": [
-    "XPENG $XPEV JUST OPENED ITS ROBOTAXI SERVICE TO THE PUBLIC IN GUANGZHOU, CHINA",
     "Luxury stocks are having a brutal year: Gucci owner Kering -50% Hermès -44% Louis Vuitton owner LVMH -43% Michael Kors owner Capri -42% Moncler -35% Burberry -22% Kering just touched its lowest price in ten years.",
     "Most translations of the November PPI and CPI have this morning's core PCE printing at around 0.24%. That could be enough to put the 12-month reading at 3.4%, which would be a three-year high.",
     "Some security leaders who thought they had years to replace today’s encryption are quietly preparing for the possibility they have less than six months, Axios reports.",
@@ -6153,6 +6152,7 @@
     "Exactly. Same issue I fear they will run into with AI agents. By the time they launch one, a lot of people will have given up their digital lives to Muse, Dots etc.",
     "LOCAL MEDIA IN SOUTH KOREA REPORT THAT SAMSUNG ELECTRONICS HAS SET ITS INTERNAL OPERATING PROFIT FORECAST FOR 2027 AT AROUND KRW 580 TRILLION ($434.5 BILLION) AND PRESENTED IT TO SENIOR EXECUTIVES. https:/",
     "That’s 4.4% below consensus... (based on FnGuide data)",
-    "Grok @Bot rocks"
+    "Grok @Bot rocks",
+    "Tighter U.S. export controls cut the 2027 AI server shipment growth forecast to 28–29% YoY."
   ]
 }
