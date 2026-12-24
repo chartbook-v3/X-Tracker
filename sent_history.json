@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2129009868380279120",
-    "2129010838014943402",
     "2129009222620729826",
     "2129008347261112768",
     "2129010486175748460",
@@ -2999,13 +2997,11 @@
     "2136083293183336845",
     "2136086682898411622",
     "2136087775560835170",
-    "2136079963627385313"
+    "2136079963627385313",
+    "2136091183441146213",
+    "2136091187832606725"
   ],
   "title_hashes": [
-    "28ee071984d935c0",
-    "29f6c4ac976ae6b4",
-    "0ea7c338023ab182",
-    "62464b48391d39b3",
     "10891b2cfe4d2dbc",
     "ea5e64a7f97850e7",
     "caced0e8aca48525",
@@ -6001,11 +5997,13 @@
     "e3e100df1cc593b0",
     "83858dbdcb966857",
     "be4e9e66bda09b92",
-    "106c2c9ba97dfbff"
+    "106c2c9ba97dfbff",
+    "7fa9be1a2cf91e50",
+    "8d17bb7c8acc8052",
+    "12c2e7f4d16bcd9d",
+    "103e97a4570f9dda"
   ],
   "recent_titles": [
-    "Spacex $SPCX +5% Following yesterday's first full Starship recovery and analyst calls today: Dan Ives: $250 PT, Calls it \"the landlord of the AI buildout\" Stifel: target raised to $225 from $190 Erste: upgraded to Buy on AI growth",
-    "A big “thank you” to Eleni Giokos for this morning’s interesting conversation. #economy #markets #cnn @cnn @cnni @EleniGiokos",
     "Bankers and lawyers are set to make more than $220 million from Marvell's $115 billion takeover of Lumentum.",
     "What was the frontier 11 months ago, is now open-weight and runs on a high-end laptop.",
     "BREAKING: Anthropic stock, $ANT, surges nearly +10% and SpaceX, $SPCX, rises over +6% as investors continue buying the dip in AI stocks.",
@@ -6153,6 +6151,8 @@
     "ARES TO BUY $XIFR FOR $11/UNIT IN CASH That's about $1 billion for all the publicly traded units.",
     "\"BYTEDANCE’S FORMER AI HEAD WU YONGHUI TO LEAVE CO\" Google Brain alumni didn't help",
     "From the WSJ, \"Four Charts That Defined Investing This Year.\" #economy #markets @WSJ",
-    "Correct. JEPA is a framework, a paradigm, a class of methods. It's an architecture for self-supervised learning."
+    "Correct. JEPA is a framework, a paradigm, a class of methods. It's an architecture for self-supervised learning.",
+    "$META wanted its AI to take on Google, a court filing shows. It saw Meta AI as \"well positioned to disrupt\" Google for research, recommendations and how-to questions.",
+    "More details: the filing is from Entrepreneur magazine, which is suing Meta over copyright."
   ]
 }
