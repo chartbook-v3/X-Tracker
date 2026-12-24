@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128891957984559345",
     "2128896490370114014",
     "2128870733111586953",
     "2128899141518623106",
@@ -2999,11 +2998,10 @@
     "2135882884821192821",
     "2135876743009562693",
     "2135875670882570513",
-    "2135778766366326910"
+    "2135778766366326910",
+    "2135871070876172646"
   ],
   "title_hashes": [
-    "ddd5f8388f1f0fff",
-    "2a6594ced17522f8",
     "252d7e128bfb228c",
     "c81d1033cd7c9149",
     "58f3855f95756019",
@@ -6001,10 +5999,11 @@
     "b358593902692ed7",
     "4ab4f762fffce603",
     "b9d11102bb403198",
-    "ecc1071072db2698"
+    "ecc1071072db2698",
+    "9a9fb5fc790c55eb",
+    "19ce509baf981af8"
   ],
   "recent_titles": [
-    "With this @nytimes NVIDIA FUD Intel and AMD right now.",
     "It makes me sad to think about all the people in my grandpa’s generation who won’t get to see AGI. If only they’d held on for a few more years, maybe we could’ve figured something out.",
     "Of course. That doesn't mean they have human-level intelligence. They are superhuman in some domains (an increasingly large number, thankfully).",
     "This was done by Gradium. I did nothing.",
@@ -6153,6 +6152,7 @@
     "BREAKING: President Trump says the Fed is a bigger “problem” than China.",
     "\"Service licenses for everybody\" So, I'm not sure it makes much strategic sense for China to allow ASML to continue servicing its existing DUV fleet if the Export Control Bill passes and all new immersion DUV shipments to China are blocked.",
     "Perplexity Computer connected to cloud GPUs built a 90-second film of Brunelleschi’s dome rising over Florence from 1418 to 1471. Fable 5.2 orchestrated a team of nine Astra 6.3 subagents.",
-    ".@nebiusai's new survey found six in ten enterprise leaders already run AI agents in production. So what are they using them for?"
+    ".@nebiusai's new survey found six in ten enterprise leaders already run AI agents in production. So what are they using them for?",
+    "You might not need longer, more complex prompts. You might just need to give your agent access to more models."
   ]
 }
