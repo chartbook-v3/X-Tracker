@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129280423226380508",
     "2129231993304920487",
     "2129268072532128092",
     "2129282899773960357",
@@ -2999,11 +2998,10 @@
     "2136210994770927956",
     "2136188510814212429",
     "2136222634945790377",
-    "2136183709728465319"
+    "2136183709728465319",
+    "2136184550183280995"
   ],
   "title_hashes": [
-    "8ef8db2dc07f1aa2",
-    "b8f0b83d67704df3",
     "6bf3395d253a7950",
     "337ebba329c5cab4",
     "5e59c3541cd822d2",
@@ -6001,10 +5999,11 @@
     "10027e5e6c67254a",
     "44db8ec1d7fb9e4a",
     "0f1bd24836a4c6f6",
-    "7bbee256794e586a"
+    "7bbee256794e586a",
+    "93b94312c3270028",
+    "ea6cd232d34a03b1"
   ],
   "recent_titles": [
-    "TRUMP ON IRAN: \"HOPEFULLY THEY'LL BEHAVE, OTHERWISE WE'LL JUST FINISH IT OFF. THEY'RE AT THE END OF THE LINE\"",
     "TRUMP ON THE $1.4 TRILLION FARM BILL HE'S ABOUT TO SIGN: \"I NEVER HEARD THAT. IF I HEARD THAT, I PROBABLY WOULDN'T HAVE APPROVED IT. THAT'S A LOT\" HE SAYS HE JUST SAW THE PRICE ON TV",
     "Why won't Jensen Huang name a successor at Nvidia? \"I don't understand why you couldn't, you know, tell the board very privately. Look, if anything happens to me, here's a name.",
     "Trump on AI: “It’s not artificial. It’s super. It’s too super sometimes.",
@@ -6153,6 +6152,7 @@
     "Welcome to the future!",
     "You keep reframing risks Anthropic is taking as part of a broader pattern. There may be some truth to that, and you should write that report.",
     "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.",
-    "I have made a number of very precise statements in numerous talks (written on slides) and less technical panels and interviews."
+    "I have made a number of very precise statements in numerous talks (written on slides) and less technical panels and interviews.",
+    "It's not merely \"very like a cult\". It is a full-fledged cult."
   ]
 }
