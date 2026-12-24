@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128870733111586953",
     "2128899141518623106",
     "2128866992077603250",
     "2128890823299449062",
@@ -2999,11 +2998,10 @@
     "2135875670882570513",
     "2135778766366326910",
     "2135871070876172646",
-    "2135830331593011663"
+    "2135830331593011663",
+    "2135897995761815832"
   ],
   "title_hashes": [
-    "58f3855f95756019",
-    "bf6c91800f336222",
     "492a16999888fea2",
     "c5eced39875288b1",
     "d56a702525ef178a",
@@ -6001,10 +5999,11 @@
     "9a9fb5fc790c55eb",
     "19ce509baf981af8",
     "dafac8ad49c5a89f",
-    "084fb2c0857ae5ac"
+    "084fb2c0857ae5ac",
+    "9f1d5839c5c976eb",
+    "c7041d017d67a1f5"
   ],
   "recent_titles": [
-    "Of course. That doesn't mean they have human-level intelligence. They are superhuman in some domains (an increasingly large number, thankfully).",
     "This was done by Gradium. I did nothing.",
     "【DRAM Selling Pressure Mounts as DDR5 2Gx8 Spot Prices Slide 16% Since Early December】 In late December, pressure from year-end financial settlements and inventory clearance among some sellers has led spot buyers to anticipate further price decline",
     "【NAND Spot Market Shows Signs of Bottoming as 512Gb TLC Wafer Prices Fall from US$22 to US$9】 The spot market shows signs of bottoming after earlier panic selling. 512Gb wafer prices have fallen from a high of US$22 to around US$9.",
@@ -6153,6 +6152,7 @@
     "Perplexity Computer connected to cloud GPUs built a 90-second film of Brunelleschi’s dome rising over Florence from 1418 to 1471. Fable 5.2 orchestrated a team of nine Astra 6.3 subagents.",
     ".@nebiusai's new survey found six in ten enterprise leaders already run AI agents in production. So what are they using them for?",
     "You might not need longer, more complex prompts. You might just need to give your agent access to more models.",
-    "2/ Free endpoints: - Inworld TTS-2 Realtime - Inworld TTS-2 Flash Realtime - Inworld STT-1.5 Realtime See more: Realtime Docs:"
+    "2/ Free endpoints: - Inworld TTS-2 Realtime - Inworld TTS-2 Flash Realtime - Inworld STT-1.5 Realtime See more: Realtime Docs:",
+    "Nissan shares jumped as much as 14.6% in Tokyo 🇯🇵 after Nikkei reported Toyota $TM could take a stake. There were so many buy orders that the stock couldn't open for about 12 minutes."
   ]
 }
