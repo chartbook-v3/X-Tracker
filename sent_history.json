@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129010486175748460",
     "2129007711018762646",
     "2129021230015779040",
     "2129019335100477683",
@@ -2999,11 +2998,10 @@
     "2136091183441146213",
     "2136091187832606725",
     "2136101784091545662",
-    "2136103268367626644"
+    "2136103268367626644",
+    "2136099730333548685"
   ],
   "title_hashes": [
-    "b90c46d82d443d07",
-    "a9b88f0ce5da8736",
     "985415ab069bd15d",
     "3768b713b4d40a6a",
     "7747916fa4778775",
@@ -6001,10 +5999,11 @@
     "674095cca40bae65",
     "c67453db03d744b5",
     "61fbb7626f4112af",
-    "ba909771c37670ae"
+    "ba909771c37670ae",
+    "a809d20d2cb20a36",
+    "66508057c66fccfb"
   ],
   "recent_titles": [
-    "BREAKING: Anthropic stock, $ANT, surges nearly +10% and SpaceX, $SPCX, rises over +6% as investors continue buying the dip in AI stocks.",
     "Core goods inflation, which was around zero before the pandemic and briefly returned to that rate in 2024, was up 2.4% for the year ended November.",
     "The Trump Accounts app is now the No. 1 free app on Apple's US App Store.",
     "U.S. officials have investigated whether Nvidia servers sold by Dell were diverted to China, The Information has learned. Officials have also looked into servers sold by Taiwanese manufacturers Gigabyte and Asustek.",
@@ -6153,6 +6152,7 @@
     "$META wanted its AI to take on Google, a court filing shows. It saw Meta AI as \"well positioned to disrupt\" Google for research, recommendations and how-to questions.",
     "More details: the filing is from Entrepreneur magazine, which is suing Meta over copyright.",
     "Nvidia and SpaceX’s AI unit joined the Frontier Model Forum, founded by OpenAI, Anthropic, Google and Microsoft. The group is working with the White House on voluntary AI safety standards.",
-    "BofA on cybersecurity names as AI agents are hacking into critical systems so easily: $PANW $CRWD $NET $OKTA"
+    "BofA on cybersecurity names as AI agents are hacking into critical systems so easily: $PANW $CRWD $NET $OKTA",
+    "OpenAI and Microsoft are both partners and rivals. @reidhoffman, who has served on both boards, calls that \"co-opetition\": \"That competition is ultimately good for innovation, good for industry and good for society..."
   ]
 }
