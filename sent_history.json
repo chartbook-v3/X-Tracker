@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2128921231378591831",
     "2128923069339074697",
     "2128904237568639070",
     "2128922449806831673",
@@ -2999,11 +2998,10 @@
     "2135835358440903154",
     "2135845827721761133",
     "2135812747614994835",
-    "2135793213541896601"
+    "2135793213541896601",
+    "2135918070619140606"
   ],
   "title_hashes": [
-    "337ce15e5ce1b14c",
-    "cbb2b051dbbb6ee6",
     "4335fd3b48478d5d",
     "ee7dba76eecbcbdd",
     "bdb36a8cc8c8b07b",
@@ -6001,10 +5999,11 @@
     "73ba1b20bbd71f1e",
     "36b1ecdc0895138a",
     "483f8fa2995575b5",
-    "41a40a25e16da7b2"
+    "41a40a25e16da7b2",
+    "54c8eef947584b97",
+    "3af46e5e35acf5dd"
   ],
   "recent_titles": [
-    "BOEING $BA JUST LANDED A BIG DREAMLINER ORDER TAIWAN'S 🇹🇼 EVA AIR IS BUYING 16 787-9 JETS FOR UP TO $6.76 BILLION IT'S ALSO BUYING 4 SPARE ENGINES FROM GENERAL ELECTRIC FOR UP TO $239 MILLION",
     "SOUTH KOREAN MEDIA: SAMSUNG ELECTRONICS AND SK HYNIX HAVE EXTENDED THE MAXIMUM TERM OF THEIR LONG-TERM MEMORY CHIP SUPPLY AGREEMENTS (LTAS) WITH GLOBAL TECH GIANTS FROM 5 TO 7 YEARS.",
     "Trump on $NVDA chip sales to China: “We should only be shielding the Blackwell, and future elite chips. Sell them everything else.",
     "OIL FALLS NEARLY 3% AFTER TRUMP SAID HE HAS NO IMMEDIATE PLAN TO TAKE NEW ACTION AGAINST IRAN: REUTERS",
@@ -6153,6 +6152,7 @@
     "Elon Musk's plan to combine SpaceX and Tesla and Meta's $2 billion acquisition of AI agent startup Manus were among the big tech deals that fell apart this year. Disputes over price, regulators in China and a tougher credit market sank them.",
     "Awesome to see the progress! 🚀🇺🇸",
     "Lawyers don’t need another tool to learn. They get the most from AI when it makes the work already on their plate easier.",
-    "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everything from the path a camera takes through a scene to the position of a single point on the mesh."
+    "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everything from the path a camera takes through a scene to the position of a single point on the mesh.",
+    "US population growth has never been weaker: The total US population rose by just 507,881 people, or +0.15%, in the 12 months ending July 1st, 2026, the lowest YoY increase on record."
   ]
 }
