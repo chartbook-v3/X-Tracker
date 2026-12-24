@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129275970515263620",
     "2129265343679893960",
     "2129280423226380508",
     "2129231993304920487",
@@ -2999,11 +2998,10 @@
     "2136208301167972412",
     "2136177561524953533",
     "2136210994770927956",
-    "2136188510814212429"
+    "2136188510814212429",
+    "2136222634945790377"
   ],
   "title_hashes": [
-    "8b81260484f161c2",
-    "ab87bda6de0f27af",
     "6cf185ef16e028f4",
     "971ad12d724823c4",
     "8ef8db2dc07f1aa2",
@@ -6001,10 +5999,11 @@
     "330d4557c62dbc20",
     "59797213c94768a5",
     "3ca503bb83ba89d4",
-    "7d8bad95ef98f997"
+    "7d8bad95ef98f997",
+    "10027e5e6c67254a",
+    "44db8ec1d7fb9e4a"
   ],
   "recent_titles": [
-    "Use Perplexity Teammates to check for your post quantum readiness.",
     "1/ Realtime speech from @inworld is 100% free on OpenRouter until December 31: TTS-2, TTS-2 Flash, and STT-1.5. - 500+ languages & dialects on TTS-2 - Natural-language delivery direction & expressive non-verbals - As low as 50ms first audio on Flash +",
     "TRUMP ON IRAN: \"HOPEFULLY THEY'LL BEHAVE, OTHERWISE WE'LL JUST FINISH IT OFF. THEY'RE AT THE END OF THE LINE\"",
     "TRUMP ON THE $1.4 TRILLION FARM BILL HE'S ABOUT TO SIGN: \"I NEVER HEARD THAT. IF I HEARD THAT, I PROBABLY WOULDN'T HAVE APPROVED IT. THAT'S A LOT\" HE SAYS HE JUST SAW THE PRICE ON TV",
@@ -6153,6 +6152,7 @@
     "Why does the media keep hiding these stories?",
     "is a card-carrying Good Person who dedicated his career to human rights and is well worth having a discussion with (and following on social networks).",
     "Welcome to the future!",
-    "You keep reframing risks Anthropic is taking as part of a broader pattern. There may be some truth to that, and you should write that report."
+    "You keep reframing risks Anthropic is taking as part of a broader pattern. There may be some truth to that, and you should write that report.",
+    "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas."
   ]
 }
