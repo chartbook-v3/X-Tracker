@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2128941408497332415",
-    "2128942479470645543",
     "2128941754313269431",
     "2128934888157896853",
     "2128949995361493013",
@@ -2999,12 +2997,11 @@
     "2135767803864948819",
     "2135924659363487814",
     "2135950184710574230",
-    "2135950015873081560"
+    "2135950015873081560",
+    "2135948581454635474",
+    "2135952874995683446"
   ],
   "title_hashes": [
-    "0ab69c03a82a0d5d",
-    "9a2c2a35f90c05d7",
-    "231fc1c7eebb0ca3",
     "3b2292477f056dac",
     "a277ae75eaa395ff",
     "c3aca29c0eb8c0c3",
@@ -6001,11 +5998,12 @@
     "70dd5631c7534c9f",
     "c4a9700dbf48c168",
     "a61bc8e9fd0f8a39",
-    "d730b159107d09e8"
+    "d730b159107d09e8",
+    "5df758807eb35ad2",
+    "16820a842e3f62aa",
+    "2f7ba2b0dc277031"
   ],
   "recent_titles": [
-    "Some security leaders who thought they had years to replace today’s encryption are quietly preparing for the possibility they have less than six months, Axios reports.",
-    "THE US WAS ADVISED TO BLACKLIST CHINA'S 🇨🇳 DEEPSEEK LAST YEAR BUT NEVER DID. LUTNICK SAYS NAMES WERE HELD BACK OVER FEARS OF RETALIATION: WSJ",
     "A researcher gave OpenAI’s GPT-6.3 Astra a phone recording of a pen moving across paper, and despite having no prior samples from the writer, it CORRECTLY reconstructed the entire sentence: “Everything was null and void”",
     "SoftBank CEO Masayoshi Son says AI and robots will make up 40% of the world's economy by 2040, with around $25 trillion in profits, and calls his belief in technology \"like a religion\"",
     "The FDA will decide on a magic mushroom drug for depression by July 4, 2027 It accepted Compass Pathways’ $CMPS application for COMP360, a lab-made form of psilocybin.",
@@ -6153,6 +6151,8 @@
     "Grok @Bot rocks",
     "Tighter U.S. export controls cut the 2027 AI server shipment growth forecast to 28–29% YoY.",
     "We said all this in July ;)",
-    "KOREAN MEDIA: GLASS SUBSTRATE DEVELOPED BY SAMSUNG ELECTRO-MECHANICS FOR SEMICONDUCTOR PACKAGING PASSES BROADCOM’S INITIAL RELIABILITY TESTS Korean media report that a glass substrate developed by Samsung El"
+    "KOREAN MEDIA: GLASS SUBSTRATE DEVELOPED BY SAMSUNG ELECTRO-MECHANICS FOR SEMICONDUCTOR PACKAGING PASSES BROADCOM’S INITIAL RELIABILITY TESTS Korean media report that a glass substrate developed by Samsung El",
+    "👀 Beyond #SpaceX, what are #NVIDIA’s biggest customers up to? From massive GPU commitments to ambitious custom silicon roadmaps, Big Tech is playing both sides of the AI chip race.",
+    "No country comes close to US tech dominance: The US has 60 technology companies generating more than $1 billion in annual net income, the highest number of any country."
   ]
 }
