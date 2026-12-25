@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129341194731991139",
     "2129340287189418026",
     "2129342812994805905",
     "2129367277577662902",
@@ -2999,11 +2998,10 @@
     "2136477240430907770",
     "2136482489501901139",
     "2136483047168262308",
-    "2136487893002559619"
+    "2136487893002559619",
+    "2136462455739908334"
   ],
   "title_hashes": [
-    "9c5f0bbe1325dcfd",
-    "2343b80ab9cdac8a",
     "b2c51d9b84f77894",
     "aa1db5863766cd20",
     "9128f259565562a1",
@@ -6001,10 +5999,11 @@
     "070ee27b3d563645",
     "8762053c92c3f9bd",
     "8fa921d67043c04a",
-    "9794d879c67bc602"
+    "9794d879c67bc602",
+    "b96d23a53e3802fb",
+    "b19d52519c6c5992"
   ],
   "recent_titles": [
-    "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everything from the path a camera takes through a scene to the position of a single point on the mesh.",
     "US population growth has never been weaker: The total US population rose by just 507,881 people, or +0.15%, in the 12 months ending July 1st, 2026, the lowest YoY increase on record.",
     "And then the rise of many lawsuits :)",
     "Picked up some pieces of the Apple home collection. Very well designed, well built, and seamless to set up. If you’re setting up a smart home for the first time, you’re deep in the Apple ecosystem and willing to pay the premium, it’s a no-brainer.",
@@ -6153,6 +6152,7 @@
     "Anthropic researchers say the company's thousands of employees are trying to wrangle a \"shadow company\" of AI agents 10 times larger and much faster than they are.",
     "COINBASE SAYS A BUG IN HOW IT PROCESSES DEPOSITS WAS USED TO TAKE SOME OF ITS OWN CASH THIS MORNING $COIN CALLS IT \"A SMALL AMOUNT.\" BLOCKCHAIN TRACKERS SAY ABOUT $80 MILLION LEFT COINBASE OVERNIGHT TH",
     "CHINA'S 🇨🇳 COMMERCE MINISTRY: IT WILL \"ASSUREDLY TAKE RESOLUTE COUNTERMEASURES\" IF THE US AI CHIP BILL BECOMES LAW. THE US AI CHIP BILL IS \"A SERIOUS DEPARTURE\" FROM WHAT TRUMP & XI AGREED",
-    "Robin and I, who were friends & physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school. He continued his studies and I dropped out to start an Internet company (like so many others have done)."
+    "Robin and I, who were friends & physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school. He continued his studies and I dropped out to start an Internet company (like so many others have done).",
+    "In our quantum world, nothing has zero probability. But let's say the possibility of human-extinction-by-AI before the next winter solstice is considerably less than, say, a nuclear holocaust."
   ]
 }
