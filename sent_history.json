@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2129324167896109408",
-    "2129353639185817708",
     "2129337775464047061",
     "2129339786431447372",
     "2129359162886988178",
@@ -2999,13 +2997,11 @@
     "2136195685477486879",
     "2136464897282035908",
     "2136479778613903643",
-    "2136474367517507698"
+    "2136474367517507698",
+    "2136505195354067383",
+    "2136508265571721228"
   ],
   "title_hashes": [
-    "f9177ce7caf4f004",
-    "33dd83d465adb57c",
-    "febb3febb2146b45",
-    "554f64a13014b6ff",
     "9939f13860e8c124",
     "65aa31214783ef50",
     "96f3322bb8312252",
@@ -6001,11 +5997,13 @@
     "44f1de0450e53f0f",
     "46d9096281354179",
     "eea9f4e31fa5eeb1",
-    "67d97d5254b291f2"
+    "67d97d5254b291f2",
+    "0a305a5c1b30bf19",
+    "68efd6e3a91574f1",
+    "a8211102acfe9aae",
+    "9a821177751e75c3"
   ],
   "recent_titles": [
-    "The problem is there are lots of people who’ve already invested thousands of dollars, if not more, in cameras and other equipment from Ring and Google and it makes no sense either financially or time wise to switch everything.",
-    "Exactly. Same issue I fear they will run into with AI agents. By the time they launch one, a lot of people will have given up their digital lives to Muse, Dots etc.",
     "LOCAL MEDIA IN SOUTH KOREA REPORT THAT SAMSUNG ELECTRONICS HAS SET ITS INTERNAL OPERATING PROFIT FORECAST FOR 2027 AT AROUND KRW 580 TRILLION ($434.5 BILLION) AND PRESENTED IT TO SENIOR EXECUTIVES. https:/",
     "That’s 4.4% below consensus... (based on FnGuide data)",
     "Grok @Bot rocks",
@@ -6153,6 +6151,8 @@
     "In our quantum world, nothing has zero probability. But let's say the possibility of human-extinction-by-AI before the next winter solstice is considerably less than, say, a nuclear holocaust.",
     "behind the scenes on a GPT-Ada simulation:",
     "Yes, and the value of looping is non-linear with model size. Massive CE wins to be had. Btw, the C should really refer to calendar, not compute, as regards training.",
-    "Kimi K3.2 Flash from @Kimi_Moonshot is live: Moonshot's first Flash model, with 1M context and image and video input, at $0.30/M input and $1.20/M output. Try it:"
+    "Kimi K3.2 Flash from @Kimi_Moonshot is live: Moonshot's first Flash model, with 1M context and image and video input, at $0.30/M input and $1.20/M output. Try it:",
+    "An OpenRouter employee asked an agent to compare multiple models on making a Santa animation. Using just the OpenRouter MCP, it tried 13 image and video models, checked every result, ranked them, and let the user make the final call. 2 prompts.",
+    "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off."
   ]
 }
