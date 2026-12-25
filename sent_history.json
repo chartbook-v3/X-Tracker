@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129280614335688903",
     "2129300662572007763",
     "2129297278758486401",
     "2129296134933791010",
@@ -2999,10 +2998,10 @@
     "2136238602246045734",
     "2136245194110746986",
     "2136251151515300060",
-    "2136218867198558218"
+    "2136218867198558218",
+    "2136253509662101849"
   ],
   "title_hashes": [
-    "5e69d10d440bfefe",
     "45f1621a6ea900f9",
     "fadf2d2394ab4c11",
     "61d4a19fe03b4d12",
@@ -6001,10 +6000,10 @@
     "51bd9d0b52523cbd",
     "57aa3ab204410e3a",
     "26e8007b5393dad6",
-    "ddc1bcbcff086ce5"
+    "ddc1bcbcff086ce5",
+    "3ae1ae2beb25f850"
   ],
   "recent_titles": [
-    "Economically irrelevant for Nvidia at worst. At best, shifting wafer allocation from lower ASP, lower margin RTX 6000s to Rubins could be economically advantageous to them.",
     "No - I don’t benefit in any way personally or professionally from China investments or sales and nor do I take money directly or indirectly from the CCP or via its grace. Can just look at the 13f. First time for everything.",
     "Trump says the U.S. will keep its most advanced chips, like $NVDA's Blackwell, and sell chips “at a little bit lower level” worldwide.",
     "Training and encoder to produce representations of input samples without reconstruction (AKA joint embedding architectures),and without supervision, is a very, very old idea. There are numerous ways to do this.",
@@ -6153,6 +6152,7 @@
     "You can code with Amazon Ergo on Perplexity Mac App / CLI. It is America's best open-weight model, and pretty good for cyber workflows. Give it a shot!",
     "The Unshredding Benchmark",
     "Defeated 1st boss in PoE2 by punching him in the butt 🤣",
-    "Video models continue to get more capable and affordable. Last year, all 7m 31s of takes for this video would’ve cost over $300."
+    "Video models continue to get more capable and affordable. Last year, all 7m 31s of takes for this video would’ve cost over $300.",
+    "Congrats to so many of my former @Google Gemini colleagues on the excellent performance of the latest Gemini models on medical tasks! 🎉"
   ]
 }
