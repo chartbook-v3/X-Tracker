@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129296134933791010",
     "2129279798828757426",
     "2129308077002268693",
     "2129308371669184764",
@@ -2999,10 +2998,10 @@
     "2136218867198558218",
     "2136253509662101849",
     "2136237446836998519",
-    "2136135092003361019"
+    "2136135092003361019",
+    "2136256778761535687"
   ],
   "title_hashes": [
-    "ce6be0bcd997bbe6",
     "063b1662c37e8087",
     "991628e6a0061e3d",
     "ecfe856765bbc152",
@@ -6001,10 +6000,10 @@
     "3ae1ae2beb25f850",
     "9e001ba14a6a9fe6",
     "838bb373b8d382c5",
-    "f8713d6289143b3b"
+    "f8713d6289143b3b",
+    "991552fb4327b8e7"
   ],
   "recent_titles": [
-    "Training and encoder to produce representations of input samples without reconstruction (AKA joint embedding architectures),and without supervision, is a very, very old idea. There are numerous ways to do this.",
     "Timing is everything in life. This was just the wrong timing. I oppose both this *and* the CCP in every way.",
     "Batch and prompt caching stack. Batch cuts per-token rates by 50%, and on most major providers batch cached reads cost 50% less than standard cached reads. Bundling requests with a shared prefix keeps caches warm across the job.",
     "China’s IPO activity is collapsing: Chinese IPO applications dropped -94% in H2 2026, to 15, the lowest half-year reading since at least 2022. This is also -92% below the average recorded since the start of 2023.",
@@ -6153,6 +6152,7 @@
     "Video models continue to get more capable and affordable. Last year, all 7m 31s of takes for this video would’ve cost over $300.",
     "Congrats to so many of my former @Google Gemini colleagues on the excellent performance of the latest Gemini models on medical tasks! 🎉",
     "Mistral 5 Flash and Nano are 50% off on OpenRouter through Dec 31. Give Flash a one-line prompt and it writes the code for a 3D world you can explore in your browser.",
-    "2/ HY 3D 3.6 (tencent/hy-3d-3.6) lets you generate textured .glb meshes with 2M faces and 4K textures by default, plus configurable face_count and optional PBR materials—all for $1.40 per text-to-3D and $1.30 per image-to-3D."
+    "2/ HY 3D 3.6 (tencent/hy-3d-3.6) lets you generate textured .glb meshes with 2M faces and 4K textures by default, plus configurable face_count and optional PBR materials—all for $1.40 per text-to-3D and $1.30 per image-to-3D.",
+    "For most people, telling them your car can drive itself better than humans is like saying you have a cat that can sing & dance: has to be experienced to be believed"
   ]
 }
