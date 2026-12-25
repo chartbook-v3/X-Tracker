@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129350984346526148",
     "2129364184802439348",
     "2129341194731991139",
     "2129340287189418026",
@@ -2999,11 +2998,10 @@
     "2136447431382319256",
     "2136457794903531616",
     "2136477240430907770",
-    "2136482489501901139"
+    "2136482489501901139",
+    "2136483047168262308"
   ],
   "title_hashes": [
-    "2553dedc51e8ef0a",
-    "1a4263a735ba8d5b",
     "894e404b7628f430",
     "7665481f167afe64",
     "9c5f0bbe1325dcfd",
@@ -6001,10 +5999,11 @@
     "0c42c290f20bd52a",
     "7394c8778e14971d",
     "b7852ec2235976ee",
-    "3aef9d7b6b575709"
+    "3aef9d7b6b575709",
+    "070ee27b3d563645",
+    "8762053c92c3f9bd"
   ],
   "recent_titles": [
-    "Awesome to see the progress! 🚀🇺🇸",
     "Lawyers don’t need another tool to learn. They get the most from AI when it makes the work already on their plate easier.",
     "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everything from the path a camera takes through a scene to the position of a single point on the mesh.",
     "US population growth has never been weaker: The total US population rose by just 507,881 people, or +0.15%, in the 12 months ending July 1st, 2026, the lowest YoY increase on record.",
@@ -6153,6 +6152,7 @@
     "Modern systems (e.g. for math and coding) use explicit search, which is one of the major redesigns I've been advocating.",
     "Explain to me how you recognize the letter T. Your dog can accomplish complex tasks. Can it explain how it accomplished them?",
     "Anthropic researchers say the company's thousands of employees are trying to wrangle a \"shadow company\" of AI agents 10 times larger and much faster than they are.",
-    "COINBASE SAYS A BUG IN HOW IT PROCESSES DEPOSITS WAS USED TO TAKE SOME OF ITS OWN CASH THIS MORNING $COIN CALLS IT \"A SMALL AMOUNT.\" BLOCKCHAIN TRACKERS SAY ABOUT $80 MILLION LEFT COINBASE OVERNIGHT TH"
+    "COINBASE SAYS A BUG IN HOW IT PROCESSES DEPOSITS WAS USED TO TAKE SOME OF ITS OWN CASH THIS MORNING $COIN CALLS IT \"A SMALL AMOUNT.\" BLOCKCHAIN TRACKERS SAY ABOUT $80 MILLION LEFT COINBASE OVERNIGHT TH",
+    "CHINA'S 🇨🇳 COMMERCE MINISTRY: IT WILL \"ASSUREDLY TAKE RESOLUTE COUNTERMEASURES\" IF THE US AI CHIP BILL BECOMES LAW. THE US AI CHIP BILL IS \"A SERIOUS DEPARTURE\" FROM WHAT TRUMP & XI AGREED"
   ]
 }
