@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129357983100645770",
     "2129339308972671090",
     "2129350984346526148",
     "2129364184802439348",
@@ -2999,11 +2998,10 @@
     "2136469545019752521",
     "2136449013754863647",
     "2136447431382319256",
-    "2136457794903531616"
+    "2136457794903531616",
+    "2136477240430907770"
   ],
   "title_hashes": [
-    "63801a0b6785a524",
-    "0f17805ebfada9b0",
     "1f173c59384bb25c",
     "44e9385b290f2ac3",
     "2553dedc51e8ef0a",
@@ -6001,10 +5999,11 @@
     "7a9fe9cdde487279",
     "af2dcb942dc0b068",
     "502b5d7f58c3a122",
-    "0970ed2ab21d136e"
+    "0970ed2ab21d136e",
+    "0c42c290f20bd52a",
+    "7394c8778e14971d"
   ],
   "recent_titles": [
-    "The Information | TITV | December 23, 2026",
     "Elon Musk's plan to combine SpaceX and Tesla and Meta's $2 billion acquisition of AI agent startup Manus were among the big tech deals that fell apart this year. Disputes over price, regulators in China and a tougher credit market sank them.",
     "Awesome to see the progress! 🚀🇺🇸",
     "Lawyers don’t need another tool to learn. They get the most from AI when it makes the work already on their plate easier.",
@@ -6153,6 +6152,7 @@
     "US semiconductors have experienced an exceptionally volatile year: The Semiconductor Index, SOX, has recorded 33 trading sessions with moves of at least 5% in either direction this year, the highest number since 2002.",
     "Video generation != world model. Sora totally sucked at capturing physics. Sora was cancelled and the group was disbanded.",
     "Modern systems (e.g. for math and coding) use explicit search, which is one of the major redesigns I've been advocating.",
-    "Explain to me how you recognize the letter T. Your dog can accomplish complex tasks. Can it explain how it accomplished them?"
+    "Explain to me how you recognize the letter T. Your dog can accomplish complex tasks. Can it explain how it accomplished them?",
+    "Anthropic researchers say the company's thousands of employees are trying to wrangle a \"shadow company\" of AI agents 10 times larger and much faster than they are."
   ]
 }
