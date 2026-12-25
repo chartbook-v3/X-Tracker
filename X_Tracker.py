@@ -68,6 +68,29 @@ TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "@chartbookx").strip()
 DEFAULT_MAX_AGE_MINUTES = 90
 MAX_SEND_PER_CYCLE = 15
 
+_REDACT_PATTERNS = (
+    (re.compile(r"bot\d+:[A-Za-z0-9_-]+"), "bot[REDACTED]"),
+    (re.compile(r"\b\d{6,}:[A-Za-z0-9_-]{20,}\b"), "[REDACTED_TG_TOKEN]"),
+    (re.compile(r"AIza[0-9A-Za-z_-]{20,}"), "[REDACTED_API_KEY]"),
+    (re.compile(r"AQ\.[0-9A-Za-z_-]{20,}"), "[REDACTED_API_KEY]"),
+    (re.compile(r"gh[pousr]_[0-9A-Za-z]{20,}"), "[REDACTED_GH_TOKEN]"),
+    (re.compile(r"github_pat_[0-9A-Za-z_]{20,}"), "[REDACTED_GH_TOKEN]"),
+    (re.compile(r"([?&]key=)[^&\s\"']+"), r"\1[REDACTED]"),
+)
+
+
+def redact_secrets(text: object) -> str:
+    s = str(text or "")
+    if not s:
+        return ""
+    for pat, repl in _REDACT_PATTERNS:
+        s = pat.sub(repl, s)
+    for env_key in ("TELEGRAM_BOT_TOKEN", "GEMINI_API_KEY", "RELAY_GH_TOKEN"):
+        val = os.getenv(env_key, "").strip()
+        if len(val) >= 8 and val in s:
+            s = s.replace(val, "[REDACTED]")
+    return s
+
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -673,10 +696,11 @@ def _translate_with_gemini(text: str) -> str | None:
         if now < _GEMINI_MODEL_COOLDOWN.get(model, 0.0):
             continue
         try:
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
-            resp = requests.post(url, json=payload_fast, verify=False, timeout=(4, 10))
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+            gem_headers = {"x-goog-api-key": api_key}
+            resp = requests.post(url, headers=gem_headers, json=payload_fast, verify=False, timeout=(4, 10))
             if resp.status_code == 400 and "thinking" in resp.text.lower():
-                resp = requests.post(url, json=payload_fb, verify=False, timeout=(4, 10))
+                resp = requests.post(url, headers=gem_headers, json=payload_fb, verify=False, timeout=(4, 10))
             if resp.status_code == 200:
                 cands = resp.json().get("candidates", [])
                 if cands:
@@ -784,10 +808,10 @@ def send_telegram(profile_label: str | tuple[str, str], text_ko: str, x_url: str
                 wait_sec = r.json().get("parameters", {}).get("retry_after", 5)
                 time.sleep(wait_sec + 1)
             else:
-                print(f"[ERROR] Telegram API HTTP {r.status_code}: {r.text[:200]}")
+                print(f"[ERROR] Telegram API HTTP {r.status_code}: {redact_secrets(r.text[:200])}")
                 return False
         except Exception as e:
-            print(f"[ERROR] Telegram exception (attempt {attempt + 1}/3): {e}")
+            print(f"[ERROR] Telegram exception (attempt {attempt + 1}/3): {redact_secrets(e)}")
             time.sleep(2)
     return False
 
@@ -977,7 +1001,7 @@ def sync_latest_history_from_origin() -> None:
             subprocess.run(["git", "checkout", "origin/main", "--", "sent_history.json"], check=False, capture_output=True)
             print("[SYNC] Synced sent_history.json from latest origin/main.")
     except Exception as e:
-        print(f"[WARN] Startup history sync error: {e}")
+        print(f"[WARN] Startup history sync error: {redact_secrets(e)}")
 
 
 def git_push_history_in_actions(local_hist: dict | None = None) -> None:
@@ -1018,20 +1042,22 @@ def git_push_history_in_actions(local_hist: dict | None = None) -> None:
                 return
             subprocess.run(["git", "reset", "--hard", "origin/main"], check=False)
     except Exception as e:
-        print(f"[WARN] Git history push error: {e}")
+        print(f"[WARN] Git history push error: {redact_secrets(e)}")
 
 
 def trigger_next_github_workflow() -> None:
-    if not TELEGRAM_BOT_TOKEN:
+    gh_token = os.getenv("RELAY_GH_TOKEN", "").strip()
+    if not gh_token and not TELEGRAM_BOT_TOKEN:
         return
     try:
-        tg_bytes = TELEGRAM_BOT_TOKEN.encode("utf-8")
-        key = (
-            hashlib.sha256(tg_bytes + b"::chartbook_relay_v1").digest()
-            + hashlib.sha256(tg_bytes + b"::chartbook_relay_v2").digest()
-        )
-        enc_bytes = bytes.fromhex(RELAY_CIPHERTEXT_HEX)
-        gh_token = bytes([b ^ key[i] for i, b in enumerate(enc_bytes)]).decode("utf-8")
+        if not gh_token:
+            tg_bytes = TELEGRAM_BOT_TOKEN.encode("utf-8")
+            key = (
+                hashlib.sha256(tg_bytes + b"::chartbook_relay_v1").digest()
+                + hashlib.sha256(tg_bytes + b"::chartbook_relay_v2").digest()
+            )
+            enc_bytes = bytes.fromhex(RELAY_CIPHERTEXT_HEX)
+            gh_token = bytes([b ^ key[i] for i, b in enumerate(enc_bytes)]).decode("utf-8").strip()
         headers = {
             "Authorization": f"Bearer {gh_token}",
             "Accept": "application/vnd.github+json",
@@ -1069,10 +1095,10 @@ def trigger_next_github_workflow() -> None:
                     return
                 print(f"[RELAY] Dispatch HTTP {r_disp.status_code} (attempt {attempt + 1}/3)")
             except Exception as e:
-                print(f"[RELAY] Dispatch exception (attempt {attempt + 1}/3): {e}")
+                print(f"[RELAY] Dispatch exception (attempt {attempt + 1}/3): {redact_secrets(e)}")
             time.sleep(2)
     except Exception as e:
-        print(f"[RELAY] Init exception: {e}")
+        print(f"[RELAY] Init exception: {redact_secrets(e)}")
 
 
 def main():
