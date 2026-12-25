@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2129341161164689808",
-    "2129389588741542077",
     "2129402605357150270",
     "2129310136896491890",
     "2129406862936387642",
@@ -2999,11 +2997,11 @@
     "2136513205052514393",
     "2136514383354511629",
     "2136513184919863478",
-    "2136510479292137517"
+    "2136510479292137517",
+    "2136512445279519092",
+    "2136513604933341468"
   ],
   "title_hashes": [
-    "b99da5336d4fddf0",
-    "fe0f2f679684aede",
     "490678f56543319e",
     "4f12f16d9a55e8b8",
     "04c9b020a410d860",
@@ -6001,11 +5999,11 @@
     "93448c38441334f0",
     "d51a7b3d27857f97",
     "2850659c2e6d8f21",
-    "8e4e03710b8d36b1"
+    "8e4e03710b8d36b1",
+    "e4217aa54f32bdb5",
+    "a592941f730ad254"
   ],
   "recent_titles": [
-    "👀 Beyond #SpaceX, what are #NVIDIA’s biggest customers up to? From massive GPU commitments to ambitious custom silicon roadmaps, Big Tech is playing both sides of the AI chip race.",
-    "No country comes close to US tech dominance: The US has 60 technology companies generating more than $1 billion in annual net income, the highest number of any country.",
     "The fact that this isn’t AI is what makes it insane.",
     "The Export Controls Modernization Act (S.6088) has cleared Congress and awaits presidential action. Trump has until Jan 1 to sign or veto the bill and has yet to announce his decision.",
     "gpt-6.3 astra for laser-engraved water bottles:",
@@ -6153,6 +6151,8 @@
     "BREAKING: US equity technology funds have attracted +$58 billion in inflows so far in 2026, the largest intake among any sector. Inflows into these funds have more than doubled since September.",
     "Exponential growth is the most powerful force in the Universe",
     "All I want for Christmas is a great Grok training run!",
-    "Looks like the active parameters are in the 250B-350B range"
+    "Looks like the active parameters are in the 250B-350B range",
+    "I think Robin either won or placed very highly in the Physics Olympiad in China",
+    "Yes, but it allows you set effort levels easily and have high outcome separation between them, as you can set k to 1, 2 or however many loops"
   ]
 }
