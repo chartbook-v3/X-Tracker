@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129297278758486401",
     "2129296134933791010",
     "2129279798828757426",
     "2129308077002268693",
@@ -2999,10 +2998,10 @@
     "2136251151515300060",
     "2136218867198558218",
     "2136253509662101849",
-    "2136237446836998519"
+    "2136237446836998519",
+    "2136135092003361019"
   ],
   "title_hashes": [
-    "61d4a19fe03b4d12",
     "ce6be0bcd997bbe6",
     "063b1662c37e8087",
     "991628e6a0061e3d",
@@ -6001,10 +6000,10 @@
     "ddc1bcbcff086ce5",
     "3ae1ae2beb25f850",
     "9e001ba14a6a9fe6",
-    "838bb373b8d382c5"
+    "838bb373b8d382c5",
+    "f8713d6289143b3b"
   ],
   "recent_titles": [
-    "Trump says the U.S. will keep its most advanced chips, like $NVDA's Blackwell, and sell chips “at a little bit lower level” worldwide.",
     "Training and encoder to produce representations of input samples without reconstruction (AKA joint embedding architectures),and without supervision, is a very, very old idea. There are numerous ways to do this.",
     "Timing is everything in life. This was just the wrong timing. I oppose both this *and* the CCP in every way.",
     "Batch and prompt caching stack. Batch cuts per-token rates by 50%, and on most major providers batch cached reads cost 50% less than standard cached reads. Bundling requests with a shared prefix keeps caches warm across the job.",
@@ -6153,6 +6152,7 @@
     "Defeated 1st boss in PoE2 by punching him in the butt 🤣",
     "Video models continue to get more capable and affordable. Last year, all 7m 31s of takes for this video would’ve cost over $300.",
     "Congrats to so many of my former @Google Gemini colleagues on the excellent performance of the latest Gemini models on medical tasks! 🎉",
-    "Mistral 5 Flash and Nano are 50% off on OpenRouter through Dec 31. Give Flash a one-line prompt and it writes the code for a 3D world you can explore in your browser."
+    "Mistral 5 Flash and Nano are 50% off on OpenRouter through Dec 31. Give Flash a one-line prompt and it writes the code for a 3D world you can explore in your browser.",
+    "2/ HY 3D 3.6 (tencent/hy-3d-3.6) lets you generate textured .glb meshes with 2M faces and 4K textures by default, plus configurable face_count and optional PBR materials—all for $1.40 per text-to-3D and $1.30 per image-to-3D."
   ]
 }
