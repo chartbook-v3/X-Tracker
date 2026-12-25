@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129341783100547154",
     "2129324167896109408",
     "2129353639185817708",
     "2129337775464047061",
@@ -2999,11 +2998,10 @@
     "2136462455739908334",
     "2136195685477486879",
     "2136464897282035908",
-    "2136479778613903643"
+    "2136479778613903643",
+    "2136474367517507698"
   ],
   "title_hashes": [
-    "1b0773e48c25cca6",
-    "c8aa4a402858b9ad",
     "f9177ce7caf4f004",
     "33dd83d465adb57c",
     "febb3febb2146b45",
@@ -6001,10 +5999,11 @@
     "b19d52519c6c5992",
     "446ab991e4fb5376",
     "44f1de0450e53f0f",
-    "46d9096281354179"
+    "46d9096281354179",
+    "eea9f4e31fa5eeb1",
+    "67d97d5254b291f2"
   ],
   "recent_titles": [
-    "Picked up some pieces of the Apple home collection. Very well designed, well built, and seamless to set up. If you’re setting up a smart home for the first time, you’re deep in the Apple ecosystem and willing to pay the premium, it’s a no-brainer.",
     "The problem is there are lots of people who’ve already invested thousands of dollars, if not more, in cameras and other equipment from Ring and Google and it makes no sense either financially or time wise to switch everything.",
     "Exactly. Same issue I fear they will run into with AI agents. By the time they launch one, a lot of people will have given up their digital lives to Muse, Dots etc.",
     "LOCAL MEDIA IN SOUTH KOREA REPORT THAT SAMSUNG ELECTRONICS HAS SET ITS INTERNAL OPERATING PROFIT FORECAST FOR 2027 AT AROUND KRW 580 TRILLION ($434.5 BILLION) AND PRESENTED IT TO SENIOR EXECUTIVES. https:/",
@@ -6153,6 +6152,7 @@
     "Robin and I, who were friends & physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school. He continued his studies and I dropped out to start an Internet company (like so many others have done).",
     "In our quantum world, nothing has zero probability. But let's say the possibility of human-extinction-by-AI before the next winter solstice is considerably less than, say, a nuclear holocaust.",
     "behind the scenes on a GPT-Ada simulation:",
-    "Yes, and the value of looping is non-linear with model size. Massive CE wins to be had. Btw, the C should really refer to calendar, not compute, as regards training."
+    "Yes, and the value of looping is non-linear with model size. Massive CE wins to be had. Btw, the C should really refer to calendar, not compute, as regards training.",
+    "Kimi K3.2 Flash from @Kimi_Moonshot is live: Moonshot's first Flash model, with 1M context and image and video input, at $0.30/M input and $1.20/M output. Try it:"
   ]
 }
