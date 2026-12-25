@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129359162886988178",
     "2129338671593636282",
     "2129343099604516929",
     "2129388955527516195",
@@ -2999,11 +2998,10 @@
     "2136505195354067383",
     "2136508265571721228",
     "2136509253884252594",
-    "2136510272278008137"
+    "2136510272278008137",
+    "2136513205052514393"
   ],
   "title_hashes": [
-    "04e435e483bd6709",
-    "8a372e0a376ee31a",
     "b4970dac9d4201ad",
     "25de3259415a0010",
     "fd40f177a12f695a",
@@ -6001,10 +5999,11 @@
     "9a821177751e75c3",
     "a2eee0ec9fae166d",
     "5d4b6a11ee99dc3a",
-    "6a44e5575ce1a522"
+    "6a44e5575ce1a522",
+    "405e470fcab9d252",
+    "93448c38441334f0"
   ],
   "recent_titles": [
-    "Grok @Bot rocks",
     "Tighter U.S. export controls cut the 2027 AI server shipment growth forecast to 28–29% YoY.",
     "We said all this in July ;)",
     "KOREAN MEDIA: GLASS SUBSTRATE DEVELOPED BY SAMSUNG ELECTRO-MECHANICS FOR SEMICONDUCTOR PACKAGING PASSES BROADCOM’S INITIAL RELIABILITY TESTS Korean media report that a glass substrate developed by Samsung El",
@@ -6153,6 +6152,7 @@
     "An OpenRouter employee asked an agent to compare multiple models on making a Santa animation. Using just the OpenRouter MCP, it tried 13 image and video models, checked every result, ranked them, and let the user make the final call. 2 prompts.",
     "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off.",
     "\"130T tokens\"",
-    "A 3D simulation of Arctic wolves to test fur mechanics and physics built by a swarm of Astra 6.3 and Opus 5.6 agents on Perplexity Computer Multiagent mode."
+    "A 3D simulation of Arctic wolves to test fur mechanics and physics built by a swarm of Astra 6.3 and Opus 5.6 agents on Perplexity Computer Multiagent mode.",
+    "BREAKING: US equity technology funds have attracted +$58 billion in inflows so far in 2026, the largest intake among any sector. Inflows into these funds have more than doubled since September."
   ]
 }
