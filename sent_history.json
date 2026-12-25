@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129337826991071436",
     "2129340863381942277",
     "2129313212281839701",
     "2129351925426716863",
@@ -2999,11 +2998,10 @@
     "2136218540835573984",
     "2136381489831088600",
     "2136388340203282464",
-    "2136449842477928668"
+    "2136449842477928668",
+    "2136447555915395228"
   ],
   "title_hashes": [
-    "cbce0ffe511ac5f4",
-    "b01d35eb804e42c6",
     "7cd7752825c4f63e",
     "6bfe30d5ace6a866",
     "af64e1f936994a0f",
@@ -6001,10 +5999,11 @@
     "7fc1f1d7d62fc169",
     "5dfe99b48147ee96",
     "147ef4a84a2c9770",
-    "5cc6eadf5c670f23"
+    "5cc6eadf5c670f23",
+    "3966c62efbf62b5a",
+    "a7ff99adb18ff612"
   ],
   "recent_titles": [
-    "2/ Free endpoints: - Inworld TTS-2 Realtime - Inworld TTS-2 Flash Realtime - Inworld STT-1.5 Realtime See more: Realtime Docs:",
     "Nissan shares jumped as much as 14.6% in Tokyo 🇯🇵 after Nikkei reported Toyota $TM could take a stake. There were so many buy orders that the stock couldn't open for about 12 minutes.",
     "Korean media report, citing a job posting, that SK hynix has begun developing technology that uses AI agents to automate chip design and verification.",
     "Important context for EDA is the value of the IP not necessarily the tool. Semis is one area where you gotta pay the piper no matter what to design chips.",
@@ -6153,6 +6152,7 @@
     "He’s not the only one. All the bullshit pumpers either blocked me or I block them. I’m for the people and they’re all a bunch of grifters",
     "Charles Liang directly shipping it to China 🤔🤔",
     "Very impressive",
-    "Additionally, my critique was about auto-regressive LLMs. Sora was not technically an LLM."
+    "Additionally, my critique was about auto-regressive LLMs. Sora was not technically an LLM.",
+    "From the WSJ article on a \"Turbulent Year in Tech\"—one in which Apple, pursuing a distinct business strategy, notably outperformed (at least for now). #economy #markets #tech #apple @WSJ @Apple"
   ]
 }
