@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129470673395523653",
     "2129474006092832830",
     "2129475483335115040",
     "2129474039966052457",
@@ -2999,10 +2998,10 @@
     "2136569638129700995",
     "2136588233366725111",
     "2136479095407911411",
-    "2136588017821417850"
+    "2136588017821417850",
+    "2136610716605878511"
   ],
   "title_hashes": [
-    "070318fcff4ae917",
     "9cd86f3e2a532b88",
     "21c19c7bd862addc",
     "0795e433618f19f1",
@@ -6001,10 +6000,10 @@
     "5a427f279156d427",
     "48a83ecf420af322",
     "4b2cded877643a60",
-    "58d86abc46385769"
+    "58d86abc46385769",
+    "cef40032a6b345eb"
   ],
   "recent_titles": [
-    "FedEx is using two-armed AI robots to load trucks, part of a broader plan to automate loading and unloading at more than 20 U.S. hubs.",
     "A Dutch court temporarily BANNED sales of $META’s Ray-Ban and Oakley SMART GLASSES in the Netherlands 🇳🇱 over privacy concerns. Meta can’t process footage of Dutch residents captured by the glasses or use it to train AI.",
     "Even more interesting...",
     "$META says it will appeal the Dutch court ruling banning sales of its smart glasses in the Netherlands 🇳🇱. The company says its glasses comply with European regulations and offer stronger privacy safeguards than any smartphone.",
@@ -6153,6 +6152,7 @@
     "The number of people who had issues with it was so high that I clearly missed something.",
     "Amazon is in talks with $META and OpenAI to let their AI agents connect to its store, the FT reports. It currently blocks both.",
     "Just like every engineered system ever devised",
-    "Have had an in person conversation with him one time."
+    "Have had an in person conversation with him one time.",
+    "SpaceX team has significantly improved power usage of training compute for each successive training run"
   ]
 }
