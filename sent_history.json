@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129388741034971137",
     "2129389962881810651",
     "2129415625852203420",
     "2129447458589823133",
@@ -2999,10 +2998,10 @@
     "2136547262516117781",
     "2136553660024828093",
     "2136553813024854368",
-    "2136565993875100110"
+    "2136565993875100110",
+    "2136563355607503282"
   ],
   "title_hashes": [
-    "eebbeec6754c29b6",
     "d83769e2937e56c9",
     "4d4e5383269b0528",
     "6b2838cdc397d75e",
@@ -6001,10 +6000,10 @@
     "da645cff9881f03c",
     "3d975162e0b26a35",
     "0038cef57107765b",
-    "0b5ddd8fd6fa94e1"
+    "0b5ddd8fd6fa94e1",
+    "36db46e46dd596ee"
   ],
   "recent_titles": [
-    "Tesla registered 416 more Cybercabs in Texas on Wednesday, its biggest one-day addition yet. It now has 2,862 robotaxis cleared to run in Texas without a driver, 77% more than Waymo's 1,615. In May, $TSLA had 42 and Waymo had 577.",
     "in about 40 minutes, used Codex to make a tower defense game that takes ideas from many games from my childhood. really cool to see it generate the graphics, the sound, and the whole balanced gameplay experience. and was actually pretty fun to play.",
     "LOL What makes u think that others are not already running 50k agents simultaneously internally???",
     "*taps sign*",
@@ -6153,6 +6152,7 @@
     "12 days of Astra:",
     "US regional banks are experiencing historic underperformance: The KBW Regional Banking Index-to-S&P 500 ratio is down to 0.016, its lowest on record. This ratio has halved since the October 2022 bear market low.",
     "Lot of room for improvement here. This is with the smallest unit being BF16.",
-    "Average GPU rack power utilization is well above 50% and peaks at ~90% of Nvidia’s MaxP rating. I watch the power fluctuations in real-time on my computer, along with the loss curve progress. Training has massive power fluctuations."
+    "Average GPU rack power utilization is well above 50% and peaks at ~90% of Nvidia’s MaxP rating. I watch the power fluctuations in real-time on my computer, along with the loss curve progress. Training has massive power fluctuations.",
+    "I had no issues with it on my Duo but a lot of folks clearly had problems with it, so deleted it."
   ]
 }
