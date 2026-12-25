@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129447458589823133",
     "2129448409635406039",
     "2129455767292141610",
     "2129454711460012532",
@@ -2999,11 +2998,10 @@
     "2136565993875100110",
     "2136563355607503282",
     "2136569344268161506",
-    "2136578517819437259"
+    "2136578517819437259",
+    "2136567402083074477"
   ],
   "title_hashes": [
-    "2c6cd85e3522a249",
-    "1f31e43f3af1bcb0",
     "0747e25799b32b23",
     "9daf161d24ea56f3",
     "9d6c22ad28391beb",
@@ -6001,10 +5999,11 @@
     "36db46e46dd596ee",
     "08de17b9fb35bccb",
     "a181c52e6fbbaa8c",
-    "771bb9ba5a133d8f"
+    "771bb9ba5a133d8f",
+    "95b057897294744b",
+    "424259a4b40453d4"
   ],
   "recent_titles": [
-    "*taps sign*",
     "U.S. 🇺🇸 diesel prices just fell below $5 a gallon for the first time since July, according to AAA. The national average is now $4.99, down 24% from September’s record high of $6.53.",
     "I respect you deeply on subjects where you have knowledge. And I believe you know China, but I don’t believe you know chips. Letting China into the WTO was an unmitigated disaster so thank you for your service and sorry that you did not succeed.",
     "Contrary to popular belief, the internal-external model deployment gap is 30-45 days",
@@ -6153,6 +6152,7 @@
     "Average GPU rack power utilization is well above 50% and peaks at ~90% of Nvidia’s MaxP rating. I watch the power fluctuations in real-time on my computer, along with the loss curve progress. Training has massive power fluctuations.",
     "I had no issues with it on my Duo but a lot of folks clearly had problems with it, so deleted it.",
     "Our ladder experiments do not yet show confidence about our k>2 code yet. K>2 will be solved by the time this run finishes. Other improvements are in work too.",
-    "Liquid just launched Co-Invest Agents, a personal AI trading agent that works 24/7 to research markets, monitor portfolios, track top traders and execute trades automatically within limits set by the user"
+    "Liquid just launched Co-Invest Agents, a personal AI trading agent that works 24/7 to research markets, monitor portfolios, track top traders and execute trades automatically within limits set by the user",
+    "Iso-intelligence, the only thing that matters is calendar efficiency, which is what sets your iteration interval. Pointless to care about anything else."
   ]
 }
