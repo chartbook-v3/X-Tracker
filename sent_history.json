@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129402605357150270",
     "2129310136896491890",
     "2129406862936387642",
     "2129403927212999161",
@@ -2999,11 +2998,10 @@
     "2136513184919863478",
     "2136510479292137517",
     "2136512445279519092",
-    "2136513604933341468"
+    "2136513604933341468",
+    "2136530612152570011"
   ],
   "title_hashes": [
-    "490678f56543319e",
-    "4f12f16d9a55e8b8",
     "04c9b020a410d860",
     "f5d564e3909c1a8b",
     "bb4e9a4984385f9b",
@@ -6001,10 +5999,11 @@
     "2850659c2e6d8f21",
     "8e4e03710b8d36b1",
     "e4217aa54f32bdb5",
-    "a592941f730ad254"
+    "a592941f730ad254",
+    "c20cc730a60a7462",
+    "a186210dc2275642"
   ],
   "recent_titles": [
-    "The fact that this isn’t AI is what makes it insane.",
     "The Export Controls Modernization Act (S.6088) has cleared Congress and awaits presidential action. Trump has until Jan 1 to sign or veto the bill and has yet to announce his decision.",
     "gpt-6.3 astra for laser-engraved water bottles:",
     "ChatGPT and Codex now have great sound generation:",
@@ -6153,6 +6152,7 @@
     "All I want for Christmas is a great Grok training run!",
     "Looks like the active parameters are in the 250B-350B range",
     "I think Robin either won or placed very highly in the Physics Olympiad in China",
-    "Yes, but it allows you set effort levels easily and have high outcome separation between them, as you can set k to 1, 2 or however many loops"
+    "Yes, but it allows you set effort levels easily and have high outcome separation between them, as you can set k to 1, 2 or however many loops",
+    "Kalshi now has pre-IPO perpetual futures on @liquidtrading, trading 24/7 at about a $47 billion valuation Kalshi's valuation is up 20x in 16 months: Jun‘25: $2 billion Oct‘25: $5 billion Dec‘25: $11 billion May‘26: $22 billion Oct‘26: $40 billion"
   ]
 }
