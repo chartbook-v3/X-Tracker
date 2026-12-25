@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129309238795379179",
     "2129295215357800465",
     "2129317661616337322",
     "2129319936468140135",
@@ -2999,11 +2998,10 @@
     "2136253634279018677",
     "2136260792341102917",
     "2136264709397725446",
-    "2136160254358610218"
+    "2136160254358610218",
+    "2136205335111036971"
   ],
   "title_hashes": [
-    "7ecf1e98861fcd71",
-    "cd340e28e0e7b3f2",
     "32d236208bb12ad9",
     "3faa7e1e51dd9929",
     "797ce73ed5a000eb",
@@ -6001,10 +5999,11 @@
     "326c6c7b18f9a442",
     "966fc10fb3247f4f",
     "0bba6fab5e9d1d59",
-    "80bd4fee48924ce3"
+    "80bd4fee48924ce3",
+    "be84fa373525ea31",
+    "7dd772db84ecc7fc"
   ],
   "recent_titles": [
-    "\"On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on co",
     "SK HYNIX IS PUTTING $10 BILLION IN CASH INTO A NEW OUTSIDE FUND THAT WILL INVEST IN AI & CHIPS. IT WANTS A SHARE OF AI'S GROWTH, BUT HASN'T SAID WHAT THE FUND WILL BUY. THE MONEY GOES IN THROUGH 2027.",
     "There may be a few seconds of your film you’d happily spend a month on. Those few seconds may be why you wanted to make it.",
     "OpenAI plans to open its first Canadian 🇨🇦 office in Toronto, leasing more than 8,000 square feet of space with room for over 100 employees. The company plans to hire several dozen people initially.",
@@ -6153,6 +6152,7 @@
     "(While naked and only wearing sandals 👀)",
     "You can enable your Tesla to make joyous sounds & greetings",
     "🔍 Same market, different stakes: a closer look at #Samsung, #SKhynix, and #Micron’s China footprints as policy and demand risks mount.",
-    "2/ Personality, from @ArtificialAnlys, scores 8 traits per model, including Warmth, Conviction, Transparency and Slop. Use it to pick a voice that fits your product: a warm support bot, a blunt code reviewer, copy without filler."
+    "2/ Personality, from @ArtificialAnlys, scores 8 traits per model, including Warmth, Conviction, Transparency and Slop. Use it to pick a voice that fits your product: a warm support bot, a blunt code reviewer, copy without filler.",
+    "Small AI cloud providers are borrowing at interest rates as high as 15% to buy Nvidia chips, backed by multiyear contracts with customers that are often unproven startups themselves."
   ]
 }
