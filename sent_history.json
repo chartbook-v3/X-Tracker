@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129423714525528084",
     "2129423138874401075",
     "2129388741034971137",
     "2129389962881810651",
@@ -2999,11 +2998,10 @@
     "2136534432320254425",
     "2136546222362317286",
     "2136547262516117781",
-    "2136553660024828093"
+    "2136553660024828093",
+    "2136553813024854368"
   ],
   "title_hashes": [
-    "aacf85754ac3f649",
-    "ef5fea572f2d4ce0",
     "e511f25ee7afe7ab",
     "0728ff05d57b4eea",
     "eebbeec6754c29b6",
@@ -6001,10 +5999,11 @@
     "7f718c1196d0e4a1",
     "7cfd3f8bd41b6a9e",
     "655b99e40952267e",
-    "c7fe513ff8c15d2e"
+    "c7fe513ff8c15d2e",
+    "da645cff9881f03c",
+    "3d975162e0b26a35"
   ],
   "recent_titles": [
-    "I’d be disappointed if solar didn’t begin volume production within 12 months",
     "Today's Key Events (All EST) — 12/24/2026 13:00: US Stock Market Closes Early 14:00: US Bond Market Closes Early Santa Claus rally window begins (through January 5) No major US data or earnings today. US markets are closed Friday for Christmas.",
     "Tesla registered 416 more Cybercabs in Texas on Wednesday, its biggest one-day addition yet. It now has 2,862 robotaxis cleared to run in Texas without a driver, 77% more than Waymo's 1,615. In May, $TSLA had 42 and Waymo had 577.",
     "in about 40 minutes, used Codex to make a tower defense game that takes ideas from many games from my childhood. really cool to see it generate the graphics, the sound, and the whole balanced gameplay experience. and was actually pretty fun to play.",
@@ -6153,6 +6152,7 @@
     "Gold and silver are experiencing a challenging year: Gold prices are down -15.9% so far in 2026, on track for their worst annual performance since 2013.",
     "create with Astra:",
     "12 days of Astra:",
-    "US regional banks are experiencing historic underperformance: The KBW Regional Banking Index-to-S&P 500 ratio is down to 0.016, its lowest on record. This ratio has halved since the October 2022 bear market low."
+    "US regional banks are experiencing historic underperformance: The KBW Regional Banking Index-to-S&P 500 ratio is down to 0.016, its lowest on record. This ratio has halved since the October 2022 bear market low.",
+    "Lot of room for improvement here. This is with the smallest unit being BF16."
   ]
 }
