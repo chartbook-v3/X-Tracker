@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2129455767292141610",
-    "2129454711460012532",
     "2129457635930124301",
     "2129403613814432233",
     "2129465904568394083",
@@ -2999,12 +2997,11 @@
     "2136569344268161506",
     "2136578517819437259",
     "2136567402083074477",
-    "2136573034790088772"
+    "2136573034790088772",
+    "2136584640001458522",
+    "2136569638129700995"
   ],
   "title_hashes": [
-    "9daf161d24ea56f3",
-    "9d6c22ad28391beb",
-    "bf3186a7de99da66",
     "90d709ce9a019a92",
     "4c068ad0128fd8e3",
     "f86b4fdbb07a4411",
@@ -6001,11 +5998,12 @@
     "771bb9ba5a133d8f",
     "95b057897294744b",
     "424259a4b40453d4",
-    "7b0349f2dd6b8842"
+    "7b0349f2dd6b8842",
+    "44ca473c20787367",
+    "821087cbca40c146",
+    "b4302ac7386f240b"
   ],
   "recent_titles": [
-    "I respect you deeply on subjects where you have knowledge. And I believe you know China, but I don’t believe you know chips. Letting China into the WTO was an unmitigated disaster so thank you for your service and sorry that you did not succeed.",
-    "Contrary to popular belief, the internal-external model deployment gap is 30-45 days",
     "Interesting....",
     "asked muse to turn this into a fun montage w/ muse video 2!",
     "Costco $COST is using a $489 million tariff refund to cut prices on steaks, toilet paper, baby wipes and more.",
@@ -6153,6 +6151,8 @@
     "Our ladder experiments do not yet show confidence about our k>2 code yet. K>2 will be solved by the time this run finishes. Other improvements are in work too.",
     "Liquid just launched Co-Invest Agents, a personal AI trading agent that works 24/7 to research markets, monitor portfolios, track top traders and execute trades automatically within limits set by the user",
     "Iso-intelligence, the only thing that matters is calendar efficiency, which is what sets your iteration interval. Pointless to care about anything else.",
-    "(Important to note that the lowest precision FLOP here is BF16, which requires far more power than 8 or 4 bit)"
+    "(Important to note that the lowest precision FLOP here is BF16, which requires far more power than 8 or 4 bit)",
+    "US equity demand is strong, but increasingly uneven across investor groups: ETFs purchased +$1.4 trillion in US equities over the 4 quarters ended Q3 2026, the largest amount among all investor groups.",
+    "The number of people who had issues with it was so high that I clearly missed something."
   ]
 }
