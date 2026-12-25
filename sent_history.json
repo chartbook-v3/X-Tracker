@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129343099604516929",
     "2129388955527516195",
     "2129341161164689808",
     "2129389588741542077",
@@ -2999,10 +2998,10 @@
     "2136509253884252594",
     "2136510272278008137",
     "2136513205052514393",
-    "2136514383354511629"
+    "2136514383354511629",
+    "2136513184919863478"
   ],
   "title_hashes": [
-    "25de3259415a0010",
     "fd40f177a12f695a",
     "b99da5336d4fddf0",
     "fe0f2f679684aede",
@@ -6001,10 +6000,10 @@
     "6a44e5575ce1a522",
     "405e470fcab9d252",
     "93448c38441334f0",
-    "d51a7b3d27857f97"
+    "d51a7b3d27857f97",
+    "2850659c2e6d8f21"
   ],
   "recent_titles": [
-    "We said all this in July ;)",
     "KOREAN MEDIA: GLASS SUBSTRATE DEVELOPED BY SAMSUNG ELECTRO-MECHANICS FOR SEMICONDUCTOR PACKAGING PASSES BROADCOM’S INITIAL RELIABILITY TESTS Korean media report that a glass substrate developed by Samsung El",
     "👀 Beyond #SpaceX, what are #NVIDIA’s biggest customers up to? From massive GPU commitments to ambitious custom silicon roadmaps, Big Tech is playing both sides of the AI chip race.",
     "No country comes close to US tech dominance: The US has 60 technology companies generating more than $1 billion in annual net income, the highest number of any country.",
@@ -6153,6 +6152,7 @@
     "\"130T tokens\"",
     "A 3D simulation of Arctic wolves to test fur mechanics and physics built by a swarm of Astra 6.3 and Opus 5.6 agents on Perplexity Computer Multiagent mode.",
     "BREAKING: US equity technology funds have attracted +$58 billion in inflows so far in 2026, the largest intake among any sector. Inflows into these funds have more than doubled since September.",
-    "Exponential growth is the most powerful force in the Universe"
+    "Exponential growth is the most powerful force in the Universe",
+    "All I want for Christmas is a great Grok training run!"
   ]
 }
