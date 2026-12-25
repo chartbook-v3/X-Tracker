@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129339786431447372",
     "2129359162886988178",
     "2129338671593636282",
     "2129343099604516929",
@@ -2999,11 +2998,10 @@
     "2136474367517507698",
     "2136505195354067383",
     "2136508265571721228",
-    "2136509253884252594"
+    "2136509253884252594",
+    "2136510272278008137"
   ],
   "title_hashes": [
-    "65aa31214783ef50",
-    "96f3322bb8312252",
     "04e435e483bd6709",
     "8a372e0a376ee31a",
     "b4970dac9d4201ad",
@@ -6001,10 +5999,11 @@
     "68efd6e3a91574f1",
     "a8211102acfe9aae",
     "9a821177751e75c3",
-    "a2eee0ec9fae166d"
+    "a2eee0ec9fae166d",
+    "5d4b6a11ee99dc3a",
+    "6a44e5575ce1a522"
   ],
   "recent_titles": [
-    "That’s 4.4% below consensus... (based on FnGuide data)",
     "Grok @Bot rocks",
     "Tighter U.S. export controls cut the 2027 AI server shipment growth forecast to 28–29% YoY.",
     "We said all this in July ;)",
@@ -6153,6 +6152,7 @@
     "Kimi K3.2 Flash from @Kimi_Moonshot is live: Moonshot's first Flash model, with 1M context and image and video input, at $0.30/M input and $1.20/M output. Try it:",
     "An OpenRouter employee asked an agent to compare multiple models on making a Santa animation. Using just the OpenRouter MCP, it tried 13 image and video models, checked every result, ranked them, and let the user make the final call. 2 prompts.",
     "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off.",
-    "\"130T tokens\""
+    "\"130T tokens\"",
+    "A 3D simulation of Arctic wolves to test fur mechanics and physics built by a swarm of Astra 6.3 and Opus 5.6 agents on Perplexity Computer Multiagent mode."
   ]
 }
