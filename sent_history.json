@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2129351925426716863",
-    "2129336665495789861",
     "2129353006064062904",
     "2129357983100645770",
     "2129339308972671090",
@@ -2999,12 +2997,11 @@
     "2136449842477928668",
     "2136447555915395228",
     "2136468777285910770",
-    "2136469545019752521"
+    "2136469545019752521",
+    "2136449013754863647",
+    "2136447431382319256"
   ],
   "title_hashes": [
-    "e7afafc0e434194a",
-    "274b8d35bc3efacd",
-    "a5bf70f4ea446628",
     "c8b8bdaa3ae99d8c",
     "8dbe6913d35c495f",
     "63801a0b6785a524",
@@ -6001,11 +5998,12 @@
     "a7ff99adb18ff612",
     "ada0178dd1848890",
     "fa7f8aa21c15f336",
-    "c9d99ae8f4057c1d"
+    "c9d99ae8f4057c1d",
+    "fcd8ec4869921850",
+    "7a9fe9cdde487279",
+    "af2dcb942dc0b068"
   ],
   "recent_titles": [
-    "Important context for EDA is the value of the IP not necessarily the tool. Semis is one area where you gotta pay the piper no matter what to design chips.",
-    "Anthropic just completed a 14-day period in which it held off on using its latest model to help develop its successors, testing one way to slow AI progress.",
     "With GPT-Ada, artists can iterate as a scene takes shape. In one of our animations, we asked GPT-Ada to turn a dinosaur into a much shorter Triceratops.",
     "The Information | TITV | December 23, 2026",
     "Elon Musk's plan to combine SpaceX and Tesla and Meta's $2 billion acquisition of AI agent startup Manus were among the big tech deals that fell apart this year. Disputes over price, regulators in China and a tougher credit market sank them.",
@@ -6153,6 +6151,8 @@
     "Additionally, my critique was about auto-regressive LLMs. Sora was not technically an LLM.",
     "From the WSJ article on a \"Turbulent Year in Tech\"—one in which Apple, pursuing a distinct business strategy, notably outperformed (at least for now). #economy #markets #tech #apple @WSJ @Apple",
     "There must have been a Nate Soares in 1907 to tell people that, because of teddy bears, there may not be a Christmas in 1908 😉",
-    "US semiconductors have experienced an exceptionally volatile year: The Semiconductor Index, SOX, has recorded 33 trading sessions with moves of at least 5% in either direction this year, the highest number since 2002."
+    "US semiconductors have experienced an exceptionally volatile year: The Semiconductor Index, SOX, has recorded 33 trading sessions with moves of at least 5% in either direction this year, the highest number since 2002.",
+    "Video generation != world model. Sora totally sucked at capturing physics. Sora was cancelled and the group was disbanded.",
+    "Modern systems (e.g. for math and coding) use explicit search, which is one of the major redesigns I've been advocating."
   ]
 }
