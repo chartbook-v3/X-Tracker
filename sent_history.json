@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129403613814432233",
     "2129465904568394083",
     "2129470673395523653",
     "2129474006092832830",
@@ -2999,10 +2998,10 @@
     "2136573034790088772",
     "2136584640001458522",
     "2136569638129700995",
-    "2136588233366725111"
+    "2136588233366725111",
+    "2136479095407911411"
   ],
   "title_hashes": [
-    "f86b4fdbb07a4411",
     "8ca7a36946f31ca4",
     "070318fcff4ae917",
     "9cd86f3e2a532b88",
@@ -6001,10 +6000,10 @@
     "821087cbca40c146",
     "b4302ac7386f240b",
     "5a427f279156d427",
-    "48a83ecf420af322"
+    "48a83ecf420af322",
+    "4b2cded877643a60"
   ],
   "recent_titles": [
-    "asked muse to turn this into a fun montage w/ muse video 2!",
     "Costco $COST is using a $489 million tariff refund to cut prices on steaks, toilet paper, baby wipes and more.",
     "FedEx is using two-armed AI robots to load trucks, part of a broader plan to automate loading and unloading at more than 20 U.S. hubs.",
     "A Dutch court temporarily BANNED sales of $META’s Ray-Ban and Oakley SMART GLASSES in the Netherlands 🇳🇱 over privacy concerns. Meta can’t process footage of Dutch residents captured by the glasses or use it to train AI.",
@@ -6153,6 +6152,7 @@
     "(Important to note that the lowest precision FLOP here is BF16, which requires far more power than 8 or 4 bit)",
     "US equity demand is strong, but increasingly uneven across investor groups: ETFs purchased +$1.4 trillion in US equities over the 4 quarters ended Q3 2026, the largest amount among all investor groups.",
     "The number of people who had issues with it was so high that I clearly missed something.",
-    "Amazon is in talks with $META and OpenAI to let their AI agents connect to its store, the FT reports. It currently blocks both."
+    "Amazon is in talks with $META and OpenAI to let their AI agents connect to its store, the FT reports. It currently blocks both.",
+    "Just like every engineered system ever devised"
   ]
 }
