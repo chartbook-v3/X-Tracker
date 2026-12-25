@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129308077002268693",
     "2129308371669184764",
     "2129269417150230905",
     "2129312362461016268",
@@ -2999,10 +2998,10 @@
     "2136237446836998519",
     "2136135092003361019",
     "2136256778761535687",
-    "2136252029228257632"
+    "2136252029228257632",
+    "2136253634279018677"
   ],
   "title_hashes": [
-    "991628e6a0061e3d",
     "ecfe856765bbc152",
     "2e8ed4407d945ed3",
     "15de8fef434f20a9",
@@ -6001,10 +6000,10 @@
     "838bb373b8d382c5",
     "f8713d6289143b3b",
     "991552fb4327b8e7",
-    "b75c14added8fc8e"
+    "b75c14added8fc8e",
+    "73d89cd3aa285a9a"
   ],
   "recent_titles": [
-    "Batch and prompt caching stack. Batch cuts per-token rates by 50%, and on most major providers batch cached reads cost 50% less than standard cached reads. Bundling requests with a shared prefix keeps caches warm across the job.",
     "China’s IPO activity is collapsing: Chinese IPO applications dropped -94% in H2 2026, to 15, the lowest half-year reading since at least 2022. This is also -92% below the average recorded since the start of 2023.",
     "Salesforce's AI toll could backfire. \"Their clients want to get their data out of those apps and put them into a database.",
     "Robinhood just gave CEO Vlad Tenev a pay package that could be worth $17.3 billion.",
@@ -6153,6 +6152,7 @@
     "Mistral 5 Flash and Nano are 50% off on OpenRouter through Dec 31. Give Flash a one-line prompt and it writes the code for a 3D world you can explore in your browser.",
     "2/ HY 3D 3.6 (tencent/hy-3d-3.6) lets you generate textured .glb meshes with 2M faces and 4K textures by default, plus configurable face_count and optional PBR materials—all for $1.40 per text-to-3D and $1.30 per image-to-3D.",
     "For most people, telling them your car can drive itself better than humans is like saying you have a cat that can sing & dance: has to be experienced to be believed",
-    "⚔️ Kekius Maximus ⚔️"
+    "⚔️ Kekius Maximus ⚔️",
+    "(While naked and only wearing sandals 👀)"
   ]
 }
