@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129308371669184764",
     "2129269417150230905",
     "2129312362461016268",
     "2129309238795379179",
@@ -2999,10 +2998,10 @@
     "2136135092003361019",
     "2136256778761535687",
     "2136252029228257632",
-    "2136253634279018677"
+    "2136253634279018677",
+    "2136260792341102917"
   ],
   "title_hashes": [
-    "ecfe856765bbc152",
     "2e8ed4407d945ed3",
     "15de8fef434f20a9",
     "787a6a3fd6f51196",
@@ -6001,10 +6000,10 @@
     "f8713d6289143b3b",
     "991552fb4327b8e7",
     "b75c14added8fc8e",
-    "73d89cd3aa285a9a"
+    "73d89cd3aa285a9a",
+    "326c6c7b18f9a442"
   ],
   "recent_titles": [
-    "China’s IPO activity is collapsing: Chinese IPO applications dropped -94% in H2 2026, to 15, the lowest half-year reading since at least 2022. This is also -92% below the average recorded since the start of 2023.",
     "Salesforce's AI toll could backfire. \"Their clients want to get their data out of those apps and put them into a database.",
     "Robinhood just gave CEO Vlad Tenev a pay package that could be worth $17.3 billion.",
     "\"On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on co",
@@ -6153,6 +6152,7 @@
     "2/ HY 3D 3.6 (tencent/hy-3d-3.6) lets you generate textured .glb meshes with 2M faces and 4K textures by default, plus configurable face_count and optional PBR materials—all for $1.40 per text-to-3D and $1.30 per image-to-3D.",
     "For most people, telling them your car can drive itself better than humans is like saying you have a cat that can sing & dance: has to be experienced to be believed",
     "⚔️ Kekius Maximus ⚔️",
-    "(While naked and only wearing sandals 👀)"
+    "(While naked and only wearing sandals 👀)",
+    "You can enable your Tesla to make joyous sounds & greetings"
   ]
 }
