@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129592014492877077",
     "2129619553705480507",
     "2129591465596670035",
     "2129621453725204729",
@@ -2999,10 +2998,10 @@
     "2136872354425024760",
     "2136825398818206108",
     "2136870504304976140",
-    "2136872647807922298"
+    "2136872647807922298",
+    "2136857221829108082"
   ],
   "title_hashes": [
-    "a9743c0e75bb569e",
     "4ed50e089ac9fc6a",
     "2dd59e4cdaeb7d5e",
     "549c92dfa5427782",
@@ -6001,10 +6000,10 @@
     "31430a5bc1d93f12",
     "ae31a721518ba676",
     "d62d3c995c61075c",
-    "33fdb8c59e61526a"
+    "33fdb8c59e61526a",
+    "bd5ed3ce041f12be"
   ],
   "recent_titles": [
-    "We've given 100,000 credits to all Perplexity Mac App and CLI paying users (applies till Jan 2nd, 11:59 PM PT). Enjoy coding with Perplexity over the holidays!",
     "Tesla FSD is mindblowing",
     "Goldman Sachs on China/US relationship after the G20 meeting between Trump and Xi",
     "Investors have poured about $33 billion into humanoid robot developers this year, yet Tesla, Figure and other U.S. humanoid makers aren't earning commercial revenue.",
@@ -6153,6 +6152,7 @@
     "Try the latest Tesla self-driving software!",
     "Was reading back through this report. Pretty incredible things happening, in amongst all the scary stuff.",
     "We’re running the GPUs much closer to peak utilization than “MFU” would suggest. You literally cannot hit sustained 100% MFU, as the denominator is impossibly high.",
-    "Happy holidays to everyone still building. Ship full-stack web apps straight from Antigravity to a live .cloud.run URL, with native Google Cloud hosting, Firestore, and auth handled for you."
+    "Happy holidays to everyone still building. Ship full-stack web apps straight from Antigravity to a live .cloud.run URL, with native Google Cloud hosting, Firestore, and auth handled for you.",
+    "The ERP software (Kingdee and Yonyou) used by these payment firms got compromised"
   ]
 }
