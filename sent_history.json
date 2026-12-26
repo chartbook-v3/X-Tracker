@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2129616860215676983",
-    "2129617475675562300",
     "2129592014492877077",
     "2129619553705480507",
     "2129591465596670035",
@@ -2999,13 +2997,11 @@
     "2136869664907022775",
     "2136871325927125203",
     "2136872354425024760",
-    "2136825398818206108"
+    "2136825398818206108",
+    "2136870504304976140",
+    "2136872647807922298"
   ],
   "title_hashes": [
-    "bca32cfa4addc6b9",
-    "47f7fbfc0c798a7f",
-    "c3677677bd598407",
-    "d53a7974aca74bde",
     "a9743c0e75bb569e",
     "4ed50e089ac9fc6a",
     "2dd59e4cdaeb7d5e",
@@ -6001,11 +5997,13 @@
     "23d42cd7f7d9f8d7",
     "22738b28f7652b47",
     "5f2f6293b6fab23c",
-    "1322d560822a20b9"
+    "1322d560822a20b9",
+    "31430a5bc1d93f12",
+    "ae31a721518ba676",
+    "d62d3c995c61075c",
+    "33fdb8c59e61526a"
   ],
   "recent_titles": [
-    "Will kill the Bloated Miller with no weapons, just punching him in the butt cheeks",
-    "Spatial Intelligence Foundations, Architectures, Methodologies, Applications and Challenges paper:",
     "We've given 100,000 credits to all Perplexity Mac App and CLI paying users (applies till Jan 2nd, 11:59 PM PT). Enjoy coding with Perplexity over the holidays!",
     "Tesla FSD is mindblowing",
     "Goldman Sachs on China/US relationship after the G20 meeting between Trump and Xi",
@@ -6153,6 +6151,8 @@
     "Gold is significantly underperforming Treasuries this year: The ratio of the physical-gold ETF, $GLD, to the 20+Year Treasury Bond ETF, $TLT, is down to 4.17, near its lowest since October 2025.",
     "Use your Grok @Bot like a team of employees with specific roles",
     "Try the latest Tesla self-driving software!",
-    "Was reading back through this report. Pretty incredible things happening, in amongst all the scary stuff."
+    "Was reading back through this report. Pretty incredible things happening, in amongst all the scary stuff.",
+    "We’re running the GPUs much closer to peak utilization than “MFU” would suggest. You literally cannot hit sustained 100% MFU, as the denominator is impossibly high.",
+    "Happy holidays to everyone still building. Ship full-stack web apps straight from Antigravity to a live .cloud.run URL, with native Google Cloud hosting, Firestore, and auth handled for you."
   ]
 }
