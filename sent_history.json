@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129594791713284284",
     "2129597620486017299",
     "2129598146678505669",
     "2129595962939027722",
@@ -2999,11 +2998,10 @@
     "2136850919447023808",
     "2136853291942510679",
     "2136849466372030631",
-    "2136854512023507365"
+    "2136854512023507365",
+    "2136860987911496125"
   ],
   "title_hashes": [
-    "452da616ebd48b90",
-    "38a83c21a7d91cf0",
     "c177b5039aa64eb1",
     "03483bd6e7c84b5c",
     "be30ce7e08359fa0",
@@ -6001,10 +5999,11 @@
     "496cc3a3a6f59b92",
     "d65f1de025d08892",
     "9167da52fd87886e",
-    "3c668d18fbee6afb"
+    "3c668d18fbee6afb",
+    "3e622e035e1edeb4",
+    "53003c5052654869"
   ],
   "recent_titles": [
-    "Twice as many people die every year in Japan as are born. Japan is dying, as are many other countries.",
     "Generac $GNRC +7% Following a U.S. Department of Energy proposal that would exempt generators used solely for backup power at data centers from restrictions on foreign-made grid equipment.",
     "200 Miles per gallon equivalent might be possible for Cybercab",
     "Trump could issue a new executive order on drones as soon as next week, Politico reports. The order would address Pentagon security concerns and come alongside a final FAA rule allowing more drones to fly beyond their pilots’ line of sight.",
@@ -6153,6 +6152,7 @@
     "Wells Fargo's top software picks for 2027: CrowdStrike $CRWD Anthropic $ANT Oracle $ORCL Tyler Technologies $TYL Via Transportation $VIA",
     "Inflationary pressures are rising again across the US economy: 56% of goods and services in the Dallas Fed's Trimmed-Mean PCE inflation rate recorded price increases of at least 3% YoY in November, the highest proportion since mid-2023.",
     "Morgan Stanley adds up the rest of the space sector and it's worth less than 5% of SpaceX 🤯 Space stocks are down ~50% since the $SPCX IPO... so who actually survives next to Elon in 2027?",
-    "Computer made a 3D simulation of the life of a honeybee. A swarm of Astra 6.3 and Opus 5.6 agents built a custom hardware-accelerated renderer using C++, CUDA and NVIDIA OptiX, without a game engine."
+    "Computer made a 3D simulation of the life of a honeybee. A swarm of Astra 6.3 and Opus 5.6 agents built a custom hardware-accelerated renderer using C++, CUDA and NVIDIA OptiX, without a game engine.",
+    "Canadian telecom giant Rogers $RCI has confirmed another data breach, 9 months after a similar incident in March. Internet & TV customers in 3 provinces may have had their names, addresses, emails, phone & account numbers exposed."
   ]
 }
