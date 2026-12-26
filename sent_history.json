@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129595996740952337",
     "2129596311741567294",
     "2129596328720433565",
     "2129595993960149107",
@@ -2999,11 +2998,10 @@
     "2136721165720920090",
     "2136754199035625669",
     "2136753022617489667",
-    "2136755722339905978"
+    "2136755722339905978",
+    "2136791982056128538"
   ],
   "title_hashes": [
-    "9ee803f216d3b84a",
-    "8f5c0ab3b013884e",
     "09e8ef5de523befc",
     "8365ff1161d2d15b",
     "510ab33da9a84c5d",
@@ -6001,10 +5999,11 @@
     "31b929b094d428ce",
     "e9e917986820de1a",
     "63e772d422bde438",
-    "3a0ce56ae877f562"
+    "3a0ce56ae877f562",
+    "aad3c845203cabb9",
+    "f1e6842aee6baa83"
   ],
   "recent_titles": [
-    "wow the muse popup in tokyo really blew up! muse 🤝 japan",
     "$GOOGL's Logan Kilpatrick on sitting in on internal AI cybersecurity reviews: “It’s clear that we have the BEST MODELS in the world.”",
     "All three major New York-area airports are now holding flights on the ground on Christmas Eve because of high winds LaGuardia: until 12 PM ET JFK: until 11:45 AM Newark: until 11:30 AM LaGuardia and JFK were just extended.",
     "BREAKING: Bitcoin rises above $49,000 and ETH nears $1,600 as dip buyers continue to rotate into crypto. $100 million worth of levered shorts have been liquidated over the last 60 minutes.",
@@ -6153,6 +6152,7 @@
     "Where the AI trade goes next year hinges on SpaceX. If SpaceX can sell its massive 10 GW of compute capacity at a premium and sustain that pricing, AI stocks will enter another bull run. The most leveraged play on that upside is SpaceX itself.",
     "You can now talk to your Tesla as if you had a professional chauffeur",
     "The tools of physics can be applied to any arena",
-    "This was very difficult. Great work by the SpaceX team."
+    "This was very difficult. Great work by the SpaceX team.",
+    "$META’s Muse 3 months after launch: • 9.2M daily active users, up from 2.7M in Oct • Over 1M downloads a day since Dec."
   ]
 }
