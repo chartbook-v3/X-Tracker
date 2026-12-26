@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2129619553705480507",
-    "2129591465596670035",
     "2129621453725204729",
     "2129617910088044580",
     "2129573055416750534",
@@ -2999,11 +2997,11 @@
     "2136825398818206108",
     "2136870504304976140",
     "2136872647807922298",
-    "2136857221829108082"
+    "2136857221829108082",
+    "2136872651951903176",
+    "2136884758710022382"
   ],
   "title_hashes": [
-    "4ed50e089ac9fc6a",
-    "2dd59e4cdaeb7d5e",
     "549c92dfa5427782",
     "d2aef24e791715b6",
     "4a176157269ae853",
@@ -6001,10 +5999,11 @@
     "ae31a721518ba676",
     "d62d3c995c61075c",
     "33fdb8c59e61526a",
-    "bd5ed3ce041f12be"
+    "bd5ed3ce041f12be",
+    "83c897160cf98e9b",
+    "925b5db8b57d6f12"
   ],
   "recent_titles": [
-    "Tesla FSD is mindblowing",
     "Goldman Sachs on China/US relationship after the G20 meeting between Trump and Xi",
     "Investors have poured about $33 billion into humanoid robot developers this year, yet Tesla, Figure and other U.S. humanoid makers aren't earning commercial revenue.",
     "The US Dollar is making history: The US Dollar Index is on track for its 9th consecutive weekly gain, its longest winning streak since November 2024. This would also mark its 2nd-longest winning streak this century.",
@@ -6153,6 +6152,7 @@
     "Was reading back through this report. Pretty incredible things happening, in amongst all the scary stuff.",
     "We’re running the GPUs much closer to peak utilization than “MFU” would suggest. You literally cannot hit sustained 100% MFU, as the denominator is impossibly high.",
     "Happy holidays to everyone still building. Ship full-stack web apps straight from Antigravity to a live .cloud.run URL, with native Google Cloud hosting, Firestore, and auth handled for you.",
-    "The ERP software (Kingdee and Yonyou) used by these payment firms got compromised"
+    "The ERP software (Kingdee and Yonyou) used by these payment firms got compromised",
+    "US households now have critically low savings: 23% of US workers believe they would be unable to cover 1 month of living expenses after losing their jobs, the highest proportion among 8 countries, according to Indeed’s 2026 Workforce Insights Survey (WIS)."
   ]
 }
