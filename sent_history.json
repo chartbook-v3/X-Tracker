@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2129478288037089565",
-    "2129403924558049744",
     "2129475318440464467",
     "2129463920540991497",
     "2129491660459708671",
@@ -2999,12 +2997,11 @@
     "2136610716605878511",
     "2136505207123222568",
     "2136616685658673461",
-    "2136615748135211185"
+    "2136615748135211185",
+    "2136611598852845871",
+    "2136618679265804741"
   ],
   "title_hashes": [
-    "4b4785d34c220480",
-    "82e2043da82821e6",
-    "2ae7e97401194680",
     "971c00a7359f210b",
     "d758efe06ef17688",
     "71e0a5e5296533f6",
@@ -6001,11 +5998,12 @@
     "d35133bf4cd5719d",
     "257f3c128213317c",
     "f7aff1a69f05ebca",
-    "0383717bcba8627e"
+    "0383717bcba8627e",
+    "777b6a97c6020ba9",
+    "230c05b2f0013d1b",
+    "6685736483c0112b"
   ],
   "recent_titles": [
-    "The S&P 500 just had its BEST week before Christmas Eve on record, up 5.8% from December 16 to December 23. That beats 5.7% in 1998. The average for that week since 1928 is just 0.2%",
-    "Data centers serving Chinese AI customers in Southeast Asia need BIS authorization by Feb 17, 2027. About 70% of China-linked capacity in Malaysia, Singapore, Indonesia and Thailand is not yet built.",
     "OpenAI is offering up to $423,000 a year plus stock for a role that suggests it’s planning its own retail stores ahead of its first hardware launch.",
     "China is expected to ship more than 50,000 humanoid robots this year, but fewer than 1 in 5 do real work like factory or warehouse jobs, the FT reports",
     "GOLDMAN SACHS $GS IS BUYING 81.5% OF TMAP, SOUTH KOREA'S 🇰🇷 TOP NAVIGATION APP, FOR ABOUT $449 MILLION; ROUGHLY 3 IN 10 SOUTH KOREANS USE IT EVERY MONTH",
@@ -6153,6 +6151,8 @@
     "SpaceX team has significantly improved power usage of training compute for each successive training run",
     "Step 1: \"Put him in a Santa suit. Use OpenRouter.\" The agent ran 8 image models, reviewed each result (down to bunched-up buttons), and built a comparison page. We picked FLUX 3.1 Image for staying closest to the original photo.",
     "Most of the market's gains are coming outside regular trading hours: A strategy of buying the S&P 500 ETF, $SPY, at market close and selling at the next trading day's open would have generated a +14.2% return in 2026.",
-    "Happy holidays to everyone, including the 17 agents who still haven't optimized that chip. We turned their wedding into 3D ornaments with @TencentHunyuan HY 3D 3.6, now available on OpenRouter."
+    "Happy holidays to everyone, including the 17 agents who still haven't optimized that chip. We turned their wedding into 3D ornaments with @TencentHunyuan HY 3D 3.6, now available on OpenRouter.",
+    "The team vibe and execution has become excellent and you are one of the key reasons why. Much appreciated! Talent density of the core training team is great.",
+    "Give Grok @Bot your hardest problems and think of your Bots like you just hired super smart, dedicated employees, not chatbots"
   ]
 }
