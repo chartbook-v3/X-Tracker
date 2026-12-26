@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129495312511492597",
     "2129463621541646526",
     "2129507934644396418",
     "2129530069064544659",
@@ -2999,11 +2998,10 @@
     "2136618679265804741",
     "2136611350755598739",
     "2136618124460134514",
-    "2136618129723654397"
+    "2136618129723654397",
+    "2136619853720994249"
   ],
   "title_hashes": [
-    "bde379b338dc22ba",
-    "0e7dbac5de55e9d1",
     "848bef4d94c185f2",
     "55fc990597cba9c5",
     "5c991ae1aea818f9",
@@ -6001,10 +5999,11 @@
     "6685736483c0112b",
     "3d00f2819569d7dd",
     "fdb414ba76098e3b",
-    "b6272ac9edd886f0"
+    "b6272ac9edd886f0",
+    "36990ef380d26431",
+    "d1efd247b2273cd3"
   ],
   "recent_titles": [
-    "ARES TO BUY $XIFR FOR $11/UNIT IN CASH That's about $1 billion for all the publicly traded units.",
     "\"BYTEDANCE’S FORMER AI HEAD WU YONGHUI TO LEAVE CO\" Google Brain alumni didn't help",
     "From the WSJ, \"Four Charts That Defined Investing This Year.\" #economy #markets @WSJ",
     "Correct. JEPA is a framework, a paradigm, a class of methods. It's an architecture for self-supervised learning.",
@@ -6153,6 +6152,7 @@
     "Give Grok @Bot your hardest problems and think of your Bots like you just hired super smart, dedicated employees, not chatbots",
     "This is how you can skip “legal needs to review” step for launches. Legal Teammates review all the time in the background.",
     "They have improved a lot in just 2 months",
-    "Starship will be absurdly off-scale"
+    "Starship will be absurdly off-scale",
+    "CE, where C means calendar, improvement in training time has improved by ~50X since June, albeit from a weak base. We are also achieving loss (negative log likelihood) numbers that we could achieve with any amount of compute before."
   ]
 }
