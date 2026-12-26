@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129474039966052457",
     "2129478288037089565",
     "2129403924558049744",
     "2129475318440464467",
@@ -2999,11 +2998,10 @@
     "2136588017821417850",
     "2136610716605878511",
     "2136505207123222568",
-    "2136616685658673461"
+    "2136616685658673461",
+    "2136615748135211185"
   ],
   "title_hashes": [
-    "1f140333494f91c6",
-    "67df882339544296",
     "4b4785d34c220480",
     "82e2043da82821e6",
     "2ae7e97401194680",
@@ -6001,10 +5999,11 @@
     "258177d1964cf951",
     "58ba1ee0f0350c8e",
     "d35133bf4cd5719d",
-    "257f3c128213317c"
+    "257f3c128213317c",
+    "f7aff1a69f05ebca",
+    "0383717bcba8627e"
   ],
   "recent_titles": [
-    "$META says it will appeal the Dutch court ruling banning sales of its smart glasses in the Netherlands 🇳🇱. The company says its glasses comply with European regulations and offer stronger privacy safeguards than any smartphone.",
     "The S&P 500 just had its BEST week before Christmas Eve on record, up 5.8% from December 16 to December 23. That beats 5.7% in 1998. The average for that week since 1928 is just 0.2%",
     "Data centers serving Chinese AI customers in Southeast Asia need BIS authorization by Feb 17, 2027. About 70% of China-linked capacity in Malaysia, Singapore, Indonesia and Thailand is not yet built.",
     "OpenAI is offering up to $423,000 a year plus stock for a role that suggests it’s planning its own retail stores ahead of its first hardware launch.",
@@ -6153,6 +6152,7 @@
     "Have had an in person conversation with him one time.",
     "SpaceX team has significantly improved power usage of training compute for each successive training run",
     "Step 1: \"Put him in a Santa suit. Use OpenRouter.\" The agent ran 8 image models, reviewed each result (down to bunched-up buttons), and built a comparison page. We picked FLUX 3.1 Image for staying closest to the original photo.",
-    "Most of the market's gains are coming outside regular trading hours: A strategy of buying the S&P 500 ETF, $SPY, at market close and selling at the next trading day's open would have generated a +14.2% return in 2026."
+    "Most of the market's gains are coming outside regular trading hours: A strategy of buying the S&P 500 ETF, $SPY, at market close and selling at the next trading day's open would have generated a +14.2% return in 2026.",
+    "Happy holidays to everyone, including the 17 agents who still haven't optimized that chip. We turned their wedding into 3D ornaments with @TencentHunyuan HY 3D 3.6, now available on OpenRouter."
   ]
 }
