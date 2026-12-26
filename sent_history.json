@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2129694349881745894",
-    "2129695507836793307",
     "2129686862726136290",
     "2129697003789779187",
     "2129704773683388520",
@@ -2999,13 +2997,11 @@
     "2136901877392671152",
     "2136946710433898583",
     "2136951657540014199",
-    "2136958179523354724"
+    "2136958179523354724",
+    "2136890103595168025",
+    "2136958941519052909"
   ],
   "title_hashes": [
-    "313afe2874c5a393",
-    "467dc3dba981e762",
-    "624b342652083123",
-    "1b59ef7d53ee0562",
     "62de065c9f1f1dd4",
     "21dbdf63fa654d33",
     "83cd300c77053d09",
@@ -6001,11 +5997,13 @@
     "de757f45e0bf6156",
     "7e01bd95d4935f77",
     "1b92165925840de5",
-    "9171af35fa7e5488"
+    "9171af35fa7e5488",
+    "5f05a1f4cb730592",
+    "0e93352bc915ad29",
+    "646f52dca1e08701",
+    "3f32648406bd6f0f"
   ],
   "recent_titles": [
-    "Simultaneously dark, luminously exciting, and hilarious times. Hyperventilating, apocalyptic lunatics are hilarious. Even when they are overpaid.",
-    "Just tap where you want you car to go!",
     "1/ Two new benchmarks on OpenRouter: Personality and MisalignmentBench. A leaderboard tells you which model scores highest. These tell you how a model writes, and whether it holds up as an agent on long tasks.",
     "Most of China’s incremental energy growth came from solar and coal fell below 50% of power generated in 2026",
     "BREAKING: US new home sales dropped -11.1% in November, to an annualized rate of 562,000 units, the lowest since September 2022. This marks the largest monthly decline since January 2026.",
@@ -6153,6 +6151,8 @@
     "Cool stuff. You might want to read about energy-based models. It's the general concept of inference by optimization.",
     "no interaction ever hits quite like running into your 2nd grade teacher at the grocery store while home for the holidays",
     "You can do this in your Tesla",
-    "Anduril is now trading at $207B on @liquidtrading's pre-IPO perps. That's 73% above the $120B top end expected for its next round per reports That would make it the world's 2nd most valuable defense contractor: 1. RTX: $285B 2."
+    "Anduril is now trading at $207B on @liquidtrading's pre-IPO perps. That's 73% above the $120B top end expected for its next round per reports That would make it the world's 2nd most valuable defense contractor: 1. RTX: $285B 2.",
+    "I'm very optimistic. Just not about LLMs as a path to human-like intelligence. I am very optimistic about some other approaches.",
+    "BREAKING: US M2 money supply jumped +$91 billion in November, to a record $23.62 trillion. YoY, M2 rose +$1.37 trillion, or +6.2%, marking its 5th consecutive month of accelerating growth. This year alone, M2 has surged +$1.29 trillion, or +5.8%."
   ]
 }
