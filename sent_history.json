@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129474006092832830",
     "2129475483335115040",
     "2129474039966052457",
     "2129478288037089565",
@@ -2999,11 +2998,10 @@
     "2136588233366725111",
     "2136479095407911411",
     "2136588017821417850",
-    "2136610716605878511"
+    "2136610716605878511",
+    "2136505207123222568"
   ],
   "title_hashes": [
-    "9cd86f3e2a532b88",
-    "21c19c7bd862addc",
     "0795e433618f19f1",
     "ad38e3b94bf8ef32",
     "1f140333494f91c6",
@@ -6001,10 +5999,11 @@
     "48a83ecf420af322",
     "4b2cded877643a60",
     "58d86abc46385769",
-    "cef40032a6b345eb"
+    "cef40032a6b345eb",
+    "258177d1964cf951",
+    "58ba1ee0f0350c8e"
   ],
   "recent_titles": [
-    "A Dutch court temporarily BANNED sales of $META’s Ray-Ban and Oakley SMART GLASSES in the Netherlands 🇳🇱 over privacy concerns. Meta can’t process footage of Dutch residents captured by the glasses or use it to train AI.",
     "Even more interesting...",
     "$META says it will appeal the Dutch court ruling banning sales of its smart glasses in the Netherlands 🇳🇱. The company says its glasses comply with European regulations and offer stronger privacy safeguards than any smartphone.",
     "The S&P 500 just had its BEST week before Christmas Eve on record, up 5.8% from December 16 to December 23. That beats 5.7% in 1998. The average for that week since 1928 is just 0.2%",
@@ -6153,6 +6152,7 @@
     "Amazon is in talks with $META and OpenAI to let their AI agents connect to its store, the FT reports. It currently blocks both.",
     "Just like every engineered system ever devised",
     "Have had an in person conversation with him one time.",
-    "SpaceX team has significantly improved power usage of training compute for each successive training run"
+    "SpaceX team has significantly improved power usage of training compute for each successive training run",
+    "Step 1: \"Put him in a Santa suit. Use OpenRouter.\" The agent ran 8 image models, reviewed each result (down to bunched-up buttons), and built a comparison page. We picked FLUX 3.1 Image for staying closest to the original photo."
   ]
 }
