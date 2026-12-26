@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129596311741567294",
     "2129596328720433565",
     "2129595993960149107",
     "2129595924842516579",
@@ -2999,11 +2998,10 @@
     "2136754199035625669",
     "2136753022617489667",
     "2136755722339905978",
-    "2136791982056128538"
+    "2136791982056128538",
+    "2136801662459314602"
   ],
   "title_hashes": [
-    "09e8ef5de523befc",
-    "8365ff1161d2d15b",
     "510ab33da9a84c5d",
     "b3a2674a6afc0a7c",
     "52ebfb5e11b0e4ad",
@@ -6001,10 +5999,11 @@
     "63e772d422bde438",
     "3a0ce56ae877f562",
     "aad3c845203cabb9",
-    "f1e6842aee6baa83"
+    "f1e6842aee6baa83",
+    "d2c5dd751af5c37f",
+    "9e832ad2a9edc4a5"
   ],
   "recent_titles": [
-    "$GOOGL's Logan Kilpatrick on sitting in on internal AI cybersecurity reviews: “It’s clear that we have the BEST MODELS in the world.”",
     "All three major New York-area airports are now holding flights on the ground on Christmas Eve because of high winds LaGuardia: until 12 PM ET JFK: until 11:45 AM Newark: until 11:30 AM LaGuardia and JFK were just extended.",
     "BREAKING: Bitcoin rises above $49,000 and ETH nears $1,600 as dip buyers continue to rotate into crypto. $100 million worth of levered shorts have been liquidated over the last 60 minutes.",
     "Following the example of other AI executives, Sam Altman is proposing \"a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its ben",
@@ -6153,6 +6152,7 @@
     "You can now talk to your Tesla as if you had a professional chauffeur",
     "The tools of physics can be applied to any arena",
     "This was very difficult. Great work by the SpaceX team.",
-    "$META’s Muse 3 months after launch: • 9.2M daily active users, up from 2.7M in Oct • Over 1M downloads a day since Dec."
+    "$META’s Muse 3 months after launch: • 9.2M daily active users, up from 2.7M in Oct • Over 1M downloads a day since Dec.",
+    "Bernstein sees server CPU shipments growing from 37M this year to 52M next year and 78M in 2030. AI data centers usually have 1 CPU for every 4 to 8 GPUs. Bernstein expects that to get to about 1 for 1."
   ]
 }
