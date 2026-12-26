@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129573055416750534",
     "2129628585657094295",
     "2129631383119098202",
     "2129628658524652016",
@@ -2999,11 +2998,10 @@
     "2136872651951903176",
     "2136884758710022382",
     "2136883838664200474",
-    "2136888333326266739"
+    "2136888333326266739",
+    "2136887217771745287"
   ],
   "title_hashes": [
-    "b9108146149376be",
-    "75d2dfeec970e34c",
     "4eb91a29252ae620",
     "4dd0a6535dd130fc",
     "10ecc6d12fff6888",
@@ -6001,10 +5999,11 @@
     "7428e0593e870aea",
     "6de732f54325a423",
     "2988efc0596fee98",
-    "2308d5342e3660cd"
+    "2308d5342e3660cd",
+    "b1afdb6ca23d870e",
+    "f495dd79f9fa241c"
   ],
   "recent_titles": [
-    "The US Dollar is making history: The US Dollar Index is on track for its 9th consecutive weekly gain, its longest winning streak since November 2024. This would also mark its 2nd-longest winning streak this century.",
     "TRUMP SAYS HE WILL SIGN THE BILL RESTRICTING AI CHIP SALES TO CHINA 🇨🇳, NBC NEWS REPORTS \"I'M NOT GOING TO DO A VETO,\" HE SAID, EVEN THOUGH HE THINKS IT \"CAN CAUSE LOTS OF PROBLEMS\" CHINA HAS THREATENED \"RE",
     "If it were somehow possible to give away money and somehow end up with more, wouldn’t it make sense for me to give it all away right now?",
     "This week's look at the global economy and markets (links below) looks at how stocks delivered a strikingly calm “Santa Claus rally” despite a crowded slate of diverging macroeconomic data, new congressional tech-export restrictions awaiting President Trum",
@@ -6153,6 +6152,7 @@
     "The ERP software (Kingdee and Yonyou) used by these payment firms got compromised",
     "US households now have critically low savings: 23% of US workers believe they would be unable to cover 1 month of living expenses after losing their jobs, the highest proportion among 8 countries, according to Indeed’s 2026 Workforce Insights Survey (WIS).",
     "Join the SpaceX super intelligence team and help build towards a K3 civilization! We still believe in hiring junior engineers who have demonstrated exceptional ability.",
-    "BREAKING: The US has deployed more than a dozen military refueling tankers to Florida as President Trump weighs “military action” against Cuba, per the Miami Herald."
+    "BREAKING: The US has deployed more than a dozen military refueling tankers to Florida as President Trump weighs “military action” against Cuba, per the Miami Herald.",
+    "The GPU vs. custom ASICs reminds me of the Apple vs. Android market share conversations of the mobile cycle."
   ]
 }
