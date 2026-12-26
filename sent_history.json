@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129573384300147141",
     "2129566485119217893",
     "2129585864682459393",
     "2129592410766536808",
@@ -2999,10 +2998,10 @@
     "2136631239201415616",
     "2136642118580084778",
     "2136683301104451955",
-    "2136686372417384622"
+    "2136686372417384622",
+    "2136698840682226117"
   ],
   "title_hashes": [
-    "c075e05e4a70bf48",
     "9fa42fa54994835e",
     "2e41d67578cba325",
     "b912854d0f2f2960",
@@ -6001,10 +6000,10 @@
     "9d75d501d9811475",
     "cc7a4916f19e6312",
     "bbdd9c23f6ca7804",
-    "28e34acb4a76f6de"
+    "28e34acb4a76f6de",
+    "959abfd2594a1ac8"
   ],
   "recent_titles": [
-    "BofA on cybersecurity names as AI agents are hacking into critical systems so easily: $PANW $CRWD $NET $OKTA",
     "OpenAI and Microsoft are both partners and rivals. @reidhoffman, who has served on both boards, calls that \"co-opetition\": \"That competition is ultimately good for innovation, good for industry and good for society...",
     "Not really. It's all part of Anthropic's EA-fueled marketing plan. \"Look!",
     "Flights to New York’s LaGuardia Airport are being held on the ground across the U.S. this Christmas Eve due to high winds. The FAA says the hold lasts until 11 a.m. ET.",
@@ -6153,6 +6152,7 @@
     "Elon Musk says SpaceX can now train an AI model twice the size of its upcoming Grok 4.8 in about 20 days.",
     "I think spending Christmas at home running Codex and Claude Code instead of going out is pretty nice in its own way.",
     "Looping performs worse at small scale (too many layers for a small model), but excellent at large scale",
-    "You had me at “fan of Monty Python” 🥰"
+    "You had me at “fan of Monty Python” 🥰",
+    "Passed 1T tokens (just Mac App and CLI) within a week of launch. Good start on a new domain for us. More to come!"
   ]
 }
