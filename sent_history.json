@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2129598146678505669",
-    "2129595962939027722",
     "2129612832513953822",
     "2129616860215676983",
     "2129617475675562300",
@@ -2999,11 +2997,11 @@
     "2136849466372030631",
     "2136854512023507365",
     "2136860987911496125",
-    "2136869664907022775"
+    "2136869664907022775",
+    "2136871325927125203",
+    "2136872354425024760"
   ],
   "title_hashes": [
-    "be30ce7e08359fa0",
-    "7486ebb007d353f9",
     "8e22df9380ff9235",
     "bca32cfa4addc6b9",
     "47f7fbfc0c798a7f",
@@ -6001,11 +5999,11 @@
     "3e622e035e1edeb4",
     "53003c5052654869",
     "180942a461dbc173",
-    "23d42cd7f7d9f8d7"
+    "23d42cd7f7d9f8d7",
+    "22738b28f7652b47",
+    "5f2f6293b6fab23c"
   ],
   "recent_titles": [
-    "200 Miles per gallon equivalent might be possible for Cybercab",
-    "Trump could issue a new executive order on drones as soon as next week, Politico reports. The order would address Pentagon security concerns and come alongside a final FAA rule allowing more drones to fly beyond their pilots’ line of sight.",
     "I have a few cheeky moves in mind 😂",
     "Will kill the Bloated Miller with no weapons, just punching him in the butt cheeks",
     "Spatial Intelligence Foundations, Architectures, Methodologies, Applications and Challenges paper:",
@@ -6153,6 +6151,8 @@
     "Morgan Stanley adds up the rest of the space sector and it's worth less than 5% of SpaceX 🤯 Space stocks are down ~50% since the $SPCX IPO... so who actually survives next to Elon in 2027?",
     "Computer made a 3D simulation of the life of a honeybee. A swarm of Astra 6.3 and Opus 5.6 agents built a custom hardware-accelerated renderer using C++, CUDA and NVIDIA OptiX, without a game engine.",
     "Canadian telecom giant Rogers $RCI has confirmed another data breach, 9 months after a similar incident in March. Internet & TV customers in 3 provinces may have had their names, addresses, emails, phone & account numbers exposed.",
-    "Gold is significantly underperforming Treasuries this year: The ratio of the physical-gold ETF, $GLD, to the 20+Year Treasury Bond ETF, $TLT, is down to 4.17, near its lowest since October 2025."
+    "Gold is significantly underperforming Treasuries this year: The ratio of the physical-gold ETF, $GLD, to the 20+Year Treasury Bond ETF, $TLT, is down to 4.17, near its lowest since October 2025.",
+    "Use your Grok @Bot like a team of employees with specific roles",
+    "Try the latest Tesla self-driving software!"
   ]
 }
