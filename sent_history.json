@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2129595993960149107",
-    "2129595924842516579",
     "2129598190550933819",
     "2129601515660935339",
     "2129518190053253313",
@@ -2999,12 +2997,11 @@
     "2136755722339905978",
     "2136791982056128538",
     "2136801662459314602",
-    "2136799839794962604"
+    "2136799839794962604",
+    "2136825168248889544",
+    "2136825735897612674"
   ],
   "title_hashes": [
-    "52ebfb5e11b0e4ad",
-    "b2829367f94ab8a4",
-    "0365daeea90cbdf3",
     "bb2e3bd3b86c892c",
     "5f2c011cc56d8905",
     "f071d6f468407623",
@@ -6001,11 +5998,12 @@
     "d2c5dd751af5c37f",
     "9e832ad2a9edc4a5",
     "f39fe0ed9ebd2fcc",
-    "a6a6cafb709f1f27"
+    "a6a6cafb709f1f27",
+    "d80d3d2d75b6d0f2",
+    "524ebf2dfeed7a20",
+    "092773c30add21f2"
   ],
   "recent_titles": [
-    "BREAKING: Bitcoin rises above $49,000 and ETH nears $1,600 as dip buyers continue to rotate into crypto. $100 million worth of levered shorts have been liquidated over the last 60 minutes.",
-    "Following the example of other AI executives, Sam Altman is proposing \"a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its ben",
     "BREAKING: Anthropic stock, $ANT, hits a fresh record high of $160/share, now worth $2.1 trillion. Anthropic is now officially larger than SpaceX, making it the 6th most valuable public company in the world.",
     "FLIGHTS TO NEWARK AIRPORT ARE NOW DELAYED BY AN AVERAGE OF 3.6 HOURS THIS CHRISTMAS EVE BECAUSE OF HIGH WINDS SOME DELAYS TOP 11 HOURS, AND THEY'RE SET TO LAST UNTIL MIDNIGHT, THE FAA SAYS LAGUARDIA A",
     "As the big three DRAM suppliers expand HBM capacity, Samsung could reclaim the revenue lead in 2027.",
@@ -6153,6 +6151,8 @@
     "This was very difficult. Great work by the SpaceX team.",
     "$META’s Muse 3 months after launch: • 9.2M daily active users, up from 2.7M in Oct • Over 1M downloads a day since Dec.",
     "Bernstein sees server CPU shipments growing from 37M this year to 52M next year and 78M in 2030. AI data centers usually have 1 CPU for every 4 to 8 GPUs. Bernstein expects that to get to about 1 for 1.",
-    "Goldman’s MUST read report for memory bulls on Chinese memory maker CXMT: $MU $SNDK"
+    "Goldman’s MUST read report for memory bulls on Chinese memory maker CXMT: $MU $SNDK",
+    "More than 300 million people ask AI about their health every week, and over 90% of its users pay nothing. Accurate, instant, personalized medical knowledge is becoming free at the point of use.",
+    "The inflation risk the Fed faces in 2027 isn't coming from the labor market. It's coming from the product market. The usual worry is wages: workers are scarce, raises get bigger, companies pass them on."
   ]
 }
