@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129530069064544659",
     "2129535795107389527",
     "2129556773342453873",
     "2129560999543869606",
@@ -2999,11 +2998,10 @@
     "2136618129723654397",
     "2136619853720994249",
     "2136615759912874314",
-    "2136622744225657059"
+    "2136622744225657059",
+    "2136631239201415616"
   ],
   "title_hashes": [
-    "745c0ec4ef2b7f7c",
-    "5ba731622e13319a",
     "79366aa1c8024e7b",
     "246d70e5ccbb7683",
     "9cc54dcb53d63d6c",
@@ -6001,10 +5999,11 @@
     "d1efd247b2273cd3",
     "f264f7e02de46be5",
     "f0f19a8c312937f8",
-    "ac4ca49a80b46f98"
+    "ac4ca49a80b46f98",
+    "7b9d6505c5ea2a61",
+    "9d75d501d9811475"
   ],
   "recent_titles": [
-    "Correct. JEPA is a framework, a paradigm, a class of methods. It's an architecture for self-supervised learning.",
     "$META wanted its AI to take on Google, a court filing shows. It saw Meta AI as \"well positioned to disrupt\" Google for research, recommendations and how-to questions.",
     "More details: the filing is from Entrepreneur magazine, which is suing Meta over copyright.",
     "Nvidia and SpaceX’s AI unit joined the Frontier Model Forum, founded by OpenAI, Anthropic, Google and Microsoft. The group is working with the White House on voluntary AI safety standards.",
@@ -6153,6 +6152,7 @@
     "Starship will be absurdly off-scale",
     "CE, where C means calendar, improvement in training time has improved by ~50X since June, albeit from a weak base. We are also achieving loss (negative log likelihood) numbers that we could achieve with any amount of compute before.",
     "Grab the .glb files or try the model via /api/alpha/3d:",
-    "The 1.8T, currently in RL, will hopefully be around those numbers. The 3.6T, in addition to being double size, has a significantly improved data distribution. 60+ here will be tough, but not impossible."
+    "The 1.8T, currently in RL, will hopefully be around those numbers. The 3.6T, in addition to being double size, has a significantly improved data distribution. 60+ here will be tough, but not impossible.",
+    "Elon Musk says SpaceX can now train an AI model twice the size of its upcoming Grok 4.8 in about 20 days."
   ]
 }
