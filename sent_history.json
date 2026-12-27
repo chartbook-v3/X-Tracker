@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129831555057029541",
     "2129841092048679272",
     "2129831082736378280",
     "2129830412398534782",
@@ -2999,10 +2998,10 @@
     "2137262243809284206",
     "2137222707007684619",
     "2137268849078874233",
-    "2137269788414276029"
+    "2137269788414276029",
+    "2137272435695308959"
   ],
   "title_hashes": [
-    "bdfc2473e3738b02",
     "479460a41a356bec",
     "c0834cdeac520399",
     "be26c6bb3118e335",
@@ -6001,10 +6000,10 @@
     "523887e4408fa0f1",
     "102b52658416f81b",
     "c6102413ec55e62c",
-    "08ccee40e3f30f34"
+    "08ccee40e3f30f34",
+    "d6dc861e5bb08d13"
   ],
   "recent_titles": [
-    "US equity demand is strong, but increasingly uneven across investor groups: ETFs purchased +$1.4 trillion in US equities over the 4 quarters ended Q3 2026, the largest amount among all investor groups.",
     "The number of people who had issues with it was so high that I clearly missed something.",
     "Amazon is in talks with $META and OpenAI to let their AI agents connect to its store, the FT reports. It currently blocks both.",
     "Just like every engineered system ever devised",
@@ -6153,6 +6152,7 @@
     "The gap between AI names and the rest of the market is set to widen: A basket of 42 AI stocks is expected to contribute 56% of the S&P 500's earnings growth for full-year 2026. This follows a ~55% contribution to earnings growth in 2025.",
     "I'm not losing anything. I've never been in competition with LLMs. My objective is AI for the real world, not just discrete symbol sequences like language, coding, and mathematics.",
     "Google just started blocking Gemini from helping people break the encryption that protects banks, private messages & the internet. The new cryptanalysis guardrails still let security teams use Gemini to protect their systems.",
-    "The Kobeissi Letter for the week of December 28th has been published and may be viewed through the link below: The Chart of the Week for the week of December 28th has been published."
+    "The Kobeissi Letter for the week of December 28th has been published and may be viewed through the link below: The Chart of the Week for the week of December 28th has been published.",
+    "Axios reported that the AI chip bill warning was a text sent on Trump's behalf & it called for an emergency meeting with members of the House & Senate"
   ]
 }
