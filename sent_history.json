@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2129841975432298770",
-    "2129910151448797670",
-    "2129912412992340077",
     "2129919382965158352",
     "2129923790624985489",
     "2129924847375700034",
@@ -2999,14 +2996,12 @@
     "2137323864996651187",
     "2137311189872816288",
     "2137311776576242000",
-    "2137310234460737585"
+    "2137310234460737585",
+    "2137312567978578038",
+    "2137312851912200418",
+    "2137326538366599334"
   ],
   "title_hashes": [
-    "e2b3b4a98d034371",
-    "982e0c9f52c6b138",
-    "3c4f74547e5116cb",
-    "6e6d1ad3b124c559",
-    "07b02f78768a0616",
     "70a683a89f1b81b7",
     "9e3bea01cb2a4627",
     "6bf62979961abd68",
@@ -6001,12 +5996,14 @@
     "3331553b345a825b",
     "d6731d42161d8001",
     "feeda282ce4b0ae8",
-    "2d8afd8bf67827dc"
+    "2d8afd8bf67827dc",
+    "60f8ea5dc6fb37e0",
+    "e1439b519ccc9e92",
+    "c7790ba048252e92",
+    "defb9f3ed578b397",
+    "0a7d3d78735702bf"
   ],
   "recent_titles": [
-    "The tools of physics can be applied to any arena",
-    "This was very difficult. Great work by the SpaceX team.",
-    "$META’s Muse 3 months after launch: • 9.2M daily active users, up from 2.7M in Oct • Over 1M downloads a day since Dec.",
     "Bernstein sees server CPU shipments growing from 37M this year to 52M next year and 78M in 2030. AI data centers usually have 1 CPU for every 4 to 8 GPUs. Bernstein expects that to get to about 1 for 1.",
     "Goldman’s MUST read report for memory bulls on Chinese memory maker CXMT: $MU $SNDK",
     "More than 300 million people ask AI about their health every week, and over 90% of its users pay nothing. Accurate, instant, personalized medical knowledge is becoming free at the point of use.",
@@ -6153,6 +6150,9 @@
     "The Memory Network paper and its follow-ups (Key-Value MN, End-toEnd MN, Recurrent Entity Network) were some of the coolest papers ever.",
     "I'm not defending myself. I don't need any defending.",
     "You clearly can't read. I respond to gratuitous insults by followers with blocking. So long.",
-    "Find the actual quote where I said that. Get facts to back up your criticisms and you'll get more respect from the people you're criticizing."
+    "Find the actual quote where I said that. Get facts to back up your criticisms and you'll get more respect from the people you're criticizing.",
+    "Only if they are wrong. I have changed my mind numerous times in the face of evidence. Just not on the topic we're talking about here.",
+    "Just about everywhere a good search engine or AI assistant can reach, starting with me website. Look at my latest talks on YouTube.",
+    "Trump to Republicans on the AI chip bill: \"Why do we want to pick a fight with China, a fight that could end up, literally, in World War III?\" That's from the full text of a message obtained by Axios."
   ]
 }
