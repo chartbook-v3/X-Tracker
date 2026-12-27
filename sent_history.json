@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129899139286872515",
     "2129899670260383861",
     "2129900729473380629",
     "2129902416082641245",
@@ -2999,10 +2998,10 @@
     "2137296211153436814",
     "2137299651623878771",
     "2137300998939197772",
-    "2137270640197664835"
+    "2137270640197664835",
+    "2137296954497659137"
   ],
   "title_hashes": [
-    "30954406fc94806b",
     "386ad1d678c10070",
     "22f400bea40b806a",
     "3377ff0aec80004d",
@@ -6001,10 +6000,10 @@
     "9f4cf29ad2ce47ba",
     "b99ee18664ae3d5c",
     "0a4b40e9955e650d",
-    "e4884b6cbeb2589f"
+    "e4884b6cbeb2589f",
+    "ab68aafe131d9ef6"
   ],
   "recent_titles": [
-    "Looping performs worse at small scale (too many layers for a small model), but excellent at large scale",
     "You had me at “fan of Monty Python” 🥰",
     "Passed 1T tokens (just Mac App and CLI) within a week of launch. Good start on a new domain for us. More to come!",
     "Seems better after the update tonight @trondw. A cool concept that I’m sure will further improve.",
@@ -6153,6 +6152,7 @@
     "Employment in the US manufacturing sector is recovering: US manufacturing added +13,000 jobs in November, bringing employment in the sector up to 12.69 million, its highest since November 2024.",
     "BREAKING: President Trump says the Federal Reserve is “our country’s biggest and most dangerous enemy.” Trump calls on the US to have the “lowest interest rate in the world.”",
     "Trump says he WON'T sign the bill limiting AI chip sales to China 🇨🇳 but will \"allow this misguided Legislation to move forward\" The bill \"does serious damage to our relationship with China\" & is \"so bad and dangerous for our Country, and its National Security\"",
-    "I personally don't buy this news"
+    "I personally don't buy this news",
+    "This is consensus. The durability is what’s doubted."
   ]
 }
