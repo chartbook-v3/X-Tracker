@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129924847375700034",
     "2129925799965057218",
     "2129927596007973133",
     "2129929432051888462",
@@ -2999,10 +2998,10 @@
     "2137312851912200418",
     "2137326538366599334",
     "2137217605890879774",
-    "2137259341342454061"
+    "2137259341342454061",
+    "2137213340342505605"
   ],
   "title_hashes": [
-    "58c2f3be1a87182b",
     "cd3b60b6b3c8cfa7",
     "b40f4e10d269fff1",
     "739bf5aa1c8b451c",
@@ -6001,10 +6000,10 @@
     "0a7d3d78735702bf",
     "0fde9e90fd911346",
     "d609720f6fcec43a",
-    "84e599119b1a0d2d"
+    "84e599119b1a0d2d",
+    "a735e3e2274d1e76"
   ],
   "recent_titles": [
-    "More than 300 million people ask AI about their health every week, and over 90% of its users pay nothing. Accurate, instant, personalized medical knowledge is becoming free at the point of use.",
     "The inflation risk the Fed faces in 2027 isn't coming from the labor market. It's coming from the product market. The usual worry is wages: workers are scarce, raises get bigger, companies pass them on.",
     "Global home prices have fallen YoY for 16 straight quarters after adjusting for inflation. That’s the longest streak since records began in 2008.",
     "China’s demand for US equities is surging: Chinese investors purchased +$12 billion of US equities in the first 10 months of 2026, on track for their first annual inflow since the Treasury began publishing foreign-flow data in February 2023.",
@@ -6153,6 +6152,7 @@
     "Just about everywhere a good search engine or AI assistant can reach, starting with me website. Look at my latest talks on YouTube.",
     "Trump to Republicans on the AI chip bill: \"Why do we want to pick a fight with China, a fight that could end up, literally, in World War III?\" That's from the full text of a message obtained by Axios.",
     "Almost every notable advance of computer science is notable *because* it provides superhuman performance in *some* domains (starting with arithmetics). LLMs are no different.",
-    "If the whole JEPA/world model approach had no technical value there would not be 4500 technical papers published on the topic in the last 4.5 years."
+    "If the whole JEPA/world model approach had no technical value there would not be 4500 technical papers published on the topic in the last 4.5 years.",
+    "You just understood the motivation behind Hierarchical JEPA."
   ]
 }
