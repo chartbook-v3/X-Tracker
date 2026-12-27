@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129877464902164641",
     "2129879692018888970",
     "2129880106252300296",
     "2129888458433024273",
@@ -2999,11 +2998,10 @@
     "2137281110853706169",
     "2137280368113844372",
     "2137283393364934711",
-    "2137286969487167664"
+    "2137286969487167664",
+    "2137284475281105105"
   ],
   "title_hashes": [
-    "edf4e8b917ba2073",
-    "e9d5ad0503a55e2a",
     "3522e289939a1b24",
     "9c09105459e71465",
     "6377e4dc5144d9bf",
@@ -6001,10 +5999,11 @@
     "cf49ccca8ddc4595",
     "c2a2d4fcfc30f38f",
     "83070ff5dd05f3e0",
-    "8f9076eca78195a6"
+    "8f9076eca78195a6",
+    "e7e2c775e11e1465",
+    "6bc0f1b34aac93d0"
   ],
   "recent_titles": [
-    "They have improved a lot in just 2 months",
     "Starship will be absurdly off-scale",
     "CE, where C means calendar, improvement in training time has improved by ~50X since June, albeit from a weak base. We are also achieving loss (negative log likelihood) numbers that we could achieve with any amount of compute before.",
     "Grab the .glb files or try the model via /api/alpha/3d:",
@@ -6153,6 +6152,7 @@
     "Market breadth is improving sharply: The proportion of S&P 500 stocks trading above their 50-day moving average surged +10 percentage points last week, to 52%, the highest reading since December 10th.",
     "What are you building with Gemini this holiday season?",
     "Amazing Buffett and Munger archive by @shaneparrish (built with Perplexity Computer).",
-    "Just clamping down on rare earths would collapse US technology and is all China needs to do."
+    "Just clamping down on rare earths would collapse US technology and is all China needs to do.",
+    "Every week I send a letter to tens of thousands of investors covering the most important charts and themes in markets. Join here:"
   ]
 }
