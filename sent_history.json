@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129710296076026308",
     "2129711927203098814",
     "2129714197646938337",
     "2129708850857295989",
@@ -2999,11 +2998,10 @@
     "2136872663989567636",
     "2136899505484443773",
     "2136969159204385104",
-    "2136971960081117596"
+    "2136971960081117596",
+    "2136975947819868596"
   ],
   "title_hashes": [
-    "5fa1339c4e68109c",
-    "b39ef62af22ea305",
     "b4d37a5c0ee6508b",
     "c099726dcb0948ab",
     "e731448db215bb4b",
@@ -6001,10 +5999,11 @@
     "5ac6481905788a3f",
     "cfe7d2aa4476133f",
     "22330127c9b965c5",
-    "8394fdb7fd8cadc1"
+    "8394fdb7fd8cadc1",
+    "07f992bd8c7a743d",
+    "94cbdba0e8f5c6ff"
   ],
   "recent_titles": [
-    "is a card-carrying Good Person who dedicated his career to human rights and is well worth having a discussion with (and following on social networks).",
     "Welcome to the future!",
     "You keep reframing risks Anthropic is taking as part of a broader pattern. There may be some truth to that, and you should write that report.",
     "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.",
@@ -6153,6 +6152,7 @@
     "there is a joy in translating a vision in your head into a working system in the real world",
     "even more behind the scenes:",
     "Goldman is telling you the oil market is priced like the war is over… It's not over...and somebody just started buying oil while the futures market is closed👀🤯",
-    "muse video adaptation of the scene"
+    "muse video adaptation of the scene",
+    "Nvidia supplier SK Hynix just STARTED mass production of its next AI memory chip called HBM4E. It wasn't due until 2027. HBM4E is over 20% more power efficient than HBM4 & moves over 16 gigabits of data a second per pin."
   ]
 }
