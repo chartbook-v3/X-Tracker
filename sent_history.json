@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129832209393570249",
     "2129832787771290080",
     "2129837424612368668",
     "2129832997025136702",
@@ -2999,10 +2998,10 @@
     "2137231600454938783",
     "2137246025354248476",
     "2137250911819063730",
-    "2137225165373128776"
+    "2137225165373128776",
+    "2137253348294434837"
   ],
   "title_hashes": [
-    "967930f6d8ce4c60",
     "fe3a19844af8a8d1",
     "ba899a0cb5169f1b",
     "b10986b72e602046",
@@ -6001,10 +6000,10 @@
     "3b2d7f4d59e048d6",
     "c96184d7791e3d11",
     "eb7ccef6c3305e89",
-    "293f8550e9f4070a"
+    "293f8550e9f4070a",
+    "d0499fa954e5fd0c"
   ],
   "recent_titles": [
-    "Average GPU rack power utilization is well above 50% and peaks at ~90% of Nvidia’s MaxP rating. I watch the power fluctuations in real-time on my computer, along with the loss curve progress. Training has massive power fluctuations.",
     "I had no issues with it on my Duo but a lot of folks clearly had problems with it, so deleted it.",
     "Our ladder experiments do not yet show confidence about our k>2 code yet. K>2 will be solved by the time this run finishes. Other improvements are in work too.",
     "Liquid just launched Co-Invest Agents, a personal AI trading agent that works 24/7 to research markets, monitor portfolios, track top traders and execute trades automatically within limits set by the user",
@@ -6153,6 +6152,7 @@
     "Just wait until governments start paying for exclusive frontier cyber arms models as a part of national defense/offense budget. Remember this is an arms race and these models are the modern day nuclear weapons.",
     "SpaceX is a company (as are the others) that has labs and does a phenomenal amount of research in a wide array of fields. “Lab” is just a subset term.",
     "Retail investors have had an exceptionally active year: Retail investors have bought a record +$336.4 billion in US equities in 2026, according to Goldman Sachs estimates.",
-    "I rarely insult people, but when I do, it's always in response to a prior insult. People who proffer gratuitous insults deserve to be insulted and RLHFed into oblivion, particularly when they hide behind an anonymous handle."
+    "I rarely insult people, but when I do, it's always in response to a prior insult. People who proffer gratuitous insults deserve to be insulted and RLHFed into oblivion, particularly when they hide behind an anonymous handle.",
+    "Latest results this morning show that the Grok 1.8T is meeting or exceeding all frontier models (that are accessible to the public) at real-world chip design"
   ]
 }
