@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129701896051097702",
     "2129702152037920902",
     "2129784742241337647",
     "2129706150035886252",
@@ -2999,11 +2998,10 @@
     "2136855861523886556",
     "2137043760143814680",
     "2137056991436538192",
-    "2137069071673802935"
+    "2137069071673802935",
+    "2137019865500168443"
   ],
   "title_hashes": [
-    "8703c16dedc2b27d",
-    "7dfd79fb28b08c5d",
     "25b95e55b27eed1a",
     "9285f8cdf6e1c1e5",
     "dc71b9ea2dca3910",
@@ -6001,10 +5999,11 @@
     "443572c146793215",
     "6be95077cf431e23",
     "8dd97bc8912a5fbe",
-    "6b33c4e8647e6c57"
+    "6b33c4e8647e6c57",
+    "b7f709db29f1493b",
+    "fb7b314be2c30115"
   ],
   "recent_titles": [
-    "Incredible new Camera app. Been playing with it today and absolutely loving it.",
     "#SKhynix has reportedly halted new wafer starts for 128-layer #NAND after seven years. The shift toward high-capacity #eSSDs comes as the group’s enterprise SSD revenue jumped 56.1% QoQ in 3Q26. 💡More: 🔗",
     "Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027",
     "The Antigravity app is now localized in 30 languages.",
@@ -6153,6 +6152,7 @@
     "House passes AI chip export restrictions, sending bill to Trump’s desk. 📰 News Source:",
     "Grok 4.8 is bearing Neon on several benchmarks, but, if Neon 2 numbers are right, we probably need the 3.6T to match Neon 2",
     "The lil 500B Baby Grok is actually quite awesome. It’s insanely fast!",
-    "Just a few days in so far, but the 3.6T will clearly be much better than the 1.8T"
+    "Just a few days in so far, but the 3.6T will clearly be much better than the 1.8T",
+    "wait I’ve been doing this! my parents had a genealogy book which I’ve taken photos of and ai is properly mapping out and finding related branch points."
   ]
 }
