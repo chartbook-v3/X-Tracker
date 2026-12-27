@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129812176093520298",
     "2129822979412631622",
     "2129826323757502938",
     "2129825376364892368",
@@ -2999,11 +2998,10 @@
     "2137197662382576066",
     "2137212232857711102",
     "2137219289614602551",
-    "2137219492203630605"
+    "2137219492203630605",
+    "2137220847240962400"
   ],
   "title_hashes": [
-    "39eaef475ac06671",
-    "64f781ccd9052443",
     "6c01d5ca389cfd5f",
     "04a1ebddabd98da2",
     "ad0de520e53158f4",
@@ -6001,10 +5999,11 @@
     "4704214d9085aa44",
     "c99ffed6e2f1a501",
     "89f42663f2ebe3e9",
-    "7874ac403ac2484f"
+    "7874ac403ac2484f",
+    "9f97717f9fcf9fc2",
+    "7b81cceb936a273f"
   ],
   "recent_titles": [
-    "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off.",
     "\"130T tokens\"",
     "A 3D simulation of Arctic wolves to test fur mechanics and physics built by a swarm of Astra 6.3 and Opus 5.6 agents on Perplexity Computer Multiagent mode.",
     "BREAKING: US equity technology funds have attracted +$58 billion in inflows so far in 2026, the largest intake among any sector. Inflows into these funds have more than doubled since September.",
@@ -6153,6 +6152,7 @@
     "Both need nominal demand, agreed (and this is why both are the Fed's problem). But demand isn't just wages. Wealth matters too.",
     "Maybe the single most important lesson of history. Especially recent history.",
     "Key Events This Week: 1. API Weekly Crude Oil Inventory data - Tuesday 2. December Chicago PMI data - Wednesday 3.",
-    "Meanwhile, today markets will react to what appears to be an escalating situation with Cuba. We just published our weekly outlook for premium members. Since 2020, our calls are up over +516%."
+    "Meanwhile, today markets will react to what appears to be an escalating situation with Cuba. We just published our weekly outlook for premium members. Since 2020, our calls are up over +516%.",
+    "S.6088 suggests there may be less room for the TACO trade on US export controls targeting China over the next two years than in the past two."
   ]
 }
