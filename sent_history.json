@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129830412398534782",
     "2129830745887723546",
     "2129855628231524435",
     "2129857216614449392",
@@ -2999,10 +2998,10 @@
     "2137269788414276029",
     "2137272435695308959",
     "2137213756405170549",
-    "2137275202149228636"
+    "2137275202149228636",
+    "2137219175361785999"
   ],
   "title_hashes": [
-    "be26c6bb3118e335",
     "9b75d0c9abb79434",
     "6dc26fcbe546f75b",
     "498965a291419f53",
@@ -6001,10 +6000,10 @@
     "08ccee40e3f30f34",
     "d6dc861e5bb08d13",
     "c98eac802994b258",
-    "180ab411626ec2ee"
+    "180ab411626ec2ee",
+    "bdc91cb55d02badb"
   ],
   "recent_titles": [
-    "Just like every engineered system ever devised",
     "Have had an in person conversation with him one time.",
     "SpaceX team has significantly improved power usage of training compute for each successive training run",
     "Step 1: \"Put him in a Santa suit. Use OpenRouter.\" The agent ran 8 image models, reviewed each result (down to bunched-up buttons), and built a comparison page. We picked FLUX 3.1 Image for staying closest to the original photo.",
@@ -6153,6 +6152,7 @@
     "The Kobeissi Letter for the week of December 28th has been published and may be viewed through the link below: The Chart of the Week for the week of December 28th has been published.",
     "Axios reported that the AI chip bill warning was a text sent on Trump's behalf & it called for an emergency meeting with members of the House & Senate",
     "Just memorializing as certain to be deleted",
-    "Microsoft $MSFT CEO Satya Nadella says he sometimes catches himself \"wondering whether any of this [AI] will actually leave people better off\""
+    "Microsoft $MSFT CEO Satya Nadella says he sometimes catches himself \"wondering whether any of this [AI] will actually leave people better off\"",
+    "Note: this post is from October 2023."
   ]
 }
