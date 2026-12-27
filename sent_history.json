@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129808902245994712",
     "2129799032973476244",
     "2129781322608677233",
     "2129813875638100084",
@@ -2999,11 +2998,10 @@
     "2137165397468303788",
     "2137160305444614639",
     "2137168389688967523",
-    "2137167775789646070"
+    "2137167775789646070",
+    "2137196896020283527"
   ],
   "title_hashes": [
-    "c2a28367cbb36f7e",
-    "d9d7038038a3a532",
     "e94502affe51dfc9",
     "0930460630df2381",
     "fbe09041f97e6392",
@@ -6001,10 +5999,11 @@
     "0483116c50ddf1fa",
     "9485be9fa16d6a51",
     "2810658e565ed252",
-    "e586d31cdf7f840e"
+    "e586d31cdf7f840e",
+    "a8f647f81f1bb005",
+    "d35062b282932bc7"
   ],
   "recent_titles": [
-    "In our quantum world, nothing has zero probability. But let's say the possibility of human-extinction-by-AI before the next winter solstice is considerably less than, say, a nuclear holocaust.",
     "behind the scenes on a GPT-Ada simulation:",
     "Yes, and the value of looping is non-linear with model size. Massive CE wins to be had. Btw, the C should really refer to calendar, not compute, as regards training.",
     "Kimi K3.2 Flash from @Kimi_Moonshot is live: Moonshot's first Flash model, with 1M context and image and video input, at $0.30/M input and $1.20/M output. Try it:",
@@ -6153,6 +6152,7 @@
     "The amount of money in the US 🇺🇸 hit a record $23.6 trillion in November. That's $1.4 trillion or 6.2% more than a year ago & the fastest growth since 2022.",
     "WTS just put out a VERY detailed 80 page research report on chip stocks and why 2027 is the year they take it ALL back. I can only post 20 pages on here so bookmark this but if you want the full report comment \"report\" and I'll dm you the full pdf!!",
     "Leopold Aschenbrenner says 2027 is \"the last year that anything in modern life still feels a little normal\" per The New Yorker.",
-    "Btw, this also reduces the cybersecurity TAM for frontier labs as well"
+    "Btw, this also reduces the cybersecurity TAM for frontier labs as well",
+    "This is good We are finally getting diamond-copper composite heat sinks, Silicon on diamond wafers, and GaN-on-diamond RF chips, diamond-based power semis"
   ]
 }
