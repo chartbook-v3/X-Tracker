@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129809812921962563",
     "2129808902245994712",
     "2129799032973476244",
     "2129781322608677233",
@@ -2999,10 +2998,10 @@
     "2137049630219403547",
     "2137165397468303788",
     "2137160305444614639",
-    "2137168389688967523"
+    "2137168389688967523",
+    "2137167775789646070"
   ],
   "title_hashes": [
-    "e7bd710bfd2947c3",
     "c2a28367cbb36f7e",
     "d9d7038038a3a532",
     "e94502affe51dfc9",
@@ -6001,10 +6000,10 @@
     "42de403e890ab08a",
     "0483116c50ddf1fa",
     "9485be9fa16d6a51",
-    "2810658e565ed252"
+    "2810658e565ed252",
+    "e586d31cdf7f840e"
   ],
   "recent_titles": [
-    "Robin and I, who were friends & physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school. He continued his studies and I dropped out to start an Internet company (like so many others have done).",
     "In our quantum world, nothing has zero probability. But let's say the possibility of human-extinction-by-AI before the next winter solstice is considerably less than, say, a nuclear holocaust.",
     "behind the scenes on a GPT-Ada simulation:",
     "Yes, and the value of looping is non-linear with model size. Massive CE wins to be had. Btw, the C should really refer to calendar, not compute, as regards training.",
@@ -6153,6 +6152,7 @@
     "We would love to help. @cameronstow @jeffgrimes9",
     "The amount of money in the US 🇺🇸 hit a record $23.6 trillion in November. That's $1.4 trillion or 6.2% more than a year ago & the fastest growth since 2022.",
     "WTS just put out a VERY detailed 80 page research report on chip stocks and why 2027 is the year they take it ALL back. I can only post 20 pages on here so bookmark this but if you want the full report comment \"report\" and I'll dm you the full pdf!!",
-    "Leopold Aschenbrenner says 2027 is \"the last year that anything in modern life still feels a little normal\" per The New Yorker."
+    "Leopold Aschenbrenner says 2027 is \"the last year that anything in modern life still feels a little normal\" per The New Yorker.",
+    "Btw, this also reduces the cybersecurity TAM for frontier labs as well"
   ]
 }
