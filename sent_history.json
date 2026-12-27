@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129832997025136702",
     "2129836270058684545",
     "2129836876236247369",
     "2129831555057029541",
@@ -2999,11 +2998,10 @@
     "2137225165373128776",
     "2137253348294434837",
     "2137259090581868588",
-    "2137262243809284206"
+    "2137262243809284206",
+    "2137222707007684619"
   ],
   "title_hashes": [
-    "6a3cd5dbe02c5f5f",
-    "1f635ac62baa37fd",
     "12f9a01ffeea7ee3",
     "a0c840209b449afa",
     "1ec1781084096f31",
@@ -6001,10 +5999,11 @@
     "d0499fa954e5fd0c",
     "869f38a1512e00b9",
     "1a0afaf3a9b70504",
-    "a952fe4130c24f60"
+    "a952fe4130c24f60",
+    "2ea88e9a1ab0b553",
+    "719e043678299c15"
   ],
   "recent_titles": [
-    "Liquid just launched Co-Invest Agents, a personal AI trading agent that works 24/7 to research markets, monitor portfolios, track top traders and execute trades automatically within limits set by the user",
     "Iso-intelligence, the only thing that matters is calendar efficiency, which is what sets your iteration interval. Pointless to care about anything else.",
     "(Important to note that the lowest precision FLOP here is BF16, which requires far more power than 8 or 4 bit)",
     "US equity demand is strong, but increasingly uneven across investor groups: ETFs purchased +$1.4 trillion in US equities over the 4 quarters ended Q3 2026, the largest amount among all investor groups.",
@@ -6153,6 +6152,7 @@
     "I rarely insult people, but when I do, it's always in response to a prior insult. People who proffer gratuitous insults deserve to be insulted and RLHFed into oblivion, particularly when they hide behind an anonymous handle.",
     "Latest results this morning show that the Grok 1.8T is meeting or exceeding all frontier models (that are accessible to the public) at real-world chip design",
     "The White House is warning 🇺🇸 Republicans in Congress that the AI chip bill makes a Chinese 🇨🇳 attack on Taiwan 🇹🇼 \"inevitable\" per Axios",
-    "The gap between AI names and the rest of the market is set to widen: A basket of 42 AI stocks is expected to contribute 56% of the S&P 500's earnings growth for full-year 2026. This follows a ~55% contribution to earnings growth in 2025."
+    "The gap between AI names and the rest of the market is set to widen: A basket of 42 AI stocks is expected to contribute 56% of the S&P 500's earnings growth for full-year 2026. This follows a ~55% contribution to earnings growth in 2025.",
+    "I'm not losing anything. I've never been in competition with LLMs. My objective is AI for the real world, not just discrete symbol sequences like language, coding, and mathematics."
   ]
 }
