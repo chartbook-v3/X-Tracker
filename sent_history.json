@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2129782591536742813",
-    "2129788204857586058",
     "2129792730998120462",
     "2129781465747734694",
     "2129799814795923668",
@@ -2999,13 +2997,11 @@
     "2136980195475103877",
     "2137089450912170246",
     "2137109245749575957",
-    "2137121879056122025"
+    "2137121879056122025",
+    "2137128662453588287",
+    "2137134425234411960"
   ],
   "title_hashes": [
-    "9023003e0d42f987",
-    "84485be0e643e8dc",
-    "c1c747c202191311",
-    "1d426276ae5b4079",
     "fdb69f32cbdbe286",
     "93aba33672756bfd",
     "036bd94851991085",
@@ -6001,11 +5997,13 @@
     "d1716e5f2c7120b7",
     "8dcb82b9195e05c4",
     "aa8ccb8c7f92cbdd",
-    "2ee7e8fbf107ee40"
+    "2ee7e8fbf107ee40",
+    "515612331cafd591",
+    "c365e5431c5a3f65",
+    "6af2269bc370832a",
+    "de2d835658df3013"
   ],
   "recent_titles": [
-    "Additionally, my critique was about auto-regressive LLMs. Sora was not technically an LLM.",
-    "From the WSJ article on a \"Turbulent Year in Tech\"—one in which Apple, pursuing a distinct business strategy, notably outperformed (at least for now). #economy #markets #tech #apple @WSJ @Apple",
     "There must have been a Nate Soares in 1907 to tell people that, because of teddy bears, there may not be a Christmas in 1908 😉",
     "US semiconductors have experienced an exceptionally volatile year: The Semiconductor Index, SOX, has recorded 33 trading sessions with moves of at least 5% in either direction this year, the highest number since 2002.",
     "Video generation != world model. Sora totally sucked at capturing physics. Sora was cancelled and the group was disbanded.",
@@ -6153,6 +6151,8 @@
     "Thankfully, Demis has toned down his doomerism since my post.",
     "US President Donald Trump says he’ll sign the Export Controls Modernization Act of 2026 (S.6088), signaling a shift in his leverage with China from “the power to decide” to “the power to implement” export controls.",
     "proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development:",
-    "LOL \"The US led with 1,934, followed by Hong Kong (1,688), mainland China (1,059), Singapore (479), Japan (358), and Germany (314). South Korea ranked seventh with 262."
+    "LOL \"The US led with 1,934, followed by Hong Kong (1,688), mainland China (1,059), Singapore (479), Japan (358), and Germany (314). South Korea ranked seventh with 262.",
+    "SK Hynix going with 8-Hi instead of 12-Hi for the world's first mass-produced HBM4E means Rubin Ultra's spec is locked in at 8-Hi. 12-Hi was originally supposed to ramp first and make up most of the volume, not 8-Hi.",
+    "THE AVERAGE AMERICAN PACKS 32 HOURS & 25 MINUTES OF ACTIVITY INTO A 24H DAY How? Multitasking. An hour spent cooking while listening to a podcast counts as two hours of activity."
   ]
 }
