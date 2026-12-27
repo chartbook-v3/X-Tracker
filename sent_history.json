@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129802884858675520",
     "2129798097878622642",
     "2129804543584280844",
     "2129805530894065903",
@@ -2999,11 +2998,10 @@
     "2137134425234411960",
     "2137130392251732213",
     "2137136918387384386",
-    "2137144399595450392"
+    "2137144399595450392",
+    "2137145233540284838"
   ],
   "title_hashes": [
-    "e35905a67120bc99",
-    "a0c103b78a31ca6c",
     "b1704e31e0fd01bb",
     "faa9d77c8ad43239",
     "c280a62e880cc88b",
@@ -6001,10 +5999,11 @@
     "5c2d6b517034419b",
     "36d896d6bdf901d2",
     "e26fdcc3148e6d1c",
-    "cd957533661faf79"
+    "cd957533661faf79",
+    "b8a346630aeef99a",
+    "339b1fb04403d4f8"
   ],
   "recent_titles": [
-    "Modern systems (e.g. for math and coding) use explicit search, which is one of the major redesigns I've been advocating.",
     "Explain to me how you recognize the letter T. Your dog can accomplish complex tasks. Can it explain how it accomplished them?",
     "Anthropic researchers say the company's thousands of employees are trying to wrangle a \"shadow company\" of AI agents 10 times larger and much faster than they are.",
     "COINBASE SAYS A BUG IN HOW IT PROCESSES DEPOSITS WAS USED TO TAKE SOME OF ITS OWN CASH THIS MORNING $COIN CALLS IT \"A SMALL AMOUNT.\" BLOCKCHAIN TRACKERS SAY ABOUT $80 MILLION LEFT COINBASE OVERNIGHT TH",
@@ -6153,6 +6152,7 @@
     "THE AVERAGE AMERICAN PACKS 32 HOURS & 25 MINUTES OF ACTIVITY INTO A 24H DAY How? Multitasking. An hour spent cooking while listening to a podcast counts as two hours of activity.",
     "👀👀👀 This will happen in other fields in 6-12 months",
     "According to Korean media reports, TSMC is building out the supply chain for CoPoS, its panel-level packaging (PLP) process.",
-    "The S&P 500's best & worst stocks of 2026 with 4 trading days left: Best: Moderna: +751% Sandisk: +195% Dell: +194% Palo Alto: +172% Okta: +167% Worst: FICO: -62% FIS: -62% Intuit: -57% Coinbase: -55% Lululemon: -54%"
+    "The S&P 500's best & worst stocks of 2026 with 4 trading days left: Best: Moderna: +751% Sandisk: +195% Dell: +194% Palo Alto: +172% Okta: +167% Worst: FICO: -62% FIS: -62% Intuit: -57% Coinbase: -55% Lululemon: -54%",
+    "Very interesting bear case for cybersecurity firms Anthropic/OAI are patching bugs in open-source software through OSS scanner/Patch the Planet Anthropic has released Rattle for writing memory-safe, formally verified code so that all new software is bug-free"
   ]
 }
