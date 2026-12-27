@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129770232898281959",
     "2129765370508489124",
     "2129770235028971841",
     "2129768283725558034",
@@ -2999,10 +2998,10 @@
     "2137043325933035796",
     "2136920326613127627",
     "2137033164791095801",
-    "2136917182541967704"
+    "2136917182541967704",
+    "2137052839180681674"
   ],
   "title_hashes": [
-    "3057b5937ff7c8f7",
     "398fc5bdf495c836",
     "9aa8d2b4e8ee126d",
     "f259d9f48df0c9ab",
@@ -6001,10 +6000,10 @@
     "c028f895623ba4a5",
     "c228e1b0def1a8ba",
     "eafafb1df7560005",
-    "cc0ec3c3aa9b23aa"
+    "cc0ec3c3aa9b23aa",
+    "31585e3aba7c9799"
   ],
   "recent_titles": [
-    "You can enable your Tesla to make joyous sounds & greetings",
     "🔍 Same market, different stakes: a closer look at #Samsung, #SKhynix, and #Micron’s China footprints as policy and demand risks mount.",
     "2/ Personality, from @ArtificialAnlys, scores 8 traits per model, including Warmth, Conviction, Transparency and Slop. Use it to pick a voice that fits your product: a warm support bot, a blunt code reviewer, copy without filler.",
     "Small AI cloud providers are borrowing at interest rates as high as 15% to buy Nvidia chips, backed by multiyear contracts with customers that are often unproven startups themselves.",
@@ -6153,6 +6152,7 @@
     "5 months ago…",
     "Before the pandemic, market power showed up as the \"Amazon effect,\" holding prices down. The trouble with greedflation is that it explains why prices might be high, not why they keep rising.",
     "Progress in open-source AI will slow down. The very idea that open-source models will narrow the gap with closed-source models is distinctly Chinese.",
-    "Yes, it's either an expectations have moved up argument or an aggregate demand is running in excess of supply."
+    "Yes, it's either an expectations have moved up argument or an aggregate demand is running in excess of supply.",
+    "These are the last AA benchmarks, but we’ve made many improvements since then"
   ]
 }
