@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129793444017283354",
     "2129782591536742813",
     "2129788204857586058",
     "2129792730998120462",
@@ -2999,11 +2998,10 @@
     "2137083754195644885",
     "2136980195475103877",
     "2137089450912170246",
-    "2137109245749575957"
+    "2137109245749575957",
+    "2137121879056122025"
   ],
   "title_hashes": [
-    "41f0aaf5001d5e24",
-    "e1b7903bbf55f363",
     "9023003e0d42f987",
     "84485be0e643e8dc",
     "c1c747c202191311",
@@ -6001,10 +5999,11 @@
     "22ed4d6bf15196e4",
     "fa51339683a70160",
     "d1716e5f2c7120b7",
-    "8dcb82b9195e05c4"
+    "8dcb82b9195e05c4",
+    "aa8ccb8c7f92cbdd",
+    "2ee7e8fbf107ee40"
   ],
   "recent_titles": [
-    "Very impressive",
     "Additionally, my critique was about auto-regressive LLMs. Sora was not technically an LLM.",
     "From the WSJ article on a \"Turbulent Year in Tech\"—one in which Apple, pursuing a distinct business strategy, notably outperformed (at least for now). #economy #markets #tech #apple @WSJ @Apple",
     "There must have been a Nate Soares in 1907 to tell people that, because of teddy bears, there may not be a Christmas in 1908 😉",
@@ -6153,6 +6152,7 @@
     "So it will go with all digital super intelligence and humanoid robots",
     "Thankfully, Demis has toned down his doomerism since my post.",
     "US President Donald Trump says he’ll sign the Export Controls Modernization Act of 2026 (S.6088), signaling a shift in his leverage with China from “the power to decide” to “the power to implement” export controls.",
-    "proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development:"
+    "proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development:",
+    "LOL \"The US led with 1,934, followed by Hong Kong (1,688), mainland China (1,059), Singapore (479), Japan (358), and Germany (314). South Korea ranked seventh with 262."
   ]
 }
