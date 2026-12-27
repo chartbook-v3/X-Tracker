@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129741321346675192",
     "2129756004309200926",
     "2129758091801460980",
     "2129759444279963841",
@@ -2999,10 +2998,10 @@
     "2136972415074984159",
     "2137030943919768016",
     "2137038547534401676",
-    "2137022256190763054"
+    "2137022256190763054",
+    "2137041213614137374"
   ],
   "title_hashes": [
-    "51b6dbbb7307b9c8",
     "249d23a884fe9fae",
     "7ada6f1bf4fd5ebd",
     "1d3357c966a91d60",
@@ -6001,10 +6000,10 @@
     "47a386fc9a2a4353",
     "48baf62e89f6e8ac",
     "9c641ce6ef81d1e3",
-    "d7e35200b4c5ad82"
+    "d7e35200b4c5ad82",
+    "a5f36ce692e58c70"
   ],
   "recent_titles": [
-    "Congrats to so many of my former @Google Gemini colleagues on the excellent performance of the latest Gemini models on medical tasks! 🎉",
     "Mistral 5 Flash and Nano are 50% off on OpenRouter through Dec 31. Give Flash a one-line prompt and it writes the code for a 3D world you can explore in your browser.",
     "2/ HY 3D 3.6 (tencent/hy-3d-3.6) lets you generate textured .glb meshes with 2M faces and 4K textures by default, plus configurable face_count and optional PBR materials—all for $1.40 per text-to-3D and $1.30 per image-to-3D.",
     "For most people, telling them your car can drive itself better than humans is like saying you have a cat that can sing & dance: has to be experienced to be believed",
@@ -6153,6 +6152,7 @@
     "I thought so too. Much better after the latest update. Safe to install.",
     "woah. actually surprised to see that there is Instacart in rural new mexico",
     "The best multi-model multi-agent coding harness. Has crossed 2T tokens (across Mac App, Windows App, and CLI) in 9 days since launch, the most recent 1T in the last day alone. Accelerating.",
-    "A scathing piece by the Tolstoy of our time. Everyone should read it."
+    "A scathing piece by the Tolstoy of our time. Everyone should read it.",
+    "27 more Starlink satellites added to the constellation"
   ]
 }
