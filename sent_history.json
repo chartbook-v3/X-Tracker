@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129899670260383861",
     "2129900729473380629",
     "2129902416082641245",
     "2129904129707593971",
@@ -2999,11 +2998,10 @@
     "2137299651623878771",
     "2137300998939197772",
     "2137270640197664835",
-    "2137296954497659137"
+    "2137296954497659137",
+    "2137298142605578241"
   ],
   "title_hashes": [
-    "386ad1d678c10070",
-    "22f400bea40b806a",
     "3377ff0aec80004d",
     "15c2fc1502dea9e0",
     "801de83107882d74",
@@ -6001,10 +5999,11 @@
     "b99ee18664ae3d5c",
     "0a4b40e9955e650d",
     "e4884b6cbeb2589f",
-    "ab68aafe131d9ef6"
+    "ab68aafe131d9ef6",
+    "afb572fafa4a5db9",
+    "e1f260022ad47f01"
   ],
   "recent_titles": [
-    "You had me at “fan of Monty Python” 🥰",
     "Passed 1T tokens (just Mac App and CLI) within a week of launch. Good start on a new domain for us. More to come!",
     "Seems better after the update tonight @trondw. A cool concept that I’m sure will further improve.",
     "Where the AI trade goes next year hinges on SpaceX. If SpaceX can sell its massive 10 GW of compute capacity at a premium and sustain that pricing, AI stocks will enter another bull run. The most leveraged play on that upside is SpaceX itself.",
@@ -6153,6 +6152,7 @@
     "BREAKING: President Trump says the Federal Reserve is “our country’s biggest and most dangerous enemy.” Trump calls on the US to have the “lowest interest rate in the world.”",
     "Trump says he WON'T sign the bill limiting AI chip sales to China 🇨🇳 but will \"allow this misguided Legislation to move forward\" The bill \"does serious damage to our relationship with China\" & is \"so bad and dangerous for our Country, and its National Security\"",
     "I personally don't buy this news",
-    "This is consensus. The durability is what’s doubted."
+    "This is consensus. The durability is what’s doubted.",
+    "On popular demand, we’re making DeepSeek Flash and Amazon Ergo free on usage-based pricing when used inside Perplexity Mac/Windows App and CLI for paying subscribers until Jan 31st. This is in addition to the $1000 holiday credits grant."
   ]
 }
