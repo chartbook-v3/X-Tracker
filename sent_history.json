@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129900729473380629",
     "2129902416082641245",
     "2129904129707593971",
     "2129905554047025546",
@@ -2999,11 +2998,10 @@
     "2137300998939197772",
     "2137270640197664835",
     "2137296954497659137",
-    "2137298142605578241"
+    "2137298142605578241",
+    "2137323864996651187"
   ],
   "title_hashes": [
-    "3377ff0aec80004d",
-    "15c2fc1502dea9e0",
     "801de83107882d74",
     "157141a32578ab07",
     "9536c61ec6ec230f",
@@ -6001,10 +5999,11 @@
     "e4884b6cbeb2589f",
     "ab68aafe131d9ef6",
     "afb572fafa4a5db9",
-    "e1f260022ad47f01"
+    "e1f260022ad47f01",
+    "199233c0b0c944b0",
+    "387ffa37f72184ae"
   ],
   "recent_titles": [
-    "Passed 1T tokens (just Mac App and CLI) within a week of launch. Good start on a new domain for us. More to come!",
     "Seems better after the update tonight @trondw. A cool concept that I’m sure will further improve.",
     "Where the AI trade goes next year hinges on SpaceX. If SpaceX can sell its massive 10 GW of compute capacity at a premium and sustain that pricing, AI stocks will enter another bull run. The most leveraged play on that upside is SpaceX itself.",
     "You can now talk to your Tesla as if you had a professional chauffeur",
@@ -6153,6 +6152,7 @@
     "Trump says he WON'T sign the bill limiting AI chip sales to China 🇨🇳 but will \"allow this misguided Legislation to move forward\" The bill \"does serious damage to our relationship with China\" & is \"so bad and dangerous for our Country, and its National Security\"",
     "I personally don't buy this news",
     "This is consensus. The durability is what’s doubted.",
-    "On popular demand, we’re making DeepSeek Flash and Amazon Ergo free on usage-based pricing when used inside Perplexity Mac/Windows App and CLI for paying subscribers until Jan 31st. This is in addition to the $1000 holiday credits grant."
+    "On popular demand, we’re making DeepSeek Flash and Amazon Ergo free on usage-based pricing when used inside Perplexity Mac/Windows App and CLI for paying subscribers until Jan 31st. This is in addition to the $1000 holiday credits grant.",
+    "The Memory Network paper and its follow-ups (Key-Value MN, End-toEnd MN, Recurrent Entity Network) were some of the coolest papers ever."
   ]
 }
