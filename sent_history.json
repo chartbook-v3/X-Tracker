@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129723277668933726",
     "2129726677806899244",
     "2129713386946773207",
     "2129472792865493503",
@@ -2999,10 +2998,10 @@
     "2136977480938566082",
     "2136981168440451570",
     "2136982551881527329",
-    "2136902630375096511"
+    "2136902630375096511",
+    "2136994540103827912"
   ],
   "title_hashes": [
-    "d03f22ea5a245b5c",
     "8b7be877a43d951a",
     "bbca6b60edb5ee83",
     "25a5bcec6372ab32",
@@ -6001,10 +6000,10 @@
     "565db5494da792f5",
     "11c2ca4fedf16ef2",
     "6101fe83ea5861f9",
-    "ac19366f99baf59a"
+    "ac19366f99baf59a",
+    "ec6107e50517d6fa"
   ],
   "recent_titles": [
-    "China is making a lot of smart moves",
     "The EA community (the AI-paranoid branch), through Open Philanthropy, convinced Dario to leave OpenAI and create Anthropic. TheThey provided the initial investment.",
     "A holiday surprise is waiting in the Antigravity app ✨",
     "New 🎁: The OpenRouter MCP now renders video, images, audio, and async jobs inline in Claude, Ori, and other MCP clients. Ask for a clip and it plays right in the chat, built on MCP Apps.",
@@ -6153,6 +6152,7 @@
     "More on SK Hynix's HBM4E: - Big Tech customers are already testing it - It's the 8 layer 32GB version SK Hynix says customers want most - Nvidia has looked at 8 layer HBM4E for its Rubin Ultra chip per TrendForce - Samsung plans to start making its own in t",
     "US information sector hiring is accelerating: The information hires rate jumped +0.7 percentage points in October, to 4.1%, its highest since June 2022.",
     "damn this is pretty good when can you interview?",
-    "Taiwan is to the AI infra buildout as Shenzen was to the mobile/CE buildout."
+    "Taiwan is to the AI infra buildout as Shenzen was to the mobile/CE buildout.",
+    "Good, we are trying to make sure that you see content proportionate to how interested you are in it, rather than how broadly popular it is"
   ]
 }
