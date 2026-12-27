@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129837424612368668",
     "2129832997025136702",
     "2129836270058684545",
     "2129836876236247369",
@@ -2999,11 +2998,10 @@
     "2137250911819063730",
     "2137225165373128776",
     "2137253348294434837",
-    "2137259090581868588"
+    "2137259090581868588",
+    "2137262243809284206"
   ],
   "title_hashes": [
-    "ba899a0cb5169f1b",
-    "b10986b72e602046",
     "6a3cd5dbe02c5f5f",
     "1f635ac62baa37fd",
     "12f9a01ffeea7ee3",
@@ -6001,10 +5999,11 @@
     "eb7ccef6c3305e89",
     "293f8550e9f4070a",
     "d0499fa954e5fd0c",
-    "869f38a1512e00b9"
+    "869f38a1512e00b9",
+    "1a0afaf3a9b70504",
+    "a952fe4130c24f60"
   ],
   "recent_titles": [
-    "Our ladder experiments do not yet show confidence about our k>2 code yet. K>2 will be solved by the time this run finishes. Other improvements are in work too.",
     "Liquid just launched Co-Invest Agents, a personal AI trading agent that works 24/7 to research markets, monitor portfolios, track top traders and execute trades automatically within limits set by the user",
     "Iso-intelligence, the only thing that matters is calendar efficiency, which is what sets your iteration interval. Pointless to care about anything else.",
     "(Important to note that the lowest precision FLOP here is BF16, which requires far more power than 8 or 4 bit)",
@@ -6153,6 +6152,7 @@
     "Retail investors have had an exceptionally active year: Retail investors have bought a record +$336.4 billion in US equities in 2026, according to Goldman Sachs estimates.",
     "I rarely insult people, but when I do, it's always in response to a prior insult. People who proffer gratuitous insults deserve to be insulted and RLHFed into oblivion, particularly when they hide behind an anonymous handle.",
     "Latest results this morning show that the Grok 1.8T is meeting or exceeding all frontier models (that are accessible to the public) at real-world chip design",
-    "The White House is warning 🇺🇸 Republicans in Congress that the AI chip bill makes a Chinese 🇨🇳 attack on Taiwan 🇹🇼 \"inevitable\" per Axios"
+    "The White House is warning 🇺🇸 Republicans in Congress that the AI chip bill makes a Chinese 🇨🇳 attack on Taiwan 🇹🇼 \"inevitable\" per Axios",
+    "The gap between AI names and the rest of the market is set to widen: A basket of 42 AI stocks is expected to contribute 56% of the S&P 500's earnings growth for full-year 2026. This follows a ~55% contribution to earnings growth in 2025."
   ]
 }
