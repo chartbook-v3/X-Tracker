@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129708850857295989",
     "2129555046144610714",
     "2129718744012218491",
     "2129723277668933726",
@@ -2999,11 +2998,10 @@
     "2136971960081117596",
     "2136975947819868596",
     "2136960348385079656",
-    "2136977480938566082"
+    "2136977480938566082",
+    "2136981168440451570"
   ],
   "title_hashes": [
-    "f47aa949d661a72e",
-    "46e02cd2d2cac958",
     "39796449eabf8181",
     "e8311a7b874b6381",
     "d2d5bd236cbbc440",
@@ -6001,10 +5999,11 @@
     "6b4439c5f6796e11",
     "a9c91ea7bfee5ba8",
     "ed7683e7df7e7800",
-    "1ad98e12a5bb1bc8"
+    "1ad98e12a5bb1bc8",
+    "7b5044156a9348e6",
+    "565db5494da792f5"
   ],
   "recent_titles": [
-    "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.",
     "I have made a number of very precise statements in numerous talks (written on slides) and less technical panels and interviews.",
     "It's not merely \"very like a cult\". It is a full-fledged cult.",
     "China is making a lot of smart moves",
@@ -6153,6 +6152,7 @@
     "muse video adaptation of the scene",
     "Nvidia supplier SK Hynix just STARTED mass production of its next AI memory chip called HBM4E. It wasn't due until 2027. HBM4E is over 20% more power efficient than HBM4 & moves over 16 gigabits of data a second per pin.",
     "New video is up: 📈The Week in Charts - breaking down the most important charts and themes in markets...",
-    "More on SK Hynix's HBM4E: - Big Tech customers are already testing it - It's the 8 layer 32GB version SK Hynix says customers want most - Nvidia has looked at 8 layer HBM4E for its Rubin Ultra chip per TrendForce - Samsung plans to start making its own in t"
+    "More on SK Hynix's HBM4E: - Big Tech customers are already testing it - It's the 8 layer 32GB version SK Hynix says customers want most - Nvidia has looked at 8 layer HBM4E for its Rubin Ultra chip per TrendForce - Samsung plans to start making its own in t",
+    "US information sector hiring is accelerating: The information hires rate jumped +0.7 percentage points in October, to 4.1%, its highest since June 2022."
   ]
 }
