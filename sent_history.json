@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2129741314019430542",
-    "2129747607430009111",
     "2129750307793949058",
     "2129741321346675192",
     "2129756004309200926",
@@ -2999,10 +2997,11 @@
     "2137005984522358821",
     "2137009519335182585",
     "2137010850263449794",
-    "2136972415074984159"
+    "2136972415074984159",
+    "2137030943919768016",
+    "2137038547534401676"
   ],
   "title_hashes": [
-    "4495fb7b3a04004f",
     "0482962e43675f03",
     "51b6dbbb7307b9c8",
     "249d23a884fe9fae",
@@ -6001,10 +6000,10 @@
     "d2fec605fddcb11c",
     "735f89a882879554",
     "47a386fc9a2a4353",
-    "48baf62e89f6e8ac"
+    "48baf62e89f6e8ac",
+    "9c641ce6ef81d1e3"
   ],
   "recent_titles": [
-    "Defeated 1st boss in PoE2 by punching him in the butt 🤣",
     "Video models continue to get more capable and affordable. Last year, all 7m 31s of takes for this video would’ve cost over $300.",
     "Congrats to so many of my former @Google Gemini colleagues on the excellent performance of the latest Gemini models on medical tasks! 🎉",
     "Mistral 5 Flash and Nano are 50% off on OpenRouter through Dec 31. Give Flash a one-line prompt and it writes the code for a 3D world you can explore in your browser.",
@@ -6153,6 +6152,7 @@
     "NYT is pure woke propaganda. Stopped being credible a long time ago.",
     "As soon as possible, SpaceX will transfer 2 shares to every child in America whose account was claimed after the initial transfer happened last week",
     "I thought so too. Much better after the latest update. Safe to install.",
-    "woah. actually surprised to see that there is Instacart in rural new mexico"
+    "woah. actually surprised to see that there is Instacart in rural new mexico",
+    "The best multi-model multi-agent coding harness. Has crossed 2T tokens (across Mac App, Windows App, and CLI) in 9 days since launch, the most recent 1T in the last day alone. Accelerating."
   ]
 }
