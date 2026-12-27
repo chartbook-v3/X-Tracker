@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129880106252300296",
     "2129888458433024273",
     "2129891459189055525",
     "2129893225930576183",
@@ -2999,11 +2998,10 @@
     "2137283393364934711",
     "2137286969487167664",
     "2137284475281105105",
-    "2137291303746719837"
+    "2137291303746719837",
+    "2137246113111380154"
   ],
   "title_hashes": [
-    "6377e4dc5144d9bf",
-    "e0d20c60e802dc65",
     "8c4fd2b978df7117",
     "4ef4106b55289c1f",
     "f8242fe0047f8489",
@@ -6001,10 +5999,11 @@
     "e7e2c775e11e1465",
     "6bc0f1b34aac93d0",
     "1d166f62e71f6eb5",
-    "9d76a8669e0f1e08"
+    "9d76a8669e0f1e08",
+    "cc26191b2ba7b7cd",
+    "fd3b9bb0436612a0"
   ],
   "recent_titles": [
-    "CE, where C means calendar, improvement in training time has improved by ~50X since June, albeit from a weak base. We are also achieving loss (negative log likelihood) numbers that we could achieve with any amount of compute before.",
     "Grab the .glb files or try the model via /api/alpha/3d:",
     "The 1.8T, currently in RL, will hopefully be around those numbers. The 3.6T, in addition to being double size, has a significantly improved data distribution. 60+ here will be tough, but not impossible.",
     "Elon Musk says SpaceX can now train an AI model twice the size of its upcoming Grok 4.8 in about 20 days.",
@@ -6153,6 +6152,7 @@
     "Amazing Buffett and Munger archive by @shaneparrish (built with Perplexity Computer).",
     "Just clamping down on rare earths would collapse US technology and is all China needs to do.",
     "Every week I send a letter to tens of thousands of investors covering the most important charts and themes in markets. Join here:",
-    "A huge thank you to my beloved Jets! I’ll remember this thrashing of the Patriots for a very long time. #jets @nyjets @Patriots #NYJets"
+    "A huge thank you to my beloved Jets! I’ll remember this thrashing of the Patriots for a very long time. #jets @nyjets @Patriots #NYJets",
+    "\"Transitory\" and running the economy hot, the \"better to overfill the cup than underfill it\" approach, assumed companies wouldn't turn excess demand into lasting price increases."
   ]
 }
