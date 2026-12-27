@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2129925799965057218",
-    "2129927596007973133",
-    "2129929432051888462",
     "2129934354327711961",
     "2129935734203375932",
     "2129939382249619671",
@@ -2999,14 +2996,12 @@
     "2137326538366599334",
     "2137217605890879774",
     "2137259341342454061",
-    "2137213340342505605"
+    "2137213340342505605",
+    "2137218751288221816",
+    "2137220310067785803",
+    "2137314400575091064"
   ],
   "title_hashes": [
-    "cd3b60b6b3c8cfa7",
-    "b40f4e10d269fff1",
-    "739bf5aa1c8b451c",
-    "4d7745c99d669986",
-    "5c7bec21efd7b44a",
     "6636e191179de31b",
     "604041af6158d713",
     "0128489e9747cf5d",
@@ -6001,12 +5996,14 @@
     "0fde9e90fd911346",
     "d609720f6fcec43a",
     "84e599119b1a0d2d",
-    "a735e3e2274d1e76"
+    "a735e3e2274d1e76",
+    "cc09ea6d2b140fc0",
+    "db47b061815daf12",
+    "a65689cd15d690f9",
+    "70190000b60ac5da",
+    "42271d91bf7a21ff"
   ],
   "recent_titles": [
-    "The inflation risk the Fed faces in 2027 isn't coming from the labor market. It's coming from the product market. The usual worry is wages: workers are scarce, raises get bigger, companies pass them on.",
-    "Global home prices have fallen YoY for 16 straight quarters after adjusting for inflation. That’s the longest streak since records began in 2008.",
-    "China’s demand for US equities is surging: Chinese investors purchased +$12 billion of US equities in the first 10 months of 2026, on track for their first annual inflow since the Treasury began publishing foreign-flow data in February 2023.",
     "The Chinese are absolute geniuses at making your free time disappear. I downloaded a microdrama app yesterday. I blinked and an hour was gone.",
     "If you’re looking for a platform to research stocks, scan for trade setups, and build your watchlist for 2027, TrendSpider is still running its holiday sale with up to 67% off through Sunday.",
     "Wells Fargo's top software picks for 2027: CrowdStrike $CRWD Anthropic $ANT Oracle $ORCL Tyler Technologies $TYL Via Transportation $VIA",
@@ -6153,6 +6150,9 @@
     "Trump to Republicans on the AI chip bill: \"Why do we want to pick a fight with China, a fight that could end up, literally, in World War III?\" That's from the full text of a message obtained by Axios.",
     "Almost every notable advance of computer science is notable *because* it provides superhuman performance in *some* domains (starting with arithmetics). LLMs are no different.",
     "If the whole JEPA/world model approach had no technical value there would not be 4500 technical papers published on the topic in the last 4.5 years.",
-    "You just understood the motivation behind Hierarchical JEPA."
+    "You just understood the motivation behind Hierarchical JEPA.",
+    "No. That entirely depends on your objectives. If your objective was short term, building useful tools within 2 or 3 years, then yes, LLM was the right bet.",
+    "Some of my friends are betting on this. Good luck to them.",
+    "If he’s genuinely worried, he should veto it."
   ]
 }
