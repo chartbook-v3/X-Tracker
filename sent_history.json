@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129891459189055525",
     "2129893225930576183",
     "2129894139852685432",
     "2129899139286872515",
@@ -2999,11 +2998,10 @@
     "2137284475281105105",
     "2137291303746719837",
     "2137246113111380154",
-    "2137296211153436814"
+    "2137296211153436814",
+    "2137299651623878771"
   ],
   "title_hashes": [
-    "f8242fe0047f8489",
-    "80838b3d0d397401",
     "0ffc2a6511081d09",
     "3028322edaf09137",
     "41d729940d2ff714",
@@ -6001,10 +5999,11 @@
     "cc26191b2ba7b7cd",
     "fd3b9bb0436612a0",
     "802cbe168c1fe8f1",
-    "36995998b3f0cbfd"
+    "36995998b3f0cbfd",
+    "a427e7e65b4457ca",
+    "9f4cf29ad2ce47ba"
   ],
   "recent_titles": [
-    "The 1.8T, currently in RL, will hopefully be around those numbers. The 3.6T, in addition to being double size, has a significantly improved data distribution. 60+ here will be tough, but not impossible.",
     "Elon Musk says SpaceX can now train an AI model twice the size of its upcoming Grok 4.8 in about 20 days.",
     "I think spending Christmas at home running Codex and Claude Code instead of going out is pretty nice in its own way.",
     "Looping performs worse at small scale (too many layers for a small model), but excellent at large scale",
@@ -6153,6 +6152,7 @@
     "Every week I send a letter to tens of thousands of investors covering the most important charts and themes in markets. Join here:",
     "A huge thank you to my beloved Jets! I’ll remember this thrashing of the Patriots for a very long time. #jets @nyjets @Patriots #NYJets",
     "\"Transitory\" and running the economy hot, the \"better to overfill the cup than underfill it\" approach, assumed companies wouldn't turn excess demand into lasting price increases.",
-    "Employment in the US manufacturing sector is recovering: US manufacturing added +13,000 jobs in November, bringing employment in the sector up to 12.69 million, its highest since November 2024."
+    "Employment in the US manufacturing sector is recovering: US manufacturing added +13,000 jobs in November, bringing employment in the sector up to 12.69 million, its highest since November 2024.",
+    "BREAKING: President Trump says the Federal Reserve is “our country’s biggest and most dangerous enemy.” Trump calls on the US to have the “lowest interest rate in the world.”"
   ]
 }
