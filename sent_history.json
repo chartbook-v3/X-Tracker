@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129828326592155869",
     "2129831329193722272",
     "2129832209393570249",
     "2129832787771290080",
@@ -2999,11 +2998,10 @@
     "2137206785924604256",
     "2137248805078839459",
     "2137231600454938783",
-    "2137246025354248476"
+    "2137246025354248476",
+    "2137250911819063730"
   ],
   "title_hashes": [
-    "9c71c87f2e25bb2c",
-    "d9d0cc1eb73958ea",
     "e75305206f5248b8",
     "c54aaf9e1eb4eea3",
     "967930f6d8ce4c60",
@@ -6001,10 +5999,11 @@
     "3b72dd2837d67467",
     "f08f9acca396e86c",
     "befedfedbffce85b",
-    "e43583c130887c5b"
+    "e43583c130887c5b",
+    "3b2d7f4d59e048d6",
+    "c96184d7791e3d11"
   ],
   "recent_titles": [
-    "US regional banks are experiencing historic underperformance: The KBW Regional Banking Index-to-S&P 500 ratio is down to 0.016, its lowest on record. This ratio has halved since the October 2022 bear market low.",
     "Lot of room for improvement here. This is with the smallest unit being BF16.",
     "Average GPU rack power utilization is well above 50% and peaks at ~90% of Nvidia’s MaxP rating. I watch the power fluctuations in real-time on my computer, along with the loss curve progress. Training has massive power fluctuations.",
     "I had no issues with it on my Duo but a lot of folks clearly had problems with it, so deleted it.",
@@ -6153,6 +6152,7 @@
     "Grok @Bot can use Grok Build",
     "$NVDA expects its sales to grow about 75% next fiscal year. That'd be about $740B & make Nvidia the 3rd biggest US company by sales behind only Amazon & Walmart.",
     "Just wait until governments start paying for exclusive frontier cyber arms models as a part of national defense/offense budget. Remember this is an arms race and these models are the modern day nuclear weapons.",
-    "SpaceX is a company (as are the others) that has labs and does a phenomenal amount of research in a wide array of fields. “Lab” is just a subset term."
+    "SpaceX is a company (as are the others) that has labs and does a phenomenal amount of research in a wide array of fields. “Lab” is just a subset term.",
+    "Retail investors have had an exceptionally active year: Retail investors have bought a record +$336.4 billion in US equities in 2026, according to Goldman Sachs estimates."
   ]
 }
