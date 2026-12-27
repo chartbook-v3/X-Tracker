@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2129702152037920902",
-    "2129784742241337647",
     "2129706150035886252",
     "2129780604824854696",
     "2129702711956578534",
@@ -2999,13 +2997,11 @@
     "2137043760143814680",
     "2137056991436538192",
     "2137069071673802935",
-    "2137019865500168443"
+    "2137019865500168443",
+    "2136980791888601206",
+    "2137030334227071057"
   ],
   "title_hashes": [
-    "25b95e55b27eed1a",
-    "9285f8cdf6e1c1e5",
-    "dc71b9ea2dca3910",
-    "a12505934f4bfaf4",
     "99ab312d91682f1f",
     "eb169e95eebe99c2",
     "0af0bd5e11caf08f",
@@ -6001,11 +5997,13 @@
     "8dd97bc8912a5fbe",
     "6b33c4e8647e6c57",
     "b7f709db29f1493b",
-    "fb7b314be2c30115"
+    "fb7b314be2c30115",
+    "50bcca5ed2ba0033",
+    "2f41147165601035",
+    "a0ecb0b464e928e7",
+    "1723969a43c4b216"
   ],
   "recent_titles": [
-    "#SKhynix has reportedly halted new wafer starts for 128-layer #NAND after seven years. The shift toward high-capacity #eSSDs comes as the group’s enterprise SSD revenue jumped 56.1% QoQ in 3Q26. 💡More: 🔗",
-    "Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027",
     "The Antigravity app is now localized in 30 languages.",
     "A browser-based first-person survival game built on Perplexity Computer set in ten interconnected liminal spaces using Three.js.",
     "He’s not the only one. All the bullshit pumpers either blocked me or I block them. I’m for the people and they’re all a bunch of grifters",
@@ -6153,6 +6151,8 @@
     "Grok 4.8 is bearing Neon on several benchmarks, but, if Neon 2 numbers are right, we probably need the 3.6T to match Neon 2",
     "The lil 500B Baby Grok is actually quite awesome. It’s insanely fast!",
     "Just a few days in so far, but the 3.6T will clearly be much better than the 1.8T",
-    "wait I’ve been doing this! my parents had a genealogy book which I’ve taken photos of and ai is properly mapping out and finding related branch points."
+    "wait I’ve been doing this! my parents had a genealogy book which I’ve taken photos of and ai is properly mapping out and finding related branch points.",
+    "Geoff Hinton is not lying. He is intellectually honest. But I do think he is wrong.",
+    "Hilarious. I blocked him years ago and haven't seen any of his posts since then."
   ]
 }
