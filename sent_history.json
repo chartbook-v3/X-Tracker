@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129904129707593971",
     "2129905554047025546",
     "2129841975432298770",
     "2129910151448797670",
@@ -2999,11 +2998,10 @@
     "2137296954497659137",
     "2137298142605578241",
     "2137323864996651187",
-    "2137311189872816288"
+    "2137311189872816288",
+    "2137311776576242000"
   ],
   "title_hashes": [
-    "9536c61ec6ec230f",
-    "29be09980b7bf8c0",
     "a55d2a8d470d6a22",
     "3915c7982eab6f36",
     "e2b3b4a98d034371",
@@ -6001,10 +5999,11 @@
     "199233c0b0c944b0",
     "387ffa37f72184ae",
     "41f4a0b1b5d5d2a8",
-    "e9360b69f8505a64"
+    "e9360b69f8505a64",
+    "3331553b345a825b",
+    "d6731d42161d8001"
   ],
   "recent_titles": [
-    "Where the AI trade goes next year hinges on SpaceX. If SpaceX can sell its massive 10 GW of compute capacity at a premium and sustain that pricing, AI stocks will enter another bull run. The most leveraged play on that upside is SpaceX itself.",
     "You can now talk to your Tesla as if you had a professional chauffeur",
     "The tools of physics can be applied to any arena",
     "This was very difficult. Great work by the SpaceX team.",
@@ -6153,6 +6152,7 @@
     "This is consensus. The durability is what’s doubted.",
     "On popular demand, we’re making DeepSeek Flash and Amazon Ergo free on usage-based pricing when used inside Perplexity Mac/Windows App and CLI for paying subscribers until Jan 31st. This is in addition to the $1000 holiday credits grant.",
     "The Memory Network paper and its follow-ups (Key-Value MN, End-toEnd MN, Recurrent Entity Network) were some of the coolest papers ever.",
-    "I'm not defending myself. I don't need any defending."
+    "I'm not defending myself. I don't need any defending.",
+    "You clearly can't read. I respond to gratuitous insults by followers with blocking. So long."
   ]
 }
