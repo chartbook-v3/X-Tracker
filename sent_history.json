@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129826412575990047",
     "2129822564210155790",
     "2129832781924770281",
     "2129836102353662381",
@@ -2999,11 +2998,10 @@
     "2137221857002590488",
     "2137228080427278817",
     "2137235057404244102",
-    "2137235126262313429"
+    "2137235126262313429",
+    "2137217981189173338"
   ],
   "title_hashes": [
-    "8790561cf4181cae",
-    "4c1c33be079a7b38",
     "66dafda8c3efcfe6",
     "dbf5f1112ed1470c",
     "4caa5e8c0c7ffc43",
@@ -6001,10 +5999,11 @@
     "694ce9ee19c88e6a",
     "d63c1a889cdb322a",
     "b89c743822cc963c",
-    "5e4d3e49151fa9a4"
+    "5e4d3e49151fa9a4",
+    "6f91080fc71e11b6",
+    "085d1b6846286b55"
   ],
   "recent_titles": [
-    "Looks like the active parameters are in the 250B-350B range",
     "I think Robin either won or placed very highly in the Physics Olympiad in China",
     "Yes, but it allows you set effort levels easily and have high outcome separation between them, as you can set k to 1, 2 or however many loops",
     "Kalshi now has pre-IPO perpetual futures on @liquidtrading, trading 24/7 at about a $47 billion valuation Kalshi's valuation is up 20x in 16 months: Jun‘25: $2 billion Oct‘25: $5 billion Dec‘25: $11 billion May‘26: $22 billion Oct‘26: $40 billion",
@@ -6153,6 +6152,7 @@
     "FSD is too paranoid about railway crossings. Fix is in work.",
     "AI that empowers humanity to stay curious and push the frontier",
     "Historically, January has been a strong month for stocks, with tech leading the way: Since 1928, the S&P 500 has gained +1.2% on average in January, the 4th-highest monthly return of the year.",
-    "More than half of AI chips shipped next year could be custom chips like Google's TPU or Amazon's Trainium per forecasts cited by Mizuho. Here's the industry forecast for custom chips' share of AI chips shipped: 2026: 41% 2027: 54% 2028: 55%"
+    "More than half of AI chips shipped next year could be custom chips like Google's TPU or Amazon's Trainium per forecasts cited by Mizuho. Here's the industry forecast for custom chips' share of AI chips shipped: 2026: 41% 2027: 54% 2028: 55%",
+    "Grok 1.8T should be able to whip that out super fast. We are focused tuning the esthetics and realism of sims and games right now."
   ]
 }
