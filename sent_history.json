@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2129814914227449934",
-    "2129829955240624258",
     "2129812176093520298",
     "2129822979412631622",
     "2129826323757502938",
@@ -2999,13 +2997,11 @@
     "2137196896020283527",
     "2137193863131324504",
     "2137197662382576066",
-    "2137212232857711102"
+    "2137212232857711102",
+    "2137219289614602551",
+    "2137219492203630605"
   ],
   "title_hashes": [
-    "9547f7b79419e5a8",
-    "0ed29ae872c4b1a9",
-    "252bb7634500a216",
-    "7213b274d9f761f2",
     "39eaef475ac06671",
     "64f781ccd9052443",
     "6c01d5ca389cfd5f",
@@ -6001,11 +5997,13 @@
     "d35062b282932bc7",
     "729a6f78ae64ff89",
     "e33600be72989cc0",
-    "2af0f98c0746d9ac"
+    "2af0f98c0746d9ac",
+    "4704214d9085aa44",
+    "c99ffed6e2f1a501",
+    "89f42663f2ebe3e9",
+    "7874ac403ac2484f"
   ],
   "recent_titles": [
-    "Kimi K3.2 Flash from @Kimi_Moonshot is live: Moonshot's first Flash model, with 1M context and image and video input, at $0.30/M input and $1.20/M output. Try it:",
-    "An OpenRouter employee asked an agent to compare multiple models on making a Santa animation. Using just the OpenRouter MCP, it tried 13 image and video models, checked every result, ranked them, and let the user make the final call. 2 prompts.",
     "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off.",
     "\"130T tokens\"",
     "A 3D simulation of Arctic wolves to test fur mechanics and physics built by a swarm of Astra 6.3 and Opus 5.6 agents on Perplexity Computer Multiagent mode.",
@@ -6153,6 +6151,8 @@
     "Btw, this also reduces the cybersecurity TAM for frontier labs as well",
     "This is good We are finally getting diamond-copper composite heat sinks, Silicon on diamond wafers, and GaN-on-diamond RF chips, diamond-based power semis",
     "Both need nominal demand, agreed (and this is why both are the Fed's problem). But demand isn't just wages. Wealth matters too.",
-    "Maybe the single most important lesson of history. Especially recent history."
+    "Maybe the single most important lesson of history. Especially recent history.",
+    "Key Events This Week: 1. API Weekly Crude Oil Inventory data - Tuesday 2. December Chicago PMI data - Wednesday 3.",
+    "Meanwhile, today markets will react to what appears to be an escalating situation with Cuba. We just published our weekly outlook for premium members. Since 2020, our calls are up over +516%."
   ]
 }
