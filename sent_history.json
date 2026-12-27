@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129781465747734694",
     "2129799814795923668",
     "2129802884858675520",
     "2129798097878622642",
@@ -2999,11 +2998,10 @@
     "2137121879056122025",
     "2137128662453588287",
     "2137134425234411960",
-    "2137130392251732213"
+    "2137130392251732213",
+    "2137136918387384386"
   ],
   "title_hashes": [
-    "036bd94851991085",
-    "f00e6ec57e287020",
     "32683581f9239f91",
     "59c3a23fd357eda5",
     "e35905a67120bc99",
@@ -6001,10 +5999,11 @@
     "6af2269bc370832a",
     "de2d835658df3013",
     "a6a94b4139db87de",
-    "1a4e9984d323e607"
+    "1a4e9984d323e607",
+    "5c2d6b517034419b",
+    "36d896d6bdf901d2"
   ],
   "recent_titles": [
-    "US semiconductors have experienced an exceptionally volatile year: The Semiconductor Index, SOX, has recorded 33 trading sessions with moves of at least 5% in either direction this year, the highest number since 2002.",
     "Video generation != world model. Sora totally sucked at capturing physics. Sora was cancelled and the group was disbanded.",
     "Modern systems (e.g. for math and coding) use explicit search, which is one of the major redesigns I've been advocating.",
     "Explain to me how you recognize the letter T. Your dog can accomplish complex tasks. Can it explain how it accomplished them?",
@@ -6153,6 +6152,7 @@
     "LOL \"The US led with 1,934, followed by Hong Kong (1,688), mainland China (1,059), Singapore (479), Japan (358), and Germany (314). South Korea ranked seventh with 262.",
     "SK Hynix going with 8-Hi instead of 12-Hi for the world's first mass-produced HBM4E means Rubin Ultra's spec is locked in at 8-Hi. 12-Hi was originally supposed to ramp first and make up most of the volume, not 8-Hi.",
     "THE AVERAGE AMERICAN PACKS 32 HOURS & 25 MINUTES OF ACTIVITY INTO A 24H DAY How? Multitasking. An hour spent cooking while listening to a podcast counts as two hours of activity.",
-    "👀👀👀 This will happen in other fields in 6-12 months"
+    "👀👀👀 This will happen in other fields in 6-12 months",
+    "According to Korean media reports, TSMC is building out the supply chain for CoPoS, its panel-level packaging (PLP) process."
   ]
 }
