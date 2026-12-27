@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129711927203098814",
     "2129714197646938337",
     "2129708850857295989",
     "2129555046144610714",
@@ -2999,11 +2998,10 @@
     "2136899505484443773",
     "2136969159204385104",
     "2136971960081117596",
-    "2136975947819868596"
+    "2136975947819868596",
+    "2136960348385079656"
   ],
   "title_hashes": [
-    "b4d37a5c0ee6508b",
-    "c099726dcb0948ab",
     "e731448db215bb4b",
     "a5eefb2b7297870c",
     "f47aa949d661a72e",
@@ -6001,10 +5999,11 @@
     "22330127c9b965c5",
     "8394fdb7fd8cadc1",
     "07f992bd8c7a743d",
-    "94cbdba0e8f5c6ff"
+    "94cbdba0e8f5c6ff",
+    "6b4439c5f6796e11",
+    "a9c91ea7bfee5ba8"
   ],
   "recent_titles": [
-    "Welcome to the future!",
     "You keep reframing risks Anthropic is taking as part of a broader pattern. There may be some truth to that, and you should write that report.",
     "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.",
     "I have made a number of very precise statements in numerous talks (written on slides) and less technical panels and interviews.",
@@ -6153,6 +6152,7 @@
     "even more behind the scenes:",
     "Goldman is telling you the oil market is priced like the war is over… It's not over...and somebody just started buying oil while the futures market is closed👀🤯",
     "muse video adaptation of the scene",
-    "Nvidia supplier SK Hynix just STARTED mass production of its next AI memory chip called HBM4E. It wasn't due until 2027. HBM4E is over 20% more power efficient than HBM4 & moves over 16 gigabits of data a second per pin."
+    "Nvidia supplier SK Hynix just STARTED mass production of its next AI memory chip called HBM4E. It wasn't due until 2027. HBM4E is over 20% more power efficient than HBM4 & moves over 16 gigabits of data a second per pin.",
+    "New video is up: 📈The Week in Charts - breaking down the most important charts and themes in markets..."
   ]
 }
