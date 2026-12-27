@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129713386946773207",
     "2129472792865493503",
     "2129733965498167425",
     "2129732693239984165",
@@ -2999,11 +2998,10 @@
     "2136982551881527329",
     "2136902630375096511",
     "2136994540103827912",
-    "2136999973866897692"
+    "2136999973866897692",
+    "2136999706479993236"
   ],
   "title_hashes": [
-    "bbca6b60edb5ee83",
-    "25a5bcec6372ab32",
     "8c8b5f9917083201",
     "48071535f18d9b99",
     "f7ec793b1d938462",
@@ -6001,10 +5999,11 @@
     "6101fe83ea5861f9",
     "ac19366f99baf59a",
     "ec6107e50517d6fa",
-    "d7eafb23a83a2b04"
+    "d7eafb23a83a2b04",
+    "62e8db59d3705cd3",
+    "d2fec605fddcb11c"
   ],
   "recent_titles": [
-    "A holiday surprise is waiting in the Antigravity app ✨",
     "New 🎁: The OpenRouter MCP now renders video, images, audio, and async jobs inline in Claude, Ori, and other MCP clients. Ask for a clip and it plays right in the chat, built on MCP Apps.",
     "You can code with Amazon Ergo on Perplexity Mac App / CLI. It is America's best open-weight model, and pretty good for cyber workflows. Give it a shot!",
     "The Unshredding Benchmark",
@@ -6153,6 +6152,7 @@
     "damn this is pretty good when can you interview?",
     "Taiwan is to the AI infra buildout as Shenzen was to the mobile/CE buildout.",
     "Good, we are trying to make sure that you see content proportionate to how interested you are in it, rather than how broadly popular it is",
-    "All high-performance software at SpaceX and Tesla is C/C++. Some Rust here and there."
+    "All high-performance software at SpaceX and Tesla is C/C++. Some Rust here and there.",
+    "NYT is pure woke propaganda. Stopped being credible a long time ago."
   ]
 }
