@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2129846799888458094",
-    "2129847127572459649",
     "2129828326592155869",
     "2129831329193722272",
     "2129832209393570249",
@@ -2999,13 +2997,11 @@
     "2137244055805554975",
     "2137246492700094800",
     "2137206785924604256",
-    "2137248805078839459"
+    "2137248805078839459",
+    "2137231600454938783",
+    "2137246025354248476"
   ],
   "title_hashes": [
-    "e6ff84bce286632a",
-    "2be10ca3c44da1f4",
-    "732e7785832b212e",
-    "3dd5cc59b5b131aa",
     "9c71c87f2e25bb2c",
     "d9d0cc1eb73958ea",
     "e75305206f5248b8",
@@ -6001,11 +5997,13 @@
     "3d74531de9612dd2",
     "4a3f6fe45ad4e9b6",
     "deaed1ad3f1ff713",
-    "82d1490b84f3d82a"
+    "82d1490b84f3d82a",
+    "3b72dd2837d67467",
+    "f08f9acca396e86c",
+    "befedfedbffce85b",
+    "e43583c130887c5b"
   ],
   "recent_titles": [
-    "create with Astra:",
-    "12 days of Astra:",
     "US regional banks are experiencing historic underperformance: The KBW Regional Banking Index-to-S&P 500 ratio is down to 0.016, its lowest on record. This ratio has halved since the October 2022 bear market low.",
     "Lot of room for improvement here. This is with the smallest unit being BF16.",
     "Average GPU rack power utilization is well above 50% and peaks at ~90% of Nvidia’s MaxP rating. I watch the power fluctuations in real-time on my computer, along with the loss curve progress. Training has massive power fluctuations.",
@@ -6153,6 +6151,8 @@
     "That account is posting a known-false, fake analysis, which has already been refuted",
     "It’s not unreasonable to think the labs could capture $100b or more annually from governments national defense budgets.",
     "Grok @Bot can use Grok Build",
-    "$NVDA expects its sales to grow about 75% next fiscal year. That'd be about $740B & make Nvidia the 3rd biggest US company by sales behind only Amazon & Walmart."
+    "$NVDA expects its sales to grow about 75% next fiscal year. That'd be about $740B & make Nvidia the 3rd biggest US company by sales behind only Amazon & Walmart.",
+    "Just wait until governments start paying for exclusive frontier cyber arms models as a part of national defense/offense budget. Remember this is an arms race and these models are the modern day nuclear weapons.",
+    "SpaceX is a company (as are the others) that has labs and does a phenomenal amount of research in a wide array of fields. “Lab” is just a subset term."
   ]
 }
