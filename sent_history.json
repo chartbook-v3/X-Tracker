@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130024472421781795",
     "2130031327235977327",
     "2130040018874085800",
     "2130040419996340275",
@@ -2999,10 +2998,10 @@
     "2137498821433479481",
     "2137500648963014705",
     "2137501629247308193",
-    "2137500864239804878"
+    "2137500864239804878",
+    "2137503871375458731"
   ],
   "title_hashes": [
-    "456d45d4e1643026",
     "363100b3c144d65b",
     "697964e09e4f60a1",
     "b52a2ac6da9cc86e",
@@ -6001,10 +6000,10 @@
     "36131c9e7a331a89",
     "1c677720ba9e8f8f",
     "b78348f24401fb97",
-    "c9d2ffe4aeb1546c"
+    "c9d2ffe4aeb1546c",
+    "d28a6c73e46c3ace"
   ],
   "recent_titles": [
-    "New video is up: 📈The Week in Charts - breaking down the most important charts and themes in markets...",
     "More on SK Hynix's HBM4E: - Big Tech customers are already testing it - It's the 8 layer 32GB version SK Hynix says customers want most - Nvidia has looked at 8 layer HBM4E for its Rubin Ultra chip per TrendForce - Samsung plans to start making its own in t",
     "US information sector hiring is accelerating: The information hires rate jumped +0.7 percentage points in October, to 4.1%, its highest since June 2022.",
     "damn this is pretty good when can you interview?",
@@ -6153,6 +6152,7 @@
     "OPENAI EXPECTS ADS TO COVER THE COST OF ALL ITS FREE USERS IN 2027: FT",
     "China's 🇨🇳 biggest banks plan to RAISE cybersecurity spending by 10% to 15% in 2027 over fears of AI hacking. ICBC, Agricultural Bank & China Construction Bank will test encryption built to survive quantum computers.",
     "Anthropic $ANT admits it ran a hidden check on some Claude Desktop users' computers.",
-    "Very interesting Testing has been a bottleneck for Nvidia since GB200s They have reorganized their SLT team"
+    "Very interesting Testing has been a bottleneck for Nvidia since GB200s They have reorganized their SLT team",
+    "UBS thinks Micron $MU could buy back about 40% of its own stock by the end of 2028. That'd be about $344 billion at Thursday's price."
   ]
 }
