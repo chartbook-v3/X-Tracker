@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130324053189669085",
-    "2130329900636602497",
     "2130331586524819547",
     "2130332001689292905",
     "2130331728547828037",
@@ -2999,12 +2997,11 @@
     "2137647296300847401",
     "2137644769333719261",
     "2137666170870493460",
-    "2137566118927556966"
+    "2137566118927556966",
+    "2137616447778013434",
+    "2137659072765911178"
   ],
   "title_hashes": [
-    "d0ee2d5fbe93bb5f",
-    "0a82ea289183f596",
-    "f1f0c5180511a6d6",
     "fb7f4535824bd50c",
     "e0dba5dcca40e3ad",
     "98c5e8c149662fa6",
@@ -6001,11 +5998,12 @@
     "c1a2c59fa56c5b78",
     "a96e8da0c0ff54d2",
     "e570bd7848273306",
-    "f8862cad24068ae4"
+    "f8862cad24068ae4",
+    "09eb2373d47d885c",
+    "b5fbe45757185263",
+    "659691c572d804ce"
   ],
   "recent_titles": [
-    "What are you building with Gemini this holiday season?",
-    "Amazing Buffett and Munger archive by @shaneparrish (built with Perplexity Computer).",
     "Just clamping down on rare earths would collapse US technology and is all China needs to do.",
     "Every week I send a letter to tens of thousands of investors covering the most important charts and themes in markets. Join here:",
     "A huge thank you to my beloved Jets! I’ll remember this thrashing of the Patriots for a very long time. #jets @nyjets @Patriots #NYJets",
@@ -6153,6 +6151,8 @@
     "Microsoft, which likely accounts for about a third of CoreWeave's revenue, may have the strongest reason to buy the AI cloud provider.",
     "The rerating has begun… Full note:",
     "BREAKING: US workers under 25 now allocate a record 90% of their retirement portfolios to stocks, the highest proportion of any age group. This allocation has increased +33 percentage points since 2005.",
-    "Ha, clever. If companies didn't get greedier, then they became more able to act on the same motive. Which is an expectations story."
+    "Ha, clever. If companies didn't get greedier, then they became more able to act on the same motive. Which is an expectations story.",
+    "Yes, that's where I was headed as well. If firms only learned demand was less elastic than they thought, perhaps that's a one-time move in markups.",
+    "Share what you are building below!"
   ]
 }
