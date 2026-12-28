@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130308815035789454",
-    "2130324690472448230",
     "2130330513319612623",
     "2130324053189669085",
     "2130329900636602497",
@@ -2999,13 +2997,11 @@
     "2137643265654755385",
     "2137648334487838974",
     "2137651935050125791",
-    "2137647296300847401"
+    "2137647296300847401",
+    "2137644769333719261",
+    "2137666170870493460"
   ],
   "title_hashes": [
-    "6af6196fb0b3e8be",
-    "e0287bd96958a10c",
-    "c37489db5233ae8d",
-    "12e7f9be15a97605",
     "036b060e654f1e26",
     "6aae4cd57b28a4c8",
     "d0ee2d5fbe93bb5f",
@@ -6001,11 +5997,13 @@
     "1c1e824533a0b5d7",
     "5ecb78e4bb767bf6",
     "def3dbdef659af89",
-    "f378c4ed4ac0fc70"
+    "f378c4ed4ac0fc70",
+    "02231f0ea1f85233",
+    "c54eb7ccf1708a17",
+    "c1a2c59fa56c5b78",
+    "a96e8da0c0ff54d2"
   ],
   "recent_titles": [
-    "Crazy to see Carmel by the sea beach like this.",
-    "Refining my point here, the analysis needed is trying to anticipate where conviction on “durability” falls. I have a few names / themes in mind for reports in early 2027.",
     "Market breadth is improving sharply: The proportion of S&P 500 stocks trading above their 50-day moving average surged +10 percentage points last week, to 52%, the highest reading since December 10th.",
     "What are you building with Gemini this holiday season?",
     "Amazing Buffett and Munger archive by @shaneparrish (built with Perplexity Computer).",
@@ -6153,6 +6151,8 @@
     "Some optical module makers have reportedly RAISED prices by 25% to 30% on 1.6T modules & 10% on 800G modules due to a shortage of DSP chips, per Shanghai Securities News. $MRVL has 60% to 70% of the high-end DSP market.",
     "Bill Gates quietly put more than $10 billion into a new nonprofit last year that can be more active in politics than the Gates Foundation, per Bloomberg. It's called Gates Global Philanthropy.",
     "AI-powered cyber threats are accelerating at an unprecedented pace: In November, CrowdStrike detected 91 times as many AI-assisted cyber intrusions as it did in July.",
-    "Microsoft, which likely accounts for about a third of CoreWeave's revenue, may have the strongest reason to buy the AI cloud provider."
+    "Microsoft, which likely accounts for about a third of CoreWeave's revenue, may have the strongest reason to buy the AI cloud provider.",
+    "The rerating has begun… Full note:",
+    "BREAKING: US workers under 25 now allocate a record 90% of their retirement portfolios to stocks, the highest proportion of any age group. This allocation has increased +33 percentage points since 2005."
   ]
 }
