@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130330513319612623",
     "2130324053189669085",
     "2130329900636602497",
     "2130331586524819547",
@@ -2999,11 +2998,10 @@
     "2137651935050125791",
     "2137647296300847401",
     "2137644769333719261",
-    "2137666170870493460"
+    "2137666170870493460",
+    "2137566118927556966"
   ],
   "title_hashes": [
-    "036b060e654f1e26",
-    "6aae4cd57b28a4c8",
     "d0ee2d5fbe93bb5f",
     "0a82ea289183f596",
     "f1f0c5180511a6d6",
@@ -6001,10 +5999,11 @@
     "02231f0ea1f85233",
     "c54eb7ccf1708a17",
     "c1a2c59fa56c5b78",
-    "a96e8da0c0ff54d2"
+    "a96e8da0c0ff54d2",
+    "e570bd7848273306",
+    "f8862cad24068ae4"
   ],
   "recent_titles": [
-    "Market breadth is improving sharply: The proportion of S&P 500 stocks trading above their 50-day moving average surged +10 percentage points last week, to 52%, the highest reading since December 10th.",
     "What are you building with Gemini this holiday season?",
     "Amazing Buffett and Munger archive by @shaneparrish (built with Perplexity Computer).",
     "Just clamping down on rare earths would collapse US technology and is all China needs to do.",
@@ -6153,6 +6152,7 @@
     "AI-powered cyber threats are accelerating at an unprecedented pace: In November, CrowdStrike detected 91 times as many AI-assisted cyber intrusions as it did in July.",
     "Microsoft, which likely accounts for about a third of CoreWeave's revenue, may have the strongest reason to buy the AI cloud provider.",
     "The rerating has begun… Full note:",
-    "BREAKING: US workers under 25 now allocate a record 90% of their retirement portfolios to stocks, the highest proportion of any age group. This allocation has increased +33 percentage points since 2005."
+    "BREAKING: US workers under 25 now allocate a record 90% of their retirement portfolios to stocks, the highest proportion of any age group. This allocation has increased +33 percentage points since 2005.",
+    "Ha, clever. If companies didn't get greedier, then they became more able to act on the same motive. Which is an expectations story."
   ]
 }
