@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130062248915988975",
     "2130062595403190286",
     "2130067349143191600",
     "2130067420320559382",
@@ -2999,11 +2998,10 @@
     "2137526573448253919",
     "2137518945284628788",
     "2137534003007647905",
-    "2137538405051535698"
+    "2137538405051535698",
+    "2137540498076447068"
   ],
   "title_hashes": [
-    "681478de9dd06c7e",
-    "1a3a473cd97a947c",
     "c994ed66b62f3774",
     "10a75a5360faa0b8",
     "79228374806c1129",
@@ -6001,10 +5999,11 @@
     "f9156df8a16fdeb1",
     "3639f840b5915e18",
     "ba8a621a54a037cd",
-    "05e3e5164114bdf0"
+    "05e3e5164114bdf0",
+    "e86c0205df49d775",
+    "2d0796882d80c11f"
   ],
   "recent_titles": [
-    "5 months ago…",
     "Before the pandemic, market power showed up as the \"Amazon effect,\" holding prices down. The trouble with greedflation is that it explains why prices might be high, not why they keep rising.",
     "Progress in open-source AI will slow down. The very idea that open-source models will narrow the gap with closed-source models is distinctly Chinese.",
     "Yes, it's either an expectations have moved up argument or an aggregate demand is running in excess of supply.",
@@ -6153,6 +6152,7 @@
     "#CES 2027 is almost here, and Jensen Huang, Lisa Su and Lip-Bu Tan are all expected in Las Vegas.",
     "On the policy front, the U.S. chip export control bill is set to become law on Jan 1 without Trump’s signature. Full read: Weekly Radar 016 🔗 (2/2)",
     "While on currencies, the yen is currently the most vulnerable G7 currency, especially as it approaches 163 per dollar.",
-    "Starship will enable radical breakthroughs in understanding the universe. The instruments that we can build on Earth are tiny and muddied by the atmosphere and noise of civilization, compared to what can be done in the vast, quiet clarity of space."
+    "Starship will enable radical breakthroughs in understanding the universe. The instruments that we can build on Earth are tiny and muddied by the atmosphere and noise of civilization, compared to what can be done in the vast, quiet clarity of space.",
+    "SpaceX alone could add 10 gigawatts of data center capacity next year per Jefferies. That's about 37% of the 27 gigawatts expected across the whole US. Jefferies sees $SPCX spending $1.5 trillion from 2027 to 2030."
   ]
 }
