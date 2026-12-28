@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2129955879298675145",
-    "2129954213908123948",
-    "2129805609218515324",
     "2129806397177294956",
     "2129878742524658070",
     "2129908807195115724",
@@ -2999,13 +2996,12 @@
     "2137345946560471497",
     "2137351904493801804",
     "2137356588222460088",
-    "2137355952680522224"
+    "2137355952680522224",
+    "2137360386756108731",
+    "2137356593087877282",
+    "2137357090846916942"
   ],
   "title_hashes": [
-    "cdf4b606b61a603f",
-    "f210db2a32ddf99d",
-    "c2704d6843dbed4a",
-    "b0ee36eb19bdc71a",
     "42782b66036955c6",
     "a9094243eb858e4e",
     "567e58b6248afcdf",
@@ -6001,11 +5997,13 @@
     "b2ef0ef620aab8f5",
     "9d857e33f1316e69",
     "587ee532c83188f8",
-    "42d09b595dbfdcf0"
+    "42d09b595dbfdcf0",
+    "232a8df23740d3b5",
+    "e9dd7776cd3af6ea",
+    "64add77198396417",
+    "60e2fbc0b7ef5fb4"
   ],
   "recent_titles": [
-    "Try the latest Tesla self-driving software!",
-    "Was reading back through this report. Pretty incredible things happening, in amongst all the scary stuff.",
     "We’re running the GPUs much closer to peak utilization than “MFU” would suggest. You literally cannot hit sustained 100% MFU, as the denominator is impossibly high.",
     "Happy holidays to everyone still building. Ship full-stack web apps straight from Antigravity to a live .cloud.run URL, with native Google Cloud hosting, Firestore, and auth handled for you.",
     "The ERP software (Kingdee and Yonyou) used by these payment firms got compromised",
@@ -6153,6 +6151,8 @@
     "Banger. Great read. Highly recommend 👍🏻👍🏻",
     "Samsung's chip division was reportedly HACKED through a supplier. The hacker had access for 53 hours & took 1,625 records like phone numbers of employees & executives. Regulators are investigating per Seoul Economic Daily.",
     "Go behind the scenes on how we designed the Google Antigravity mobile app for Android and iOS. When agents take on longer tasks, you shouldn't have to stay tied to your desk just to unblock a run or review progress.",
-    "Goldman says the risk/reward on $SPCX is now 5 to 1 with a $245 target...and people are still selling it. SpaceX just caught the ENTIRE rocket, booster and ship, first time anyone has ever done it…"
+    "Goldman says the risk/reward on $SPCX is now 5 to 1 with a $245 target...and people are still selling it. SpaceX just caught the ENTIRE rocket, booster and ship, first time anyone has ever done it…",
+    "US retirement savings are increasingly concentrated in equities: Equities now account for 76% of total US 401(k) assets, their highest proportion in at least 10 years. This proportion has increased +4 percentage points since 2020.",
+    "💯 Btw, she still runs NPR, National Propaganda Radio"
   ]
 }
