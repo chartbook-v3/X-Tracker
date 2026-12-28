@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130064779649913055",
-    "2130064463353319486",
     "2130154867347902779",
     "2130157468596760762",
     "2130152227465740633",
@@ -2999,13 +2997,11 @@
     "2137586762100748749",
     "2137586918258831767",
     "2137585642984870162",
-    "2137437198291255308"
+    "2137437198291255308",
+    "2137518944898707725",
+    "2137594581730419044"
   ],
   "title_hashes": [
-    "be0c0b552b6dca0c",
-    "20f5dccdf7223da2",
-    "0ed77c079ae400db",
-    "6ff6f1afc7cdd99c",
     "5eb0a74a6dff6c21",
     "08405a78917cab91",
     "31abf564b7fc077e",
@@ -6001,11 +5997,13 @@
     "5a04cbbc1c8edccb",
     "3ab3c85b31d67cbb",
     "02723f0cebe68b37",
-    "1f74fe95fd6b5230"
+    "1f74fe95fd6b5230",
+    "12c5e95cc5696e4a",
+    "52fe4ba1eb893ea3",
+    "6e288467f3d7fcfe",
+    "29feb2e9ddffaf87"
   ],
   "recent_titles": [
-    "Meanwhile, today markets will react to what appears to be an escalating situation with Cuba. We just published our weekly outlook for premium members. Since 2020, our calls are up over +516%.",
-    "S.6088 suggests there may be less room for the TACO trade on US export controls targeting China over the next two years than in the past two.",
     "Starlink gives you high bandwidth and lowest latency in the most remote regions of Earth",
     "FSD is too paranoid about railway crossings. Fix is in work.",
     "AI that empowers humanity to stay curious and push the frontier",
@@ -6153,6 +6151,8 @@
     "There will come a point, in about 3 or 4 years, when Starship delivers more payload to orbit in a day than the rest of Earth does in a year",
     "Our ranking of the best new tech and business podcasts of 2026 mostly skips shows hosted by VCs and CEOs.",
     "The academic world is mostly filled with irrelevant papers, only sometimes with fraud",
-    "using skydive is living in the future"
+    "using skydive is living in the future",
+    "After three consecutive weeks of shortening, DRAM lead times hold at 14 weeks. Attention now turns to early pricing signals for 1Q27. All seven component statuses and lead times are unchanged this week.",
+    "As Congress sends President Trump new bills targeting Chinese cars and chips, U.S. robot and drone startups could be caught in the crossfire if Beijing retaliates."
   ]
 }
