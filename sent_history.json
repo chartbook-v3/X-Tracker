@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130107378624504318",
     "2130114071387369931",
     "2130136492358201712",
     "2130122440768733588",
@@ -2999,10 +2998,10 @@
     "2137566376349020489",
     "2137579105835241747",
     "2137579463302914134",
-    "2137581132069699832"
+    "2137581132069699832",
+    "2137586762100748749"
   ],
   "title_hashes": [
-    "f6ac15bde1fdf40f",
     "036afb350dc5d6f1",
     "f68fbb9faf169f4a",
     "a7f18685bac989cf",
@@ -6001,10 +6000,10 @@
     "40b9779f060f9a50",
     "a0edbbad2f568c3a",
     "1402f5ec46a61775",
-    "5c372798d40f86b5"
+    "5c372798d40f86b5",
+    "48335dee918eb72b"
   ],
   "recent_titles": [
-    "This is good We are finally getting diamond-copper composite heat sinks, Silicon on diamond wafers, and GaN-on-diamond RF chips, diamond-based power semis",
     "Both need nominal demand, agreed (and this is why both are the Fed's problem). But demand isn't just wages. Wealth matters too.",
     "Maybe the single most important lesson of history. Especially recent history.",
     "Key Events This Week: 1. API Weekly Crude Oil Inventory data - Tuesday 2. December Chicago PMI data - Wednesday 3.",
@@ -6153,6 +6152,7 @@
     "\"450k TPS/MW in CY26 to ~1.8M TPS/MW\" LOL These numbers are way off (too low)",
     "Cerebras $CBRS is down 9% since news broke of a lawsuit claiming its giant wafer-scale AI chips wear out much faster than investors were told. The proposed class action says Cerebras' IPO filing overstated the useful life of that hardware.",
     "6th Gen AMD EPYC Server CPUs are designed to help enterprises modernize and build efficient agentic AI stacks.",
-    "Big photon counters on the backside of the Moon (shielded from Earth transmissions) would tell us a lot"
+    "Big photon counters on the backside of the Moon (shielded from Earth transmissions) would tell us a lot",
+    "There will come a point, in about 3 or 4 years, when Starship delivers more payload to orbit in a day than the rest of Earth does in a year"
   ]
 }
