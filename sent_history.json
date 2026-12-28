@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130063333436891139",
     "2130061663785402705",
     "2130083424421765457",
     "2130087013688787040",
@@ -2999,11 +2998,10 @@
     "2137543141351886950",
     "2137547744210538758",
     "2137547277103464677",
-    "2137549827391332805"
+    "2137549827391332805",
+    "2137550391672025554"
   ],
   "title_hashes": [
-    "3e263db8b8869f22",
-    "53b005740174855b",
     "c411e67ad4e0a22f",
     "436fdb113aaee15b",
     "1c150c7fbdea9641",
@@ -6001,10 +5999,11 @@
     "18baf9493115ab79",
     "597a2f5a7f0ed0b0",
     "520450ff2f44caaa",
-    "aff240007aab0d86"
+    "aff240007aab0d86",
+    "be92fd71f58aa3eb",
+    "dfb4748673b6a023"
   ],
   "recent_titles": [
-    "Grok 4.8 is bearing Neon on several benchmarks, but, if Neon 2 numbers are right, we probably need the 3.6T to match Neon 2",
     "The lil 500B Baby Grok is actually quite awesome. It’s insanely fast!",
     "Just a few days in so far, but the 3.6T will clearly be much better than the 1.8T",
     "wait I’ve been doing this! my parents had a genealogy book which I’ve taken photos of and ai is properly mapping out and finding related branch points.",
@@ -6153,6 +6152,7 @@
     "Super intelligences on opposite sides of Earth will do exaflops of compute in the time it takes for light to travel back and forth",
     "THE US JUST TOOK MICRON'S $MU BIGGEST CHINESE RIVAL CXMT 🇨🇳 OFF ITS LIST OF CHINESE MILITARY COMPANIES",
     "AFAIK, Facebook/Meta never did anything this egregious",
-    "Here's the Pentagon's official notice removing CXMT from the list:"
+    "Here's the Pentagon's official notice removing CXMT from the list:",
+    "Backdooring Jensen was just the side quest for Anthropic The main quest has always been backdooring every Claude user"
   ]
 }
