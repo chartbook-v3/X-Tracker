@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130307993749086612",
     "2130308947676442708",
     "2130306018362224862",
     "2130322321051185237",
@@ -2999,11 +2998,10 @@
     "2137635018843603293",
     "2137635739672465461",
     "2137637943837933782",
-    "2137639803487129832"
+    "2137639803487129832",
+    "2137643265654755385"
   ],
   "title_hashes": [
-    "f83f1f7702639990",
-    "bf9a527c94d535dd",
     "c56b7c8988a13428",
     "390cc37141645d33",
     "8454dc178b1d631f",
@@ -6001,10 +5999,11 @@
     "39e7b29ced2008fb",
     "d1d7ecbc51b6c5a7",
     "6c0d78fa1d098697",
-    "de01857ede3fb738"
+    "de01857ede3fb738",
+    "f21c837322916230",
+    "166b15d907a08b15"
   ],
   "recent_titles": [
-    "Microsoft $MSFT CEO Satya Nadella says he sometimes catches himself \"wondering whether any of this [AI] will actually leave people better off\"",
     "Note: this post is from October 2023.",
     "By any objective measure, Anthropic is the riskiest superintelligence company.",
     "That escalated too quickly...",
@@ -6153,6 +6152,7 @@
     "i’ve been programming for almost 20 years, but never actually built an iOS app. just built my first one today from my phone. building has never been this accessible.",
     "Michael Burry On his reputation: \"I am now a meme for the number of times I have called a crash. I have become the boy who cried wolf\"",
     "Michael Burry says the AI bubble \"has been busted\" but he's waiting to short more AI stocks; \"I feel like it could go back up near the top or even potentially make a new top.",
-    "Exclusive: Fluidstack, the startup Anthropic picked for a $50 billion data center buildout, is watching key partners sign deals with Anthropic that leave it out."
+    "Exclusive: Fluidstack, the startup Anthropic picked for a $50 billion data center buildout, is watching key partners sign deals with Anthropic that leave it out.",
+    "Some optical module makers have reportedly RAISED prices by 25% to 30% on 1.6T modules & 10% on 800G modules due to a shortage of DSP chips, per Shanghai Securities News. $MRVL has 60% to 70% of the high-end DSP market."
   ]
 }
