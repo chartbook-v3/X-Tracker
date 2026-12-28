@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130154867347902779",
-    "2130157468596760762",
     "2130152227465740633",
     "2130159198042481128",
     "2130168905188376904",
@@ -2999,11 +2997,11 @@
     "2137585642984870162",
     "2137437198291255308",
     "2137518944898707725",
-    "2137594581730419044"
+    "2137594581730419044",
+    "2137588295844724869",
+    "2137597665873690780"
   ],
   "title_hashes": [
-    "5eb0a74a6dff6c21",
-    "08405a78917cab91",
     "31abf564b7fc077e",
     "1df08da4f823b317",
     "fdcdb6acc86bc062",
@@ -6001,10 +5999,11 @@
     "12c5e95cc5696e4a",
     "52fe4ba1eb893ea3",
     "6e288467f3d7fcfe",
-    "29feb2e9ddffaf87"
+    "29feb2e9ddffaf87",
+    "d56f1b93c510dcd0",
+    "b5a10186f05004d3"
   ],
   "recent_titles": [
-    "Starlink gives you high bandwidth and lowest latency in the most remote regions of Earth",
     "FSD is too paranoid about railway crossings. Fix is in work.",
     "AI that empowers humanity to stay curious and push the frontier",
     "Historically, January has been a strong month for stocks, with tech leading the way: Since 1928, the S&P 500 has gained +1.2% on average in January, the 4th-highest monthly return of the year.",
@@ -6153,6 +6152,7 @@
     "The academic world is mostly filled with irrelevant papers, only sometimes with fraud",
     "using skydive is living in the future",
     "After three consecutive weeks of shortening, DRAM lead times hold at 14 weeks. Attention now turns to early pricing signals for 1Q27. All seven component statuses and lead times are unchanged this week.",
-    "As Congress sends President Trump new bills targeting Chinese cars and chips, U.S. robot and drone startups could be caught in the crossfire if Beijing retaliates."
+    "As Congress sends President Trump new bills targeting Chinese cars and chips, U.S. robot and drone startups could be caught in the crossfire if Beijing retaliates.",
+    "BREAKING: US natural gas prices collapse over -15% today amid unusually warm winter weather. Natural gas prices are now on track for their biggest one-day decline since January 28th."
   ]
 }
