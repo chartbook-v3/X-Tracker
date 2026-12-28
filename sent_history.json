@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129955877834916227",
     "2129955879298675145",
     "2129954213908123948",
     "2129805609218515324",
@@ -2999,11 +2998,10 @@
     "2137349327723130918",
     "2137345946560471497",
     "2137351904493801804",
-    "2137356588222460088"
+    "2137356588222460088",
+    "2137355952680522224"
   ],
   "title_hashes": [
-    "898448a395f07ef9",
-    "cc583b553c5ad146",
     "cdf4b606b61a603f",
     "f210db2a32ddf99d",
     "c2704d6843dbed4a",
@@ -6001,10 +5999,11 @@
     "b67742b70f809535",
     "65a90c5784762be0",
     "b2ef0ef620aab8f5",
-    "9d857e33f1316e69"
+    "9d857e33f1316e69",
+    "587ee532c83188f8",
+    "42d09b595dbfdcf0"
   ],
   "recent_titles": [
-    "Use your Grok @Bot like a team of employees with specific roles",
     "Try the latest Tesla self-driving software!",
     "Was reading back through this report. Pretty incredible things happening, in amongst all the scary stuff.",
     "We’re running the GPUs much closer to peak utilization than “MFU” would suggest. You literally cannot hit sustained 100% MFU, as the denominator is impossibly high.",
@@ -6153,6 +6152,7 @@
     "4 of the biggest AI labs released 27 new versions of their models in 2026. OpenAI: 8, from GPT-5.3 to GPT-6.3 Anthropic: 8, from Claude 4.6 to 5.6 Google: 6, from Gemini 3.1 to 4 xAI: 5, from Grok 4.20 to 4.7",
     "Banger. Great read. Highly recommend 👍🏻👍🏻",
     "Samsung's chip division was reportedly HACKED through a supplier. The hacker had access for 53 hours & took 1,625 records like phone numbers of employees & executives. Regulators are investigating per Seoul Economic Daily.",
-    "Go behind the scenes on how we designed the Google Antigravity mobile app for Android and iOS. When agents take on longer tasks, you shouldn't have to stay tied to your desk just to unblock a run or review progress."
+    "Go behind the scenes on how we designed the Google Antigravity mobile app for Android and iOS. When agents take on longer tasks, you shouldn't have to stay tied to your desk just to unblock a run or review progress.",
+    "Goldman says the risk/reward on $SPCX is now 5 to 1 with a $245 target...and people are still selling it. SpaceX just caught the ENTIRE rocket, booster and ship, first time anyone has ever done it…"
   ]
 }
