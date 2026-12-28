@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130096982199083183",
-    "2130078134372557147",
     "2130110790514749931",
     "2130113753891094576",
     "2130094726804340755",
@@ -2999,13 +2997,11 @@
     "2137543214689132604",
     "2137458031072034934",
     "2137564295676182715",
-    "2137543430750224645"
+    "2137543430750224645",
+    "2137572063263039555",
+    "2137572100215099544"
   ],
   "title_hashes": [
-    "86c043e51dfc12af",
-    "6425b6234354b78a",
-    "f39797463899315d",
-    "a27da585a5f62e46",
     "9fea978cd4b62ffa",
     "09dbbd4346ba6233",
     "50104727c4c1f2c2",
@@ -6001,11 +5997,13 @@
     "ccf5291875956998",
     "e144b743d3bdb043",
     "d5e863955f308222",
-    "8d1c37a51f30cf7a"
+    "8d1c37a51f30cf7a",
+    "5cde2373c64d681e",
+    "3fbe123aee6ca227",
+    "d91d990ada59cc61",
+    "9c4e7e977547c1a7"
   ],
   "recent_titles": [
-    "👀👀👀 This will happen in other fields in 6-12 months",
-    "According to Korean media reports, TSMC is building out the supply chain for CoPoS, its panel-level packaging (PLP) process.",
     "The S&P 500's best & worst stocks of 2026 with 4 trading days left: Best: Moderna: +751% Sandisk: +195% Dell: +194% Palo Alto: +172% Okta: +167% Worst: FICO: -62% FIS: -62% Intuit: -57% Coinbase: -55% Lululemon: -54%",
     "Very interesting bear case for cybersecurity firms Anthropic/OAI are patching bugs in open-source software through OSS scanner/Patch the Planet Anthropic has released Rattle for writing memory-safe, formally verified code so that all new software is bug-free",
     "We would love to help. @cameronstow @jeffgrimes9",
@@ -6153,6 +6151,8 @@
     "\"so many people tried and couldn't get it to work\" is exactly what happened with neural nets and deep learning. And look where we are now. You can always do",
     "how many countries does this man have to bomb before somebody gives him that damn peace prize??",
     "BREAKING: President Trump warns Cuba that if it retaliates against this morning’s US strikes, it will be met by “a force like never before.” “I want to be very clear to the Cuban regime, the most foolish thing they can do is attempt to retaliate,” Trump says.",
-    "I never said what you think I said."
+    "I never said what you think I said.",
+    "BREAKING: US oil prices fall below $80/barrel after US strikes on Cuba. This puts oil prices down -33% since the Iran War's peak.",
+    "TRUMP ON CUBA: • \"We may go all the way\" • The military objective \"has been accomplished\" • Talks are happening \"right now\" • He'll give them \"a short period of time, but then we're going to act\" • If Cuba retaliates it'll face \"a force like they've never seen\""
   ]
 }
