@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130127582846685638",
     "2130113354186563923",
     "2130107378624504318",
     "2130114071387369931",
@@ -2999,11 +2998,10 @@
     "2137573556330623128",
     "2137564730906509541",
     "2137566376349020489",
-    "2137579105835241747"
+    "2137579105835241747",
+    "2137579463302914134"
   ],
   "title_hashes": [
-    "df5b7acecf85dbe2",
-    "857598dcb7848764",
     "089a3fecb1337414",
     "f6ac15bde1fdf40f",
     "036afb350dc5d6f1",
@@ -6001,10 +5999,11 @@
     "5288c18fbe3fe1a6",
     "43ec09cabfbf6234",
     "8f54bc2629d92007",
-    "40b9779f060f9a50"
+    "40b9779f060f9a50",
+    "a0edbbad2f568c3a",
+    "1402f5ec46a61775"
   ],
   "recent_titles": [
-    "Leopold Aschenbrenner says 2027 is \"the last year that anything in modern life still feels a little normal\" per The New Yorker.",
     "Btw, this also reduces the cybersecurity TAM for frontier labs as well",
     "This is good We are finally getting diamond-copper composite heat sinks, Silicon on diamond wafers, and GaN-on-diamond RF chips, diamond-based power semis",
     "Both need nominal demand, agreed (and this is why both are the Fed's problem). But demand isn't just wages. Wealth matters too.",
@@ -6153,6 +6152,7 @@
     "TRUMP ON CUBA: \"PHASE ONE IS NOT THE END... WE'RE NOT FINISHED\"",
     "Evercore is basically telling you to enjoy the chip rally while it lasts 😬 3 to 6 good months... then get defensive by mid 2027. I think they're dead wrong but great read. $NVDA $AMD $INTC $MU",
     "\"450k TPS/MW in CY26 to ~1.8M TPS/MW\" LOL These numbers are way off (too low)",
-    "Cerebras $CBRS is down 9% since news broke of a lawsuit claiming its giant wafer-scale AI chips wear out much faster than investors were told. The proposed class action says Cerebras' IPO filing overstated the useful life of that hardware."
+    "Cerebras $CBRS is down 9% since news broke of a lawsuit claiming its giant wafer-scale AI chips wear out much faster than investors were told. The proposed class action says Cerebras' IPO filing overstated the useful life of that hardware.",
+    "6th Gen AMD EPYC Server CPUs are designed to help enterprises modernize and build efficient agentic AI stacks."
   ]
 }
