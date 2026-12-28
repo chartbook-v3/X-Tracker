@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130197282658422947",
     "2129999271881855153",
     "2130142103019954359",
     "2130272807917347021",
@@ -2999,11 +2998,10 @@
     "2137609550479974712",
     "2137622559256715749",
     "2137626162591678795",
-    "2137625177639079963"
+    "2137625177639079963",
+    "2137628942278500849"
   ],
   "title_hashes": [
-    "f1295f31c11619d6",
-    "9f075ae04f528563",
     "2089f58860ff5211",
     "f339e1bb3ab70b6f",
     "1d388550a04fadac",
@@ -6001,10 +5999,11 @@
     "b62cf9f4f776a8f8",
     "5f5721949625fab9",
     "881fceb7e8d2c2b2",
-    "81297bfdd2c29c09"
+    "81297bfdd2c29c09",
+    "c18b94861238774c",
+    "cd3c011b1e456da3"
   ],
   "recent_titles": [
-    "SpaceX is a company (as are the others) that has labs and does a phenomenal amount of research in a wide array of fields. “Lab” is just a subset term.",
     "Retail investors have had an exceptionally active year: Retail investors have bought a record +$336.4 billion in US equities in 2026, according to Goldman Sachs estimates.",
     "I rarely insult people, but when I do, it's always in response to a prior insult. People who proffer gratuitous insults deserve to be insulted and RLHFed into oblivion, particularly when they hide behind an anonymous handle.",
     "Latest results this morning show that the Grok 1.8T is meeting or exceeding all frontier models (that are accessible to the public) at real-world chip design",
@@ -6153,6 +6152,7 @@
     "The Information | TITV | December 28, 2026",
     "I’m pumped for all the “independent analysts” who called me crazy for saying iOS needed to be revamped for AI and that vibe coding and Skydive are the future to fully support the moves - and say they thought this the entire time - when Apple gives them appro",
     "OpenAI just launched live app previews in Codex so you can build an iPhone app right from your iPhone. Describe the app in ChatGPT & Codex writes the code. You can test it next to your chat & ask for changes.",
-    "When a commentator downplays new technologies because Apple doesn’t have them yet (yet runs sponsored ads for others offering said tech) then praises the Apple implementation a year later, take notes. Happens every time."
+    "When a commentator downplays new technologies because Apple doesn’t have them yet (yet runs sponsored ads for others offering said tech) then praises the Apple implementation a year later, take notes. Happens every time.",
+    "BREAKING: Market expectations for a January rate hike rise to a new high 88% chance. The Fed is set to kick off 2027 with another interest rate hike."
   ]
 }
