@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129940188361052496",
     "2130005290460541181",
     "2130006788225585313",
     "2130007762125869349",
@@ -2999,10 +2998,10 @@
     "2137316735405424680",
     "2137315976831996113",
     "2137451470614380919",
-    "2137440878373527555"
+    "2137440878373527555",
+    "2137457587595481177"
   ],
   "title_hashes": [
-    "a46b825e3afe6f24",
     "e37136c9c467cee5",
     "edfd157ec7868bf7",
     "ba2cde726d65e347",
@@ -6001,10 +6000,10 @@
     "baa686fec7bb5aa5",
     "99088d20726eeecc",
     "ae48d6bfb5790670",
-    "e18edb8bb0af8743"
+    "e18edb8bb0af8743",
+    "8990abd9db36b195"
   ],
   "recent_titles": [
-    "That’s also consistent with what’s in earnings reports. B2B more easily passing through increases than B2C, and it’s particularly difficult for the most cost conscious consumer facing firms. This gets to the “live battle” that Barkin references.",
     "Agree (and the QT was not intended as a gotcha but as a point about how hindsight does help; if the Fed had caused a recession in early 2025 to get inflation from 2.6% to 2.0%, the hindsight bias would be different today in another direction.) In the past, I’ve re",
     "Coal prices are up 6.7% on the month and 44% y/y 🎄😉",
     "Cool stuff. You might want to read about energy-based models. It's the general concept of inference by optimization.",
@@ -6153,6 +6152,7 @@
     "That statement was true then, and is still true now. We don't have LLM-based systems that come anywhere close to what cats and dogs can do. Just ask your local robo",
     "Funny thing is, Seedance 2.5 uses diffusion transformers (invented by my AMI Labs co-founder and NYU colleague @sainingxie ) and flow matching. Not LLMs.",
     "Thank God the Korean market had already closed by the time Trump hit Cuba.",
-    "It's a GDPR violation"
+    "It's a GDPR violation",
+    "BREAKING: President Trump says the US has launched a \"precision strike\" against Cuba to \"eliminate its offensive drone and missile program.\""
   ]
 }
