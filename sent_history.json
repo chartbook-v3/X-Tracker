@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130059082124100047",
-    "2130059511930982614",
     "2130059827296571443",
     "2130061564552397289",
     "2130062101024498129",
@@ -2999,12 +2997,11 @@
     "2137517897509703768",
     "2137511661137449243",
     "2137523601922466159",
-    "2137527943018508718"
+    "2137527943018508718",
+    "2137528109893324830",
+    "2137526573448253919"
   ],
   "title_hashes": [
-    "421191d822f3becb",
-    "89af1d7823d92f6f",
-    "bff85ea74a05a543",
     "b33a2e1d022f598f",
     "2998acfa2a242a84",
     "3eb83e5d5d4bcdc2",
@@ -6001,11 +5998,12 @@
     "c51e3ae033893364",
     "a64f5c4c7d5f6be7",
     "f17308cf779913b3",
-    "3602e4b3e9b46ab3"
+    "3602e4b3e9b46ab3",
+    "c02ee2025f60230e",
+    "02fca102899acfc5",
+    "81e07f3662fe27ae"
   ],
   "recent_titles": [
-    "woah. actually surprised to see that there is Instacart in rural new mexico",
-    "The best multi-model multi-agent coding harness. Has crossed 2T tokens (across Mac App, Windows App, and CLI) in 9 days since launch, the most recent 1T in the last day alone. Accelerating.",
     "A scathing piece by the Tolstoy of our time. Everyone should read it.",
     "27 more Starlink satellites added to the constellation",
     "Why would this be a year-after-year phenomenon as opposed to a one-time benefit from reaping the benefits of increased market power unless 1) demand was running in excess of supply and/or 2) expectations had shifted higher.",
@@ -6153,6 +6151,8 @@
     "If you're under 50 you can put $1,000 more into your 401(k) starting Friday.",
     "The most safety-pilled AI lab is installing spyware on ur computer",
     "US stock futures slip and the dollar strengthens as markets react to the US strike on Cuba. (This DXY dollar index chart is from Bloomberg.) #economy #markets #cuba #stocks #dollar #fx",
-    "Even “locally” there will be many. Light only travels ~300km per millisecond in air or vacuum or just over 200km in fiber. Super intelligences separated by thousands of km will not be able to remain fully synchronized."
+    "Even “locally” there will be many. Light only travels ~300km per millisecond in air or vacuum or just over 200km in fiber. Super intelligences separated by thousands of km will not be able to remain fully synchronized.",
+    "The US warned Cuba's leaders before it struck Havana 🇨🇺 to make clear the attack would be limited per ABC News. Secretary of State Marco Rubio personally called them about it per NBC News.",
+    "#CES 2027 is almost here, and Jensen Huang, Lisa Su and Lip-Bu Tan are all expected in Las Vegas."
   ]
 }
