@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129999402148188515",
     "2129997283093798983",
     "2129997501201879448",
     "2129940188361052496",
@@ -2999,11 +2998,10 @@
     "2137443553894654176",
     "2137317839682089464",
     "2137316299520782526",
-    "2137316735405424680"
+    "2137316735405424680",
+    "2137315976831996113"
   ],
   "title_hashes": [
-    "2a204f3f80f36af6",
-    "a3c68a6184313b9b",
     "a2b065882cd91bb7",
     "c596a5c1c150c80b",
     "a46b825e3afe6f24",
@@ -6001,10 +5999,11 @@
     "d1f57faa39bacdd9",
     "975e77ccf83aa5bc",
     "fa4143868b5f9c40",
-    "486d033e20c68390"
+    "486d033e20c68390",
+    "baa686fec7bb5aa5",
+    "99088d20726eeecc"
   ],
   "recent_titles": [
-    "Every day it's \"I am hearing\"...and every day there's no source. Shut up dude.",
     "Agree there's surely a funds rate that would've prevented it then and could end it now. The question is often about tradeoffs given the uncertainty in real time.",
     "Kalshi traders now see SpaceX $SPCX launching 133 rockets in 2027.",
     "That’s also consistent with what’s in earnings reports. B2B more easily passing through increases than B2C, and it’s particularly difficult for the most cost conscious consumer facing firms. This gets to the “live battle” that Barkin references.",
@@ -6153,6 +6152,7 @@
     "Today's Key Events (All EST) — 12/28/2026 08:30: US Trade Balance 10:30: Dallas Fed Mfg. Bus. Index",
     "Followers who only know to insults are blocked and RLHFed into oblivion. So long.",
     "That was clearly true in April 2023! And I mean, parrots are amazingly smart.",
-    "That statement was true then, and is still true now. We don't have LLM-based systems that come anywhere close to what cats and dogs can do. Just ask your local robo"
+    "That statement was true then, and is still true now. We don't have LLM-based systems that come anywhere close to what cats and dogs can do. Just ask your local robo",
+    "Funny thing is, Seedance 2.5 uses diffusion transformers (invented by my AMI Labs co-founder and NYU colleague @sainingxie ) and flow matching. Not LLMs."
   ]
 }
