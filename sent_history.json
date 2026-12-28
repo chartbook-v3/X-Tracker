@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130331884265889892",
-    "2130336249538023738",
     "2130326898362425455",
     "2130337279923122195",
     "2130337565706420430",
@@ -2999,12 +2997,11 @@
     "2137673002540003332",
     "2137674747043352712",
     "2137661478866141517",
-    "2137670923620581660"
+    "2137670923620581660",
+    "2137611881271718190",
+    "2137685105107693894"
   ],
   "title_hashes": [
-    "bed05b4ff0724a59",
-    "b26ccc89219cd0b8",
-    "e811be2510eac27d",
     "91a39010983b2bd6",
     "d78c58c2f4a984a3",
     "0691a30be9c87501",
@@ -6001,11 +5998,12 @@
     "4f73b520fa77bc5d",
     "bba20e26a8279cb8",
     "c12d3be5933d4d31",
-    "528bc5c0980f1053"
+    "528bc5c0980f1053",
+    "580640595b3ddadc",
+    "01405e9ff45a4aff",
+    "979b2bd279ce3115"
   ],
   "recent_titles": [
-    "I personally don't buy this news",
-    "This is consensus. The durability is what’s doubted.",
     "On popular demand, we’re making DeepSeek Flash and Amazon Ergo free on usage-based pricing when used inside Perplexity Mac/Windows App and CLI for paying subscribers until Jan 31st. This is in addition to the $1000 holiday credits grant.",
     "The Memory Network paper and its follow-ups (Key-Value MN, End-toEnd MN, Recurrent Entity Network) were some of the coolest papers ever.",
     "I'm not defending myself. I don't need any defending.",
@@ -6153,6 +6151,8 @@
     "You are just exposing your complete ignorance of how the research and innovation ecosystem works. Technological innovations do not fall out of the sky like a garden-variety Starship.",
     "Could OpenAI get a new CEO in 2027? @SapphireVC President @jai_das predicts OpenAI buys Sierra then Bret Taylor and Sam Altman switch roles.",
     "Astra 6.3 on Perplexity Computer mogs. Try it by downloading the Perplexity Mac app (or Windows app) or with the CLI. We have a $1000 holiday credit for paying subscribers that you can spend on frontier models like Astra.",
-    "So according to Deutsche Bank the Fed would cut up to 150bps after AI breaks...but there's an 89% chance they HIKE in January?? Why not just cut now preemptively, let companies refinance and skip the part where everything blows up??"
+    "So according to Deutsche Bank the Fed would cut up to 150bps after AI breaks...but there's an 89% chance they HIKE in January?? Why not just cut now preemptively, let companies refinance and skip the part where everything blows up??",
+    "This is so funny 🤣🤣🤣",
+    "Will Anthropic buy Salesforce in 2027?"
   ]
 }
