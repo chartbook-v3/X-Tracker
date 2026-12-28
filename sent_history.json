@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129968666150158424",
     "2129969319630995669",
     "2129977737691443454",
     "2129977447986663483",
@@ -2999,11 +2998,10 @@
     "2137364899244478921",
     "2137379258531991932",
     "2137381263141167390",
-    "2137387446308372572"
+    "2137387446308372572",
+    "2137394357523394870"
   ],
   "title_hashes": [
-    "484b4faaaf1054dd",
-    "4c1e426d2129b055",
     "7c8ad6cb9a0400eb",
     "8ab06c0b42ac6dbb",
     "a9d06b7ae28aa41e",
@@ -6001,10 +5999,11 @@
     "cc8c72e276cf4e61",
     "f32cb69856b483c3",
     "e6bc2e5b66213902",
-    "02851d9e781376bc"
+    "02851d9e781376bc",
+    "4755e2f2b3b69908",
+    "7cb785d53ae38453"
   ],
   "recent_titles": [
-    "BREAKING: The US has deployed more than a dozen military refueling tankers to Florida as President Trump weighs “military action” against Cuba, per the Miami Herald.",
     "The GPU vs. custom ASICs reminds me of the Apple vs. Android market share conversations of the mobile cycle.",
     "Deutsche Bank just mapped out what happens if AI Capex slowdown... GDP growth drops toward 1% and the Fed goes from hiking to as much as 150bps of cuts 🤯 The whole economy is basically one trade now, are we still buying the dip in AI?",
     "This has been true for a decade or more now.",
@@ -6153,6 +6152,7 @@
     "Singapore just CHARGED Megaspeed, the company at the center of claims that advanced AI chips were sent to China around US rules, per CNA It faces 2 charges usually used for money laundering.",
     "Using Duo to remote into Mac's value is accentuated by Skydive. Remote to my Mac Studio for Skydive is a game changer.",
     "Beyond #SKHynix’s first-mover advantage in #HBM4E, a key market shift may be emerging: customer demand is tilting toward 8-Hi over 12-Hi.",
-    "UBS on Export Controls: \"most of this has already happened with key suppliers having pulled back shipments long ago and cloud access limitations already also well known and discounted.\" \"Also, this will add quite a bit of broader risk of negative implications"
+    "UBS on Export Controls: \"most of this has already happened with key suppliers having pulled back shipments long ago and cloud access limitations already also well known and discounted.\" \"Also, this will add quite a bit of broader risk of negative implications",
+    "US small businesses are very worried about the economy: The NFIB Small Business Optimism Index dropped -2.6 points in November, to 95.2, its lowest since October 2024."
   ]
 }
