@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130014548308443551",
-    "2130018898951225385",
     "2130022048701309169",
     "2130024472421781795",
     "2130031327235977327",
@@ -2999,13 +2997,11 @@
     "2137490356744896832",
     "2137498208247091605",
     "2137498308851662864",
-    "2137498821433479481"
+    "2137498821433479481",
+    "2137500648963014705",
+    "2137501629247308193"
   ],
   "title_hashes": [
-    "5744722ece0b3c47",
-    "e84a807ab0c0110e",
-    "5b7ea3eedc9da9d0",
-    "a366df6e1a791752",
     "41fcd249e78af6c3",
     "d60e6e7c96bcb4a7",
     "456d45d4e1643026",
@@ -6001,11 +5997,13 @@
     "a3309081ddcfe4ed",
     "8e23b354296b90dc",
     "25da677a87830897",
-    "8b8becb3442d83fb"
+    "8b8becb3442d83fb",
+    "2f30d3e843f9a791",
+    "329675a7ee934f4d",
+    "36131c9e7a331a89",
+    "1c677720ba9e8f8f"
   ],
   "recent_titles": [
-    "Goldman is telling you the oil market is priced like the war is over… It's not over...and somebody just started buying oil while the futures market is closed👀🤯",
-    "muse video adaptation of the scene",
     "Nvidia supplier SK Hynix just STARTED mass production of its next AI memory chip called HBM4E. It wasn't due until 2027. HBM4E is over 20% more power efficient than HBM4 & moves over 16 gigabits of data a second per pin.",
     "New video is up: 📈The Week in Charts - breaking down the most important charts and themes in markets...",
     "More on SK Hynix's HBM4E: - Big Tech customers are already testing it - It's the 8 layer 32GB version SK Hynix says customers want most - Nvidia has looked at 8 layer HBM4E for its Rubin Ultra chip per TrendForce - Samsung plans to start making its own in t",
@@ -6153,6 +6151,8 @@
     "Goldman Sachs sees the US economy growing about 2% in 2027 with one more Fed rate hike in January & a cut in November $GS also expects: • Core inflation to fall to 2.4% from 3.4% now • Wages to grow about 3.5% • No recession but the odds are 20%, u",
     "$NVDA is restructuring its chip-testing division as Nvidia rolls out increasingly complex AI chips every year, Business Insider reports.",
     "PRESIDENT TRUMP WILL HOLD A PRESS CONFERENCE ON THE US STRIKE ON CUBA 🇨🇺 AROUND 9:30 AM ET: NBC NEWS",
-    "OPENAI EXPECTS ADS TO COVER THE COST OF ALL ITS FREE USERS IN 2027: FT"
+    "OPENAI EXPECTS ADS TO COVER THE COST OF ALL ITS FREE USERS IN 2027: FT",
+    "China's 🇨🇳 biggest banks plan to RAISE cybersecurity spending by 10% to 15% in 2027 over fears of AI hacking. ICBC, Agricultural Bank & China Construction Bank will test encryption built to survive quantum computers.",
+    "Anthropic $ANT admits it ran a hidden check on some Claude Desktop users' computers."
   ]
 }
