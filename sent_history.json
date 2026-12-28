@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130159198042481128",
     "2130168905188376904",
     "2129833329486712882",
     "2130166539710050525",
@@ -2999,10 +2998,10 @@
     "2137594581730419044",
     "2137588295844724869",
     "2137597665873690780",
-    "2137598232507175120"
+    "2137598232507175120",
+    "2137596350699278678"
   ],
   "title_hashes": [
-    "fdcdb6acc86bc062",
     "f1fb0244c404743b",
     "41062bd37f4e65ce",
     "de81057933621ad2",
@@ -6001,10 +6000,10 @@
     "d56f1b93c510dcd0",
     "b5a10186f05004d3",
     "97060c3168642d65",
-    "64f57dfb46eda373"
+    "64f57dfb46eda373",
+    "7df7cd10d8670f1b"
   ],
   "recent_titles": [
-    "AI that empowers humanity to stay curious and push the frontier",
     "Historically, January has been a strong month for stocks, with tech leading the way: Since 1928, the S&P 500 has gained +1.2% on average in January, the 4th-highest monthly return of the year.",
     "More than half of AI chips shipped next year could be custom chips like Google's TPU or Amazon's Trainium per forecasts cited by Mizuho. Here's the industry forecast for custom chips' share of AI chips shipped: 2026: 41% 2027: 54% 2028: 55%",
     "Grok 1.8T should be able to whip that out super fast. We are focused tuning the esthetics and realism of sims and games right now.",
@@ -6153,6 +6152,7 @@
     "After three consecutive weeks of shortening, DRAM lead times hold at 14 weeks. Attention now turns to early pricing signals for 1Q27. All seven component statuses and lead times are unchanged this week.",
     "As Congress sends President Trump new bills targeting Chinese cars and chips, U.S. robot and drone startups could be caught in the crossfire if Beijing retaliates.",
     "BREAKING: US natural gas prices collapse over -15% today amid unusually warm winter weather. Natural gas prices are now on track for their biggest one-day decline since January 28th.",
-    "Anthropic's newest Claude model, Opus 5.6, is blocking a broad range of work related to training AI models, frustrating AI safety researchers who have long been among the company's most sympathetic users."
+    "Anthropic's newest Claude model, Opus 5.6, is blocking a broad range of work related to training AI models, frustrating AI safety researchers who have long been among the company's most sympathetic users.",
+    "Crossed 3T tokens now (across Mac App, Windows App and CLI) within 10 days of launch. Coding with Perplexity is simple; easy to switch across models, set up multiple runtime machines, and use open-weight models all in one harness."
   ]
 }
