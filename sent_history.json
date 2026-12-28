@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2129952499721556190",
-    "2129951799159542141",
     "2129933995060126173",
     "2129942032688763158",
     "2129955877834916227",
@@ -2999,12 +2997,11 @@
     "2137331143741411639",
     "2137336522651414540",
     "2137341509565366778",
-    "2137337877327393053"
+    "2137337877327393053",
+    "2137349327723130918",
+    "2137345946560471497"
   ],
   "title_hashes": [
-    "83c94a63e035a506",
-    "dc72693a46cecca1",
-    "de67e5fa80a6bf0d",
     "41635d2f76a5a8a6",
     "f4c85c963383b09c",
     "1b52f4d3472c9ee5",
@@ -6001,11 +5998,12 @@
     "a76637b62ea99acd",
     "4e25b26b57718e88",
     "e202bfe670d1c98e",
-    "f4d90464e02066a2"
+    "f4d90464e02066a2",
+    "f4d12571e6317202",
+    "7b0cea8d95da624e",
+    "e16b224dc3fbd441"
   ],
   "recent_titles": [
-    "Morgan Stanley adds up the rest of the space sector and it's worth less than 5% of SpaceX 🤯 Space stocks are down ~50% since the $SPCX IPO... so who actually survives next to Elon in 2027?",
-    "Computer made a 3D simulation of the life of a honeybee. A swarm of Astra 6.3 and Opus 5.6 agents built a custom hardware-accelerated renderer using C++, CUDA and NVIDIA OptiX, without a game engine.",
     "Canadian telecom giant Rogers $RCI has confirmed another data breach, 9 months after a similar incident in March. Internet & TV customers in 3 provinces may have had their names, addresses, emails, phone & account numbers exposed.",
     "Gold is significantly underperforming Treasuries this year: The ratio of the physical-gold ETF, $GLD, to the 20+Year Treasury Bond ETF, $TLT, is down to 4.17, near its lowest since October 2025.",
     "Use your Grok @Bot like a team of employees with specific roles",
@@ -6153,6 +6151,8 @@
     "BREAKING: US stock market futures fall at the open as investors react to rising US-Cuba tensions: 1. S&P 500: -0.3% 2. Nasdaq 100: -0.4% 3.",
     "Interesting",
     "AI adoption is reshaping hiring plans at US small businesses: ~33% of US small firms using AI plan to increase hiring, according to an October survey of 751 small-business owners conducted by the US Chamber of Commerce.",
-    "*SOFTBANK’S CDS PLUNGED 20% FROM ITS PEAK 👍🏻👍🏻"
+    "*SOFTBANK’S CDS PLUNGED 20% FROM ITS PEAK 👍🏻👍🏻",
+    "4 of the biggest AI labs released 27 new versions of their models in 2026. OpenAI: 8, from GPT-5.3 to GPT-6.3 Anthropic: 8, from Claude 4.6 to 5.6 Google: 6, from Gemini 3.1 to 4 xAI: 5, from Grok 4.20 to 4.7",
+    "Banger. Great read. Highly recommend 👍🏻👍🏻"
   ]
 }
