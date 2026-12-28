@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130335523961233497",
     "2130331884265889892",
     "2130336249538023738",
     "2130326898362425455",
@@ -2999,11 +2998,10 @@
     "2137657296457265495",
     "2137673002540003332",
     "2137674747043352712",
-    "2137661478866141517"
+    "2137661478866141517",
+    "2137670923620581660"
   ],
   "title_hashes": [
-    "4cdd72df6a0d2acf",
-    "27ce9e25be4bf871",
     "bed05b4ff0724a59",
     "b26ccc89219cd0b8",
     "e811be2510eac27d",
@@ -6001,10 +5999,11 @@
     "4e5fd8bc0e6b18d2",
     "c0fdf5d8666aac48",
     "4f73b520fa77bc5d",
-    "bba20e26a8279cb8"
+    "bba20e26a8279cb8",
+    "c12d3be5933d4d31",
+    "528bc5c0980f1053"
   ],
   "recent_titles": [
-    "Trump says he WON'T sign the bill limiting AI chip sales to China 🇨🇳 but will \"allow this misguided Legislation to move forward\" The bill \"does serious damage to our relationship with China\" & is \"so bad and dangerous for our Country, and its National Security\"",
     "I personally don't buy this news",
     "This is consensus. The durability is what’s doubted.",
     "On popular demand, we’re making DeepSeek Flash and Amazon Ergo free on usage-based pricing when used inside Perplexity Mac/Windows App and CLI for paying subscribers until Jan 31st. This is in addition to the $1000 holiday credits grant.",
@@ -6153,6 +6152,7 @@
     "Bernstein has Google beating Amazon at Amazon's own game 🤯 More new cloud money last quarter than AWS AND Azure...from the company everybody said was dead $GOOGL $AMZN",
     "You are just exposing your complete ignorance of how the research and innovation ecosystem works. Technological innovations do not fall out of the sky like a garden-variety Starship.",
     "Could OpenAI get a new CEO in 2027? @SapphireVC President @jai_das predicts OpenAI buys Sierra then Bret Taylor and Sam Altman switch roles.",
-    "Astra 6.3 on Perplexity Computer mogs. Try it by downloading the Perplexity Mac app (or Windows app) or with the CLI. We have a $1000 holiday credit for paying subscribers that you can spend on frontier models like Astra."
+    "Astra 6.3 on Perplexity Computer mogs. Try it by downloading the Perplexity Mac app (or Windows app) or with the CLI. We have a $1000 holiday credit for paying subscribers that you can spend on frontier models like Astra.",
+    "So according to Deutsche Bank the Fed would cut up to 150bps after AI breaks...but there's an 89% chance they HIKE in January?? Why not just cut now preemptively, let companies refinance and skip the part where everything blows up??"
   ]
 }
