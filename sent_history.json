@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130285870905225452",
-    "2130286437509582898",
     "2130293869975670836",
     "2130285909459275851",
     "2130280604897808678",
@@ -2999,13 +2997,11 @@
     "2137629895736095152",
     "2137613500465721675",
     "2137627495818317937",
-    "2137610393199792436"
+    "2137610393199792436",
+    "2137571816042320325",
+    "2137634096985821690"
   ],
   "title_hashes": [
-    "205e29bffb7d7f29",
-    "bf5e96641a59f0ab",
-    "95b05c02db648774",
-    "aad3ca21b0b1d7d6",
     "e0978a49223ed6d3",
     "5e0aa05bc125a797",
     "aef9d63618dbeacf",
@@ -6001,11 +5997,13 @@
     "5e1d375adc38f197",
     "06b539dd01467d07",
     "002580f872623c3d",
-    "a2ce758b2a04778f"
+    "a2ce758b2a04778f",
+    "3cdef4351f1e1a8e",
+    "735d75d4fb48dafd",
+    "814873215a0e6194",
+    "007a1a16cfb8b087"
   ],
   "recent_titles": [
-    "The gap between AI names and the rest of the market is set to widen: A basket of 42 AI stocks is expected to contribute 56% of the S&P 500's earnings growth for full-year 2026. This follows a ~55% contribution to earnings growth in 2025.",
-    "I'm not losing anything. I've never been in competition with LLMs. My objective is AI for the real world, not just discrete symbol sequences like language, coding, and mathematics.",
     "Google just started blocking Gemini from helping people break the encryption that protects banks, private messages & the internet. The new cryptanalysis guardrails still let security teams use Gemini to protect their systems.",
     "The Kobeissi Letter for the week of December 28th has been published and may be viewed through the link below: The Chart of the Week for the week of December 28th has been published.",
     "Axios reported that the AI chip bill warning was a text sent on Trump's behalf & it called for an emergency meeting with members of the House & Senate",
@@ -6153,6 +6151,8 @@
     "The US economy is growing at just a 0.8% pace this quarter per the Atlanta Fed's live estimate, down from 3.1% on December 1.",
     "Nomura says basically every lock on the internet has to be changed. The NSA is already telling people to hurry up...because there’s no time and it’s expensive $PANW $ANT $NET $CRWD",
     "Evercore's list of risks for Anthropic stock is one of its AI agents going rogue 😭 I miss when the risk was just a bad quarter $ANT",
-    "If I posted this I’d probably need a bodyguard"
+    "If I posted this I’d probably need a bodyguard",
+    "Grand Theft Auto VI handily exceeded sky-high expectations, but it wasn't the only great game of 2026. From a James Bond origin story to a remake of Nintendo's The Legend of Zelda: Ocarina of Time, here are our favorite videogames of the year.",
+    "Michael Burry uses Claude & ChatGPT to help make his AI bubble newsletter which is estimated to generate more than $9 million a year. AI runs searches, spell-checks posts & makes graphics. \"I'm a big fan of technology."
   ]
 }
