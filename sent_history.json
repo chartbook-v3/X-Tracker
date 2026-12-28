@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130062101024498129",
     "2130062248915988975",
     "2130062595403190286",
     "2130067349143191600",
@@ -2999,11 +2998,10 @@
     "2137528109893324830",
     "2137526573448253919",
     "2137518945284628788",
-    "2137534003007647905"
+    "2137534003007647905",
+    "2137538405051535698"
   ],
   "title_hashes": [
-    "0334d4e7cc1b74f9",
-    "3205ea0fb465a0b4",
     "681478de9dd06c7e",
     "1a3a473cd97a947c",
     "c994ed66b62f3774",
@@ -6001,10 +5999,11 @@
     "0c50290a3a75526d",
     "b84136fc78ca88e0",
     "f9156df8a16fdeb1",
-    "3639f840b5915e18"
+    "3639f840b5915e18",
+    "ba8a621a54a037cd",
+    "05e3e5164114bdf0"
   ],
   "recent_titles": [
-    "Why would this be a year-after-year phenomenon as opposed to a one-time benefit from reaping the benefits of increased market power unless 1) demand was running in excess of supply and/or 2) expectations had shifted higher.",
     "5 months ago…",
     "Before the pandemic, market power showed up as the \"Amazon effect,\" holding prices down. The trouble with greedflation is that it explains why prices might be high, not why they keep rising.",
     "Progress in open-source AI will slow down. The very idea that open-source models will narrow the gap with closed-source models is distinctly Chinese.",
@@ -6153,6 +6152,7 @@
     "The US warned Cuba's leaders before it struck Havana 🇨🇺 to make clear the attack would be limited per ABC News. Secretary of State Marco Rubio personally called them about it per NBC News.",
     "#CES 2027 is almost here, and Jensen Huang, Lisa Su and Lip-Bu Tan are all expected in Las Vegas.",
     "On the policy front, the U.S. chip export control bill is set to become law on Jan 1 without Trump’s signature. Full read: Weekly Radar 016 🔗 (2/2)",
-    "While on currencies, the yen is currently the most vulnerable G7 currency, especially as it approaches 163 per dollar."
+    "While on currencies, the yen is currently the most vulnerable G7 currency, especially as it approaches 163 per dollar.",
+    "Starship will enable radical breakthroughs in understanding the universe. The instruments that we can build on Earth are tiny and muddied by the atmosphere and noise of civilization, compared to what can be done in the vast, quiet clarity of space."
   ]
 }
