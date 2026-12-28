@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130322321051185237",
     "2130308815035789454",
     "2130324690472448230",
     "2130330513319612623",
@@ -2999,11 +2998,10 @@
     "2137639803487129832",
     "2137643265654755385",
     "2137648334487838974",
-    "2137651935050125791"
+    "2137651935050125791",
+    "2137647296300847401"
   ],
   "title_hashes": [
-    "c7ffba132d7e3b2d",
-    "4bb11cb83243bab7",
     "6af6196fb0b3e8be",
     "e0287bd96958a10c",
     "c37489db5233ae8d",
@@ -6001,10 +5999,11 @@
     "3822b8802494fa02",
     "5aebee29c0db8da9",
     "1c1e824533a0b5d7",
-    "5ecb78e4bb767bf6"
+    "5ecb78e4bb767bf6",
+    "def3dbdef659af89",
+    "f378c4ed4ac0fc70"
   ],
   "recent_titles": [
-    "That escalated too quickly...",
     "Crazy to see Carmel by the sea beach like this.",
     "Refining my point here, the analysis needed is trying to anticipate where conviction on “durability” falls. I have a few names / themes in mind for reports in early 2027.",
     "Market breadth is improving sharply: The proportion of S&P 500 stocks trading above their 50-day moving average surged +10 percentage points last week, to 52%, the highest reading since December 10th.",
@@ -6153,6 +6152,7 @@
     "Exclusive: Fluidstack, the startup Anthropic picked for a $50 billion data center buildout, is watching key partners sign deals with Anthropic that leave it out.",
     "Some optical module makers have reportedly RAISED prices by 25% to 30% on 1.6T modules & 10% on 800G modules due to a shortage of DSP chips, per Shanghai Securities News. $MRVL has 60% to 70% of the high-end DSP market.",
     "Bill Gates quietly put more than $10 billion into a new nonprofit last year that can be more active in politics than the Gates Foundation, per Bloomberg. It's called Gates Global Philanthropy.",
-    "AI-powered cyber threats are accelerating at an unprecedented pace: In November, CrowdStrike detected 91 times as many AI-assisted cyber intrusions as it did in July."
+    "AI-powered cyber threats are accelerating at an unprecedented pace: In November, CrowdStrike detected 91 times as many AI-assisted cyber intrusions as it did in July.",
+    "Microsoft, which likely accounts for about a third of CoreWeave's revenue, may have the strongest reason to buy the AI cloud provider."
   ]
 }
