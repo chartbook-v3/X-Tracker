@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2129962678571377011",
     "2129968666150158424",
     "2129969319630995669",
     "2129977737691443454",
@@ -2999,11 +2998,10 @@
     "2137374712955293780",
     "2137364899244478921",
     "2137379258531991932",
-    "2137381263141167390"
+    "2137381263141167390",
+    "2137387446308372572"
   ],
   "title_hashes": [
-    "e620bf4ff8b05ccc",
-    "bb7aa997632b4940",
     "484b4faaaf1054dd",
     "4c1e426d2129b055",
     "7c8ad6cb9a0400eb",
@@ -6001,10 +5999,11 @@
     "3b938e485346be23",
     "e3c9c4fcb60366f4",
     "cc8c72e276cf4e61",
-    "f32cb69856b483c3"
+    "f32cb69856b483c3",
+    "e6bc2e5b66213902",
+    "02851d9e781376bc"
   ],
   "recent_titles": [
-    "Join the SpaceX super intelligence team and help build towards a K3 civilization! We still believe in hiring junior engineers who have demonstrated exceptional ability.",
     "BREAKING: The US has deployed more than a dozen military refueling tankers to Florida as President Trump weighs “military action” against Cuba, per the Miami Herald.",
     "The GPU vs. custom ASICs reminds me of the Apple vs. Android market share conversations of the mobile cycle.",
     "Deutsche Bank just mapped out what happens if AI Capex slowdown... GDP growth drops toward 1% and the Fed goes from hiking to as much as 150bps of cuts 🤯 The whole economy is basically one trade now, are we still buying the dip in AI?",
@@ -6153,6 +6152,7 @@
     "Trump now says he won’t sign S.6088, in line with the analysis and conclusions in my earlier posts. 1. With a pocket veto off the table and a regular veto too costly politically, Trump has opted to let S.6088 become law without his signature.",
     "Singapore just CHARGED Megaspeed, the company at the center of claims that advanced AI chips were sent to China around US rules, per CNA It faces 2 charges usually used for money laundering.",
     "Using Duo to remote into Mac's value is accentuated by Skydive. Remote to my Mac Studio for Skydive is a game changer.",
-    "Beyond #SKHynix’s first-mover advantage in #HBM4E, a key market shift may be emerging: customer demand is tilting toward 8-Hi over 12-Hi."
+    "Beyond #SKHynix’s first-mover advantage in #HBM4E, a key market shift may be emerging: customer demand is tilting toward 8-Hi over 12-Hi.",
+    "UBS on Export Controls: \"most of this has already happened with key suppliers having pulled back shipments long ago and cloud access limitations already also well known and discounted.\" \"Also, this will add quite a bit of broader risk of negative implications"
   ]
 }
