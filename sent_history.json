@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130337279923122195",
-    "2130337565706420430",
     "2130337790332457430",
     "2130340919744270817",
     "2130302120595181945",
@@ -2999,11 +2997,11 @@
     "2137670923620581660",
     "2137611881271718190",
     "2137685105107693894",
-    "2137662674855158111"
+    "2137662674855158111",
+    "2137661477037244685",
+    "2137694528693842282"
   ],
   "title_hashes": [
-    "d78c58c2f4a984a3",
-    "0691a30be9c87501",
     "79f471953449c44c",
     "f4ef4355143e0505",
     "ae5eeeac9feb7a76",
@@ -6001,10 +5999,11 @@
     "580640595b3ddadc",
     "01405e9ff45a4aff",
     "979b2bd279ce3115",
-    "27a2ce8b9b6b9186"
+    "27a2ce8b9b6b9186",
+    "e7e8bd94399ecfaf",
+    "487e2c55872f895f"
   ],
   "recent_titles": [
-    "The Memory Network paper and its follow-ups (Key-Value MN, End-toEnd MN, Recurrent Entity Network) were some of the coolest papers ever.",
     "I'm not defending myself. I don't need any defending.",
     "You clearly can't read. I respond to gratuitous insults by followers with blocking. So long.",
     "Find the actual quote where I said that. Get facts to back up your criticisms and you'll get more respect from the people you're criticizing.",
@@ -6153,6 +6152,7 @@
     "So according to Deutsche Bank the Fed would cut up to 150bps after AI breaks...but there's an 89% chance they HIKE in January?? Why not just cut now preemptively, let companies refinance and skip the part where everything blows up??",
     "This is so funny 🤣🤣🤣",
     "Will Anthropic buy Salesforce in 2027?",
-    "Let me clarify this for you: this Grok telling you in a nice way that you are an idiot."
+    "Let me clarify this for you: this Grok telling you in a nice way that you are an idiot.",
+    "More Americans are actively exploring alternative employment: The proportion of US consumers searching for a job over the previous 4 weeks has increased +2.2 percentage points since July, to 27.1% in November, its highest since November 2024."
   ]
 }
