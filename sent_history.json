@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130342515958288837",
     "2130339577424642303",
     "2130316576465223901",
     "2130331999072133475",
@@ -2999,10 +2998,10 @@
     "2137665500725555566",
     "2137704580867830058",
     "2137704620017512588",
-    "2137702826818097519"
+    "2137702826818097519",
+    "2137708650168992166"
   ],
   "title_hashes": [
-    "552c772fdd7930eb",
     "30357c9b5d5ff728",
     "b8bd2b15225ca259",
     "993d63c70892ce8c",
@@ -6001,10 +6000,10 @@
     "bdb3dc651d0b8de2",
     "ee86c638be75cde5",
     "720f38591125b095",
-    "348bedeb947a43b4"
+    "348bedeb947a43b4",
+    "c3c1487f41fd47e3"
   ],
   "recent_titles": [
-    "Trump to Republicans on the AI chip bill: \"Why do we want to pick a fight with China, a fight that could end up, literally, in World War III?\" That's from the full text of a message obtained by Axios.",
     "Almost every notable advance of computer science is notable *because* it provides superhuman performance in *some* domains (starting with arithmetics). LLMs are no different.",
     "If the whole JEPA/world model approach had no technical value there would not be 4500 technical papers published on the topic in the last 4.5 years.",
     "You just understood the motivation behind Hierarchical JEPA.",
@@ -6153,6 +6152,7 @@
     "You should avoid messing with concepts you do not understand and thereby making a fool of yourself.",
     "Quantum computing company $IONQ is joining the S&P MidCap 400 on January 4. Axiom Solutions $AXM, Flex's data center power spinoff, will join the S&P 500 the same day & replace auto parts maker Aptiv.",
     "Motor Trend on Tesla FSD",
-    "No one else is trying to build a system that can make life multiplanetary, so their goals are simply too low"
+    "No one else is trying to build a system that can make life multiplanetary, so their goals are simply too low",
+    "This is somehow not parody"
   ]
 }
