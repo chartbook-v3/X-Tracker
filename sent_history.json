@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130353356547756367",
     "2130339137727205815",
     "2130354457565421885",
     "2130358265389236230",
@@ -2999,11 +2998,10 @@
     "2137785198687506879",
     "2137805854011199555",
     "2137807264887300569",
-    "2137783508634656787"
+    "2137783508634656787",
+    "2137790622534672787"
   ],
   "title_hashes": [
-    "c1ffa70834604a5e",
-    "d27a5964e882c7f5",
     "874291b7238a31c4",
     "56285c359a0e383a",
     "d6d3f8e4a8b59780",
@@ -6001,10 +5999,11 @@
     "242a51e873ef5c77",
     "c0b84f097291419c",
     "3e529bccb7f1a9c5",
-    "0659028b795d3c51"
+    "0659028b795d3c51",
+    "29ab65d026978bd2",
+    "f2e6e8ae865e3c95"
   ],
   "recent_titles": [
-    "US small businesses are very worried about the economy: The NFIB Small Business Optimism Index dropped -2.6 points in November, to 95.2, its lowest since October 2024.",
     "the power of more compute",
     "The article makes a similar point that you do on input costs, but I'd be obliged if you'd like to share data on where you see wage growth accelerating. These charts show that wage growth is little changed on the year.",
     "Give Grok @Bot your hardest jobs and treat it like a super smart employee, not a mere chatbot",
@@ -6153,6 +6152,7 @@
     "Sorry to hear that. Important to triple-check all medical results and conclusions with all the best AIs. Doctors are often wrong.",
     "Today's Key Events (All EST) — 12/29/2026 After Hours 👇 AMC: Anavex Life Sciences (AVXL)",
     "TrendForce’s 1Q27 Memory Price Outlook Conventional DRAM prices are expected to rise 3–8% QoQ, while overall NAND Flash prices are expected to decline 3–8% QoQ.",
-    "I’m sure I can. Mine has 7 agents. I just think the $300 plan shouldn’t run out so quickly."
+    "I’m sure I can. Mine has 7 agents. I just think the $300 plan shouldn’t run out so quickly.",
+    "Real-to-sim-to-real is a hack to get around the insane sample-inefficiency of current methods. What I'm after is what enables a teenager to learn to drive in 20 hours of pra"
   ]
 }
