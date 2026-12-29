@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130439361196122206",
-    "2130474828654096417",
     "2130475583180353870",
     "2130388469025559009",
     "2130486239854047346",
@@ -2999,13 +2997,11 @@
     "2137945375499788330",
     "2137970122430304615",
     "2137966594945094081",
-    "2137967010940407878"
+    "2137967010940407878",
+    "2137964680224366972",
+    "2137975927619330253"
   ],
   "title_hashes": [
-    "0488533d77252268",
-    "46f4aedd2e07fdaf",
-    "e1b3fc5f4903d83d",
-    "392e1354d9f308dd",
     "dc21a3f69a95826d",
     "0ebe1b42c029ee66",
     "81b183e6eea16d57",
@@ -6001,11 +5997,13 @@
     "8278a61fb834abd7",
     "b711309a14fa20d0",
     "1c05b5b48d7214e0",
-    "38fd724f7f3a1642"
+    "38fd724f7f3a1642",
+    "d8c6cc67bca73f76",
+    "9b080eaa7f6c23f4",
+    "8e54df68073c9f17",
+    "f88c0637c4657028"
   ],
   "recent_titles": [
-    "CUBA 🇨🇺 JUST CUT DIPLOMATIC TIES WITH THE US 🇺🇸",
-    "🚗 Electrified Hybrids Are Changing Auto Component Priorities. Annual hybrid sales are set to reach 25 million units by 2030, and Chinese brands challenge Japan's engine-first model with electric-drive-first designs.",
     "Interesting timing...",
     "BREAKING: Cuba's Prime Minister says it \"will respond forcefully\" to further US attacks, calling strikes \"unjustified and unacceptable.\" \"There can be no justification whatsoever for an act of aggression against a peaceful and sovereign nation,\" Cuba's Prime Min",
     "Why Anthropic should lose:",
@@ -6153,6 +6151,8 @@
     "This and some of the more regional power companies are purely out of power. Silicon Valley Power in San Jose was the preferred power provider for many Bay Area data centers since it’s cheaper than others and they are 100% maxed out.",
     "2 days are enough to access and copy a lot of stuff \"Standalone cloud testing environment hosting Gemini models.\" Internet access was clearly present \"We have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other",
     "Hope you’re enjoying your new Cybercab",
-    "I wonder if they stole some of the algorithmic secret sauce as well or not It's pretty clear that they hacked a senior-level researcher or a VP"
+    "I wonder if they stole some of the algorithmic secret sauce as well or not It's pretty clear that they hacked a senior-level researcher or a VP",
+    "Not really The attack surface is huge, and the number of employees is the highest It was probably a state actor",
+    "BREAKING: The effective interest rate on outstanding US mortgages is up to 4.36%, its highest since 2011. This figure has surged +1.05 percentage points since Q1 2022."
   ]
 }
