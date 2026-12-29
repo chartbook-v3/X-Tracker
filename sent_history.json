@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130515240353661113",
     "2130516114635452707",
     "2130437180019638711",
     "2130514428529709062",
@@ -2999,10 +2998,10 @@
     "2138020775634587900",
     "2138026746121478184",
     "2138027240160186594",
-    "2138026661874749706"
+    "2138026661874749706",
+    "2138028324396192147"
   ],
   "title_hashes": [
-    "a8df017da161d656",
     "ea39a9d774652784",
     "20f22b0e0f07eac6",
     "7cfb5197c01753c1",
@@ -6001,10 +6000,10 @@
     "c7abd570e38b8361",
     "f5129db83f157088",
     "c7b3580abedc25bf",
-    "eb90df5b9bf1aee4"
+    "eb90df5b9bf1aee4",
+    "9aa344974cc264ef"
   ],
   "recent_titles": [
-    "Crossed 3T tokens now (across Mac App, Windows App and CLI) within 10 days of launch. Coding with Perplexity is simple; easy to switch across models, set up multiple runtime machines, and use open-weight models all in one harness.",
     "Love these!!!! @Cambridge_Uni #cambridge #impact",
     "I just asked Skydive to do something I guess it didn't know how to do and it googled it to learn how then went and executed it to perfection. @mweinbach and I had predicted full computer use was going to be the unlock of the decade and its true lol.",
     "A month from now the Fed is expected to raise interest rates again with Kalshi odds at 88%.",
@@ -6153,6 +6152,7 @@
     "Claude hack all Linux systems",
     "The companies that lost to Moderna $MRNA today say they'll go after the US government for the money instead & may take the case to the Supreme Court. They want to be paid for tech used in its COVID vaccine.",
     "Longtime Tesla bear Whitney Tilson just told his subscribers to buy $TSLA after riding in a Cybercab in Dallas. He called the Tesla Cybercab “this decade’s iPhone” and believes it will do to Uber and Lyft what the iPhone did to BlackBerry.",
-    "Tbf, since the hacker got access to a testing environment and was able to exfiltrate some stuff It was likely a senior-level GDM researcher who got compromised, not some random Google SWE"
+    "Tbf, since the hacker got access to a testing environment and was able to exfiltrate some stuff It was likely a senior-level GDM researcher who got compromised, not some random Google SWE",
+    "Lots of constraints remain in the AI buildout into 2027. Even after our updates and channel check, I still think this report on 2027 being peak constraint will age well. :)"
   ]
 }
