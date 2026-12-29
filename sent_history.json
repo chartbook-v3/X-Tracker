@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130415262721794129",
-    "2130415903590498315",
     "2130418019352392024",
     "2130422206131765357",
     "2130424291238039559",
@@ -2999,13 +2997,11 @@
     "2137927590468071681",
     "2137942243767931122",
     "2137944946053374245",
-    "2137927501934444876"
+    "2137927501934444876",
+    "2137935360894337079",
+    "2137946591055278091"
   ],
   "title_hashes": [
-    "5794215444b02292",
-    "f675ba8fbd322c10",
-    "30b5afc8d5cc2f18",
-    "c4a84c16a2464adb",
     "53033586bc84090c",
     "5fc63ea7351ef1fa",
     "9d95f94461086ecb",
@@ -6001,11 +5997,13 @@
     "60c3a8e38fd87d86",
     "687876e5d23cdde9",
     "7949ffc36d859a72",
-    "0b5fa2bef6a41473"
+    "0b5fa2bef6a41473",
+    "9525c703fc6b3dcb",
+    "b4337880098e884d",
+    "f2521526237acd1f",
+    "43c922023b99c681"
   ],
   "recent_titles": [
-    "The US warned Cuba's leaders before it struck Havana 🇨🇺 to make clear the attack would be limited per ABC News. Secretary of State Marco Rubio personally called them about it per NBC News.",
-    "#CES 2027 is almost here, and Jensen Huang, Lisa Su and Lip-Bu Tan are all expected in Las Vegas.",
     "On the policy front, the U.S. chip export control bill is set to become law on Jan 1 without Trump’s signature. Full read: Weekly Radar 016 🔗 (2/2)",
     "While on currencies, the yen is currently the most vulnerable G7 currency, especially as it approaches 163 per dollar.",
     "Starship will enable radical breakthroughs in understanding the universe. The instruments that we can build on Earth are tiny and muddied by the atmosphere and noise of civilization, compared to what can be done in the vast, quiet clarity of space.",
@@ -6153,6 +6151,8 @@
     "\"copies of code\" Looks like the hacker got the model weights of Carbon and Hydrogen DAYUM",
     "The cities on the Moon will need communications and positioning (GPS)",
     "SpaceX just announced Lunarlink, a Starlink-style network for communicating between Earth & the Moon. It'll give high-speed connections anywhere on the lunar surface. $SPCX plans cargo flights there as early as 2028.",
-    "ESM1 was the very first published protein model to use transformers pre-trained with self-supervised learning."
+    "ESM1 was the very first published protein model to use transformers pre-trained with self-supervised learning.",
+    "Bernstein asked investors across Asia about AI and networking companies & the joke over there is \"the bulls have all been fired by now\" 😭 That's what a bottom sounds like... $ANET $CIEN $COHR $LITE $GLW",
+    "Deutsche Bank expects AI data centers to hit 135 gigawatts by 2028, up from about 52 this year."
   ]
 }
