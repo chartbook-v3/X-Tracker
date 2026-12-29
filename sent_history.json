@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130411266720121102",
     "2130413154673041810",
     "2130322012098723869",
     "2130400277572522395",
@@ -2999,11 +2998,10 @@
     "2137926596157997308",
     "2137927777341116632",
     "2137927938163269646",
-    "2137926647575974167"
+    "2137926647575974167",
+    "2137930328782274935"
   ],
   "title_hashes": [
-    "5eb23e43665ab8db",
-    "695cb207f86bc06a",
     "0b45aafe14414fbf",
     "4141248f7ba4d839",
     "57d8ec4b89f53fbe",
@@ -6001,10 +5999,11 @@
     "784c5ae3925e535c",
     "39c5cb5845e6d1dc",
     "a33ea1343b1058b9",
-    "33573ee167cae563"
+    "33573ee167cae563",
+    "a83f70b51a60d776",
+    "08a830de62e510c3"
   ],
   "recent_titles": [
-    "Rare earth stocks are jumping before the open after Trump said he'd let the AI chip bill become law: $CRML +10.9% $USAR +8.2% $UAMY +7.7% $UUUU +6.2% $NB +4.9% $MP +3.0% China has been weighing new limits on its rare earth exports if that happ",
     "Everyone wants to sell chips next year, lol",
     "No, that one runs only through Jan 2nd",
     "If you're under 50 you can put $1,000 more into your 401(k) starting Friday.",
@@ -6153,6 +6152,7 @@
     "Quantum stocks are trading higher: $IONQ +15% $RGTI +10% $QBTS +8% $QUBT +6% $QNT +6% Following IonQ being added to the S&P MidCap 400 & Rigetti finishing the installation of India's largest quantum computer.",
     "$GOOGL REPORTS GEMINI CODE THEFT TO THE SEC AS A MATERIAL CYBERSECURITY INCIDENT, ITS FIRST FILING OF THAT KIND EVER",
     "𝕏 is growing super fast!",
-    "Pretty significant data breach Hacker likely got the architecture details, inference optimizations, and the weights in the worst-case scenario"
+    "Pretty significant data breach Hacker likely got the architecture details, inference optimizations, and the weights in the worst-case scenario",
+    "Carbon is their largest deployed model, and Hydrogen probably has all the latest optimization tricks Very material breach"
   ]
 }
