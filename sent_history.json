@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130339577424642303",
     "2130316576465223901",
     "2130331999072133475",
     "2130331829920207278",
@@ -2999,10 +2998,10 @@
     "2137704580867830058",
     "2137704620017512588",
     "2137702826818097519",
-    "2137708650168992166"
+    "2137708650168992166",
+    "2137706627075809637"
   ],
   "title_hashes": [
-    "30357c9b5d5ff728",
     "b8bd2b15225ca259",
     "993d63c70892ce8c",
     "d3a5eee7d655f058",
@@ -6001,10 +6000,10 @@
     "ee86c638be75cde5",
     "720f38591125b095",
     "348bedeb947a43b4",
-    "c3c1487f41fd47e3"
+    "c3c1487f41fd47e3",
+    "87c3f6b6e0965bb7"
   ],
   "recent_titles": [
-    "Almost every notable advance of computer science is notable *because* it provides superhuman performance in *some* domains (starting with arithmetics). LLMs are no different.",
     "If the whole JEPA/world model approach had no technical value there would not be 4500 technical papers published on the topic in the last 4.5 years.",
     "You just understood the motivation behind Hierarchical JEPA.",
     "No. That entirely depends on your objectives. If your objective was short term, building useful tools within 2 or 3 years, then yes, LLM was the right bet.",
@@ -6153,6 +6152,7 @@
     "Quantum computing company $IONQ is joining the S&P MidCap 400 on January 4. Axiom Solutions $AXM, Flex's data center power spinoff, will join the S&P 500 the same day & replace auto parts maker Aptiv.",
     "Motor Trend on Tesla FSD",
     "No one else is trying to build a system that can make life multiplanetary, so their goals are simply too low",
-    "This is somehow not parody"
+    "This is somehow not parody",
+    "We had to create Codebench v5, as Grok 4.8 found v4 too easy"
   ]
 }
