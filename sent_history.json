@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130622293361537224",
     "2130626424235053234",
     "2130620068501377295",
     "2130639527366611153",
@@ -2999,11 +2998,10 @@
     "2137971933203358127",
     "2138041141803241897",
     "2138046148992545120",
-    "2138055629763964982"
+    "2138055629763964982",
+    "2137936958257074256"
   ],
   "title_hashes": [
-    "1eacd488f8472385",
-    "c8e794a4c006037b",
     "4d88f555979e33b5",
     "b853045e97d0e678",
     "ed7a0d51df425a5b",
@@ -6001,10 +5999,11 @@
     "9dbb535c159bd04f",
     "8054c4193f4aa6b4",
     "d37d84cf86a9f002",
-    "df7ac44c8feef083"
+    "df7ac44c8feef083",
+    "500e4fb849dca0ca",
+    "b9d30fd0e7514cd5"
   ],
   "recent_titles": [
-    "The US economy is growing at just a 0.8% pace this quarter per the Atlanta Fed's live estimate, down from 3.1% on December 1.",
     "Nomura says basically every lock on the internet has to be changed. The NSA is already telling people to hurry up...because there’s no time and it’s expensive $PANW $ANT $NET $CRWD",
     "Evercore's list of risks for Anthropic stock is one of its AI agents going rogue 😭 I miss when the risk was just a bad quarter $ANT",
     "If I posted this I’d probably need a bodyguard",
@@ -6153,6 +6152,7 @@
     "The Information | TITV | December 29, 2026",
     "\"If weights were taken, rivals still lack Google's TPU economics and distribution.\" That's not where the real alpha is The hacker was inside Google's system for at least 2 days and likely exfiltrated far more than just the weights.",
     "$ANT is up 84% since the IPO. Anthropic employees aren't worried about being \"permanently unemployable\"...they already saw the ending 😭",
-    "South Korea's chip inventories jumped 45.7% in November from a year ago. That's the fastest rise since September 2023. Chip output rose 21.5% and shipments rose 9.2%."
+    "South Korea's chip inventories jumped 45.7% in November from a year ago. That's the fastest rise since September 2023. Chip output rose 21.5% and shipments rose 9.2%.",
+    "The harnesses that do mathematical proofs use massive search through millions of generated token sequences to find ones that are correct or promising."
   ]
 }
