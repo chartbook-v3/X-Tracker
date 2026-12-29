@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130613253361267062",
-    "2130613636846518627",
     "2130615174037975051",
     "2130617262344224899",
     "2130619760316383299",
@@ -2999,11 +2997,11 @@
     "2138043185238827283",
     "2138005702023004354",
     "2138005739515846728",
-    "2138040222042685441"
+    "2138040222042685441",
+    "2138043980864758189",
+    "2138046395651346436"
   ],
   "title_hashes": [
-    "95a94aa56068ec25",
-    "49440bf7ec91cae1",
     "4f03962fcbf0415f",
     "8943ca13a4a1d8bd",
     "86333286180e94e1",
@@ -6001,10 +5999,11 @@
     "3fefdeef95023333",
     "b4fbe9131f233c09",
     "4aad4c9343152ffc",
-    "0598ef87ee062c87"
+    "0598ef87ee062c87",
+    "c9becb6bace9108d",
+    "b95c217bc3b4b810"
   ],
   "recent_titles": [
-    "The Information | TITV | December 28, 2026",
     "I’m pumped for all the “independent analysts” who called me crazy for saying iOS needed to be revamped for AI and that vibe coding and Skydive are the future to fully support the moves - and say they thought this the entire time - when Apple gives them appro",
     "OpenAI just launched live app previews in Codex so you can build an iPhone app right from your iPhone. Describe the app in ChatGPT & Codex writes the code. You can test it next to your chat & ask for changes.",
     "When a commentator downplays new technologies because Apple doesn’t have them yet (yet runs sponsored ads for others offering said tech) then praises the Apple implementation a year later, take notes. Happens every time.",
@@ -6153,6 +6152,7 @@
     "Hey everyone, I apologize for language I used at a private event last summer. It was totally dumb and wrong and that's on me. I also understand people might see these statements as confirming all of their worst opinions of me and AI.",
     "why are meta employees acting like they were literally chosen by god lol",
     "Companies now pay about $0.74 on average per 1 million tokens of AI use, down from $2.07 at the peak in May. It got as low as $0.58 in November, per Silicon Data.",
-    "Numbers speak for themselves. Majority of Perplexity’s tokens are agents and the share is only going to grow as businesses deploy more persistent agents in the form of Perplexity Teammates"
+    "Numbers speak for themselves. Majority of Perplexity’s tokens are agents and the share is only going to grow as businesses deploy more persistent agents in the form of Perplexity Teammates",
+    "No stopping the dollar rally: The DXY dollar index has appreciated to levels not seen in almost two years. (Bloomberg chart below; my annotations.) #economy #markets #dollar #fx #currency"
   ]
 }
