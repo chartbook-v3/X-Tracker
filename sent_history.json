@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130577611084427696",
     "2130588761155391873",
     "2130515240353661113",
     "2130516114635452707",
@@ -2999,11 +2998,10 @@
     "2137986045236969584",
     "2138012132893741537",
     "2138020775634587900",
-    "2138026746121478184"
+    "2138026746121478184",
+    "2138027240160186594"
   ],
   "title_hashes": [
-    "bd4b4567f5439b46",
-    "628c3d3fcaf41ede",
     "5de0f8b85bf27f00",
     "42cea6ce1096b484",
     "a8df017da161d656",
@@ -6001,10 +5999,11 @@
     "71e6c62486081da8",
     "f67afc11eccd3dfd",
     "0054842bec70c824",
-    "526b478f9b8ef093"
+    "526b478f9b8ef093",
+    "c7abd570e38b8361",
+    "f5129db83f157088"
   ],
   "recent_titles": [
-    "BREAKING: US natural gas prices collapse over -15% today amid unusually warm winter weather. Natural gas prices are now on track for their biggest one-day decline since January 28th.",
     "Anthropic's newest Claude model, Opus 5.6, is blocking a broad range of work related to training AI models, frustrating AI safety researchers who have long been among the company's most sympathetic users.",
     "Crossed 3T tokens now (across Mac App, Windows App and CLI) within 10 days of launch. Coding with Perplexity is simple; easy to switch across models, set up multiple runtime machines, and use open-weight models all in one harness.",
     "Love these!!!! @Cambridge_Uni #cambridge #impact",
@@ -6153,6 +6152,7 @@
     "Research involves exploration. You need those 99% papers (or whatever you think the actual number is) with \"virtually no practical use\" to get the 1% breakthroughs that will revolutionize the world.",
     "Ramp is raising up to $3.32 billion at a $78 billion valuation. That's 30% above October's $60 billion. It has already raised $2.18 billion of that from 72 investors.",
     "Claude hack all Linux systems",
-    "The companies that lost to Moderna $MRNA today say they'll go after the US government for the money instead & may take the case to the Supreme Court. They want to be paid for tech used in its COVID vaccine."
+    "The companies that lost to Moderna $MRNA today say they'll go after the US government for the money instead & may take the case to the Supreme Court. They want to be paid for tech used in its COVID vaccine.",
+    "Longtime Tesla bear Whitney Tilson just told his subscribers to buy $TSLA after riding in a Cybercab in Dallas. He called the Tesla Cybercab “this decade’s iPhone” and believes it will do to Uber and Lyft what the iPhone did to BlackBerry."
   ]
 }
