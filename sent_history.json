@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130338632263401581",
     "2130341275362558015",
     "2130346861026255069",
     "2130350319964127423",
@@ -2999,11 +2998,10 @@
     "2137772820138786909",
     "2137779397197521021",
     "2137784052581339511",
-    "2137798420463251545"
+    "2137798420463251545",
+    "2137785198687506879"
   ],
   "title_hashes": [
-    "6d998fef3bd6ef37",
-    "5e59fda0feeb592b",
     "b163596a3fe7a2df",
     "10bd96d92b2c46a2",
     "a93f915ad6f4a5f6",
@@ -6001,10 +5999,11 @@
     "016bc37a68f1bc3d",
     "a0f22594f9f84188",
     "655bcaf61c9e4dc3",
-    "f361760c6c3cafae"
+    "f361760c6c3cafae",
+    "b6ff4818c68c0f2a",
+    "c472a07388087377"
   ],
   "recent_titles": [
-    "Singapore just CHARGED Megaspeed, the company at the center of claims that advanced AI chips were sent to China around US rules, per CNA It faces 2 charges usually used for money laundering.",
     "Using Duo to remote into Mac's value is accentuated by Skydive. Remote to my Mac Studio for Skydive is a game changer.",
     "Beyond #SKHynix’s first-mover advantage in #HBM4E, a key market shift may be emerging: customer demand is tilting toward 8-Hi over 12-Hi.",
     "UBS on Export Controls: \"most of this has already happened with key suppliers having pulled back shipments long ago and cloud access limitations already also well known and discounted.\" \"Also, this will add quite a bit of broader risk of negative implications",
@@ -6153,6 +6152,7 @@
     "Best year ever",
     "I’m watching today’s presentation from Moore Threads, and this is really interesting. Moore Threads claims that its GPU delivers 6% higher 'training' performance than the GB200 NVL72 on Kimi 3.1 Pro.",
     "As far as I know, we’re paying the same price as everyone else. Nvidia is rigorous about consistent pricing. We are developing the Starmind version of the VR with Nvidia, but that’s public knowledge.",
-    "Pretty sure I killed her in PoE2, act 1"
+    "Pretty sure I killed her in PoE2, act 1",
+    "Sorry to hear that. Important to triple-check all medical results and conclusions with all the best AIs. Doctors are often wrong."
   ]
 }
