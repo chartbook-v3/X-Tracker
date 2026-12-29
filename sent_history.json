@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130433657827430741",
     "2130437386244935818",
     "2130441055115821189",
     "2130451829242855847",
@@ -2999,10 +2998,10 @@
     "2137929703604564238",
     "2137700210050486307",
     "2137942334503370810",
-    "2137951619748934082"
+    "2137951619748934082",
+    "2137953816096211050"
   ],
   "title_hashes": [
-    "673b94fc0a18f787",
     "f53d9427e12346de",
     "67bf9f78053a62b0",
     "290f075ada911968",
@@ -6001,10 +6000,10 @@
     "6ff81d24e6eb0e20",
     "d440b134b125a54a",
     "7ea8ff898cd41faf",
-    "54a14a581d23cbec"
+    "54a14a581d23cbec",
+    "a49c4ad99cec024f"
   ],
   "recent_titles": [
-    "SpaceX alone could add 10 gigawatts of data center capacity next year per Jefferies. That's about 37% of the 27 gigawatts expected across the whole US. Jefferies sees $SPCX spending $1.5 trillion from 2027 to 2030.",
     "The US posted its BIGGEST goods trade deficit on record. It hit $162.7 billion in November, up 87% YoY.",
     "Super intelligences on opposite sides of Earth will do exaflops of compute in the time it takes for light to travel back and forth",
     "THE US JUST TOOK MICRON'S $MU BIGGEST CHINESE RIVAL CXMT 🇨🇳 OFF ITS LIST OF CHINESE MILITARY COMPANIES",
@@ -6153,6 +6152,7 @@
     "Deutsche Bank expects AI data centers to hit 135 gigawatts by 2028, up from about 52 this year.",
     "Bytedance launched its world model",
     "Will Trump sign the chip export bill?",
-    "SpaceX $SPCX has asked the FCC for permission to launch 605 Lunarlink satellites. 288 would orbit the Moon to connect its whole surface. The other 317 would fly between Earth & the Moon to connect Starship & other spacecraft."
+    "SpaceX $SPCX has asked the FCC for permission to launch 605 Lunarlink satellites. 288 would orbit the Moon to connect its whole surface. The other 317 would fly between Earth & the Moon to connect Starship & other spacecraft.",
+    "$HPE CEO SAYS THERE'S NO AI BUBBLE BUT \"THE QUESTION IS: IS THERE AN INFINITE AMOUNT OF CAPITAL?\""
   ]
 }
