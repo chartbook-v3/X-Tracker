@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130339137727205815",
-    "2130354457565421885",
     "2130358265389236230",
     "2130362582783647762",
     "2130368213397512236",
@@ -2999,12 +2997,11 @@
     "2137805854011199555",
     "2137807264887300569",
     "2137783508634656787",
-    "2137790622534672787"
+    "2137790622534672787",
+    "2137809436303622604",
+    "2137592883062751398"
   ],
   "title_hashes": [
-    "874291b7238a31c4",
-    "56285c359a0e383a",
-    "d6d3f8e4a8b59780",
     "91ee7dc5e35023e1",
     "7fbd1c127b170580",
     "e642dea7328a50b4",
@@ -6001,11 +5998,12 @@
     "3e529bccb7f1a9c5",
     "0659028b795d3c51",
     "29ab65d026978bd2",
-    "f2e6e8ae865e3c95"
+    "f2e6e8ae865e3c95",
+    "724c3ef031316bcd",
+    "05de566ebfeef7f2",
+    "6d4e8f2a91a89c79"
   ],
   "recent_titles": [
-    "the power of more compute",
-    "The article makes a similar point that you do on input costs, but I'd be obliged if you'd like to share data on where you see wage growth accelerating. These charts show that wage growth is little changed on the year.",
     "Give Grok @Bot your hardest jobs and treat it like a super smart employee, not a mere chatbot",
     "The speed of light guarantees a vast number of super intelligences",
     "Agents work even when humans are on vacation",
@@ -6153,6 +6151,8 @@
     "Today's Key Events (All EST) — 12/29/2026 After Hours 👇 AMC: Anavex Life Sciences (AVXL)",
     "TrendForce’s 1Q27 Memory Price Outlook Conventional DRAM prices are expected to rise 3–8% QoQ, while overall NAND Flash prices are expected to decline 3–8% QoQ.",
     "I’m sure I can. Mine has 7 agents. I just think the $300 plan shouldn’t run out so quickly.",
-    "Real-to-sim-to-real is a hack to get around the insane sample-inefficiency of current methods. What I'm after is what enables a teenager to learn to drive in 20 hours of pra"
+    "Real-to-sim-to-real is a hack to get around the insane sample-inefficiency of current methods. What I'm after is what enables a teenager to learn to drive in 20 hours of pra",
+    "Change in times for us when we have to measure tokens in quadrillions rather than in trillions. Wonder how soon it’s going to be quintillions.",
+    "The scarcity premium on power is fundamentally tied to the revenue-generating potential of compute."
   ]
 }
