@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130340696439783771",
     "2130342515958288837",
     "2130339577424642303",
     "2130316576465223901",
@@ -2999,10 +2998,10 @@
     "2137694661947044157",
     "2137665500725555566",
     "2137704580867830058",
-    "2137704620017512588"
+    "2137704620017512588",
+    "2137702826818097519"
   ],
   "title_hashes": [
-    "870e207f61b99a45",
     "552c772fdd7930eb",
     "30357c9b5d5ff728",
     "b8bd2b15225ca259",
@@ -6001,10 +6000,10 @@
     "6daf412dd1f40664",
     "bdb3dc651d0b8de2",
     "ee86c638be75cde5",
-    "720f38591125b095"
+    "720f38591125b095",
+    "348bedeb947a43b4"
   ],
   "recent_titles": [
-    "Just about everywhere a good search engine or AI assistant can reach, starting with me website. Look at my latest talks on YouTube.",
     "Trump to Republicans on the AI chip bill: \"Why do we want to pick a fight with China, a fight that could end up, literally, in World War III?\" That's from the full text of a message obtained by Axios.",
     "Almost every notable advance of computer science is notable *because* it provides superhuman performance in *some* domains (starting with arithmetics). LLMs are no different.",
     "If the whole JEPA/world model approach had no technical value there would not be 4500 technical papers published on the topic in the last 4.5 years.",
@@ -6153,6 +6152,7 @@
     "Important to claim your child’s account by Wednesday and let your friends & family know too",
     "You should avoid messing with concepts you do not understand and thereby making a fool of yourself.",
     "Quantum computing company $IONQ is joining the S&P MidCap 400 on January 4. Axiom Solutions $AXM, Flex's data center power spinoff, will join the S&P 500 the same day & replace auto parts maker Aptiv.",
-    "Motor Trend on Tesla FSD"
+    "Motor Trend on Tesla FSD",
+    "No one else is trying to build a system that can make life multiplanetary, so their goals are simply too low"
   ]
 }
