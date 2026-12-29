@@ -1,10 +1,5 @@
 {
   "status_ids": [
-    "2130571560499208300",
-    "2130615799178289628",
-    "2130620752399397092",
-    "2130616938371960906",
-    "2130612236347465933",
     "2130613253361267062",
     "2130613636846518627",
     "2130615174037975051",
@@ -2999,12 +2994,14 @@
     "2138035896129617997",
     "2138005729738993972",
     "2138025864755577171",
-    "2138041488231879045"
+    "2138041488231879045",
+    "2138038073128599943",
+    "2138043185238827283",
+    "2138005702023004354",
+    "2138005739515846728",
+    "2138040222042685441"
   ],
   "title_hashes": [
-    "3ff760fde1bb3595",
-    "67897c9ac68621d8",
-    "5a2f6a47fd3e3657",
     "95a94aa56068ec25",
     "49440bf7ec91cae1",
     "4f03962fcbf0415f",
@@ -6001,12 +5998,12 @@
     "605247fe0b79bd78",
     "2a04cc025197787d",
     "a25e121aa340350c",
-    "3fefdeef95023333"
+    "3fefdeef95023333",
+    "b4fbe9131f233c09",
+    "4aad4c9343152ffc",
+    "0598ef87ee062c87"
   ],
   "recent_titles": [
-    "\"The MATCH Act is relatively toothless and symbolic\" Did he even read it???",
-    "TRUMP TO FRANCE'S 🇫🇷 MACRON ON CUBA: \"EMMANUEL SHOULD FOCUS ON THE FRENCH REVOLUTION, WHICH SEEMS TO BE TAKING PLACE AS WE SPEAK\"",
-    "BREAKING: President Trump says the attack on Cuba was \"very popular within the US\" and says France's President Macron was against the strike.",
     "The Information | TITV | December 28, 2026",
     "I’m pumped for all the “independent analysts” who called me crazy for saying iOS needed to be revamped for AI and that vibe coding and Skydive are the future to fully support the moves - and say they thought this the entire time - when Apple gives them appro",
     "OpenAI just launched live app previews in Codex so you can build an iPhone app right from your iPhone. Describe the app in ChatGPT & Codex writes the code. You can test it next to your chat & ask for changes.",
@@ -6153,6 +6150,9 @@
     "Lots of constraints remain in the AI buildout into 2027. Even after our updates and channel check, I still think this report on 2027 being peak constraint will age well. :)",
     "Inflationary pressures are intensifying in Japan: Tokyo CPI Inflation rose +3.1% YoY in December, the highest reading since May 2025. Tokyo CPI has historically been a strong predictor of nationwide inflation trends.",
     "Nomura on the next AI supply chain bottleneck for 2027/2028 and which stocks should benefit from it: We discussed it blew in details a month ago…👀",
-    "Hey everyone, I apologize for language I used at a private event last summer. It was totally dumb and wrong and that's on me. I also understand people might see these statements as confirming all of their worst opinions of me and AI."
+    "Hey everyone, I apologize for language I used at a private event last summer. It was totally dumb and wrong and that's on me. I also understand people might see these statements as confirming all of their worst opinions of me and AI.",
+    "why are meta employees acting like they were literally chosen by god lol",
+    "Companies now pay about $0.74 on average per 1 million tokens of AI use, down from $2.07 at the peak in May. It got as low as $0.58 in November, per Silicon Data.",
+    "Numbers speak for themselves. Majority of Perplexity’s tokens are agents and the share is only going to grow as businesses deploy more persistent agents in the form of Perplexity Teammates"
   ]
 }
