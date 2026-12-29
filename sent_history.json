@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130302120595181945",
-    "2130332216169537717",
     "2130340696439783771",
     "2130342515958288837",
     "2130339577424642303",
@@ -2999,12 +2997,11 @@
     "2137661477037244685",
     "2137694528693842282",
     "2137694661947044157",
-    "2137665500725555566"
+    "2137665500725555566",
+    "2137704580867830058",
+    "2137704620017512588"
   ],
   "title_hashes": [
-    "ae5eeeac9feb7a76",
-    "e6ab816e5f281308",
-    "171e0b8c83e2c3eb",
     "870e207f61b99a45",
     "552c772fdd7930eb",
     "30357c9b5d5ff728",
@@ -6001,11 +5998,12 @@
     "e7e8bd94399ecfaf",
     "487e2c55872f895f",
     "86fc20cd7b6bb6e0",
-    "6daf412dd1f40664"
+    "6daf412dd1f40664",
+    "bdb3dc651d0b8de2",
+    "ee86c638be75cde5",
+    "720f38591125b095"
   ],
   "recent_titles": [
-    "Find the actual quote where I said that. Get facts to back up your criticisms and you'll get more respect from the people you're criticizing.",
-    "Only if they are wrong. I have changed my mind numerous times in the face of evidence. Just not on the topic we're talking about here.",
     "Just about everywhere a good search engine or AI assistant can reach, starting with me website. Look at my latest talks on YouTube.",
     "Trump to Republicans on the AI chip bill: \"Why do we want to pick a fight with China, a fight that could end up, literally, in World War III?\" That's from the full text of a message obtained by Axios.",
     "Almost every notable advance of computer science is notable *because* it provides superhuman performance in *some* domains (starting with arithmetics). LLMs are no different.",
@@ -6153,6 +6151,8 @@
     "Let me clarify this for you: this Grok telling you in a nice way that you are an idiot.",
     "More Americans are actively exploring alternative employment: The proportion of US consumers searching for a job over the previous 4 weeks has increased +2.2 percentage points since July, to 27.1% in November, its highest since November 2024.",
     "Important to claim your child’s account by Wednesday and let your friends & family know too",
-    "You should avoid messing with concepts you do not understand and thereby making a fool of yourself."
+    "You should avoid messing with concepts you do not understand and thereby making a fool of yourself.",
+    "Quantum computing company $IONQ is joining the S&P MidCap 400 on January 4. Axiom Solutions $AXM, Flex's data center power spinoff, will join the S&P 500 the same day & replace auto parts maker Aptiv.",
+    "Motor Trend on Tesla FSD"
   ]
 }
