@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130537169387495495",
     "2130541491747746035",
     "2130535437525512518",
     "2130527897697849640",
@@ -2999,11 +2998,10 @@
     "2137989830084833384",
     "2138001132555481222",
     "2137919089649549765",
-    "2138001208426246513"
+    "2138001208426246513",
+    "2137987037844099575"
   ],
   "title_hashes": [
-    "5995fb5eeaf35481",
-    "d1dbab758dfcddd3",
     "07082c217da4086d",
     "af29881c915b5abb",
     "2b82663feb2c60df",
@@ -6001,10 +5999,11 @@
     "208a783542616835",
     "0b5849f3da4bbc80",
     "4aa1353d14e94f71",
-    "6ecb478865587a56"
+    "6ecb478865587a56",
+    "0cc9a3abe2de1ba7",
+    "e9ea73f5a4e65f76"
   ],
   "recent_titles": [
-    "Cerebras $CBRS is down 9% since news broke of a lawsuit claiming its giant wafer-scale AI chips wear out much faster than investors were told. The proposed class action says Cerebras' IPO filing overstated the useful life of that hardware.",
     "6th Gen AMD EPYC Server CPUs are designed to help enterprises modernize and build efficient agentic AI stacks.",
     "Big photon counters on the backside of the Moon (shielded from Earth transmissions) would tell us a lot",
     "There will come a point, in about 3 or 4 years, when Starship delivers more payload to orbit in a day than the rest of Earth does in a year",
@@ -6153,6 +6152,7 @@
     "Perplexity Computer is the ultimate orchestrator",
     "An anonymous person may have just used AI to prove a big part of the Langlands program, known as math's \"grand unified theory,\" per Scientific American. The proof is 18 million lines long with no name on it.",
     "Fluidstack burst into the AI race by striking partnerships with an array of data center owners to help build new campuses. Those relationships are breaking up. Read more:",
-    "4T now, growing 33% day over day. Code with any frontier or open-weight model on Perplexity native apps or CLI."
+    "4T now, growing 33% day over day. Code with any frontier or open-weight model on Perplexity native apps or CLI.",
+    "They are activities with different modus operandi that need to preserve their differences to be effective, but also need to interact to be effective."
   ]
 }
