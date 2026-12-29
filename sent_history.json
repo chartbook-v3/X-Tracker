@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130413154673041810",
     "2130322012098723869",
     "2130400277572522395",
     "2130403303657705658",
@@ -2999,11 +2998,10 @@
     "2137927777341116632",
     "2137927938163269646",
     "2137926647575974167",
-    "2137930328782274935"
+    "2137930328782274935",
+    "2137937394087477250"
   ],
   "title_hashes": [
-    "0b45aafe14414fbf",
-    "4141248f7ba4d839",
     "57d8ec4b89f53fbe",
     "e3d4b08ecd0a058b",
     "0e625dcbe88931e8",
@@ -6001,10 +5999,11 @@
     "a33ea1343b1058b9",
     "33573ee167cae563",
     "a83f70b51a60d776",
-    "08a830de62e510c3"
+    "08a830de62e510c3",
+    "0145cb0fdc9bf631",
+    "6e6035adfd3cb6ee"
   ],
   "recent_titles": [
-    "Everyone wants to sell chips next year, lol",
     "No, that one runs only through Jan 2nd",
     "If you're under 50 you can put $1,000 more into your 401(k) starting Friday.",
     "The most safety-pilled AI lab is installing spyware on ur computer",
@@ -6153,6 +6152,7 @@
     "$GOOGL REPORTS GEMINI CODE THEFT TO THE SEC AS A MATERIAL CYBERSECURITY INCIDENT, ITS FIRST FILING OF THAT KIND EVER",
     "𝕏 is growing super fast!",
     "Pretty significant data breach Hacker likely got the architecture details, inference optimizations, and the weights in the worst-case scenario",
-    "Carbon is their largest deployed model, and Hydrogen probably has all the latest optimization tricks Very material breach"
+    "Carbon is their largest deployed model, and Hydrogen probably has all the latest optimization tricks Very material breach",
+    "Five tech CEOs have agreed to testify at a Feb. 9 House hearing on AI safety, the NYT reports. • Elon Musk (SpaceX) • Sam Altman (OpenAI) • Mark Zuckerberg (Meta) • Sundar Pichai (Google) • Dario Amodei (Anthropic)"
   ]
 }
