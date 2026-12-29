@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130346861026255069",
     "2130350319964127423",
     "2130353356547756367",
     "2130339137727205815",
@@ -2999,11 +2998,10 @@
     "2137784052581339511",
     "2137798420463251545",
     "2137785198687506879",
-    "2137805854011199555"
+    "2137805854011199555",
+    "2137807264887300569"
   ],
   "title_hashes": [
-    "a93f915ad6f4a5f6",
-    "6b89791a8ee37064",
     "0f9ae546b625c23e",
     "c1ffa70834604a5e",
     "d27a5964e882c7f5",
@@ -6001,10 +5999,11 @@
     "b6ff4818c68c0f2a",
     "c472a07388087377",
     "4016d79b83a4dd0c",
-    "242a51e873ef5c77"
+    "242a51e873ef5c77",
+    "c0b84f097291419c",
+    "3e529bccb7f1a9c5"
   ],
   "recent_titles": [
-    "Beyond #SKHynix’s first-mover advantage in #HBM4E, a key market shift may be emerging: customer demand is tilting toward 8-Hi over 12-Hi.",
     "UBS on Export Controls: \"most of this has already happened with key suppliers having pulled back shipments long ago and cloud access limitations already also well known and discounted.\" \"Also, this will add quite a bit of broader risk of negative implications",
     "US small businesses are very worried about the economy: The NFIB Small Business Optimism Index dropped -2.6 points in November, to 95.2, its lowest since October 2024.",
     "the power of more compute",
@@ -6153,6 +6152,7 @@
     "As far as I know, we’re paying the same price as everyone else. Nvidia is rigorous about consistent pricing. We are developing the Starmind version of the VR with Nvidia, but that’s public knowledge.",
     "Pretty sure I killed her in PoE2, act 1",
     "Sorry to hear that. Important to triple-check all medical results and conclusions with all the best AIs. Doctors are often wrong.",
-    "Today's Key Events (All EST) — 12/29/2026 After Hours 👇 AMC: Anavex Life Sciences (AVXL)"
+    "Today's Key Events (All EST) — 12/29/2026 After Hours 👇 AMC: Anavex Life Sciences (AVXL)",
+    "TrendForce’s 1Q27 Memory Price Outlook Conventional DRAM prices are expected to rise 3–8% QoQ, while overall NAND Flash prices are expected to decline 3–8% QoQ."
   ]
 }
