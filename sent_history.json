@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130414654912438616",
     "2130415262721794129",
     "2130415903590498315",
     "2130418019352392024",
@@ -2999,11 +2998,10 @@
     "2137929452449616251",
     "2137927590468071681",
     "2137942243767931122",
-    "2137944946053374245"
+    "2137944946053374245",
+    "2137927501934444876"
   ],
   "title_hashes": [
-    "30ab551a380ea78d",
-    "a8709809a7eb18e5",
     "5794215444b02292",
     "f675ba8fbd322c10",
     "30b5afc8d5cc2f18",
@@ -6001,10 +5999,11 @@
     "93b528d45082dee9",
     "ddf04b6df1a5c3bd",
     "60c3a8e38fd87d86",
-    "687876e5d23cdde9"
+    "687876e5d23cdde9",
+    "7949ffc36d859a72",
+    "0b5fa2bef6a41473"
   ],
   "recent_titles": [
-    "Even “locally” there will be many. Light only travels ~300km per millisecond in air or vacuum or just over 200km in fiber. Super intelligences separated by thousands of km will not be able to remain fully synchronized.",
     "The US warned Cuba's leaders before it struck Havana 🇨🇺 to make clear the attack would be limited per ABC News. Secretary of State Marco Rubio personally called them about it per NBC News.",
     "#CES 2027 is almost here, and Jensen Huang, Lisa Su and Lip-Bu Tan are all expected in Las Vegas.",
     "On the policy front, the U.S. chip export control bill is set to become law on Jan 1 without Trump’s signature. Full read: Weekly Radar 016 🔗 (2/2)",
@@ -6153,6 +6152,7 @@
     "MODERNA $MRNA WINS APPEAL IN COVID VACCINE PATENT CASE, AVOIDING A $1.3 BILLION PAYMENT",
     "\"copies of code\" Looks like the hacker got the model weights of Carbon and Hydrogen DAYUM",
     "The cities on the Moon will need communications and positioning (GPS)",
-    "SpaceX just announced Lunarlink, a Starlink-style network for communicating between Earth & the Moon. It'll give high-speed connections anywhere on the lunar surface. $SPCX plans cargo flights there as early as 2028."
+    "SpaceX just announced Lunarlink, a Starlink-style network for communicating between Earth & the Moon. It'll give high-speed connections anywhere on the lunar surface. $SPCX plans cargo flights there as early as 2028.",
+    "ESM1 was the very first published protein model to use transformers pre-trained with self-supervised learning."
   ]
 }
