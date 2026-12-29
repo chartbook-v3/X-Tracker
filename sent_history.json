@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2130331829920207278",
-    "2130349590910218556",
-    "2130348356534739312",
     "2130316402917822707",
     "2130345173615792348",
     "2130279006331355203",
@@ -2999,13 +2996,12 @@
     "2137708650168992166",
     "2137706627075809637",
     "2137715752153325721",
-    "2137707452221309113"
+    "2137707452221309113",
+    "2137710054447194571",
+    "2137712165557793231",
+    "2137722883732578369"
   ],
   "title_hashes": [
-    "fbdb49c80825438a",
-    "aa2fc5e9274110bf",
-    "c106517136f9b287",
-    "7331e6d670afdb09",
     "a7846ad0a06c2e66",
     "54d1e7fcaa9cab66",
     "345d9a912bc7628e",
@@ -6001,12 +5997,13 @@
     "87c3f6b6e0965bb7",
     "4ab405034408b9a5",
     "9a7b2d8c41b285cc",
-    "fdd9c7f96e7194d1"
+    "fdd9c7f96e7194d1",
+    "8bdfd7bb4c2a69b7",
+    "f1a25c93bc1db2a1",
+    "4a77eb18883e6722",
+    "12879cf45ca27488"
   ],
   "recent_titles": [
-    "No. That entirely depends on your objectives. If your objective was short term, building useful tools within 2 or 3 years, then yes, LLM was the right bet.",
-    "Some of my friends are betting on this. Good luck to them.",
-    "If he’s genuinely worried, he should veto it.",
     "BREAKING: US stock market futures fall at the open as investors react to rising US-Cuba tensions: 1. S&P 500: -0.3% 2. Nasdaq 100: -0.4% 3.",
     "Interesting",
     "AI adoption is reshaping hiring plans at US small businesses: ~33% of US small firms using AI plan to increase hiring, according to an October survey of 751 small-business owners conducted by the US Chamber of Commerce.",
@@ -6153,6 +6150,9 @@
     "This is somehow not parody",
     "We had to create Codebench v5, as Grok 4.8 found v4 too easy",
     "Evercore sees $NVDA still taking more than 65% of AI chip revenue by the end of 2028. It expects custom chips to win a bigger share of units but says Nvidia stays number 1 in both sales & profit.",
-    "Morgan Stanley's 2027 AI and Robotic predictions read like .@elonmusk wrote them himself 😭 A particle accelerator in Texas, a Starship launch every 5 days and Cybercabs driving on ice... $SPCX $TSLA"
+    "Morgan Stanley's 2027 AI and Robotic predictions read like .@elonmusk wrote them himself 😭 A particle accelerator in Texas, a Starship launch every 5 days and Cybercabs driving on ice... $SPCX $TSLA",
+    "Just beta testing within SpaceX, Tesla and trusted partners",
+    "According to mainland Chinese media reports, some vendors have recently raised optical transceiver prices due to component shortages. Prices are reportedly up 10% for 800G modules and 25–30% for 1.6T modules.",
+    "Don’t worry about it. Any issues like this receive an automatic refund."
   ]
 }
