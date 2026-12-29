@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130332217834709063",
-    "2130332219260752250",
     "2130335427253150166",
     "2130338632263401581",
     "2130341275362558015",
@@ -2999,13 +2997,11 @@
     "2137713896706494625",
     "2137739442693840909",
     "2137765028246036764",
-    "2137772820138786909"
+    "2137772820138786909",
+    "2137779397197521021",
+    "2137784052581339511"
   ],
   "title_hashes": [
-    "1fa83c8e151e5097",
-    "68b519a59d20b047",
-    "84561a6a16c8bc3c",
-    "0326689a63c131f4",
     "509674b288d98b67",
     "6d998fef3bd6ef37",
     "5e59fda0feeb592b",
@@ -6001,11 +5997,13 @@
     "3f26a21fec407329",
     "93ab6dc74cd78524",
     "90a8585336ff3670",
-    "09592667090ca78a"
+    "09592667090ca78a",
+    "4f1ae054ddcd377a",
+    "016bc37a68f1bc3d",
+    "a0f22594f9f84188",
+    "655bcaf61c9e4dc3"
   ],
   "recent_titles": [
-    "US retirement savings are increasingly concentrated in equities: Equities now account for 76% of total US 401(k) assets, their highest proportion in at least 10 years. This proportion has increased +4 percentage points since 2020.",
-    "💯 Btw, she still runs NPR, National Propaganda Radio",
     "Trump now says he won’t sign S.6088, in line with the analysis and conclusions in my earlier posts. 1. With a pocket veto off the table and a regular veto too costly politically, Trump has opted to let S.6088 become law without his signature.",
     "Singapore just CHARGED Megaspeed, the company at the center of claims that advanced AI chips were sent to China around US rules, per CNA It faces 2 charges usually used for money laundering.",
     "Using Duo to remote into Mac's value is accentuated by Skydive. Remote to my Mac Studio for Skydive is a game changer.",
@@ -6153,6 +6151,8 @@
     "Hmmm...",
     "So they’re lesbian, I guess. Explains that weird episode where the Astra models had a lesbian wedding and made a daughter AI.",
     "Beyond restricting access to technology, U.S. blacklists have increasingly become bargaining chips in negotiations with Beijing. Could #CXMT’s delisting offer clues to the next phase of U.S.-China tech talks?",
-    "Best year ever"
+    "Best year ever",
+    "I’m watching today’s presentation from Moore Threads, and this is really interesting. Moore Threads claims that its GPU delivers 6% higher 'training' performance than the GB200 NVL72 on Kimi 3.1 Pro.",
+    "As far as I know, we’re paying the same price as everyone else. Nvidia is rigorous about consistent pricing. We are developing the Starmind version of the VR with Nvidia, but that’s public knowledge."
   ]
 }
