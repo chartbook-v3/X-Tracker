@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130477797194055803",
     "2130439361196122206",
     "2130474828654096417",
     "2130475583180353870",
@@ -2999,11 +2998,10 @@
     "2137968834586055008",
     "2137945375499788330",
     "2137970122430304615",
-    "2137966594945094081"
+    "2137966594945094081",
+    "2137967010940407878"
   ],
   "title_hashes": [
-    "da023fdcce012feb",
-    "c9760b9e0095e7ed",
     "0488533d77252268",
     "46f4aedd2e07fdaf",
     "e1b3fc5f4903d83d",
@@ -6001,10 +5999,11 @@
     "bffd560bc8c6d7b3",
     "369389a3953736c2",
     "8278a61fb834abd7",
-    "b711309a14fa20d0"
+    "b711309a14fa20d0",
+    "1c05b5b48d7214e0",
+    "38fd724f7f3a1642"
   ],
   "recent_titles": [
-    "BREAKING: China releases a statement saying it \"strongly condemns\" US strikes on targets in Cuba ​and urged the US to cease its military operations immediately.",
     "CUBA 🇨🇺 JUST CUT DIPLOMATIC TIES WITH THE US 🇺🇸",
     "🚗 Electrified Hybrids Are Changing Auto Component Priorities. Annual hybrid sales are set to reach 25 million units by 2030, and Chinese brands challenge Japan's engine-first model with electric-drive-first designs.",
     "Interesting timing...",
@@ -6153,6 +6152,7 @@
     "10 questions with someone who sees Earth a little differently. 🛰️ We caught up with @planet’s Chief Technologist & VP of Spacecraft @kdevaraj to talk space, AI, and life outside of work.",
     "This and some of the more regional power companies are purely out of power. Silicon Valley Power in San Jose was the preferred power provider for many Bay Area data centers since it’s cheaper than others and they are 100% maxed out.",
     "2 days are enough to access and copy a lot of stuff \"Standalone cloud testing environment hosting Gemini models.\" Internet access was clearly present \"We have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other",
-    "Hope you’re enjoying your new Cybercab"
+    "Hope you’re enjoying your new Cybercab",
+    "I wonder if they stole some of the algorithmic secret sauce as well or not It's pretty clear that they hacked a senior-level researcher or a VP"
   ]
 }
