@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130331999072133475",
     "2130331829920207278",
     "2130349590910218556",
     "2130348356534739312",
@@ -2999,11 +2998,10 @@
     "2137702826818097519",
     "2137708650168992166",
     "2137706627075809637",
-    "2137715752153325721"
+    "2137715752153325721",
+    "2137707452221309113"
   ],
   "title_hashes": [
-    "993d63c70892ce8c",
-    "d3a5eee7d655f058",
     "fbdb49c80825438a",
     "aa2fc5e9274110bf",
     "c106517136f9b287",
@@ -6001,10 +5999,11 @@
     "348bedeb947a43b4",
     "c3c1487f41fd47e3",
     "87c3f6b6e0965bb7",
-    "4ab405034408b9a5"
+    "4ab405034408b9a5",
+    "9a7b2d8c41b285cc",
+    "fdd9c7f96e7194d1"
   ],
   "recent_titles": [
-    "You just understood the motivation behind Hierarchical JEPA.",
     "No. That entirely depends on your objectives. If your objective was short term, building useful tools within 2 or 3 years, then yes, LLM was the right bet.",
     "Some of my friends are betting on this. Good luck to them.",
     "If he’s genuinely worried, he should veto it.",
@@ -6153,6 +6152,7 @@
     "No one else is trying to build a system that can make life multiplanetary, so their goals are simply too low",
     "This is somehow not parody",
     "We had to create Codebench v5, as Grok 4.8 found v4 too easy",
-    "Evercore sees $NVDA still taking more than 65% of AI chip revenue by the end of 2028. It expects custom chips to win a bigger share of units but says Nvidia stays number 1 in both sales & profit."
+    "Evercore sees $NVDA still taking more than 65% of AI chip revenue by the end of 2028. It expects custom chips to win a bigger share of units but says Nvidia stays number 1 in both sales & profit.",
+    "Morgan Stanley's 2027 AI and Robotic predictions read like .@elonmusk wrote them himself 😭 A particle accelerator in Texas, a Starship launch every 5 days and Cybercabs driving on ice... $SPCX $TSLA"
   ]
 }
