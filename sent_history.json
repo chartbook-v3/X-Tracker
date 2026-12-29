@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2130313119478202781",
-    "2130316641330184549",
-    "2130320611654414540",
     "2130331848123482588",
     "2130331905841299912",
     "2130332217834709063",
@@ -2999,15 +2996,12 @@
     "2137730434351943828",
     "2137632197741863104",
     "2137749285315944472",
-    "2137752979784827223"
+    "2137752979784827223",
+    "2137534191763931438",
+    "2137713896706494625",
+    "2137739442693840909"
   ],
   "title_hashes": [
-    "6a21dea5d818983e",
-    "1a80183adddcfb3a",
-    "4b7d56b75169ace4",
-    "6ee206666b250258",
-    "a9b8d9b4e7ab7557",
-    "410853f4dcdacb82",
     "2c5941718ee10bbf",
     "72ab1bb193eb44d4",
     "1fa83c8e151e5097",
@@ -6001,12 +5995,15 @@
     "81a43ebbf803e86b",
     "90deae457c1188d3",
     "df67a2f17487cce1",
-    "3ca8594c4ad7b71a"
+    "3ca8594c4ad7b71a",
+    "e638a4d6351bd680",
+    "5d8638bd9191cc5d",
+    "2f5c252a5f09fde9",
+    "26aae3c4012ed75a",
+    "3f26a21fec407329",
+    "93ab6dc74cd78524"
   ],
   "recent_titles": [
-    "4 of the biggest AI labs released 27 new versions of their models in 2026. OpenAI: 8, from GPT-5.3 to GPT-6.3 Anthropic: 8, from Claude 4.6 to 5.6 Google: 6, from Gemini 3.1 to 4 xAI: 5, from Grok 4.20 to 4.7",
-    "Banger. Great read. Highly recommend 👍🏻👍🏻",
-    "Samsung's chip division was reportedly HACKED through a supplier. The hacker had access for 53 hours & took 1,625 records like phone numbers of employees & executives. Regulators are investigating per Seoul Economic Daily.",
     "Go behind the scenes on how we designed the Google Antigravity mobile app for Android and iOS. When agents take on longer tasks, you shouldn't have to stay tied to your desk just to unblock a run or review progress.",
     "Goldman says the risk/reward on $SPCX is now 5 to 1 with a $245 target...and people are still selling it. SpaceX just caught the ENTIRE rocket, booster and ship, first time anyone has ever done it…",
     "US retirement savings are increasingly concentrated in equities: Equities now account for 76% of total US 401(k) assets, their highest proportion in at least 10 years. This proportion has increased +4 percentage points since 2020.",
@@ -6153,6 +6150,9 @@
     "AI is transforming Taiwan's economy: Taiwan’s industrial production surged +29.4% YoY in November, the largest annual increase since May 2010. This marks the 7th month in 2026 with growth YoY exceeding +20.0%.",
     "Exclusive: ByteDance is betting its microdrama app, PineDrama, can become its first global hit since TikTok, and the app has already outpaced internal expectations with 50 million monthly users.",
     "96GB VRAM??",
-    "Built nearly 20 apps while many of you were still in elementary school. Thank you very much. (Without vibe coding)."
+    "Built nearly 20 apps while many of you were still in elementary school. Thank you very much. (Without vibe coding).",
+    "👀 Panel-level packaging could gain momentum in 2027 as AI chips grow larger and more complex, driving fresh equipment demand. #TSMC is reportedly selecting #CoPoS tools ahead of widely expected mass production around 2028. 💡More:",
+    "Hmmm...",
+    "So they’re lesbian, I guess. Explains that weird episode where the Astra models had a lesbian wedding and made a daughter AI."
   ]
 }
