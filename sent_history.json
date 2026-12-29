@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130619760316383299",
     "2130620596505526574",
     "2130622293361537224",
     "2130626424235053234",
@@ -2999,11 +2998,10 @@
     "2138043980864758189",
     "2138046395651346436",
     "2137971933203358127",
-    "2138041141803241897"
+    "2138041141803241897",
+    "2138046148992545120"
   ],
   "title_hashes": [
-    "4dca741dc91666c4",
-    "8535397f978105f4",
     "e2007451f417b5a8",
     "50eaf523f54698e2",
     "1eacd488f8472385",
@@ -6001,10 +5999,11 @@
     "b95c217bc3b4b810",
     "aebbc5ca2723c8af",
     "ba04ac1e8636348c",
-    "23064bd81a6d477d"
+    "23064bd81a6d477d",
+    "9dbb535c159bd04f",
+    "8054c4193f4aa6b4"
   ],
   "recent_titles": [
-    "When a commentator downplays new technologies because Apple doesn’t have them yet (yet runs sponsored ads for others offering said tech) then praises the Apple implementation a year later, take notes. Happens every time.",
     "BREAKING: Market expectations for a January rate hike rise to a new high 88% chance. The Fed is set to kick off 2027 with another interest rate hike.",
     "The US economy is growing at just a 0.8% pace this quarter per the Atlanta Fed's live estimate, down from 3.1% on December 1.",
     "Nomura says basically every lock on the internet has to be changed. The NSA is already telling people to hurry up...because there’s no time and it’s expensive $PANW $ANT $NET $CRWD",
@@ -6153,6 +6152,7 @@
     "Numbers speak for themselves. Majority of Perplexity’s tokens are agents and the share is only going to grow as businesses deploy more persistent agents in the form of Perplexity Teammates",
     "No stopping the dollar rally: The DXY dollar index has appreciated to levels not seen in almost two years. (Bloomberg chart below; my annotations.) #economy #markets #dollar #fx #currency",
     "The Information | TITV | December 29, 2026",
-    "\"If weights were taken, rivals still lack Google's TPU economics and distribution.\" That's not where the real alpha is The hacker was inside Google's system for at least 2 days and likely exfiltrated far more than just the weights."
+    "\"If weights were taken, rivals still lack Google's TPU economics and distribution.\" That's not where the real alpha is The hacker was inside Google's system for at least 2 days and likely exfiltrated far more than just the weights.",
+    "$ANT is up 84% since the IPO. Anthropic employees aren't worried about being \"permanently unemployable\"...they already saw the ending 😭"
   ]
 }
