@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130626424235053234",
-    "2130620068501377295",
     "2130639527366611153",
     "2130641206497476860",
     "2130638527134134781",
@@ -2999,12 +2997,11 @@
     "2138041141803241897",
     "2138046148992545120",
     "2138055629763964982",
-    "2137936958257074256"
+    "2137936958257074256",
+    "2137982498126631229",
+    "2138059719311020349"
   ],
   "title_hashes": [
-    "4d88f555979e33b5",
-    "b853045e97d0e678",
-    "ed7a0d51df425a5b",
     "432ffd27e923e783",
     "de1a8092f44ada2c",
     "375cbcb04f938d38",
@@ -6001,11 +5998,12 @@
     "d37d84cf86a9f002",
     "df7ac44c8feef083",
     "500e4fb849dca0ca",
-    "b9d30fd0e7514cd5"
+    "b9d30fd0e7514cd5",
+    "8ed762d1189464ad",
+    "6587ba149233cffd",
+    "1189f5fe1d35aa7c"
   ],
   "recent_titles": [
-    "Nomura says basically every lock on the internet has to be changed. The NSA is already telling people to hurry up...because there’s no time and it’s expensive $PANW $ANT $NET $CRWD",
-    "Evercore's list of risks for Anthropic stock is one of its AI agents going rogue 😭 I miss when the risk was just a bad quarter $ANT",
     "If I posted this I’d probably need a bodyguard",
     "Grand Theft Auto VI handily exceeded sky-high expectations, but it wasn't the only great game of 2026. From a James Bond origin story to a remake of Nintendo's The Legend of Zelda: Ocarina of Time, here are our favorite videogames of the year.",
     "Michael Burry uses Claude & ChatGPT to help make his AI bubble newsletter which is estimated to generate more than $9 million a year. AI runs searches, spell-checks posts & makes graphics. \"I'm a big fan of technology.",
@@ -6153,6 +6151,8 @@
     "\"If weights were taken, rivals still lack Google's TPU economics and distribution.\" That's not where the real alpha is The hacker was inside Google's system for at least 2 days and likely exfiltrated far more than just the weights.",
     "$ANT is up 84% since the IPO. Anthropic employees aren't worried about being \"permanently unemployable\"...they already saw the ending 😭",
     "South Korea's chip inventories jumped 45.7% in November from a year ago. That's the fastest rise since September 2023. Chip output rose 21.5% and shipments rose 9.2%.",
-    "The harnesses that do mathematical proofs use massive search through millions of generated token sequences to find ones that are correct or promising."
+    "The harnesses that do mathematical proofs use massive search through millions of generated token sequences to find ones that are correct or promising.",
+    "Thoughts are patterns of neural activities, which are high dimensional and continuous. Your dog has thoughts but doesn't have language.",
+    "WALL STREET BANKS MADE $3.7 BILLION IN FEES FROM US IPOs THIS YEAR; UP 55% Y/Y & THE MOST IN FIVE YEARS."
   ]
 }
