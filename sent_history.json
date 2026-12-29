@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130418019352392024",
     "2130422206131765357",
     "2130424291238039559",
     "2130429982266843333",
@@ -2999,10 +2998,10 @@
     "2137944946053374245",
     "2137927501934444876",
     "2137935360894337079",
-    "2137946591055278091"
+    "2137946591055278091",
+    "2137929703604564238"
   ],
   "title_hashes": [
-    "53033586bc84090c",
     "5fc63ea7351ef1fa",
     "9d95f94461086ecb",
     "f319683c277b8d7b",
@@ -6001,10 +6000,10 @@
     "9525c703fc6b3dcb",
     "b4337880098e884d",
     "f2521526237acd1f",
-    "43c922023b99c681"
+    "43c922023b99c681",
+    "a1afb680f9e782f7"
   ],
   "recent_titles": [
-    "On the policy front, the U.S. chip export control bill is set to become law on Jan 1 without Trump’s signature. Full read: Weekly Radar 016 🔗 (2/2)",
     "While on currencies, the yen is currently the most vulnerable G7 currency, especially as it approaches 163 per dollar.",
     "Starship will enable radical breakthroughs in understanding the universe. The instruments that we can build on Earth are tiny and muddied by the atmosphere and noise of civilization, compared to what can be done in the vast, quiet clarity of space.",
     "SpaceX alone could add 10 gigawatts of data center capacity next year per Jefferies. That's about 37% of the 27 gigawatts expected across the whole US. Jefferies sees $SPCX spending $1.5 trillion from 2027 to 2030.",
@@ -6153,6 +6152,7 @@
     "SpaceX just announced Lunarlink, a Starlink-style network for communicating between Earth & the Moon. It'll give high-speed connections anywhere on the lunar surface. $SPCX plans cargo flights there as early as 2028.",
     "ESM1 was the very first published protein model to use transformers pre-trained with self-supervised learning.",
     "Bernstein asked investors across Asia about AI and networking companies & the joke over there is \"the bulls have all been fired by now\" 😭 That's what a bottom sounds like... $ANET $CIEN $COHR $LITE $GLW",
-    "Deutsche Bank expects AI data centers to hit 135 gigawatts by 2028, up from about 52 this year."
+    "Deutsche Bank expects AI data centers to hit 135 gigawatts by 2028, up from about 52 this year.",
+    "Bytedance launched its world model"
   ]
 }
