@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130371548984775032",
     "2130372593777807756",
     "2130374346166407178",
     "2130375559020699925",
@@ -2999,11 +2998,10 @@
     "2137853018943152492",
     "2137855981992505589",
     "2137867274338050218",
-    "2137871068425851146"
+    "2137871068425851146",
+    "2137871198768030039"
   ],
   "title_hashes": [
-    "676479aa6e965a66",
-    "ff7d496224221600",
     "7b5fe9c581df1995",
     "a97b45a23d30fb24",
     "84576b4a44728c62",
@@ -6001,10 +5999,11 @@
     "b56c5bbf3e869c4d",
     "853b97ba413697f3",
     "11c9f6d76b5f1b5b",
-    "3b5423ddd6cbfe11"
+    "3b5423ddd6cbfe11",
+    "15d279f626a4672d",
+    "478de52e53c9146c"
   ],
   "recent_titles": [
-    "Today's Key Events (All EST) — 12/28/2026 08:30: US Trade Balance 10:30: Dallas Fed Mfg. Bus. Index",
     "Followers who only know to insults are blocked and RLHFed into oblivion. So long.",
     "That was clearly true in April 2023! And I mean, parrots are amazingly smart.",
     "That statement was true then, and is still true now. We don't have LLM-based systems that come anywhere close to what cats and dogs can do. Just ask your local robo",
@@ -6153,6 +6152,7 @@
     "US regulators just expanded their Tesla door handle investigation from 174,000 vehicles to about 3.7 million. It now covers the Model S, 3, X, Y & Cybertruck. They got 34 complaints that the handles quit working when the battery ran low.",
     "NAND flash memory prices are expected to fall up to 8% next quarter per TrendForce. That'd be the first drop in 2 years.",
     "TD Cowen expects $SPCX to reuse Starship’s upper stage for the first time in H1 2027. It sees launch costs falling below $400/kg by 2030 and estimates SpaceX may need to fly the same booster and ship roughly 10 times each to reach its $270/kg target.",
-    "Shanghai 🇨🇳 wants to put 20,000 AI robots to work by 2028. The city's new AI plan also calls for developing models with 10 trillion parameters."
+    "Shanghai 🇨🇳 wants to put 20,000 AI robots to work by 2028. The city's new AI plan also calls for developing models with 10 trillion parameters.",
+    "It's a workstation GPU, and they can't produce a lot becuz US has banned TSMC/Sammy from fabbing it SMIC's capacity is mostly booked by Huawei, Alibaba and some Cambricon"
   ]
 }
