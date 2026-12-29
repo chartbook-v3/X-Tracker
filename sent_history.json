@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130541491747746035",
-    "2130535437525512518",
     "2130527897697849640",
     "2130545319922569471",
     "2130541977913761969",
@@ -2999,13 +2997,11 @@
     "2138001132555481222",
     "2137919089649549765",
     "2138001208426246513",
-    "2137987037844099575"
+    "2137987037844099575",
+    "2138005673271075090",
+    "2138007412506234990"
   ],
   "title_hashes": [
-    "07082c217da4086d",
-    "af29881c915b5abb",
-    "2b82663feb2c60df",
-    "ba9b8c32d322105a",
     "ee8175ab6b8c8f5c",
     "994d6c9bb3c3afba",
     "610bdc8abeb59b7f",
@@ -6001,11 +5997,13 @@
     "4aa1353d14e94f71",
     "6ecb478865587a56",
     "0cc9a3abe2de1ba7",
-    "e9ea73f5a4e65f76"
+    "e9ea73f5a4e65f76",
+    "f0ebfbeb51d51251",
+    "86143c236a04494c",
+    "ed560c5da621ff1c",
+    "f7273827e34c4d7f"
   ],
   "recent_titles": [
-    "6th Gen AMD EPYC Server CPUs are designed to help enterprises modernize and build efficient agentic AI stacks.",
-    "Big photon counters on the backside of the Moon (shielded from Earth transmissions) would tell us a lot",
     "There will come a point, in about 3 or 4 years, when Starship delivers more payload to orbit in a day than the rest of Earth does in a year",
     "Our ranking of the best new tech and business podcasts of 2026 mostly skips shows hosted by VCs and CEOs.",
     "The academic world is mostly filled with irrelevant papers, only sometimes with fraud",
@@ -6153,6 +6151,8 @@
     "An anonymous person may have just used AI to prove a big part of the Langlands program, known as math's \"grand unified theory,\" per Scientific American. The proof is 18 million lines long with no name on it.",
     "Fluidstack burst into the AI race by striking partnerships with an array of data center owners to help build new campuses. Those relationships are breaking up. Read more:",
     "4T now, growing 33% day over day. Code with any frontier or open-weight model on Perplexity native apps or CLI.",
-    "They are activities with different modus operandi that need to preserve their differences to be effective, but also need to interact to be effective."
+    "They are activities with different modus operandi that need to preserve their differences to be effective, but also need to interact to be effective.",
+    "Four new updates are live across web and desktop in Antigravity.",
+    "BREAKING: Spot gold prices extend losses to fall below $3,550/oz and silver falls below $41/oz as US Treasury yields push higher. Markets are bracing for more rate hikes in 2027."
   ]
 }
