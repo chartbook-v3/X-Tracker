@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130345173615792348",
     "2130279006331355203",
     "2130299647960780865",
     "2130313119478202781",
@@ -2999,11 +2998,10 @@
     "2137710054447194571",
     "2137712165557793231",
     "2137722883732578369",
-    "2137730434351943828"
+    "2137730434351943828",
+    "2137632197741863104"
   ],
   "title_hashes": [
-    "345d9a912bc7628e",
-    "62b8a2e4d5aac6ab",
     "a57c977accb84979",
     "cf2b5d0302b4bb78",
     "6a21dea5d818983e",
@@ -6001,10 +5999,11 @@
     "4a77eb18883e6722",
     "12879cf45ca27488",
     "5a73de86b521ae8d",
-    "bb0c85d92b939802"
+    "bb0c85d92b939802",
+    "81a43ebbf803e86b",
+    "90deae457c1188d3"
   ],
   "recent_titles": [
-    "Interesting",
     "AI adoption is reshaping hiring plans at US small businesses: ~33% of US small firms using AI plan to increase hiring, according to an October survey of 751 small-business owners conducted by the US Chamber of Commerce.",
     "*SOFTBANK’S CDS PLUNGED 20% FROM ITS PEAK 👍🏻👍🏻",
     "4 of the biggest AI labs released 27 new versions of their models in 2026. OpenAI: 8, from GPT-5.3 to GPT-6.3 Anthropic: 8, from Claude 4.6 to 5.6 Google: 6, from Gemini 3.1 to 4 xAI: 5, from Grok 4.20 to 4.7",
@@ -6153,6 +6152,7 @@
     "Just beta testing within SpaceX, Tesla and trusted partners",
     "According to mainland Chinese media reports, some vendors have recently raised optical transceiver prices due to component shortages. Prices are reportedly up 10% for 800G modules and 25–30% for 1.6T modules.",
     "Don’t worry about it. Any issues like this receive an automatic refund.",
-    "AI is transforming Taiwan's economy: Taiwan’s industrial production surged +29.4% YoY in November, the largest annual increase since May 2010. This marks the 7th month in 2026 with growth YoY exceeding +20.0%."
+    "AI is transforming Taiwan's economy: Taiwan’s industrial production surged +29.4% YoY in November, the largest annual increase since May 2010. This marks the 7th month in 2026 with growth YoY exceeding +20.0%.",
+    "Exclusive: ByteDance is betting its microdrama app, PineDrama, can become its first global hit since TikTok, and the app has already outpaced internal expectations with 50 million monthly users."
   ]
 }
