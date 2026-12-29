@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130353336759005678",
-    "2130541595330240912",
     "2130537169387495495",
     "2130541491747746035",
     "2130535437525512518",
@@ -2999,12 +2997,11 @@
     "2137986171213119621",
     "2137930110845976996",
     "2137989830084833384",
-    "2138001132555481222"
+    "2138001132555481222",
+    "2137919089649549765",
+    "2138001208426246513"
   ],
   "title_hashes": [
-    "4d11b84daaf260cd",
-    "25386025a866e70c",
-    "28d0613532debccd",
     "5995fb5eeaf35481",
     "d1dbab758dfcddd3",
     "07082c217da4086d",
@@ -6001,11 +5998,12 @@
     "8c697ba400b20bd5",
     "773a8d3f8085086e",
     "13dcfc3769420fbf",
-    "208a783542616835"
+    "208a783542616835",
+    "0b5849f3da4bbc80",
+    "4aa1353d14e94f71",
+    "6ecb478865587a56"
   ],
   "recent_titles": [
-    "Evercore is basically telling you to enjoy the chip rally while it lasts 😬 3 to 6 good months... then get defensive by mid 2027. I think they're dead wrong but great read. $NVDA $AMD $INTC $MU",
-    "\"450k TPS/MW in CY26 to ~1.8M TPS/MW\" LOL These numbers are way off (too low)",
     "Cerebras $CBRS is down 9% since news broke of a lawsuit claiming its giant wafer-scale AI chips wear out much faster than investors were told. The proposed class action says Cerebras' IPO filing overstated the useful life of that hardware.",
     "6th Gen AMD EPYC Server CPUs are designed to help enterprises modernize and build efficient agentic AI stacks.",
     "Big photon counters on the backside of the Moon (shielded from Earth transmissions) would tell us a lot",
@@ -6153,6 +6151,8 @@
     "Anthropic to $320 based on this is still cheap. No…",
     "Because I use these people as useful idiots. I have 1.4 million followers, most of whom are considerably less idiot, who might learn something from my replies.",
     "Perplexity Computer is the ultimate orchestrator",
-    "An anonymous person may have just used AI to prove a big part of the Langlands program, known as math's \"grand unified theory,\" per Scientific American. The proof is 18 million lines long with no name on it."
+    "An anonymous person may have just used AI to prove a big part of the Langlands program, known as math's \"grand unified theory,\" per Scientific American. The proof is 18 million lines long with no name on it.",
+    "Fluidstack burst into the AI race by striking partnerships with an array of data center owners to help build new campuses. Those relationships are breaking up. Read more:",
+    "4T now, growing 33% day over day. Code with any frontier or open-weight model on Perplexity native apps or CLI."
   ]
 }
