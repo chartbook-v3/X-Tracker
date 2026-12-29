@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130511868372328866",
-    "2130520212826902777",
     "2130331922496991450",
     "2130527056828280880",
     "2130342095361913134",
@@ -2999,12 +2997,11 @@
     "2137929339903545795",
     "2137980845319471328",
     "2137986263693263028",
-    "2137942935148859614"
+    "2137942935148859614",
+    "2137973305936388215",
+    "2137986171213119621"
   ],
   "title_hashes": [
-    "28c3a1a7051b177c",
-    "b270b0bc4b74e329",
-    "dcc145570791a796",
     "c662cc5cae70d3cf",
     "2651024faf42235f",
     "bf26b27e6072d5b8",
@@ -6001,11 +5998,12 @@
     "79a6ee0e89c912b8",
     "370887808cbb0e2d",
     "e1fecc10eb8ec4e9",
-    "4571506e381e15e4"
+    "4571506e381e15e4",
+    "1b1e4a58d90a65d0",
+    "a3fc72c012a5c7ad",
+    "efb96818b7e85640"
   ],
   "recent_titles": [
-    "I never said what you think I said.",
-    "BREAKING: US oil prices fall below $80/barrel after US strikes on Cuba. This puts oil prices down -33% since the Iran War's peak.",
     "TRUMP ON CUBA: • \"We may go all the way\" • The military objective \"has been accomplished\" • Talks are happening \"right now\" • He'll give them \"a short period of time, but then we're going to act\" • If Cuba retaliates it'll face \"a force like they've never seen\"",
     "Over the last few days, we have been building a bearish setup in US oil prices on our private member feed. We posted the below alert on December 22nd as WTI Crude hit $85.00. Today, these shorts are deep in the money in this highly technical market.",
     "TRUMP ON CUBA: \"PHASE ONE IS NOT THE END... WE'RE NOT FINISHED\"",
@@ -6153,6 +6151,8 @@
     "Since Shannon (in the 1950s), the very definition of a \"language model\" is that it *is* an auto-regressive symbol predictor. Current AI assistants use multiple (auto-refressive) LLMs inside harnesses. That makes them non auto-regressive.",
     "Nomura went to China to visit the companies building its own chip machines. 2027 is already booked 😳 And they think the US ban HELPS instead of hurting them... $ASML $AMAT $LRCX",
     "Amazon is RAISING the price to rent $NVDA’s B200 AI chip for the fifth straight time, up 10% to $15.63 an hour starting Jan. 7, nearly double what AWS charged for the same Nvidia chip in May 2025.",
-    "I hope it's not GQA + SWA. I want to see something more exotic Carbon can serve as a very effective teacher model, and u could do logit distillation as well with it (if the weights leaked)"
+    "I hope it's not GQA + SWA. I want to see something more exotic Carbon can serve as a very effective teacher model, and u could do logit distillation as well with it (if the weights leaked)",
+    "Books are usually less creative than reality, because they have to conform to the average distribution of plausible experiences of the reader. Some sci-fi/fantasy books go way past “normal”, so are far more interesting.",
+    "Anthropic to $320 based on this is still cheap. No…"
   ]
 }
