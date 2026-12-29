@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130422206131765357",
     "2130424291238039559",
     "2130429982266843333",
     "2130433657827430741",
@@ -2999,11 +2998,10 @@
     "2137927501934444876",
     "2137935360894337079",
     "2137946591055278091",
-    "2137929703604564238"
+    "2137929703604564238",
+    "2137700210050486307"
   ],
   "title_hashes": [
-    "5fc63ea7351ef1fa",
-    "9d95f94461086ecb",
     "f319683c277b8d7b",
     "3a365cba57ffeecc",
     "673b94fc0a18f787",
@@ -6001,10 +5999,11 @@
     "b4337880098e884d",
     "f2521526237acd1f",
     "43c922023b99c681",
-    "a1afb680f9e782f7"
+    "a1afb680f9e782f7",
+    "6ff81d24e6eb0e20",
+    "d440b134b125a54a"
   ],
   "recent_titles": [
-    "While on currencies, the yen is currently the most vulnerable G7 currency, especially as it approaches 163 per dollar.",
     "Starship will enable radical breakthroughs in understanding the universe. The instruments that we can build on Earth are tiny and muddied by the atmosphere and noise of civilization, compared to what can be done in the vast, quiet clarity of space.",
     "SpaceX alone could add 10 gigawatts of data center capacity next year per Jefferies. That's about 37% of the 27 gigawatts expected across the whole US. Jefferies sees $SPCX spending $1.5 trillion from 2027 to 2030.",
     "The US posted its BIGGEST goods trade deficit on record. It hit $162.7 billion in November, up 87% YoY.",
@@ -6153,6 +6152,7 @@
     "ESM1 was the very first published protein model to use transformers pre-trained with self-supervised learning.",
     "Bernstein asked investors across Asia about AI and networking companies & the joke over there is \"the bulls have all been fired by now\" 😭 That's what a bottom sounds like... $ANET $CIEN $COHR $LITE $GLW",
     "Deutsche Bank expects AI data centers to hit 135 gigawatts by 2028, up from about 52 this year.",
-    "Bytedance launched its world model"
+    "Bytedance launched its world model",
+    "Will Trump sign the chip export bill?"
   ]
 }
