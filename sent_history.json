@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130400277572522395",
     "2130403303657705658",
     "2130404077586833521",
     "2130414093462843556",
@@ -2999,11 +2998,10 @@
     "2137926647575974167",
     "2137930328782274935",
     "2137937394087477250",
-    "2137938187326792037"
+    "2137938187326792037",
+    "2137929452449616251"
   ],
   "title_hashes": [
-    "e3d4b08ecd0a058b",
-    "0e625dcbe88931e8",
     "a8777fd180ad5909",
     "67b4684879a56965",
     "de06203bf2debe1e",
@@ -6001,10 +5999,11 @@
     "08a830de62e510c3",
     "0145cb0fdc9bf631",
     "6e6035adfd3cb6ee",
-    "c5ae6658af2dd4fe"
+    "c5ae6658af2dd4fe",
+    "e2616447ac16473c",
+    "93b528d45082dee9"
   ],
   "recent_titles": [
-    "If you're under 50 you can put $1,000 more into your 401(k) starting Friday.",
     "The most safety-pilled AI lab is installing spyware on ur computer",
     "US stock futures slip and the dollar strengthens as markets react to the US strike on Cuba. (This DXY dollar index chart is from Bloomberg.) #economy #markets #cuba #stocks #dollar #fx",
     "Even “locally” there will be many. Light only travels ~300km per millisecond in air or vacuum or just over 200km in fiber. Super intelligences separated by thousands of km will not be able to remain fully synchronized.",
@@ -6153,6 +6152,7 @@
     "Pretty significant data breach Hacker likely got the architecture details, inference optimizations, and the weights in the worst-case scenario",
     "Carbon is their largest deployed model, and Hydrogen probably has all the latest optimization tricks Very material breach",
     "Five tech CEOs have agreed to testify at a Feb. 9 House hearing on AI safety, the NYT reports. • Elon Musk (SpaceX) • Sam Altman (OpenAI) • Mark Zuckerberg (Meta) • Sundar Pichai (Google) • Dario Amodei (Anthropic)",
-    "MODERNA $MRNA WINS APPEAL IN COVID VACCINE PATENT CASE, AVOIDING A $1.3 BILLION PAYMENT"
+    "MODERNA $MRNA WINS APPEAL IN COVID VACCINE PATENT CASE, AVOIDING A $1.3 BILLION PAYMENT",
+    "\"copies of code\" Looks like the hacker got the model weights of Carbon and Hydrogen DAYUM"
   ]
 }
