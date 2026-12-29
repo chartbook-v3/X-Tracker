@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130639527366611153",
-    "2130641206497476860",
     "2130638527134134781",
     "2130646764474560966",
     "2130631437644693931",
@@ -2999,12 +2997,11 @@
     "2138055629763964982",
     "2137936958257074256",
     "2137982498126631229",
-    "2138059719311020349"
+    "2138059719311020349",
+    "2138061014746997185",
+    "2137980556713325016"
   ],
   "title_hashes": [
-    "432ffd27e923e783",
-    "de1a8092f44ada2c",
-    "375cbcb04f938d38",
     "945de17f222d93ad",
     "e10b0dc8c4658a19",
     "e4f3b6abd0a027c4",
@@ -6001,11 +5998,12 @@
     "b9d30fd0e7514cd5",
     "8ed762d1189464ad",
     "6587ba149233cffd",
-    "1189f5fe1d35aa7c"
+    "1189f5fe1d35aa7c",
+    "75ff5572fa13866c",
+    "832c65fc2aba16d7",
+    "f5a0edf7f74b52b7"
   ],
   "recent_titles": [
-    "If I posted this I’d probably need a bodyguard",
-    "Grand Theft Auto VI handily exceeded sky-high expectations, but it wasn't the only great game of 2026. From a James Bond origin story to a remake of Nintendo's The Legend of Zelda: Ocarina of Time, here are our favorite videogames of the year.",
     "Michael Burry uses Claude & ChatGPT to help make his AI bubble newsletter which is estimated to generate more than $9 million a year. AI runs searches, spell-checks posts & makes graphics. \"I'm a big fan of technology.",
     "i’ve been programming for almost 20 years, but never actually built an iOS app. just built my first one today from my phone. building has never been this accessible.",
     "Michael Burry On his reputation: \"I am now a meme for the number of times I have called a crash. I have become the boy who cried wolf\"",
@@ -6153,6 +6151,8 @@
     "South Korea's chip inventories jumped 45.7% in November from a year ago. That's the fastest rise since September 2023. Chip output rose 21.5% and shipments rose 9.2%.",
     "The harnesses that do mathematical proofs use massive search through millions of generated token sequences to find ones that are correct or promising.",
     "Thoughts are patterns of neural activities, which are high dimensional and continuous. Your dog has thoughts but doesn't have language.",
-    "WALL STREET BANKS MADE $3.7 BILLION IN FEES FROM US IPOs THIS YEAR; UP 55% Y/Y & THE MOST IN FIVE YEARS."
+    "WALL STREET BANKS MADE $3.7 BILLION IN FEES FROM US IPOs THIS YEAR; UP 55% Y/Y & THE MOST IN FIVE YEARS.",
+    "Important to have Internet & GPS for the Moon civilization!",
+    "The title of the slide clearly says \"***AUTO-REGRESSIVE*** LLMs\", not just \"LLMs\", or \"AI\"."
   ]
 }
