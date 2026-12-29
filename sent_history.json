@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130563446672691381",
     "2130500846253384164",
     "2130577611084427696",
     "2130588761155391873",
@@ -2999,10 +2998,10 @@
     "2138007871023661353",
     "2138002166132412864",
     "2137986045236969584",
-    "2138012132893741537"
+    "2138012132893741537",
+    "2138020775634587900"
   ],
   "title_hashes": [
-    "30e6d874a6def728",
     "d3f2e056985bdc4c",
     "7424ad8bed090de6",
     "bd4b4567f5439b46",
@@ -6001,10 +6000,10 @@
     "a911bc85685dfa02",
     "2f3f27bb9781e091",
     "6cf8785b36950c83",
-    "71e6c62486081da8"
+    "71e6c62486081da8",
+    "f67afc11eccd3dfd"
   ],
   "recent_titles": [
-    "After three consecutive weeks of shortening, DRAM lead times hold at 14 weeks. Attention now turns to early pricing signals for 1Q27. All seven component statuses and lead times are unchanged this week.",
     "As Congress sends President Trump new bills targeting Chinese cars and chips, U.S. robot and drone startups could be caught in the crossfire if Beijing retaliates.",
     "BREAKING: US natural gas prices collapse over -15% today amid unusually warm winter weather. Natural gas prices are now on track for their biggest one-day decline since January 28th.",
     "Anthropic's newest Claude model, Opus 5.6, is blocking a broad range of work related to training AI models, frustrating AI safety researchers who have long been among the company's most sympathetic users.",
@@ -6153,6 +6152,7 @@
     "Gucci owner Kering's CEO called luxury's top customers crazy & said \"you milk\" them \"like cows until exhaustion\" in a leaked staff meeting video.",
     "One week until #CES2027. Join @jackhuynh for a first look at what’s next for AMD and the innovations pushing the boundaries of computing. 📅 Tuesday, January 5 at 10 a.m.",
     "Research involves exploration. You need those 99% papers (or whatever you think the actual number is) with \"virtually no practical use\" to get the 1% breakthroughs that will revolutionize the world.",
-    "Ramp is raising up to $3.32 billion at a $78 billion valuation. That's 30% above October's $60 billion. It has already raised $2.18 billion of that from 72 investors."
+    "Ramp is raising up to $3.32 billion at a $78 billion valuation. That's 30% above October's $60 billion. It has already raised $2.18 billion of that from 72 investors.",
+    "Claude hack all Linux systems"
   ]
 }
