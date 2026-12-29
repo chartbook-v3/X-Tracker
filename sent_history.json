@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130465093012107675",
     "2130476004443369618",
     "2130477797194055803",
     "2130439361196122206",
@@ -2999,11 +2998,10 @@
     "2137962685853741281",
     "2137967230071750885",
     "2137968834586055008",
-    "2137945375499788330"
+    "2137945375499788330",
+    "2137970122430304615"
   ],
   "title_hashes": [
-    "9387bfe7de04f960",
-    "d0b1fa6e36e9dc19",
     "e044b1318ba02754",
     "da023fdcce012feb",
     "c9760b9e0095e7ed",
@@ -6001,10 +5999,11 @@
     "2cc412ca17f08817",
     "41865bd39841103d",
     "2681a6c8028fff9f",
-    "bffd560bc8c6d7b3"
+    "bffd560bc8c6d7b3",
+    "369389a3953736c2",
+    "8278a61fb834abd7"
   ],
   "recent_titles": [
-    "Can’t wait for “Shaka Zulu” to be played by a White guy. I’m sure that’s coming any minute 🤞😂 Of course, they are hypocrites and that will never happen, because “diversity” only goes one way. Why is that?",
     "Be it geopolitical developments, currency markets, export restrictions, or President Trump's remarks on the Federal Reserve, the events of the last few days are a reminder that many of the 2026 issues fueling volatility and dispersion are accompanying us into 2",
     "BREAKING: China releases a statement saying it \"strongly condemns\" US strikes on targets in Cuba ​and urged the US to cease its military operations immediately.",
     "CUBA 🇨🇺 JUST CUT DIPLOMATIC TIES WITH THE US 🇺🇸",
@@ -6153,6 +6152,7 @@
     "$GOOGL expects its AI chip production volume to reach Nvidia's level in 2027, per Reuters. That's not the same computing power, fwiw. $NVDA leads by up to 2.5x per chip.",
     "FEDERAL JUDGE TEMPORARILY BLOCKS THE CFTC'S APPROVAL OF SINGLE-STOCK PERPETUAL FUTURES ON COINBASE, KALSHI & BITNOMIAL",
     "10 questions with someone who sees Earth a little differently. 🛰️ We caught up with @planet’s Chief Technologist & VP of Spacecraft @kdevaraj to talk space, AI, and life outside of work.",
-    "This and some of the more regional power companies are purely out of power. Silicon Valley Power in San Jose was the preferred power provider for many Bay Area data centers since it’s cheaper than others and they are 100% maxed out."
+    "This and some of the more regional power companies are purely out of power. Silicon Valley Power in San Jose was the preferred power provider for many Bay Area data centers since it’s cheaper than others and they are 100% maxed out.",
+    "2 days are enough to access and copy a lot of stuff \"Standalone cloud testing environment hosting Gemini models.\" Internet access was clearly present \"We have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other"
   ]
 }
