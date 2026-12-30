@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130768606988505530",
     "2130769873542205743",
     "2130770392864162255",
     "2130411423297675572",
@@ -2999,11 +2998,10 @@
     "2138296809994768664",
     "2138301952257888392",
     "2138303028772077718",
-    "2138302234031194208"
+    "2138302234031194208",
+    "2138304172021989536"
   ],
   "title_hashes": [
-    "459da575fa90b428",
-    "24dfcb6d64c0816c",
     "a7d97749a307d605",
     "9aa0928ec28e39d1",
     "8d38b5966ff15aaf",
@@ -6001,10 +5999,11 @@
     "c23ecd53e3ab634b",
     "911bbda4796681ef",
     "995a3f1a7bb95ab5",
-    "63bc5a7510dd9296"
+    "63bc5a7510dd9296",
+    "6cecda4b0fa7960e",
+    "454355785820aad2"
   ],
   "recent_titles": [
-    "$GOOGL REPORTS GEMINI CODE THEFT TO THE SEC AS A MATERIAL CYBERSECURITY INCIDENT, ITS FIRST FILING OF THAT KIND EVER",
     "𝕏 is growing super fast!",
     "Pretty significant data breach Hacker likely got the architecture details, inference optimizations, and the weights in the worst-case scenario",
     "Carbon is their largest deployed model, and Hydrogen probably has all the latest optimization tricks Very material breach",
@@ -6153,6 +6152,7 @@
     "RosaicLabs, which recently raised $150 million and is run by a longtime Tan associate, has told job candidates that Intel could buy it. More details:",
     "US TEENS COULD BE CAPPED AT 1 HOUR A DAY PER APP ON INSTAGRAM, FACEBOOK, TIKTOK & SNAPCHAT IF TIKTOK & YOUTUBE ACCEPT TEEN SAFETY RULES LIKE THE ONES $META & $SNAP SIGNED",
     "SpaceX $SPCX reportedly shut off its own engineers' access to Anthropic's $ANT AI last month & told hundreds of workers to stop using outside AI after Anthropic complained it was being used to train Grok: NYT",
-    "This is an excellent program and a great chance to work on cutting edge research problems with awesome researchers. @jainprateek_ and others you would work with are amazing."
+    "This is an excellent program and a great chance to work on cutting edge research problems with awesome researchers. @jainprateek_ and others you would work with are amazing.",
+    "Cyber stocks have added about $100 billion in value since Google disclosed its hack yesterday: SentinelOne $S +17% Rubrik $RBRK +16% $OKTA +14% CrowdStrike $CRWD +8% Cloudflare $NET +8% Palo Alto $PANW +7% 19 of the 25 US stocks in the $"
   ]
 }
