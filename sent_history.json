@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130676355394322647",
-    "2130678979661111324",
     "2130679005669933158",
     "2130678895225745495",
     "2130679853070635509",
@@ -2999,12 +2997,11 @@
     "2138120572714594785",
     "2138135157353652375",
     "2138156387507265751",
-    "2138115213119631655"
+    "2138115213119631655",
+    "2138168280313397740",
+    "2138164275076366626"
   ],
   "title_hashes": [
-    "23ef46ac2d9d3f16",
-    "7e39b14e406d39e7",
-    "75d26c1b59cd7c75",
     "b727838f2ac43d27",
     "81217da5fc53650e",
     "9c798a8b990d2843",
@@ -6001,11 +5998,12 @@
     "fa6162ddff8b8af5",
     "788bccbaa1c73881",
     "e91d2dc6b3a252bb",
-    "c7c43f80dd35832c"
+    "c7c43f80dd35832c",
+    "5e2f9f351b7c2026",
+    "434bf58e43c96f76",
+    "67b682b4a8e6815a"
   ],
   "recent_titles": [
-    "$NVDA CEO Jensen Huang gave away 933,000 Nvidia shares worth about $126 million on December 22, per a new SEC filing.",
-    "Okay then, will you promise that, from now on, you and your staff will not look at candidates' publication lists before deciding whether to hire them for a research position.",
     "Bernstein has Google beating Amazon at Amazon's own game 🤯 More new cloud money last quarter than AWS AND Azure...from the company everybody said was dead $GOOGL $AMZN",
     "You are just exposing your complete ignorance of how the research and innovation ecosystem works. Technological innovations do not fall out of the sky like a garden-variety Starship.",
     "Could OpenAI get a new CEO in 2027? @SapphireVC President @jai_das predicts OpenAI buys Sierra then Bret Taylor and Sam Altman switch roles.",
@@ -6153,6 +6151,8 @@
     "📊 How close is #Google to catching #NVIDIA? Brokerage forecasts point to a rapidly narrowing gap between TPU and GPU volumes in 2027.",
     "*JAPAN'S LARGEST BANK MIZUHO SUSPENDS ITS ONLINE AND APP BANKING SERVICES AMID CYBERATTACK ATTACK Fuckkkk",
     "According to Taiwanese media reports, Taiwan’s Unimicron could secure more orders as Japan’s Ibiden struggles with low yields on ABF substrates for NVIDIA’s Rubin GPUs.",
-    "try skydive"
+    "try skydive",
+    "Today's Key Events (All EST) — 12/30/2026 07:00: US MBA Mortgage Applications 09:45: US Chicago PMI 13:00: US Baker Hughes Total Rig Count 14:00: FOMC Meeting Minutes Before Open 👇 08:15: Taylor Devices (TAYD)",
+    "Teammates make Perplexity better every day. They can be assigned production metrics and be asked to take on low-hanging fruits."
   ]
 }
