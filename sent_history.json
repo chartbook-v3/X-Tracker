@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130690424771649700",
-    "2130680811259342891",
     "2130689282457092476",
     "2130339489394327932",
     "2130691615077323126",
@@ -2999,13 +2997,11 @@
     "2138051905641226541",
     "2138055039167947244",
     "2138054146813050987",
-    "2138175800058745271"
+    "2138175800058745271",
+    "2138052522283520098",
+    "2138056206354620648"
   ],
   "title_hashes": [
-    "a56174413a27a6e0",
-    "6c8fef37f4683fa9",
-    "0322e53f9ea35278",
-    "3940251d02dcab6c",
     "21793d0b74afd990",
     "d57b6dc24962e81b",
     "2a609372196af5ad",
@@ -6001,11 +5997,13 @@
     "c217e0593d69fc0d",
     "fb126edd984f47bb",
     "12ecbe8c03793008",
-    "5cdf38dcf5be1cc7"
+    "5cdf38dcf5be1cc7",
+    "3aa34bebd99ea4b6",
+    "bc66c2ff6a81396e",
+    "707f8919b380ef42",
+    "1b2e76f2bfd248e0"
   ],
   "recent_titles": [
-    "This is so funny 🤣🤣🤣",
-    "Will Anthropic buy Salesforce in 2027?",
     "Let me clarify this for you: this Grok telling you in a nice way that you are an idiot.",
     "More Americans are actively exploring alternative employment: The proportion of US consumers searching for a job over the previous 4 weeks has increased +2.2 percentage points since July, to 27.1% in November, its highest since November 2024.",
     "Important to claim your child’s account by Wednesday and let your friends & family know too",
@@ -6153,6 +6151,8 @@
     "It's if you claimed that when we say \"an engine\" we really mean \"a car\" Sorry, but no.",
     "The scientists they recruited at SpaceX, who designed all their hardware, did have a lot of expertise and published papers on rocket design.",
     "That's only true for people who are so short-sighted that everything beyond the tip of their nose is a big blur. Science and technology cannot progress without people with a long-term vision.",
-    "Weekly Average Spot Price of #DRAM from #TrendForce. 📖 Related news: 🔗 📊 For more on DRAM Price: 🔗"
+    "Weekly Average Spot Price of #DRAM from #TrendForce. 📖 Related news: 🔗 📊 For more on DRAM Price: 🔗",
+    "I only insult people who insult me. I'm attempting to RLHF them into making constructive comments without insults. This may be a pointless pursuit on X.",
+    "Learn to read: modern AI systems are no-longer auto-regressive LLMs. They use AR-LLMs inside harnesses that allow them to perform inference by search, which is one thing I was advocating for in this tweet."
   ]
 }
