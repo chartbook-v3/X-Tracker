@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130877182260162776",
     "2130794213155750011",
     "2130795526815936834",
     "2130893890190451128",
@@ -2999,11 +2998,10 @@
     "2138368719734648847",
     "2138368942515376141",
     "2138369585082409105",
-    "2138370471783796977"
+    "2138370471783796977",
+    "2138371515800490107"
   ],
   "title_hashes": [
-    "9933b83a37b0dfb4",
-    "cdbb521cd72b4718",
     "448ed850a866ffc9",
     "11a85b21767a5bef",
     "69a979f9fb58643d",
@@ -6001,10 +5999,11 @@
     "3891c0df5dbb7857",
     "0fcbb4e135cf6473",
     "b7634f62dd5b8317",
-    "64c0943790c2f451"
+    "64c0943790c2f451",
+    "d4f31326c0c5ada4",
+    "e73ed6ef596795a9"
   ],
   "recent_titles": [
-    "Hey everyone, I apologize for language I used at a private event last summer. It was totally dumb and wrong and that's on me. I also understand people might see these statements as confirming all of their worst opinions of me and AI.",
     "why are meta employees acting like they were literally chosen by god lol",
     "Companies now pay about $0.74 on average per 1 million tokens of AI use, down from $2.07 at the peak in May. It got as low as $0.58 in November, per Silicon Data.",
     "Numbers speak for themselves. Majority of Perplexity’s tokens are agents and the share is only going to grow as businesses deploy more persistent agents in the form of Perplexity Teammates",
@@ -6153,6 +6152,7 @@
     "Record-breaking IPOs, cyberthreats and data center bans: AI's rapid advance shaped tech in 2026, bringing uncertainty to Wall Street and Main Streets nationwide.",
     "Hackers planted code on more than 2,000 websites to break into the iPhones of people who visit them, security firm ReconX found. The sites include banks, hospitals, schools & Roll Call, the news site that covers Congress.",
     "BREAKING: The US Economic Surprise Index is down to 21.6 points, its lowest since August 2026.",
-    "TRUMP IS MEETING WITH HIS TOP NATIONAL SECURITY OFFICIALS ON IRAN 🇮🇷 THIS AFTERNOON: AXIOS"
+    "TRUMP IS MEETING WITH HIS TOP NATIONAL SECURITY OFFICIALS ON IRAN 🇮🇷 THIS AFTERNOON: AXIOS",
+    "Fujitsu plans to invest $1.85 billion to build Japan's 🇯🇵 own quantum computers, including one with more than 10,000 qubits by fiscal 2030. The goal is to make Japan self-reliant."
   ]
 }
