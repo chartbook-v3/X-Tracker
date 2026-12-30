@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130631437644693931",
     "2130632182464938229",
     "2130647325496230242",
     "2130653462664708415",
@@ -2999,11 +2998,10 @@
     "2138061014746997185",
     "2137980556713325016",
     "2137984923952919012",
-    "2137935389402788332"
+    "2137935389402788332",
+    "2137934288519676400"
   ],
   "title_hashes": [
-    "1c0d97f8a58ec3f4",
-    "33db23eaeaa872d3",
     "5c18490ecc2c0106",
     "f95ed6a1e7353a6a",
     "145db5447d8a98d9",
@@ -6001,10 +5999,11 @@
     "353c6c4ab965de95",
     "8d9b55b5086d0779",
     "3d65c713a8a5963e",
-    "794173ca793fcf71"
+    "794173ca793fcf71",
+    "feca9a5d76135e59",
+    "d0e21b0816e5b172"
   ],
   "recent_titles": [
-    "Michael Burry On his reputation: \"I am now a meme for the number of times I have called a crash. I have become the boy who cried wolf\"",
     "Michael Burry says the AI bubble \"has been busted\" but he's waiting to short more AI stocks; \"I feel like it could go back up near the top or even potentially make a new top.",
     "Exclusive: Fluidstack, the startup Anthropic picked for a $50 billion data center buildout, is watching key partners sign deals with Anthropic that leave it out.",
     "Some optical module makers have reportedly RAISED prices by 25% to 30% on 1.6T modules & 10% on 800G modules due to a shortage of DSP chips, per Shanghai Securities News. $MRVL has 60% to 70% of the high-end DSP market.",
@@ -6153,6 +6152,7 @@
     "Important to have Internet & GPS for the Moon civilization!",
     "The title of the slide clearly says \"***AUTO-REGRESSIVE*** LLMs\", not just \"LLMs\", or \"AI\".",
     "Computer science, AI, rocket science: those are engineering sciences. Lot of people are simultaneously great scientists and great engineers. It's not an identity.",
-    "I have said \"LLMs are dead end ***AS A PATH TOWARDS HUMAN-LIKE INTELLIGENCE***\" Learn to read, grokon."
+    "I have said \"LLMs are dead end ***AS A PATH TOWARDS HUMAN-LIKE INTELLIGENCE***\" Learn to read, grokon.",
+    "If practice were the sole criterion, technological progress would stop. No one would get into research if the only reward came 10 or 20 years later."
   ]
 }
