@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130859626229055965",
     "2130861333444976811",
     "2130861784148152365",
     "2130645538341372298",
@@ -2999,11 +2998,10 @@
     "2138355037688713633",
     "2138356973443661950",
     "2138328569679929757",
-    "2138319372158378167"
+    "2138319372158378167",
+    "2138362311127798124"
   ],
   "title_hashes": [
-    "ae5faa61f4f10b29",
-    "31106e10ea382ae3",
     "55d9092c72197797",
     "a4a8286cde2181df",
     "7fd844b0fd94235d",
@@ -6001,10 +5999,11 @@
     "b3fb92089be67476",
     "321321e134428f26",
     "24d9058650a714b4",
-    "2e63ff4b099e6bfd"
+    "2e63ff4b099e6bfd",
+    "389ca492d088871c",
+    "1387dee5543e6317"
   ],
   "recent_titles": [
-    "The companies that lost to Moderna $MRNA today say they'll go after the US government for the money instead & may take the case to the Supreme Court. They want to be paid for tech used in its COVID vaccine.",
     "Longtime Tesla bear Whitney Tilson just told his subscribers to buy $TSLA after riding in a Cybercab in Dallas. He called the Tesla Cybercab “this decade’s iPhone” and believes it will do to Uber and Lyft what the iPhone did to BlackBerry.",
     "Tbf, since the hacker got access to a testing environment and was able to exfiltrate some stuff It was likely a senior-level GDM researcher who got compromised, not some random Google SWE",
     "Lots of constraints remain in the AI buildout into 2027. Even after our updates and channel check, I still think this report on 2027 being peak constraint will age well. :)",
@@ -6153,6 +6152,7 @@
     "Important context for the Anthropic Times article about SpaceX and Claude: the Claude tokens constituted circa 0.0001% of Grok’s training data. Utterly immaterial. And quite far from actually having “copied” Anthropic.",
     "Anthropic’s IPO gave California an estimated $1 billion income-tax boost. OpenAI’s expected public debut could be a windfall too, but its unusual history means some employee taxes may come later. Read more:",
     "I'm really not attached to titles. There were quite a few people at FAIR, when I was running it, who didn't have a PhD, yet were doing research and publishing papers as first author, and/or had the Research Scientist title.",
-    "Our first 2027 prediction is in 🔮 Google needs to play catchup in the race to develop AI agents. It could solve its problem fast by acquiring Instinct."
+    "Our first 2027 prediction is in 🔮 Google needs to play catchup in the race to develop AI agents. It could solve its problem fast by acquiring Instinct.",
+    "This would not fit in my dorm room 😂 Closing out 2026 delivering more Dell PowerRack systems with @NVIDIA Vera Rubin NVL72. 100% liquid cooled. Built by our incredible @DellTech team."
   ]
 }
