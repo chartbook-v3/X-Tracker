@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2130779281928208540",
-    "2130772789632106721",
-    "2130780489279480078",
     "2130775776727335120",
     "2130780010474811446",
     "2130783433144340808",
@@ -2999,11 +2996,12 @@
     "2138275396915204372",
     "2138309073108083077",
     "2138312949723017354",
-    "2138315511943569770"
+    "2138315511943569770",
+    "2138270972406841504",
+    "2138316575564501202",
+    "2138316972198932738"
   ],
   "title_hashes": [
-    "4ce6b1e033d53284",
-    "7ca9e4359ae768bc",
     "2f9edec9be391d27",
     "3e68b3837825c598",
     "6689dd9ecb253a95",
@@ -6001,11 +5999,11 @@
     "40d44e5ff58cb78a",
     "e8422bba4436ff30",
     "61d81f24a82a9599",
-    "6924d3c214593a28"
+    "6924d3c214593a28",
+    "e3ca58394aa14a5b",
+    "92a6304194f432cc"
   ],
   "recent_titles": [
-    "Bernstein asked investors across Asia about AI and networking companies & the joke over there is \"the bulls have all been fired by now\" 😭 That's what a bottom sounds like... $ANET $CIEN $COHR $LITE $GLW",
-    "Deutsche Bank expects AI data centers to hit 135 gigawatts by 2028, up from about 52 this year.",
     "Bytedance launched its world model",
     "Will Trump sign the chip export bill?",
     "SpaceX $SPCX has asked the FCC for permission to launch 605 Lunarlink satellites. 288 would orbit the Moon to connect its whole surface. The other 317 would fly between Earth & the Moon to connect Starship & other spacecraft.",
@@ -6153,6 +6151,8 @@
     "I'm totally hinged 😎 I just feel that I need to explain where innovation comes from because I see people who are attempting to dismantle the innovation ecosystem for a lack of understanding of how it actually works.",
     "Elon Musk says SpaceX, which runs the Colossus AI data centers in Memphis, now has more than 1.2 million Nvidia Blackwell AI chips up & running. 1 million of them are GB300s, the strongest Blackwell.",
     "$FRMI -10% Fermi signed a big AI data center tenant this morning, but its filing says the tenant can still walk away if they don't agree on more terms by March 31. If that happens, Fermi could also lose the land lease for its whole Texas project.",
-    "OPENAI'S HARDWARE CHIEF ON BUILDING ITS OWN CHIP FACTORY, PER SEMAFOR: \"DEFINITELY WOULDN'T PUT IT OUT OF THE QUESTION,\""
+    "OPENAI'S HARDWARE CHIEF ON BUILDING ITS OWN CHIP FACTORY, PER SEMAFOR: \"DEFINITELY WOULDN'T PUT IT OUT OF THE QUESTION,\"",
+    "BlackBerry $BB is up about 280% this year, hitting its highest level since the June 2021 meme stock craze as investors cheer its cybersecurity business and growth at QNX, its automotive software unit.",
+    "Next few years will be big for Giga Berlin"
   ]
 }
