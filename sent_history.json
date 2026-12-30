@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2130702096882442463",
-    "2130709071317626897",
-    "2130710268024148214",
     "2130709069719625895",
     "2130709587989069968",
     "2130711882398843279",
@@ -2999,12 +2996,12 @@
     "2138241271777083635",
     "2138242679469429111",
     "2138243807481086183",
-    "2138245726597787729"
+    "2138245726597787729",
+    "2138248656885346357",
+    "2138256022284480906",
+    "2138256161497555235"
   ],
   "title_hashes": [
-    "d4592bb70ce63db7",
-    "438d16a6f1cc8265",
-    "91f814f1adcbb762",
     "34bee25d04042936",
     "667cf536dd9e00a9",
     "13aaa5257c7e411b",
@@ -6001,11 +5998,12 @@
     "4e97ca83885ae6d8",
     "e141546169ca2795",
     "02d2e81d504c1b69",
-    "7e5fd25795a01947"
+    "7e5fd25795a01947",
+    "3d55539290f27980",
+    "4f1050b1a5b36d84",
+    "56726a8c83742959"
   ],
   "recent_titles": [
-    "Hmmm...",
-    "So they’re lesbian, I guess. Explains that weird episode where the Astra models had a lesbian wedding and made a daughter AI.",
     "Beyond restricting access to technology, U.S. blacklists have increasingly become bargaining chips in negotiations with Beijing. Could #CXMT’s delisting offer clues to the next phase of U.S.-China tech talks?",
     "Best year ever",
     "I’m watching today’s presentation from Moore Threads, and this is really interesting. Moore Threads claims that its GPU delivers 6% higher 'training' performance than the GB200 NVL72 on Kimi 3.1 Pro.",
@@ -6153,6 +6151,8 @@
     "Oil is down more than 4% after U.S. crude inventories unexpectedly rose by 8.5 million barrels last week.",
     "France’s 🇫🇷 National Assembly website remains down after a hacker took it over overnight and left a signed message on its homepage. The prime minister warns AI is enabling cyberattacks on an unprecedented scale.",
     "#NVIDIA is expanding its AI model lineup to strengthen its software ecosystem and drive GPU demand. Its 2-trillion-parameter Nemotron 4 Ultra could arrive in 2027.",
-    "Sharon AI $SHAZ signed a $920 million deal to rent 10.6 megawatts of AI chips to a US AI company for 4.75 years. That's close to 80% of its whole market value."
+    "Sharon AI $SHAZ signed a $920 million deal to rent 10.6 megawatts of AI chips to a US AI company for 4.75 years. That's close to 80% of its whole market value.",
+    "$NRG is building a $3.2 billion gas plant in Texas to power AI data centers for a major cloud company under a 15-year deal. 1 GW goes to the data centers & 0.2 GW can go to the Texas grid, starting in late 2029.",
+    "The site $NRG has set aside for data centers next to its new Texas gas plant covers 3,383 acres, state filings show. That's about 4 times the size of Central Park."
   ]
 }
