@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130689282457092476",
     "2130339489394327932",
     "2130691615077323126",
     "2130694711728116152",
@@ -2999,11 +2998,10 @@
     "2138054146813050987",
     "2138175800058745271",
     "2138052522283520098",
-    "2138056206354620648"
+    "2138056206354620648",
+    "2138185263570686362"
   ],
   "title_hashes": [
-    "21793d0b74afd990",
-    "d57b6dc24962e81b",
     "2a609372196af5ad",
     "3da08835611b49b4",
     "3550899bebc496e8",
@@ -6001,10 +5999,11 @@
     "3aa34bebd99ea4b6",
     "bc66c2ff6a81396e",
     "707f8919b380ef42",
-    "1b2e76f2bfd248e0"
+    "1b2e76f2bfd248e0",
+    "23f87c6b929aa4d7",
+    "5ce6f21bf262b0a4"
   ],
   "recent_titles": [
-    "Let me clarify this for you: this Grok telling you in a nice way that you are an idiot.",
     "More Americans are actively exploring alternative employment: The proportion of US consumers searching for a job over the previous 4 weeks has increased +2.2 percentage points since July, to 27.1% in November, its highest since November 2024.",
     "Important to claim your child’s account by Wednesday and let your friends & family know too",
     "You should avoid messing with concepts you do not understand and thereby making a fool of yourself.",
@@ -6153,6 +6152,7 @@
     "That's only true for people who are so short-sighted that everything beyond the tip of their nose is a big blur. Science and technology cannot progress without people with a long-term vision.",
     "Weekly Average Spot Price of #DRAM from #TrendForce. 📖 Related news: 🔗 📊 For more on DRAM Price: 🔗",
     "I only insult people who insult me. I'm attempting to RLHF them into making constructive comments without insults. This may be a pointless pursuit on X.",
-    "Learn to read: modern AI systems are no-longer auto-regressive LLMs. They use AR-LLMs inside harnesses that allow them to perform inference by search, which is one thing I was advocating for in this tweet."
+    "Learn to read: modern AI systems are no-longer auto-regressive LLMs. They use AR-LLMs inside harnesses that allow them to perform inference by search, which is one thing I was advocating for in this tweet.",
+    "[SK HYNIX TO ACQUIRE $7 BILLION WORTH OF DUV SCANNERS FROM ASML] - Equipment: DUV (Deep Ultraviolet) Scanners - Counterparty: ASML Netherlands B.V. - Acquisition Amount: KRW 9.3135 trillion ($7 billion, €6.53 billion, equivalent to 5.3% of"
   ]
 }
