@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130701557104582872",
     "2130702929594343617",
     "2130698938101682525",
     "2130699277148274812",
@@ -2999,11 +2998,10 @@
     "2138218126038999365",
     "2138219013637628257",
     "2138222609645162872",
-    "2138225544298979703"
+    "2138225544298979703",
+    "2138227167041609860"
   ],
   "title_hashes": [
-    "85a2f50dbe7427ff",
-    "58fe83f0d4eb32fa",
     "f7b68cd6a9e6e23b",
     "e589f10c983954fe",
     "72485f18b6e2f267",
@@ -6001,10 +5999,11 @@
     "748d205a60229b51",
     "1e0a8011a5efaa88",
     "f7e29e776671d243",
-    "fc5a03d5cf040db5"
+    "fc5a03d5cf040db5",
+    "ac4542c830a5a4e0",
+    "15b4ef43c2c891a9"
   ],
   "recent_titles": [
-    "According to mainland Chinese media reports, some vendors have recently raised optical transceiver prices due to component shortages. Prices are reportedly up 10% for 800G modules and 25–30% for 1.6T modules.",
     "Don’t worry about it. Any issues like this receive an automatic refund.",
     "AI is transforming Taiwan's economy: Taiwan’s industrial production surged +29.4% YoY in November, the largest annual increase since May 2010. This marks the 7th month in 2026 with growth YoY exceeding +20.0%.",
     "Exclusive: ByteDance is betting its microdrama app, PineDrama, can become its first global hit since TikTok, and the app has already outpaced internal expectations with 50 million monthly users.",
@@ -6153,6 +6152,7 @@
     "Broadcom $AVGO is lending Oracle $ORCL up to $15.7 billion to buy AI chips designed by OpenAI. Both disclosed the loan this month without naming each other but the amount & the dates match.",
     "Coinbase halted trading in the AI crypto token Bittensor after a suspected hack. Trackers say about $39 million left five accounts & $12 million was sold before the network froze at 1:22 AM ET.",
     "Another 4 million American kids with Trump Accounts are getting 2 free SpaceX $SPCX shares each today, per Treasury Secretary Scott Bessent.",
-    "SK Hynix $SKHY is buying another $7 billion of DUV chipmaking machines from $ASML to make more memory for AI data centers. That's on top of its $8B order in March & brings its 2026 orders to $15B."
+    "SK Hynix $SKHY is buying another $7 billion of DUV chipmaking machines from $ASML to make more memory for AI data centers. That's on top of its $8B order in March & brings its 2026 orders to $15B.",
+    "XPeng $XPEV CEO He Xiaopeng expects humanoid robots to make the company MORE profit than its cars within 3 to 4 years. The Chinese EV maker plans to start mass production of its IRON robot in January."
   ]
 }
