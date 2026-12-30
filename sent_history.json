@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130872174336700682",
     "2130996151293718554",
     "2131009276743188762",
     "2131012656551407722",
@@ -2999,11 +2998,10 @@
     "2138395362062741854",
     "2138399943987445855",
     "2138399775611301903",
-    "2138405937627136495"
+    "2138405937627136495",
+    "2138418069097906601"
   ],
   "title_hashes": [
-    "d5401e3b10dc94f5",
-    "6eea31e3416f47d0",
     "8f0bef8453da1269",
     "c4d3a48e824607ff",
     "9593f2d8fa634ebf",
@@ -6001,10 +5999,11 @@
     "f49f1bfe7f788998",
     "79b61e05e9cd22e9",
     "46568a2b336d456b",
-    "a6f61973930844be"
+    "a6f61973930844be",
+    "6cd75581d105dedf",
+    "6d34fa5352c33f0d"
   ],
   "recent_titles": [
-    "build your own soundscape for your virtual world:",
     "I have a shiny new home page at My old Google-hosted home page disappeared when I left in August. This one is more comprehensive than the old one anyway (and was created with the help of Gemini!).",
     "Bitcoin's mystery creator Satoshi Nakamoto is sitting on an estimated 1.12 million Bitcoin worth $53.6 billion. That's 5.5% of all Bitcoin mined & it's never been touched. That'd make Satoshi the 33rd richest person in the world.",
     "NVIDIA $NVDA & MICRON $MU, ARE EXPECTED TO DELIVER ABOUT HALF OF THE S&P 500'S PROFIT GROWTH IN 2027",
@@ -6153,6 +6152,7 @@
     "Exclusive: Oracle is borrowing up to $16 billion from Broadcom to buy OpenAI’s Jalapeño chips. “This is the first deal where OpenAI has figured out kind of how to line up financing to pay for it.",
     "The backdrop looks increasingly favorable for a short squeeze in early-2027. Over the last few weeks, concerns around the Nvidia situation have eased, market breadth has improved, and sentiment has recovered.",
     "Could OpenAI’s Jalapeño chip become a business, the way Google’s TPUs have?",
-    "The US says frontier AI labs found ways to attack some encryption & told companies to quickly replace it. The attacks are \"fairly low resource,\" a senior official says, so they don't need huge computing power."
+    "The US says frontier AI labs found ways to attack some encryption & told companies to quickly replace it. The attacks are \"fairly low resource,\" a senior official says, so they don't need huge computing power.",
+    "Anthropic is making security its top priority in the new year—we’ve been reallocating some of our best capabilities staff to security over the last few months (as I wrote in We Must Pace the Frontier, Part 2) and have made a lot of progress already."
   ]
 }
