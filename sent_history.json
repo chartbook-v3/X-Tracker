@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130754434061722105",
     "2130751148999024904",
     "2130761948425760773",
     "2130766746701250838",
@@ -2999,11 +2998,10 @@
     "2138292599349977129",
     "2138294638419325052",
     "2138295974787481794",
-    "2138298538182459848"
+    "2138298538182459848",
+    "2138296809994768664"
   ],
   "title_hashes": [
-    "cb4a0a951c4a8029",
-    "1d26d145c363e380",
     "f4aec3e8040e5f8f",
     "237052c1f18d07ec",
     "2f95bb86f2bae4f2",
@@ -6001,10 +5999,11 @@
     "5fb962268258e4a3",
     "01544ac3534ba5bb",
     "8b8ba1bd2447c23b",
-    "b001fdc59cf33a98"
+    "b001fdc59cf33a98",
+    "b031ba8f987f35b2",
+    "c23ecd53e3ab634b"
   ],
   "recent_titles": [
-    "BREAKING: President Trump says Iran is \"desperate to make a deal\" and calls on unity between the Democrats and Republicans to end the war \"immediately.\"",
     "Liquid just launched 6 more pre-IPO perpetual futures: Perplexity: AI search Revolut: digital bank Cognition: AI coding agent Devin Thinking Machines: Mira Murati's AI lab Safe Superintelligence: Ilya Sutskever's AI lab Crusoe: AI data centers They trade 24/7 o",
     "ELON MUSK FLOATED AS A POSSIBLE FUTURE MANCHESTER UNITED $MANU INVESTOR AS PART OF A LARGER GROUP: DAILY MAIL",
     "Quantum stocks are trading higher: $IONQ +15% $RGTI +10% $QBTS +8% $QUBT +6% $QNT +6% Following IonQ being added to the S&P MidCap 400 & Rigetti finishing the installation of India's largest quantum computer.",
@@ -6153,6 +6152,7 @@
     "David Sacks puts the odds of AI leading to an Orwellian surveillance state at about 90%.",
     "Goldman Sachs $GS worked on 36% of all M&A deals by value in 2026. That’s nearly $1.8 trillion in deals and its biggest share since at least 2010. It made $134 million on one deal alone, the sale of drugmaker Insmed to Sanofi.",
     "CHINA 🇨🇳 SPENDS AS MUCH AS $402 BILLION A YEAR ON ITS MILITARY, 63% MORE THAN IT SAYS, & HAS TRIPLED ITS NUCLEAR ARSENAL SINCE 2020, PENTAGON SAYS",
-    "SPACEX ENGINEERS REPORTEDLY USED ANTHROPIC'S AI IN SECRET TO HELP TRAIN GROK, PER NYT $SPCX used Anthropic's $ANT models for more than a year to improve Grok, the Times says."
+    "SPACEX ENGINEERS REPORTEDLY USED ANTHROPIC'S AI IN SECRET TO HELP TRAIN GROK, PER NYT $SPCX used Anthropic's $ANT models for more than a year to improve Grok, the Times says.",
+    "RosaicLabs, which recently raised $150 million and is run by a longtime Tan associate, has told job candidates that Intel could buy it. More details:"
   ]
 }
