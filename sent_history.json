@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130767688813392227",
-    "2130771795573936182",
     "2130768751650054626",
     "2130775618522644515",
     "2130779281928208540",
@@ -2999,13 +2997,11 @@
     "2138278338250559638",
     "2138305888536387941",
     "2138307154008539493",
-    "2138293190717227367"
+    "2138293190717227367",
+    "2138275396915204372",
+    "2138309073108083077"
   ],
   "title_hashes": [
-    "26e53f468b84adc4",
-    "568d9a04b9ccaad5",
-    "8b9fe39a3cde5012",
-    "0f5eeb65c1d18ccd",
     "54d1512979fc7e51",
     "876eb0ae3f82776d",
     "3f3c43465a4e3cf4",
@@ -6001,11 +5997,13 @@
     "62b6e65764116ece",
     "68f2794f2628718f",
     "df7cf3c242ad9dbf",
-    "7bea7c5d0a9704b5"
+    "7bea7c5d0a9704b5",
+    "743e1342c721e493",
+    "d5e9ccb20216d440",
+    "d9ea6d786144bf2c",
+    "3b775ed1ef844005"
   ],
   "recent_titles": [
-    "\"copies of code\" Looks like the hacker got the model weights of Carbon and Hydrogen DAYUM",
-    "The cities on the Moon will need communications and positioning (GPS)",
     "SpaceX just announced Lunarlink, a Starlink-style network for communicating between Earth & the Moon. It'll give high-speed connections anywhere on the lunar surface. $SPCX plans cargo flights there as early as 2028.",
     "ESM1 was the very first published protein model to use transformers pre-trained with self-supervised learning.",
     "Bernstein asked investors across Asia about AI and networking companies & the joke over there is \"the bulls have all been fired by now\" 😭 That's what a bottom sounds like... $ANET $CIEN $COHR $LITE $GLW",
@@ -6153,6 +6151,8 @@
     "You mean, if we have cars we don't need airplanes, because people use cars?",
     "OpenAI is betting that custom chips can lower one of its biggest expenses as it prepares for a potential IPO. Its Jalapeño chips are designed to run AI models and reduce the company’s reliance on Nvidia GPUs.",
     "Xiaomi says two of its humanoid robots worked 20 hours straight at its car factory & folded 3,294 boxes with nobody controlling them. That's about one box every 44 seconds per robot.",
-    "Hey, welcome to the highly selective club twitter troll easy targets 😂"
+    "Hey, welcome to the highly selective club twitter troll easy targets 😂",
+    "I'm totally hinged 😎 I just feel that I need to explain where innovation comes from because I see people who are attempting to dismantle the innovation ecosystem for a lack of understanding of how it actually works.",
+    "Elon Musk says SpaceX, which runs the Colossus AI data centers in Memphis, now has more than 1.2 million Nvidia Blackwell AI chips up & running. 1 million of them are GB300s, the strongest Blackwell."
   ]
 }
