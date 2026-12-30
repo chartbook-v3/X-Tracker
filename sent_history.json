@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130780010474811446",
-    "2130783433144340808",
     "2130785187923390976",
     "2130789586733335036",
     "2130793188353085868",
@@ -2999,12 +2997,11 @@
     "2138270972406841504",
     "2138316575564501202",
     "2138316972198932738",
-    "2138318512519029139"
+    "2138318512519029139",
+    "2138304895585329153",
+    "2138319218412253662"
   ],
   "title_hashes": [
-    "3e68b3837825c598",
-    "6689dd9ecb253a95",
-    "27c6aca6907c78e3",
     "884b60b1b43bbdf9",
     "0c9ba9dc963cd379",
     "db4a204f0e23e5e0",
@@ -6001,11 +5998,12 @@
     "6924d3c214593a28",
     "e3ca58394aa14a5b",
     "92a6304194f432cc",
-    "24e030c7d5dad23e"
+    "24e030c7d5dad23e",
+    "4a6a724bbb7506d7",
+    "9ebe88be797fdf36",
+    "6f6ba13273f125d3"
   ],
   "recent_titles": [
-    "Will Trump sign the chip export bill?",
-    "SpaceX $SPCX has asked the FCC for permission to launch 605 Lunarlink satellites. 288 would orbit the Moon to connect its whole surface. The other 317 would fly between Earth & the Moon to connect Starship & other spacecraft.",
     "$HPE CEO SAYS THERE'S NO AI BUBBLE BUT \"THE QUESTION IS: IS THERE AN INFINITE AMOUNT OF CAPITAL?\"",
     "Johnson & Johnson $JNJ is moving ahead with a $5.5 billion settlement of lawsuits claiming its baby powder caused ovarian cancer. More than 66,500 people signed on. J&J will pay the first $3 billion early next year.",
     "Gold prices are heading into one of their strongest seasonal periods of the year: Since 1985, gold prices have gained +1.76% on average in January, their 2nd-strongest month of the year.",
@@ -6153,6 +6151,8 @@
     "OPENAI'S HARDWARE CHIEF ON BUILDING ITS OWN CHIP FACTORY, PER SEMAFOR: \"DEFINITELY WOULDN'T PUT IT OUT OF THE QUESTION,\"",
     "BlackBerry $BB is up about 280% this year, hitting its highest level since the June 2021 meme stock craze as investors cheer its cybersecurity business and growth at QNX, its automotive software unit.",
     "Next few years will be big for Giga Berlin",
-    "Tesla Shanghai is incredible"
+    "Tesla Shanghai is incredible",
+    "No, we now have over 1.2M Blackwells, of which 1M are GB300s, operational",
+    "BREAKING: The 30Y Treasury yield has closed higher for 10 consecutive trading sessions, matching its longest streak since at least the 1970s."
   ]
 }
