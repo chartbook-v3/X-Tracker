@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130904932161392809",
     "2130906375341642162",
     "2130930987576213995",
     "2130936776105828399",
@@ -2999,10 +2998,10 @@
     "2138373414666768792",
     "2138374011986006265",
     "2138372067783270512",
-    "2138375183966847487"
+    "2138375183966847487",
+    "2138374730969432177"
   ],
   "title_hashes": [
-    "c679f9df866594e7",
     "a09d98033b2479de",
     "6c4184c6bfc20632",
     "bdb74eff96bd9f43",
@@ -6001,10 +6000,10 @@
     "2932818c7aa937ad",
     "64e226bd1a1eae8f",
     "2383cbfeb5b91840",
-    "62cda8413ddba657"
+    "62cda8413ddba657",
+    "d9179f201f0a0dce"
   ],
   "recent_titles": [
-    "The Information | TITV | December 29, 2026",
     "\"If weights were taken, rivals still lack Google's TPU economics and distribution.\" That's not where the real alpha is The hacker was inside Google's system for at least 2 days and likely exfiltrated far more than just the weights.",
     "$ANT is up 84% since the IPO. Anthropic employees aren't worried about being \"permanently unemployable\"...they already saw the ending 😭",
     "South Korea's chip inventories jumped 45.7% in November from a year ago. That's the fastest rise since September 2023. Chip output rose 21.5% and shipments rose 9.2%.",
@@ -6153,6 +6152,7 @@
     "TRUMP SIGNS LAW TO SPEED UP US WEAPONS SALES TO TAIWAN 🇹🇼; IT NOW GETS THE SAME QUICKER APPROVAL AS NATO MEMBERS, ISRAEL, JAPAN & SOUTH KOREA",
     "Married couples who work for the same company can now each take up to 12 weeks of unpaid leave for a new baby. Employers used to be able to make them share those 12 weeks. Trump signed a law that ends that rule.",
     "OpenAI has a chance to win over developers frustrated by Anthropic’s new restrictions on Claude’s ability to help with AI research.",
-    "Trump signed a law that clears the way for supersonic passenger jets in the United States. The FAA has 2 years to set the noise rules. United & American already have orders or pre-orders for Boom Supersonic's jet."
+    "Trump signed a law that clears the way for supersonic passenger jets in the United States. The FAA has 2 years to set the noise rules. United & American already have orders or pre-orders for Boom Supersonic's jet.",
+    "You can hand off your Claude Code and Codex sessions now to Perplexity CLI with all history and context porting over."
   ]
 }
