@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130694418692784386",
     "2130857497300746386",
     "2130859626229055965",
     "2130861333444976811",
@@ -2999,11 +2998,10 @@
     "2138352785649471812",
     "2138346850428289263",
     "2138355037688713633",
-    "2138356973443661950"
+    "2138356973443661950",
+    "2138328569679929757"
   ],
   "title_hashes": [
-    "1fe1399f8bc1049d",
-    "31f9d1535fa2dcfb",
     "0136c96e26122982",
     "0f28b7c3289caf80",
     "ae5faa61f4f10b29",
@@ -6001,10 +5999,11 @@
     "faef12fd087ea430",
     "63b688d804f7c1fc",
     "2e08d9606979a36b",
-    "1aa67142cc72067a"
+    "1aa67142cc72067a",
+    "b3fb92089be67476",
+    "321321e134428f26"
   ],
   "recent_titles": [
-    "Ramp is raising up to $3.32 billion at a $78 billion valuation. That's 30% above October's $60 billion. It has already raised $2.18 billion of that from 72 investors.",
     "Claude hack all Linux systems",
     "The companies that lost to Moderna $MRNA today say they'll go after the US government for the money instead & may take the case to the Supreme Court. They want to be paid for tech used in its COVID vaccine.",
     "Longtime Tesla bear Whitney Tilson just told his subscribers to buy $TSLA after riding in a Cybercab in Dallas. He called the Tesla Cybercab “this decade’s iPhone” and believes it will do to Uber and Lyft what the iPhone did to BlackBerry.",
@@ -6153,6 +6152,7 @@
     "I read the Fed minutes so you don't have to: 1) A couple of officials were open to a DOUBLE hike. 2) Almost all of them see more hikes coming. 3) Many are worried inflation is getting stuck.",
     "Nomura: Amazon built a $25 billion chip business so it doesn't need Nvidia...and it's still getting 2 million more Nvidia GPUs because $NVDA’s chips are irreplaceable… $AMZN",
     "Important context for the Anthropic Times article about SpaceX and Claude: the Claude tokens constituted circa 0.0001% of Grok’s training data. Utterly immaterial. And quite far from actually having “copied” Anthropic.",
-    "Anthropic’s IPO gave California an estimated $1 billion income-tax boost. OpenAI’s expected public debut could be a windfall too, but its unusual history means some employee taxes may come later. Read more:"
+    "Anthropic’s IPO gave California an estimated $1 billion income-tax boost. OpenAI’s expected public debut could be a windfall too, but its unusual history means some employee taxes may come later. Read more:",
+    "I'm really not attached to titles. There were quite a few people at FAIR, when I was running it, who didn't have a PhD, yet were doing research and publishing papers as first author, and/or had the Research Scientist title."
   ]
 }
