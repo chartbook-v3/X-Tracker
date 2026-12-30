@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130996151293718554",
-    "2131009276743188762",
     "2131012656551407722",
     "2130958789230694660",
     "2131012147777765619",
@@ -2999,12 +2997,11 @@
     "2138399943987445855",
     "2138399775611301903",
     "2138405937627136495",
-    "2138418069097906601"
+    "2138418069097906601",
+    "2138418257686315491",
+    "2138419390139813914"
   ],
   "title_hashes": [
-    "8f0bef8453da1269",
-    "c4d3a48e824607ff",
-    "9593f2d8fa634ebf",
     "779bd6914b777277",
     "2d01f97fc947d1ca",
     "06299662ae413e57",
@@ -6001,11 +5998,12 @@
     "46568a2b336d456b",
     "a6f61973930844be",
     "6cd75581d105dedf",
-    "6d34fa5352c33f0d"
+    "6d34fa5352c33f0d",
+    "95af4e6f9a393a5e",
+    "e4407b0c242b00a4",
+    "3dc6d1a451de1a8d"
   ],
   "recent_titles": [
-    "I have a shiny new home page at My old Google-hosted home page disappeared when I left in August. This one is more comprehensive than the old one anyway (and was created with the help of Gemini!).",
-    "Bitcoin's mystery creator Satoshi Nakamoto is sitting on an estimated 1.12 million Bitcoin worth $53.6 billion. That's 5.5% of all Bitcoin mined & it's never been touched. That'd make Satoshi the 33rd richest person in the world.",
     "NVIDIA $NVDA & MICRON $MU, ARE EXPECTED TO DELIVER ABOUT HALF OF THE S&P 500'S PROFIT GROWTH IN 2027",
     "According to Taiwanese analyst 陳子昂, data centers across Southeast Asia are being put up for sale in droves. He said a friend of his is looking to buy a data center in Thailand, and the asking price was just half of what it cost to build.",
     "Asset owners are the only winners: The top 1% of households now own $30.5 trillion in equities and mutual funds, accounting for 47% of total household holdings. Top 1% holdings have more than doubled since the 2020 pandemic low.",
@@ -6153,6 +6151,8 @@
     "The backdrop looks increasingly favorable for a short squeeze in early-2027. Over the last few weeks, concerns around the Nvidia situation have eased, market breadth has improved, and sentiment has recovered.",
     "Could OpenAI’s Jalapeño chip become a business, the way Google’s TPUs have?",
     "The US says frontier AI labs found ways to attack some encryption & told companies to quickly replace it. The attacks are \"fairly low resource,\" a senior official says, so they don't need huge computing power.",
-    "Anthropic is making security its top priority in the new year—we’ve been reallocating some of our best capabilities staff to security over the last few months (as I wrote in We Must Pace the Frontier, Part 2) and have made a lot of progress already."
+    "Anthropic is making security its top priority in the new year—we’ve been reallocating some of our best capabilities staff to security over the last few months (as I wrote in We Must Pace the Frontier, Part 2) and have made a lot of progress already.",
+    "Will OpenAI form a joint venture with Intel or TSMC?",
+    "BREAKING: The number of US ETFs surged by +900 in the first 10 months of the year, on track for the largest annual increase on record. This figure reflects new ETF launches, offset by fund closures."
   ]
 }
