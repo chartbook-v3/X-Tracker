@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2130836493660758432",
-    "2130831125681693005",
-    "2130485113775673428",
     "2130848668886745219",
     "2130694418692784386",
     "2130857497300746386",
@@ -2999,15 +2996,12 @@
     "2138352099159400770",
     "2138351388040294757",
     "2138350349811605881",
-    "2138353830999851290"
+    "2138353830999851290",
+    "2138352785649471812",
+    "2138346850428289263",
+    "2138355037688713633"
   ],
   "title_hashes": [
-    "c232f3878f627ce6",
-    "486a2bb8a771c045",
-    "001b9a613c30bb42",
-    "97cb1962d881621e",
-    "64b2ba8e85cedd9c",
-    "d833292b4863b07c",
     "b4d3d20909ac8d48",
     "18a099df59d43d49",
     "1fe1399f8bc1049d",
@@ -6001,12 +5995,15 @@
     "7c852bce006e7005",
     "47224890bfa4db3d",
     "43a57f2f2b3d947d",
-    "7cddb9ecffce8032"
+    "7cddb9ecffce8032",
+    "ae62f1ad8324eddc",
+    "a00e6ac02861f085",
+    "4b817363527a0346",
+    "948b8f925f89ebb9",
+    "faef12fd087ea430",
+    "63b688d804f7c1fc"
   ],
   "recent_titles": [
-    "BREAKING: Spot gold prices extend losses to fall below $3,550/oz and silver falls below $41/oz as US Treasury yields push higher. Markets are bracing for more rate hikes in 2027.",
-    "Gucci owner Kering's CEO called luxury's top customers crazy & said \"you milk\" them \"like cows until exhaustion\" in a leaked staff meeting video.",
-    "One week until #CES2027. Join @jackhuynh for a first look at what’s next for AMD and the innovations pushing the boundaries of computing. 📅 Tuesday, January 5 at 10 a.m.",
     "Research involves exploration. You need those 99% papers (or whatever you think the actual number is) with \"virtually no practical use\" to get the 1% breakthroughs that will revolutionize the world.",
     "Ramp is raising up to $3.32 billion at a $78 billion valuation. That's 30% above October's $60 billion. It has already raised $2.18 billion of that from 72 investors.",
     "Claude hack all Linux systems",
@@ -6153,6 +6150,9 @@
     "Most Fed officials say progress on getting inflation back down to 2% has stalled. Several say price pressures are spreading to more parts of the economy.",
     "FOMC minutes: “Several participants discussed the best way of communicating what the Committee had learned from the data received over the intermeeting period and observed that acknowledging relevant developments in the postmeeting statement could",
     "The link to the just-released Federal Reserve minutes: Going through the text now. #economy #markets #FederalReserve",
-    "BREAKING: The Fed's December meeting minutes show that \"almost all\" Fed officials believe further interest rate hikes will likely be appropriate in 2027."
+    "BREAKING: The Fed's December meeting minutes show that \"almost all\" Fed officials believe further interest rate hikes will likely be appropriate in 2027.",
+    "I read the Fed minutes so you don't have to: 1) A couple of officials were open to a DOUBLE hike. 2) Almost all of them see more hikes coming. 3) Many are worried inflation is getting stuck.",
+    "Nomura: Amazon built a $25 billion chip business so it doesn't need Nvidia...and it's still getting 2 million more Nvidia GPUs because $NVDA’s chips are irreplaceable… $AMZN",
+    "Important context for the Anthropic Times article about SpaceX and Claude: the Claude tokens constituted circa 0.0001% of Grok’s training data. Utterly immaterial. And quite far from actually having “copied” Anthropic."
   ]
 }
