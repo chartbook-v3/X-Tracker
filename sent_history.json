@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130708963390067083",
     "2130723449656242584",
     "2130724407366787492",
     "2130726049822712066",
@@ -2999,11 +2998,10 @@
     "2138269106528981131",
     "2138271729931968888",
     "2138272389247246742",
-    "2138273829554200778"
+    "2138273829554200778",
+    "2138275596119777558"
   ],
   "title_hashes": [
-    "14f31dee2f1e06d9",
-    "1c0828a87783a8b0",
     "377dd2a09b330906",
     "11f52e3b8b600ab8",
     "fa13701ab6201784",
@@ -6001,10 +5999,11 @@
     "b978b34acac891d3",
     "5dd337d286a8eb60",
     "cdf684e10802a9dd",
-    "39e950441ad675ba"
+    "39e950441ad675ba",
+    "724d9f86a9c10db4",
+    "017d1cdefc623ea9"
   ],
   "recent_titles": [
-    "Elon Musk DENIES The NYT report that SpaceX gets a discount on $NVDA chips: \"We're paying the same price as everyone else. Nvidia is rigorous about consistent pricing.\"",
     "US regulators just expanded their Tesla door handle investigation from 174,000 vehicles to about 3.7 million. It now covers the Model S, 3, X, Y & Cybertruck. They got 34 complaints that the handles quit working when the battery ran low.",
     "NAND flash memory prices are expected to fall up to 8% next quarter per TrendForce. That'd be the first drop in 2 years.",
     "TD Cowen expects $SPCX to reuse Starship’s upper stage for the first time in H1 2027. It sees launch costs falling below $400/kg by 2030 and estimates SpaceX may need to fly the same booster and ship roughly 10 times each to reach its $270/kg target.",
@@ -6153,6 +6152,7 @@
     "Further to below, the DXY dollar index is currently trading at 107 despite a stronger yen, which appreciated to 162.05 on speculation of official FX intervention.",
     "$FRMI just signed a major cloud company to a 605 MW lease at Project Matador, its AI power campus near Amarillo, Texas. It can grow to about 1 GW. Power will be delivered in phases from Q3 2027 to Q2 2028.",
     "TRUMP SAYS HE JUST SPOKE TO PUTIN: \"I GET THE STRONG FEELING THAT PRESIDENT PUTIN WOULD LIKE TO END THE WAR, AND SEE PEACE!\"",
-    "BREAKING: The FHFA home price index fell -0.6% MoM in October, its largest monthly decline since March 2011."
+    "BREAKING: The FHFA home price index fell -0.6% MoM in October, its largest monthly decline since March 2011.",
+    "$SNAP will pay up to $500 million to settle claims by 39 attorneys general over how kids & teens use Snapchat. About $350 million is due based on the states that have joined so far. That goes up if more join."
   ]
 }
