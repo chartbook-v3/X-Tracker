@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130633583236726886",
     "2130698666084327721",
     "2130691139577508131",
     "2130698932653363576",
@@ -2999,11 +2998,10 @@
     "2138182542310375605",
     "2138184684664451399",
     "2138193275601473997",
-    "2138185996898574752"
+    "2138185996898574752",
+    "2138183686206173687"
   ],
   "title_hashes": [
-    "5e4c4e47f517f757",
-    "4a7a02c073ab4465",
     "5654058b94fad482",
     "d1f005ccfa36c060",
     "5f28d8a0be14a0d2",
@@ -6001,10 +5999,11 @@
     "614e9e947761a270",
     "a7b4cf89ae1d6cbf",
     "8dc28f6762c515fc",
-    "96bbbd47582b98b2"
+    "96bbbd47582b98b2",
+    "4107f1d3a9b70b4b",
+    "6563686732de65ee"
   ],
   "recent_titles": [
-    "Motor Trend on Tesla FSD",
     "No one else is trying to build a system that can make life multiplanetary, so their goals are simply too low",
     "This is somehow not parody",
     "We had to create Codebench v5, as Grok 4.8 found v4 too easy",
@@ -6153,6 +6152,7 @@
     "These are all gems, but this one really stood out to me. 4. There’s never been a better time to be a small company.",
     "Yes. Nobody at Tesla AI/SI cares who is a “researcher” or an “engineer”. Do both!",
     "APPLE ACCEPTS 30% INCREASE IN MOBILE DRAM PRICES According to Chinese market research firm Sigmaintell, contract prices for 4GB LPDDR4X and 12GB LPDDR5X, both low-power DRAM products for mobile devices, are expected to rise 21% and",
-    "But he seems to be particularly unhinged about it"
+    "But he seems to be particularly unhinged about it",
+    "Yeah, I obviously work with hundreds of PhDs every week. And, if the Internet hadn’t come along when it did, I might have completed grad studies at Stanford."
   ]
 }
