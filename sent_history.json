@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130726049822712066",
     "2130731750359810356",
     "2130727930124812610",
     "2130739295627706543",
@@ -2999,11 +2998,10 @@
     "2138273829554200778",
     "2138275596119777558",
     "2138276145925923299",
-    "2138276671379890615"
+    "2138276671379890615",
+    "2138271034990010771"
   ],
   "title_hashes": [
-    "ce6fc843d7982f6f",
-    "ad330f988207645c",
     "0a188eb07bed51fd",
     "9fcad79e0651c3fc",
     "49bcd6272365850f",
@@ -6001,10 +5999,11 @@
     "a3ca229a5adf36a3",
     "177f699791c93afd",
     "af5ace7705eb88b7",
-    "705705339f874bdc"
+    "705705339f874bdc",
+    "ff828f711cee6d73",
+    "b1c5d4df91d1eda1"
   ],
   "recent_titles": [
-    "TD Cowen expects $SPCX to reuse Starship’s upper stage for the first time in H1 2027. It sees launch costs falling below $400/kg by 2030 and estimates SpaceX may need to fly the same booster and ship roughly 10 times each to reach its $270/kg target.",
     "Shanghai 🇨🇳 wants to put 20,000 AI robots to work by 2028. The city's new AI plan also calls for developing models with 10 trillion parameters.",
     "It's a workstation GPU, and they can't produce a lot becuz US has banned TSMC/Sammy from fabbing it SMIC's capacity is mostly booked by Huawei, Alibaba and some Cambricon",
     "US mortgage rates haven't ended a year this high since 1999. The average 30-year rate is 7.21% now vs. 6.15% at the end of last year.",
@@ -6153,6 +6152,7 @@
     "BREAKING: The FHFA home price index fell -0.6% MoM in October, its largest monthly decline since March 2011.",
     "$SNAP will pay up to $500 million to settle claims by 39 attorneys general over how kids & teens use Snapchat. About $350 million is due based on the states that have joined so far. That goes up if more join.",
     "Intel $INTC could end up buying RosaicLabs, a 7-month-old startup building CPUs for AI data centers, The Information reports. The startup has told job candidates Intel could buy it. It recently raised about $150 million.",
-    "Will adjust terms of service, so people can travel with their pets, whether or not they’re service animals. People still own the outcome of leaving the Cybercab clean, but it’s important to be able to travel with your pets."
+    "Will adjust terms of service, so people can travel with their pets, whether or not they’re service animals. People still own the outcome of leaving the Cybercab clean, but it’s important to be able to travel with your pets.",
+    "One of the most difficult problems is research is to identify talented researchers who can ask the right questions and come up with breakthroughs, not just solve problems. They have to have a good nose for what is promising to pursue."
   ]
 }
