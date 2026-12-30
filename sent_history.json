@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130793020547121173",
-    "2130792135926391257",
     "2130807673834865033",
     "2130832049892422007",
     "2130713258982281375",
@@ -2999,11 +2997,11 @@
     "2138345854822207622",
     "2138341138918674790",
     "2138346990555758942",
-    "2138348033704345605"
+    "2138348033704345605",
+    "2138349734566010898",
+    "2138350148845777086"
   ],
   "title_hashes": [
-    "c097877ada795a5b",
-    "b352c575bef2007b",
     "068a9be8447f8647",
     "56938fdaea6ce302",
     "2a9913dc6c3e1efd",
@@ -6001,11 +5999,11 @@
     "c7b16d98b425985a",
     "9375c6da521db281",
     "40374478ef253885",
-    "159ac552ef9cbadf"
+    "159ac552ef9cbadf",
+    "909aa011797d3a41",
+    "86af43c132729bbc"
   ],
   "recent_titles": [
-    "Perplexity Computer is the ultimate orchestrator",
-    "An anonymous person may have just used AI to prove a big part of the Langlands program, known as math's \"grand unified theory,\" per Scientific American. The proof is 18 million lines long with no name on it.",
     "Fluidstack burst into the AI race by striking partnerships with an array of data center owners to help build new campuses. Those relationships are breaking up. Read more:",
     "4T now, growing 33% day over day. Code with any frontier or open-weight model on Perplexity native apps or CLI.",
     "They are activities with different modus operandi that need to preserve their differences to be effective, but also need to interact to be effective.",
@@ -6153,6 +6151,8 @@
     "HACKERS TRIED & FAILED TO BREAK INTO ANTHROPIC $ANT AROUND THE SAME TIME AS THE GOOGLE BREACH - Reuters",
     "Inside day today in the Bay Area as we have gotten just shy of 5 inches of rain since 8am yesterday. 😬",
     "OAI and Anthropic are less leaky compared to Google",
-    "LVMH SETTLES WITH AN HERMÈS HEIR WHO SUED FOR $14.9 BILLION, SAYING HE WAS CHEATED OUT OF HIS 6% HERMÈS STAKE - Reuters"
+    "LVMH SETTLES WITH AN HERMÈS HEIR WHO SUED FOR $14.9 BILLION, SAYING HE WAS CHEATED OUT OF HIS 6% HERMÈS STAKE - Reuters",
+    "FED MINUTES: ALMOST ALL OFFICIALS SAY MORE RATE HIKES WILL LIKELY BE NEEDED & A COUPLE SAW MERIT IN A BIGGER 50 BPS HIKE THIS MONTH",
+    "FED MINUTES: OFFICIALS WARN CYBER INCIDENTS COULD MAKE OTHER RISKS TO THE ECONOMY WORSE & SAY THE FED HAS TO BE \"INCREASINGLY VIGILANT\""
   ]
 }
