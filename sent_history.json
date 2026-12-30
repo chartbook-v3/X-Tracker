@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2130678958387777617",
-    "2130800978324578457",
-    "2130803382738706516",
     "2130807669728686251",
     "2130777626004615260",
     "2130815894372733230",
@@ -2999,11 +2996,12 @@
     "2138334311870771257",
     "2138334941712928891",
     "2138318062994497991",
-    "2138338241606565984"
+    "2138338241606565984",
+    "2138339513793745224",
+    "2138338069463912780",
+    "2138340511127908467"
   ],
   "title_hashes": [
-    "70256db85a15c323",
-    "5f30d44fbf65aa7c",
     "20c61939c645ecee",
     "63ca69c0b8f63702",
     "2f4f3784b6bc2e86",
@@ -6001,11 +5999,11 @@
     "c689c7aad84fdd61",
     "db26c02199f57db8",
     "8be655184a339774",
-    "88a8f4de60283cd4"
+    "88a8f4de60283cd4",
+    "22c58133cd40cc45",
+    "36bb878f45a70094"
   ],
   "recent_titles": [
-    "Since Shannon (in the 1950s), the very definition of a \"language model\" is that it *is* an auto-regressive symbol predictor. Current AI assistants use multiple (auto-refressive) LLMs inside harnesses. That makes them non auto-regressive.",
-    "Nomura went to China to visit the companies building its own chip machines. 2027 is already booked 😳 And they think the US ban HELPS instead of hurting them... $ASML $AMAT $LRCX",
     "Amazon is RAISING the price to rent $NVDA’s B200 AI chip for the fifth straight time, up 10% to $15.63 an hour starting Jan. 7, nearly double what AWS charged for the same Nvidia chip in May 2025.",
     "I hope it's not GQA + SWA. I want to see something more exotic Carbon can serve as a very effective teacher model, and u could do logit distillation as well with it (if the weights leaked)",
     "Books are usually less creative than reality, because they have to conform to the average distribution of plausible experiences of the reader. Some sci-fi/fantasy books go way past “normal”, so are far more interesting.",
@@ -6153,6 +6151,8 @@
     "Despite a turbulent year, the Volatility Index is set to finish almost unchanged: The Volatility Index, VIX, is up +0.88 points since the beginning of 2026, on track for its smallest annual move in either direction since 2006.",
     "Micron $MU is on pace for its 8th down day in a row, which would be its longest losing streak since November 2015.",
     "SpaceX is trending to carry a majority of the Internet traffic long-term and that’s assuming everyone else continues to grow significantly. The demand for communication driven by super intelligence is enormous.",
-    "Make sure to claim your child’s account!"
+    "Make sure to claim your child’s account!",
+    "ELON MUSK SAYS TESLA $TSLA SIGNED A LONG-TERM AGREEMENT TO USE ANTHROPIC'S $ANT AI LAST WEEK & THE RELATIONSHIP IS \"VERY POSITIVE\"",
+    "ELON MUSK: DISPUTE WITH ANTHROPIC WAS RESOLVED RAPIDLY; THE RELATIONSHIP REMAINS \"VERY POSITIVE\""
   ]
 }
