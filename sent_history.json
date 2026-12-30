@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130691139577508131",
     "2130698932653363576",
     "2130687989885878733",
     "2130701510799753517",
@@ -2999,11 +2998,10 @@
     "2138193275601473997",
     "2138185996898574752",
     "2138183686206173687",
-    "2138215537943663024"
+    "2138215537943663024",
+    "2138216900362686838"
   ],
   "title_hashes": [
-    "5f28d8a0be14a0d2",
-    "f8a10c3dee3de93e",
     "bc3f58a1096ff35c",
     "189a068317b6306a",
     "62c7ff564033d4b6",
@@ -6001,10 +5999,11 @@
     "4107f1d3a9b70b4b",
     "6563686732de65ee",
     "0a796326162538f2",
-    "90eaee3111049a78"
+    "90eaee3111049a78",
+    "9a938d0eb99c53b5",
+    "406eda94f204ae72"
   ],
   "recent_titles": [
-    "This is somehow not parody",
     "We had to create Codebench v5, as Grok 4.8 found v4 too easy",
     "Evercore sees $NVDA still taking more than 65% of AI chip revenue by the end of 2028. It expects custom chips to win a bigger share of units but says Nvidia stays number 1 in both sales & profit.",
     "Morgan Stanley's 2027 AI and Robotic predictions read like .@elonmusk wrote them himself 😭 A particle accelerator in Texas, a Starship launch every 5 days and Cybercabs driving on ice... $SPCX $TSLA",
@@ -6153,6 +6152,7 @@
     "APPLE ACCEPTS 30% INCREASE IN MOBILE DRAM PRICES According to Chinese market research firm Sigmaintell, contract prices for 4GB LPDDR4X and 12GB LPDDR5X, both low-power DRAM products for mobile devices, are expected to rise 21% and",
     "But he seems to be particularly unhinged about it",
     "Yeah, I obviously work with hundreds of PhDs every week. And, if the Internet hadn’t come along when it did, I might have completed grad studies at Stanford.",
-    "Cybersecurity stocks are trading higher again: $RBRK +5% $OKTA +5% $S +5% $FTNT +4% $PANW +4% $ZS +4% $CRWD +4% $NET +3% At least 71 banks & credit unions in 21 countries have shut or limited online banking this month over cyberattack fea"
+    "Cybersecurity stocks are trading higher again: $RBRK +5% $OKTA +5% $S +5% $FTNT +4% $PANW +4% $ZS +4% $CRWD +4% $NET +3% At least 71 banks & credit unions in 21 countries have shut or limited online banking this month over cyberattack fea",
+    "Billionaire investor Bill Ackman says AI has given \"every bad actor in a bedroom nation-state-level cyber hacking capabilities times thousands of agents.\" \"This is not going to end well unless we go DEFCON 1 now.\" Wants every CISO to share defense tips on"
   ]
 }
