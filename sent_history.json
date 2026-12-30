@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130788910829568278",
     "2130784593569567168",
     "2130678958387777617",
     "2130800978324578457",
@@ -2999,11 +2998,10 @@
     "2138331916348661985",
     "2138333248707330301",
     "2138334311870771257",
-    "2138334941712928891"
+    "2138334941712928891",
+    "2138318062994497991"
   ],
   "title_hashes": [
-    "696d1db9d05b8a2d",
-    "5109c0bdcb03c822",
     "b60f5419177a67d5",
     "70256db85a15c323",
     "5f30d44fbf65aa7c",
@@ -6001,10 +5999,11 @@
     "f9ad465223923773",
     "a2a17a70ae8e96b7",
     "e17a05d72681aea8",
-    "c689c7aad84fdd61"
+    "c689c7aad84fdd61",
+    "db26c02199f57db8",
+    "8be655184a339774"
   ],
   "recent_titles": [
-    "The opposite never occurs. Fate loves irony, but hates hypocrisy.",
     "For the first time in 34 years, the U.S. imported more from Taiwan 🇹🇼 than from China. Imports from Taiwan rose 66.8% YoY to $293B in the 12 months through October 2026. Imports of computer equipment, including AI servers, jumped 130% to $152B.",
     "Since Shannon (in the 1950s), the very definition of a \"language model\" is that it *is* an auto-regressive symbol predictor. Current AI assistants use multiple (auto-refressive) LLMs inside harnesses. That makes them non auto-regressive.",
     "Nomura went to China to visit the companies building its own chip machines. 2027 is already booked 😳 And they think the US ban HELPS instead of hurting them... $ASML $AMAT $LRCX",
@@ -6153,6 +6152,7 @@
     "I kinda miss the mad ramblings of Dan O’Dowd. Is he still alive?",
     "AT LEAST 790 US RESTAURANTS FILED FOR BANKRUPTCY IN 2026, A RECORD & UP 20% FROM LAST YEAR: CNBC",
     "Despite a turbulent year, the Volatility Index is set to finish almost unchanged: The Volatility Index, VIX, is up +0.88 points since the beginning of 2026, on track for its smallest annual move in either direction since 2006.",
-    "Micron $MU is on pace for its 8th down day in a row, which would be its longest losing streak since November 2015."
+    "Micron $MU is on pace for its 8th down day in a row, which would be its longest losing streak since November 2015.",
+    "SpaceX is trending to carry a majority of the Internet traffic long-term and that’s assuming everyone else continues to grow significantly. The demand for communication driven by super intelligence is enormous."
   ]
 }
