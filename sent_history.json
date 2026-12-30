@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2130709587989069968",
-    "2130711882398843279",
-    "2130698934578463156",
     "2130684090542166128",
     "2130712905083679121",
     "2130376623744840141",
@@ -2999,14 +2996,12 @@
     "2138248656885346357",
     "2138256022284480906",
     "2138256161497555235",
-    "2138258081717063728"
+    "2138258081717063728",
+    "2138260399883759690",
+    "2138240280314998834",
+    "2138249995199422738"
   ],
   "title_hashes": [
-    "667cf536dd9e00a9",
-    "13aaa5257c7e411b",
-    "dfc6c33cdd305fcb",
-    "1cfff4f1e804136b",
-    "baceea5521013fcf",
     "42ad9eb3a65df37e",
     "ef58487b14239b9b",
     "5438808836686e22",
@@ -6001,12 +5996,14 @@
     "3d55539290f27980",
     "4f1050b1a5b36d84",
     "56726a8c83742959",
-    "75b48023222b1642"
+    "75b48023222b1642",
+    "4a3569577d2781b5",
+    "c2b348d8d6daa7d8",
+    "b43938742d8b25a7",
+    "e67e8f0572252272",
+    "cf1e1b33870a6abf"
   ],
   "recent_titles": [
-    "Best year ever",
-    "I’m watching today’s presentation from Moore Threads, and this is really interesting. Moore Threads claims that its GPU delivers 6% higher 'training' performance than the GB200 NVL72 on Kimi 3.1 Pro.",
-    "As far as I know, we’re paying the same price as everyone else. Nvidia is rigorous about consistent pricing. We are developing the Starmind version of the VR with Nvidia, but that’s public knowledge.",
     "Pretty sure I killed her in PoE2, act 1",
     "Sorry to hear that. Important to triple-check all medical results and conclusions with all the best AIs. Doctors are often wrong.",
     "Today's Key Events (All EST) — 12/29/2026 After Hours 👇 AMC: Anavex Life Sciences (AVXL)",
@@ -6153,6 +6150,9 @@
     "Sharon AI $SHAZ signed a $920 million deal to rent 10.6 megawatts of AI chips to a US AI company for 4.75 years. That's close to 80% of its whole market value.",
     "$NRG is building a $3.2 billion gas plant in Texas to power AI data centers for a major cloud company under a 15-year deal. 1 GW goes to the data centers & 0.2 GW can go to the Texas grid, starting in late 2029.",
     "The site $NRG has set aside for data centers next to its new Texas gas plant covers 3,383 acres, state filings show. That's about 4 times the size of Central Park.",
-    "$TSLA's SHANGHAI 🇨🇳 FACTORY BUILT 1 MILLION CARS IN A SINGLE YEAR FOR THE FIRST TIME. THAT'S A NEW TESLA EVERY 31 SECONDS"
+    "$TSLA's SHANGHAI 🇨🇳 FACTORY BUILT 1 MILLION CARS IN A SINGLE YEAR FOR THE FIRST TIME. THAT'S A NEW TESLA EVERY 31 SECONDS",
+    "Security firm Wakefield used AI agents to find a 26-year-old flaw in most versions of Linux that would let anyone with a basic login take full control of the computer without the admin password.",
+    "SOUTH KOREA 🇰🇷 IS STARTING A $7 BILLION NATIONAL AI COMPANY The goal is to match the world's best open-source AI models next year & the best models overall after that, with defense, science & key industries getting them first.",
+    "The US dollar is headed for its best year since 2015. It's up 8.8% against other major currencies this year."
   ]
 }
