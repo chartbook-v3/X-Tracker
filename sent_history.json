@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130646764474560966",
     "2130631437644693931",
     "2130632182464938229",
     "2130647325496230242",
@@ -2999,11 +2998,10 @@
     "2138059719311020349",
     "2138061014746997185",
     "2137980556713325016",
-    "2137984923952919012"
+    "2137984923952919012",
+    "2137935389402788332"
   ],
   "title_hashes": [
-    "e4f3b6abd0a027c4",
-    "d411e36e519867dc",
     "1c0d97f8a58ec3f4",
     "33db23eaeaa872d3",
     "5c18490ecc2c0106",
@@ -6001,10 +5999,11 @@
     "832c65fc2aba16d7",
     "f5a0edf7f74b52b7",
     "353c6c4ab965de95",
-    "8d9b55b5086d0779"
+    "8d9b55b5086d0779",
+    "3d65c713a8a5963e",
+    "794173ca793fcf71"
   ],
   "recent_titles": [
-    "i’ve been programming for almost 20 years, but never actually built an iOS app. just built my first one today from my phone. building has never been this accessible.",
     "Michael Burry On his reputation: \"I am now a meme for the number of times I have called a crash. I have become the boy who cried wolf\"",
     "Michael Burry says the AI bubble \"has been busted\" but he's waiting to short more AI stocks; \"I feel like it could go back up near the top or even potentially make a new top.",
     "Exclusive: Fluidstack, the startup Anthropic picked for a $50 billion data center buildout, is watching key partners sign deals with Anthropic that leave it out.",
@@ -6153,6 +6152,7 @@
     "WALL STREET BANKS MADE $3.7 BILLION IN FEES FROM US IPOs THIS YEAR; UP 55% Y/Y & THE MOST IN FIVE YEARS.",
     "Important to have Internet & GPS for the Moon civilization!",
     "The title of the slide clearly says \"***AUTO-REGRESSIVE*** LLMs\", not just \"LLMs\", or \"AI\".",
-    "Computer science, AI, rocket science: those are engineering sciences. Lot of people are simultaneously great scientists and great engineers. It's not an identity."
+    "Computer science, AI, rocket science: those are engineering sciences. Lot of people are simultaneously great scientists and great engineers. It's not an identity.",
+    "I have said \"LLMs are dead end ***AS A PATH TOWARDS HUMAN-LIKE INTELLIGENCE***\" Learn to read, grokon."
   ]
 }
