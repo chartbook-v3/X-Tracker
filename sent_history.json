@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130930987576213995",
     "2130936776105828399",
     "2130840885923565868",
     "2130942529243926816",
@@ -2999,11 +2998,10 @@
     "2138372067783270512",
     "2138375183966847487",
     "2138374730969432177",
-    "2138334336915055061"
+    "2138334336915055061",
+    "2138346031087841610"
   ],
   "title_hashes": [
-    "6c4184c6bfc20632",
-    "bdb74eff96bd9f43",
     "d211511faa5cab80",
     "9bcd45ab37681433",
     "e5100502c3ba29ca",
@@ -6001,10 +5999,11 @@
     "2383cbfeb5b91840",
     "62cda8413ddba657",
     "d9179f201f0a0dce",
-    "e5ddb99cc85883eb"
+    "e5ddb99cc85883eb",
+    "e00994842971dee6",
+    "5648381026d003fa"
   ],
   "recent_titles": [
-    "$ANT is up 84% since the IPO. Anthropic employees aren't worried about being \"permanently unemployable\"...they already saw the ending 😭",
     "South Korea's chip inventories jumped 45.7% in November from a year ago. That's the fastest rise since September 2023. Chip output rose 21.5% and shipments rose 9.2%.",
     "The harnesses that do mathematical proofs use massive search through millions of generated token sequences to find ones that are correct or promising.",
     "Thoughts are patterns of neural activities, which are high dimensional and continuous. Your dog has thoughts but doesn't have language.",
@@ -6153,6 +6152,7 @@
     "OpenAI has a chance to win over developers frustrated by Anthropic’s new restrictions on Claude’s ability to help with AI research.",
     "Trump signed a law that clears the way for supersonic passenger jets in the United States. The FAA has 2 years to set the noise rules. United & American already have orders or pre-orders for Boom Supersonic's jet.",
     "You can hand off your Claude Code and Codex sessions now to Perplexity CLI with all history and context porting over.",
-    "The Information | TITV | December 30, 2026"
+    "The Information | TITV | December 30, 2026",
+    "New report @DiligenceStack (no paywall :) on the Foundry setup for 2027 in a wafer constrained, yet pricing power maintained, era. Get a taste of the full quality of our research notes, with CS Atlas and the forecast stack in the background."
   ]
 }
