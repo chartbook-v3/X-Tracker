@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130708477068685560",
-    "2130701953533673808",
     "2130709267254513750",
     "2130708963390067083",
     "2130723449656242584",
@@ -2999,13 +2997,11 @@
     "2138265928697860272",
     "2138266651506401590",
     "2138265866483773790",
-    "2138269106528981131"
+    "2138269106528981131",
+    "2138271729931968888",
+    "2138272389247246742"
   ],
   "title_hashes": [
-    "bb0b1394a85d06fe",
-    "3a08c2b34762a167",
-    "6243b812099ede7f",
-    "991026911d3f2ae7",
     "fefb748959b10c74",
     "874d9b86c6022d37",
     "14f31dee2f1e06d9",
@@ -6001,11 +5997,13 @@
     "d486009f8fb512e5",
     "0e3ac7b792fc328f",
     "d6e50f4a808c241f",
-    "67fd44c40117b7a9"
+    "67fd44c40117b7a9",
+    "ba8af67603fcbf88",
+    "c3cff6a2850f074c",
+    "b978b34acac891d3",
+    "5dd337d286a8eb60"
   ],
   "recent_titles": [
-    "Real-to-sim-to-real is a hack to get around the insane sample-inefficiency of current methods. What I'm after is what enables a teenager to learn to drive in 20 hours of pra",
-    "Change in times for us when we have to measure tokens in quadrillions rather than in trillions. Wonder how soon it’s going to be quintillions.",
     "The scarcity premium on power is fundamentally tied to the revenue-generating potential of compute.",
     "Elon Musk DENIES The NYT report that SpaceX gets a discount on $NVDA chips: \"We're paying the same price as everyone else. Nvidia is rigorous about consistent pricing.\"",
     "US regulators just expanded their Tesla door handle investigation from 174,000 vehicles to about 3.7 million. It now covers the Model S, 3, X, Y & Cybertruck. They got 34 complaints that the handles quit working when the battery ran low.",
@@ -6153,6 +6151,8 @@
     "Good morning. Look today for the release of the Federal Reserve minutes from the December 8–9 policy meeting, where the FOMC unanimously raised rates by 25 bps to 4.00%–4.25%.",
     "It takes $16.3 million to be in the top 1% in America. Here's how much your household needs to be in the top 10% at your age: Under 35: $351K 35-44: $1.2M 45-54: $2.6M 55-64: $3.5M 65-74: $3.7M 75+: $4.2M",
     "An incredible report on how BofA clients should be positioned for 2027! The Fed has gone on 16 hiking cycles in the last 70 years. 12 of them ended in a recession.",
-    "Further to below, the DXY dollar index is currently trading at 107 despite a stronger yen, which appreciated to 162.05 on speculation of official FX intervention."
+    "Further to below, the DXY dollar index is currently trading at 107 despite a stronger yen, which appreciated to 162.05 on speculation of official FX intervention.",
+    "$FRMI just signed a major cloud company to a 605 MW lease at Project Matador, its AI power campus near Amarillo, Texas. It can grow to about 1 GW. Power will be delivered in phases from Q3 2027 to Q2 2028.",
+    "TRUMP SAYS HE JUST SPOKE TO PUTIN: \"I GET THE STRONG FEELING THAT PRESIDENT PUTIN WOULD LIKE TO END THE WAR, AND SEE PEACE!\""
   ]
 }
