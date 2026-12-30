@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130750666486251785",
     "2130754031282966747",
     "2130756871128760706",
     "2130756643486826517",
@@ -2999,11 +2998,10 @@
     "2138283646574268831",
     "2138288707530899651",
     "2138273497876992208",
-    "2138289163086475308"
+    "2138289163086475308",
+    "2138292599349977129"
   ],
   "title_hashes": [
-    "32d71f9b879dc132",
-    "7572c4d3d2a5a29b",
     "e9798251a6a87ff4",
     "90040932d3669cff",
     "7b918e2231142f1b",
@@ -6001,10 +5999,11 @@
     "34af9fd8dc1341cb",
     "06fb2d976919e51a",
     "32747f742b2077d3",
-    "f5bfa9984042c51f"
+    "f5bfa9984042c51f",
+    "88089d43e98bbd62",
+    "1827db447dc2a819"
   ],
   "recent_titles": [
-    "The U.S. has 7x China’s AI computing capacity, estimates #MooreThreads’ CEO. Can its new S6000 #GPU and 100,000-GPU cluster design help China close the gap? 💡More: 🔗",
     "After surging well past $5,000 early this year, gold reversed course in a volatile selloff, dropping to around $3,600 (CNBC chart below). That puts bullion on track for its first annual decline in four years and its worst performance since 2013.",
     "V4.1 Pro incoming??",
     "$GOOGL says a hacker stole code from two of its Gemini AI models over Christmas. It happened on December 24 & 25 in a standalone cloud testing environment.",
@@ -6153,6 +6152,7 @@
     "BofA who makes the data center in 2027:",
     "CHINA 🇨🇳 PUBLISHES SWEEPING NEW ANTI-SPYING RULES COVERING AI, DRONES & FOREIGN VISITORS, STARTING FEBRUARY 1",
     "1. They are not labs, they are literally for-profit corporations. Where did this bullshit “lab” term come from?",
-    "Two different ways to compute. One shared future. Together with @IBM and @ORNL, we’re bringing two fundamentally different ways of computing together to advance the future of supercomputing."
+    "Two different ways to compute. One shared future. Together with @IBM and @ORNL, we’re bringing two fundamentally different ways of computing together to advance the future of supercomputing.",
+    "David Sacks puts the odds of AI leading to an Orwellian surveillance state at about 90%."
   ]
 }
