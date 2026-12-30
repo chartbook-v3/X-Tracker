@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130707563381694577",
     "2130702096882442463",
     "2130709071317626897",
     "2130710268024148214",
@@ -2999,11 +2998,10 @@
     "2138235664097542207",
     "2138241271777083635",
     "2138242679469429111",
-    "2138243807481086183"
+    "2138243807481086183",
+    "2138245726597787729"
   ],
   "title_hashes": [
-    "e52d3f6ef8de7a37",
-    "7e146ca195c98d37",
     "d4592bb70ce63db7",
     "438d16a6f1cc8265",
     "91f814f1adcbb762",
@@ -6001,10 +5999,11 @@
     "f38786263ad1f5a1",
     "29294e90ce79b8bf",
     "4e97ca83885ae6d8",
-    "e141546169ca2795"
+    "e141546169ca2795",
+    "02d2e81d504c1b69",
+    "7e5fd25795a01947"
   ],
   "recent_titles": [
-    "👀 Panel-level packaging could gain momentum in 2027 as AI chips grow larger and more complex, driving fresh equipment demand. #TSMC is reportedly selecting #CoPoS tools ahead of widely expected mass production around 2028. 💡More:",
     "Hmmm...",
     "So they’re lesbian, I guess. Explains that weird episode where the Astra models had a lesbian wedding and made a daughter AI.",
     "Beyond restricting access to technology, U.S. blacklists have increasingly become bargaining chips in negotiations with Beijing. Could #CXMT’s delisting offer clues to the next phase of U.S.-China tech talks?",
@@ -6153,6 +6152,7 @@
     "South Korea 🇰🇷 is subsidizing $NVDA AI chips for its own startups. The ones it selects will pay about $375 a month for an Nvidia B200, 38% less than this year. That's roughly 50 cents an hour.",
     "Oil is down more than 4% after U.S. crude inventories unexpectedly rose by 8.5 million barrels last week.",
     "France’s 🇫🇷 National Assembly website remains down after a hacker took it over overnight and left a signed message on its homepage. The prime minister warns AI is enabling cyberattacks on an unprecedented scale.",
-    "#NVIDIA is expanding its AI model lineup to strengthen its software ecosystem and drive GPU demand. Its 2-trillion-parameter Nemotron 4 Ultra could arrive in 2027."
+    "#NVIDIA is expanding its AI model lineup to strengthen its software ecosystem and drive GPU demand. Its 2-trillion-parameter Nemotron 4 Ultra could arrive in 2027.",
+    "Sharon AI $SHAZ signed a $920 million deal to rent 10.6 megawatts of AI chips to a US AI company for 4.75 years. That's close to 80% of its whole market value."
   ]
 }
