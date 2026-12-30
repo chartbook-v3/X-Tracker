@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130647325496230242",
     "2130653462664708415",
     "2130655108656447993",
     "2130656280125587581",
@@ -2999,11 +2998,10 @@
     "2137984923952919012",
     "2137935389402788332",
     "2137934288519676400",
-    "2138065276310896829"
+    "2138065276310896829",
+    "2138070510382821494"
   ],
   "title_hashes": [
-    "f95ed6a1e7353a6a",
-    "145db5447d8a98d9",
     "37a248ff9e446893",
     "d22180a2b119b018",
     "c85344da9faf7cc9",
@@ -6001,10 +5999,11 @@
     "794173ca793fcf71",
     "feca9a5d76135e59",
     "d0e21b0816e5b172",
-    "715b0974d944fc00"
+    "715b0974d944fc00",
+    "cb2f7bd59e72d8e6",
+    "b244919ff30d53f8"
   ],
   "recent_titles": [
-    "Exclusive: Fluidstack, the startup Anthropic picked for a $50 billion data center buildout, is watching key partners sign deals with Anthropic that leave it out.",
     "Some optical module makers have reportedly RAISED prices by 25% to 30% on 1.6T modules & 10% on 800G modules due to a shortage of DSP chips, per Shanghai Securities News. $MRVL has 60% to 70% of the high-end DSP market.",
     "Bill Gates quietly put more than $10 billion into a new nonprofit last year that can be more active in politics than the Gates Foundation, per Bloomberg. It's called Gates Global Philanthropy.",
     "AI-powered cyber threats are accelerating at an unprecedented pace: In November, CrowdStrike detected 91 times as many AI-assisted cyber intrusions as it did in July.",
@@ -6153,6 +6152,7 @@
     "Computer science, AI, rocket science: those are engineering sciences. Lot of people are simultaneously great scientists and great engineers. It's not an identity.",
     "I have said \"LLMs are dead end ***AS A PATH TOWARDS HUMAN-LIKE INTELLIGENCE***\" Learn to read, grokon.",
     "If practice were the sole criterion, technological progress would stop. No one would get into research if the only reward came 10 or 20 years later.",
-    "build your own soundscape for your virtual world:"
+    "build your own soundscape for your virtual world:",
+    "I have a shiny new home page at My old Google-hosted home page disappeared when I left in August. This one is more comprehensive than the old one anyway (and was created with the help of Gemini!)."
   ]
 }
