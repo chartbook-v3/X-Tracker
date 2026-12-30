@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130653462664708415",
     "2130655108656447993",
     "2130656280125587581",
     "2130658234658689349",
@@ -2999,11 +2998,10 @@
     "2137935389402788332",
     "2137934288519676400",
     "2138065276310896829",
-    "2138070510382821494"
+    "2138070510382821494",
+    "2138076029092757636"
   ],
   "title_hashes": [
-    "37a248ff9e446893",
-    "d22180a2b119b018",
     "c85344da9faf7cc9",
     "a36388b4a8f563a1",
     "b97888de3a862fb4",
@@ -6001,10 +5999,11 @@
     "d0e21b0816e5b172",
     "715b0974d944fc00",
     "cb2f7bd59e72d8e6",
-    "b244919ff30d53f8"
+    "b244919ff30d53f8",
+    "eab199c93aa84a84",
+    "7a9d36c3de68c75c"
   ],
   "recent_titles": [
-    "Some optical module makers have reportedly RAISED prices by 25% to 30% on 1.6T modules & 10% on 800G modules due to a shortage of DSP chips, per Shanghai Securities News. $MRVL has 60% to 70% of the high-end DSP market.",
     "Bill Gates quietly put more than $10 billion into a new nonprofit last year that can be more active in politics than the Gates Foundation, per Bloomberg. It's called Gates Global Philanthropy.",
     "AI-powered cyber threats are accelerating at an unprecedented pace: In November, CrowdStrike detected 91 times as many AI-assisted cyber intrusions as it did in July.",
     "Microsoft, which likely accounts for about a third of CoreWeave's revenue, may have the strongest reason to buy the AI cloud provider.",
@@ -6153,6 +6152,7 @@
     "I have said \"LLMs are dead end ***AS A PATH TOWARDS HUMAN-LIKE INTELLIGENCE***\" Learn to read, grokon.",
     "If practice were the sole criterion, technological progress would stop. No one would get into research if the only reward came 10 or 20 years later.",
     "build your own soundscape for your virtual world:",
-    "I have a shiny new home page at My old Google-hosted home page disappeared when I left in August. This one is more comprehensive than the old one anyway (and was created with the help of Gemini!)."
+    "I have a shiny new home page at My old Google-hosted home page disappeared when I left in August. This one is more comprehensive than the old one anyway (and was created with the help of Gemini!).",
+    "Bitcoin's mystery creator Satoshi Nakamoto is sitting on an estimated 1.12 million Bitcoin worth $53.6 billion. That's 5.5% of all Bitcoin mined & it's never been touched. That'd make Satoshi the 33rd richest person in the world."
   ]
 }
