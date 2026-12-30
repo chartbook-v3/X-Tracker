@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130656280125587581",
-    "2130658234658689349",
     "2130645250293326051",
     "2130328548770828582",
     "2130641540749947300",
@@ -2999,10 +2997,11 @@
     "2138065276310896829",
     "2138070510382821494",
     "2138076029092757636",
-    "2138084750657282082"
+    "2138084750657282082",
+    "2138005733710938573",
+    "2138082222834151547"
   ],
   "title_hashes": [
-    "a36388b4a8f563a1",
     "b97888de3a862fb4",
     "d31e1e129f3194f3",
     "75a4a058561afbc5",
@@ -6001,10 +6000,10 @@
     "b244919ff30d53f8",
     "eab199c93aa84a84",
     "7a9d36c3de68c75c",
-    "25bda09061a6dc12"
+    "25bda09061a6dc12",
+    "04a0734a8d120653"
   ],
   "recent_titles": [
-    "AI-powered cyber threats are accelerating at an unprecedented pace: In November, CrowdStrike detected 91 times as many AI-assisted cyber intrusions as it did in July.",
     "Microsoft, which likely accounts for about a third of CoreWeave's revenue, may have the strongest reason to buy the AI cloud provider.",
     "The rerating has begun… Full note:",
     "BREAKING: US workers under 25 now allocate a record 90% of their retirement portfolios to stocks, the highest proportion of any age group. This allocation has increased +33 percentage points since 2005.",
@@ -6153,6 +6152,7 @@
     "build your own soundscape for your virtual world:",
     "I have a shiny new home page at My old Google-hosted home page disappeared when I left in August. This one is more comprehensive than the old one anyway (and was created with the help of Gemini!).",
     "Bitcoin's mystery creator Satoshi Nakamoto is sitting on an estimated 1.12 million Bitcoin worth $53.6 billion. That's 5.5% of all Bitcoin mined & it's never been touched. That'd make Satoshi the 33rd richest person in the world.",
-    "NVIDIA $NVDA & MICRON $MU, ARE EXPECTED TO DELIVER ABOUT HALF OF THE S&P 500'S PROFIT GROWTH IN 2027"
+    "NVIDIA $NVDA & MICRON $MU, ARE EXPECTED TO DELIVER ABOUT HALF OF THE S&P 500'S PROFIT GROWTH IN 2027",
+    "According to Taiwanese analyst 陳子昂, data centers across Southeast Asia are being put up for sale in droves. He said a friend of his is looking to buy a data center in Thailand, and the asking price was just half of what it cost to build."
   ]
 }
