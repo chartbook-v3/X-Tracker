@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130712905083679121",
-    "2130376623744840141",
     "2130712408322896268",
     "2130718761158357054",
     "2130708477068685560",
@@ -2999,13 +2997,11 @@
     "2138260399883759690",
     "2138240280314998834",
     "2138249995199422738",
-    "2138260954026770688"
+    "2138260954026770688",
+    "2138265928697860272",
+    "2138266651506401590"
   ],
   "title_hashes": [
-    "ef58487b14239b9b",
-    "5438808836686e22",
-    "0b902fcff06ecc4e",
-    "8e6729e998d92dc0",
     "20c0e2662a4160f0",
     "a2727eb6027e5ff0",
     "6c2412f01539e551",
@@ -6001,11 +5997,13 @@
     "b43938742d8b25a7",
     "e67e8f0572252272",
     "cf1e1b33870a6abf",
-    "6fa9c55878b0ffe7"
+    "6fa9c55878b0ffe7",
+    "60fc7fb9744b9013",
+    "9f1261d377fb9208",
+    "377d95dd7e4171f7",
+    "4e7dbec6a546dbf8"
   ],
   "recent_titles": [
-    "Sorry to hear that. Important to triple-check all medical results and conclusions with all the best AIs. Doctors are often wrong.",
-    "Today's Key Events (All EST) — 12/29/2026 After Hours 👇 AMC: Anavex Life Sciences (AVXL)",
     "TrendForce’s 1Q27 Memory Price Outlook Conventional DRAM prices are expected to rise 3–8% QoQ, while overall NAND Flash prices are expected to decline 3–8% QoQ.",
     "I’m sure I can. Mine has 7 agents. I just think the $300 plan shouldn’t run out so quickly.",
     "Real-to-sim-to-real is a hack to get around the insane sample-inefficiency of current methods. What I'm after is what enables a teenager to learn to drive in 20 hours of pra",
@@ -6153,6 +6151,8 @@
     "Security firm Wakefield used AI agents to find a 26-year-old flaw in most versions of Linux that would let anyone with a basic login take full control of the computer without the admin password.",
     "SOUTH KOREA 🇰🇷 IS STARTING A $7 BILLION NATIONAL AI COMPANY The goal is to match the world's best open-source AI models next year & the best models overall after that, with defense, science & key industries getting them first.",
     "The US dollar is headed for its best year since 2015. It's up 8.8% against other major currencies this year.",
-    "Bittensor's (TAO) co-founder says everyone hit by the hack will be PAID BACK in the coming weeks. About 230,000 TAO worth $36 million was stolen & 91,000 of it has been recovered. The network has been frozen since 1:22 AM ET."
+    "Bittensor's (TAO) co-founder says everyone hit by the hack will be PAID BACK in the coming weeks. About 230,000 TAO worth $36 million was stolen & 91,000 of it has been recovered. The network has been frozen since 1:22 AM ET.",
+    "Good morning. Look today for the release of the Federal Reserve minutes from the December 8–9 policy meeting, where the FOMC unanimously raised rates by 25 bps to 4.00%–4.25%.",
+    "It takes $16.3 million to be in the top 1% in America. Here's how much your household needs to be in the top 10% at your age: Under 35: $351K 35-44: $1.2M 45-54: $2.6M 55-64: $3.5M 65-74: $3.7M 75+: $4.2M"
   ]
 }
