@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130709267254513750",
     "2130708963390067083",
     "2130723449656242584",
     "2130724407366787492",
@@ -2999,11 +2998,10 @@
     "2138265866483773790",
     "2138269106528981131",
     "2138271729931968888",
-    "2138272389247246742"
+    "2138272389247246742",
+    "2138273829554200778"
   ],
   "title_hashes": [
-    "fefb748959b10c74",
-    "874d9b86c6022d37",
     "14f31dee2f1e06d9",
     "1c0828a87783a8b0",
     "377dd2a09b330906",
@@ -6001,10 +5999,11 @@
     "ba8af67603fcbf88",
     "c3cff6a2850f074c",
     "b978b34acac891d3",
-    "5dd337d286a8eb60"
+    "5dd337d286a8eb60",
+    "cdf684e10802a9dd",
+    "39e950441ad675ba"
   ],
   "recent_titles": [
-    "The scarcity premium on power is fundamentally tied to the revenue-generating potential of compute.",
     "Elon Musk DENIES The NYT report that SpaceX gets a discount on $NVDA chips: \"We're paying the same price as everyone else. Nvidia is rigorous about consistent pricing.\"",
     "US regulators just expanded their Tesla door handle investigation from 174,000 vehicles to about 3.7 million. It now covers the Model S, 3, X, Y & Cybertruck. They got 34 complaints that the handles quit working when the battery ran low.",
     "NAND flash memory prices are expected to fall up to 8% next quarter per TrendForce. That'd be the first drop in 2 years.",
@@ -6153,6 +6152,7 @@
     "An incredible report on how BofA clients should be positioned for 2027! The Fed has gone on 16 hiking cycles in the last 70 years. 12 of them ended in a recession.",
     "Further to below, the DXY dollar index is currently trading at 107 despite a stronger yen, which appreciated to 162.05 on speculation of official FX intervention.",
     "$FRMI just signed a major cloud company to a 605 MW lease at Project Matador, its AI power campus near Amarillo, Texas. It can grow to about 1 GW. Power will be delivered in phases from Q3 2027 to Q2 2028.",
-    "TRUMP SAYS HE JUST SPOKE TO PUTIN: \"I GET THE STRONG FEELING THAT PRESIDENT PUTIN WOULD LIKE TO END THE WAR, AND SEE PEACE!\""
+    "TRUMP SAYS HE JUST SPOKE TO PUTIN: \"I GET THE STRONG FEELING THAT PRESIDENT PUTIN WOULD LIKE TO END THE WAR, AND SEE PEACE!\"",
+    "BREAKING: The FHFA home price index fell -0.6% MoM in October, its largest monthly decline since March 2011."
   ]
 }
