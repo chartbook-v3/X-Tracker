@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130840885923565868",
     "2130942529243926816",
     "2130956191945965614",
     "2130959696656031982",
@@ -2999,11 +2998,10 @@
     "2138374730969432177",
     "2138334336915055061",
     "2138346031087841610",
-    "2138380891735081305"
+    "2138380891735081305",
+    "2138298905968152693"
   ],
   "title_hashes": [
-    "9bcd45ab37681433",
-    "e5100502c3ba29ca",
     "2c05cf0dcf4ed340",
     "9706f74063a2fb67",
     "77ee53e78949a6ba",
@@ -6001,10 +5999,11 @@
     "e5ddb99cc85883eb",
     "e00994842971dee6",
     "5648381026d003fa",
-    "ff83495a95d2d838"
+    "ff83495a95d2d838",
+    "20b51b5d204e20ac",
+    "b75df92a2324f0b5"
   ],
   "recent_titles": [
-    "The harnesses that do mathematical proofs use massive search through millions of generated token sequences to find ones that are correct or promising.",
     "Thoughts are patterns of neural activities, which are high dimensional and continuous. Your dog has thoughts but doesn't have language.",
     "WALL STREET BANKS MADE $3.7 BILLION IN FEES FROM US IPOs THIS YEAR; UP 55% Y/Y & THE MOST IN FIVE YEARS.",
     "Important to have Internet & GPS for the Moon civilization!",
@@ -6153,6 +6152,7 @@
     "You can hand off your Claude Code and Codex sessions now to Perplexity CLI with all history and context porting over.",
     "The Information | TITV | December 30, 2026",
     "New report @DiligenceStack (no paywall :) on the Foundry setup for 2027 in a wafer constrained, yet pricing power maintained, era. Get a taste of the full quality of our research notes, with CS Atlas and the forecast stack in the background.",
-    "BREAKING: The S&P 500 closes the day down -0.9%, erasing -$600 billion worth of market cap amid year-end profit-taking."
+    "BREAKING: The S&P 500 closes the day down -0.9%, erasing -$600 billion worth of market cap amid year-end profit-taking.",
+    "You should certainly treat engineering problems as engineering problems."
   ]
 }
