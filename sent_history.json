@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130793188353085868",
     "2130794684348084620",
     "2130795878952669187",
     "2130797063868965307",
@@ -2999,11 +2998,10 @@
     "2138304895585329153",
     "2138319218412253662",
     "2138321938816925779",
-    "2138323924622471443"
+    "2138323924622471443",
+    "2138324694357234001"
   ],
   "title_hashes": [
-    "db4a204f0e23e5e0",
-    "51587cd64690b94d",
     "64a689803c77ea49",
     "c2b9330cdd25988f",
     "5f8ba24d63e18131",
@@ -6001,10 +5999,11 @@
     "9ebe88be797fdf36",
     "6f6ba13273f125d3",
     "b7ccb2257e3f42d5",
-    "fc94f5a87e5f4438"
+    "fc94f5a87e5f4438",
+    "b1ffbe5bc533a4b5",
+    "745420dee40f9fb2"
   ],
   "recent_titles": [
-    "Gold prices are heading into one of their strongest seasonal periods of the year: Since 1985, gold prices have gained +1.76% on average in January, their 2nd-strongest month of the year.",
     "$GOOGL expects its AI chip production volume to reach Nvidia's level in 2027, per Reuters. That's not the same computing power, fwiw. $NVDA leads by up to 2.5x per chip.",
     "FEDERAL JUDGE TEMPORARILY BLOCKS THE CFTC'S APPROVAL OF SINGLE-STOCK PERPETUAL FUTURES ON COINBASE, KALSHI & BITNOMIAL",
     "10 questions with someone who sees Earth a little differently. 🛰️ We caught up with @planet’s Chief Technologist & VP of Spacecraft @kdevaraj to talk space, AI, and life outside of work.",
@@ -6153,6 +6152,7 @@
     "No, we now have over 1.2M Blackwells, of which 1M are GB300s, operational",
     "BREAKING: The 30Y Treasury yield has closed higher for 10 consecutive trading sessions, matching its longest streak since at least the 1970s.",
     "President Trump just signed a law BANNING prediction market bets on war, terrorism, assassinations, US military operations & people's deaths.",
-    "Tesla vs other cars is like smartphone vs flip phone"
+    "Tesla vs other cars is like smartphone vs flip phone",
+    "Smart ring maker Oura just filed an updated IPO prospectus with the SEC."
   ]
 }
