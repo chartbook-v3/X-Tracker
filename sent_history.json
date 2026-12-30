@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130959696656031982",
     "2130960295254450378",
     "2130955421641027954",
     "2130966035150799256",
@@ -2999,11 +2998,10 @@
     "2138380891735081305",
     "2138298905968152693",
     "2138382799375867960",
-    "2138357406279319902"
+    "2138357406279319902",
+    "2138049823098233074"
   ],
   "title_hashes": [
-    "c59dd584b62d5973",
-    "9c8dcbeed53dcdfb",
     "5fba2ab8e4512ab1",
     "66b1249fd4a3148b",
     "e7b2be533cdb5900",
@@ -6001,10 +5999,11 @@
     "b75df92a2324f0b5",
     "f8fd48fb64f0c70f",
     "23ae73ccc47c3b0b",
-    "da331fbd03d1474e"
+    "da331fbd03d1474e",
+    "fe3692c6310a2255",
+    "3a672d7b48d28438"
   ],
   "recent_titles": [
-    "Important to have Internet & GPS for the Moon civilization!",
     "The title of the slide clearly says \"***AUTO-REGRESSIVE*** LLMs\", not just \"LLMs\", or \"AI\".",
     "Computer science, AI, rocket science: those are engineering sciences. Lot of people are simultaneously great scientists and great engineers. It's not an identity.",
     "I have said \"LLMs are dead end ***AS A PATH TOWARDS HUMAN-LIKE INTELLIGENCE***\" Learn to read, grokon.",
@@ -6153,6 +6152,7 @@
     "BREAKING: The S&P 500 closes the day down -0.9%, erasing -$600 billion worth of market cap amid year-end profit-taking.",
     "You should certainly treat engineering problems as engineering problems.",
     "David Sacks named Anthropic CEO Dario Amodei 2026’s biggest business winner. “God Emperor Dario.",
-    "Very impressive for a 335B model"
+    "Very impressive for a 335B model",
+    "\"I am still skeptical of this maximalist scenario, and assume the leak wasn't THAT extensive. But I may be too conservative.\" They wouldn't have dropped the 8-K if the leak was small or immaterial"
   ]
 }
