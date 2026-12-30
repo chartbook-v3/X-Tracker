@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130956191945965614",
     "2130959696656031982",
     "2130960295254450378",
     "2130955421641027954",
@@ -2999,10 +2998,10 @@
     "2138346031087841610",
     "2138380891735081305",
     "2138298905968152693",
-    "2138382799375867960"
+    "2138382799375867960",
+    "2138357406279319902"
   ],
   "title_hashes": [
-    "77ee53e78949a6ba",
     "c59dd584b62d5973",
     "9c8dcbeed53dcdfb",
     "5fba2ab8e4512ab1",
@@ -6001,10 +6000,10 @@
     "20b51b5d204e20ac",
     "b75df92a2324f0b5",
     "f8fd48fb64f0c70f",
-    "23ae73ccc47c3b0b"
+    "23ae73ccc47c3b0b",
+    "da331fbd03d1474e"
   ],
   "recent_titles": [
-    "WALL STREET BANKS MADE $3.7 BILLION IN FEES FROM US IPOs THIS YEAR; UP 55% Y/Y & THE MOST IN FIVE YEARS.",
     "Important to have Internet & GPS for the Moon civilization!",
     "The title of the slide clearly says \"***AUTO-REGRESSIVE*** LLMs\", not just \"LLMs\", or \"AI\".",
     "Computer science, AI, rocket science: those are engineering sciences. Lot of people are simultaneously great scientists and great engineers. It's not an identity.",
@@ -6153,6 +6152,7 @@
     "New report @DiligenceStack (no paywall :) on the Foundry setup for 2027 in a wafer constrained, yet pricing power maintained, era. Get a taste of the full quality of our research notes, with CS Atlas and the forecast stack in the background.",
     "BREAKING: The S&P 500 closes the day down -0.9%, erasing -$600 billion worth of market cap amid year-end profit-taking.",
     "You should certainly treat engineering problems as engineering problems.",
-    "David Sacks named Anthropic CEO Dario Amodei 2026’s biggest business winner. “God Emperor Dario."
+    "David Sacks named Anthropic CEO Dario Amodei 2026’s biggest business winner. “God Emperor Dario.",
+    "Very impressive for a 335B model"
   ]
 }
