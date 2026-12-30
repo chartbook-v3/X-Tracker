@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130797063868965307",
-    "2130795931956101543",
     "2130800000095429059",
     "2130682836076171467",
     "2130799656179585395",
@@ -2999,12 +2997,11 @@
     "2138323924622471443",
     "2138324694357234001",
     "2138324525242618163",
-    "2138327597641601030"
+    "2138327597641601030",
+    "2138327713085866400",
+    "2138328384832942308"
   ],
   "title_hashes": [
-    "e678f4cd27a70dcd",
-    "b3f17f7a45a84f12",
-    "1490ec3995332bcf",
     "c92758437bac281c",
     "c58b6141763a05a5",
     "18421c8d72758e85",
@@ -6001,11 +5998,12 @@
     "5cff75ae09bae38a",
     "07e2aa1d6d1c2f2b",
     "8a1a2ac821d8d29d",
-    "cabd8bc596b83e4b"
+    "cabd8bc596b83e4b",
+    "1da6b2af12705782",
+    "779c523be1487a0d",
+    "80da25a68c1642d1"
   ],
   "recent_titles": [
-    "10 questions with someone who sees Earth a little differently. 🛰️ We caught up with @planet’s Chief Technologist & VP of Spacecraft @kdevaraj to talk space, AI, and life outside of work.",
-    "This and some of the more regional power companies are purely out of power. Silicon Valley Power in San Jose was the preferred power provider for many Bay Area data centers since it’s cheaper than others and they are 100% maxed out.",
     "2 days are enough to access and copy a lot of stuff \"Standalone cloud testing environment hosting Gemini models.\" Internet access was clearly present \"We have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other",
     "Hope you’re enjoying your new Cybercab",
     "I wonder if they stole some of the algorithmic secret sauce as well or not It's pretty clear that they hacked a senior-level researcher or a VP",
@@ -6153,6 +6151,8 @@
     "Tesla vs other cars is like smartphone vs flip phone",
     "Smart ring maker Oura just filed an updated IPO prospectus with the SEC.",
     "Las Vegas, we’ll see you soon. 👀 Experience the future of AI, from work to play, with NVIDIA at #CES2027. January 5–9. See what’s ahead:",
-    "NY Times is truly the worst piece of shit rag that has ever blighted the face of this Earth. It deserves negative credibility."
+    "NY Times is truly the worst piece of shit rag that has ever blighted the face of this Earth. It deserves negative credibility.",
+    "Perplexity Computer recreated Lewis Hamilton’s triple overtake at the 2018 Bahrain Grand Prix from scratch, building a custom renderer using CUDA and NVIDIA OptiX.",
+    "Tesla owners are the happiest ❤️"
   ]
 }
