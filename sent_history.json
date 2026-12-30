@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130893890190451128",
-    "2130898939402756417",
     "2130904932161392809",
     "2130906375341642162",
     "2130930987576213995",
@@ -2999,13 +2997,11 @@
     "2138370471783796977",
     "2138371515800490107",
     "2138373414666768792",
-    "2138374011986006265"
+    "2138374011986006265",
+    "2138372067783270512",
+    "2138375183966847487"
   ],
   "title_hashes": [
-    "a7f46d45a822ad09",
-    "21ce686010496997",
-    "ca8c42b9631fca81",
-    "752f36038bf81555",
     "c679f9df866594e7",
     "a09d98033b2479de",
     "6c4184c6bfc20632",
@@ -6001,11 +5997,13 @@
     "e73ed6ef596795a9",
     "4d208dda6074718a",
     "de5d39b9642a1f8d",
-    "005c4d9b602c69e9"
+    "005c4d9b602c69e9",
+    "2932818c7aa937ad",
+    "64e226bd1a1eae8f",
+    "2383cbfeb5b91840",
+    "62cda8413ddba657"
   ],
   "recent_titles": [
-    "Numbers speak for themselves. Majority of Perplexity’s tokens are agents and the share is only going to grow as businesses deploy more persistent agents in the form of Perplexity Teammates",
-    "No stopping the dollar rally: The DXY dollar index has appreciated to levels not seen in almost two years. (Bloomberg chart below; my annotations.) #economy #markets #dollar #fx #currency",
     "The Information | TITV | December 29, 2026",
     "\"If weights were taken, rivals still lack Google's TPU economics and distribution.\" That's not where the real alpha is The hacker was inside Google's system for at least 2 days and likely exfiltrated far more than just the weights.",
     "$ANT is up 84% since the IPO. Anthropic employees aren't worried about being \"permanently unemployable\"...they already saw the ending 😭",
@@ -6153,6 +6151,8 @@
     "TRUMP IS MEETING WITH HIS TOP NATIONAL SECURITY OFFICIALS ON IRAN 🇮🇷 THIS AFTERNOON: AXIOS",
     "Fujitsu plans to invest $1.85 billion to build Japan's 🇯🇵 own quantum computers, including one with more than 10,000 qubits by fiscal 2030. The goal is to make Japan self-reliant.",
     "TRUMP SIGNS LAW TO SPEED UP US WEAPONS SALES TO TAIWAN 🇹🇼; IT NOW GETS THE SAME QUICKER APPROVAL AS NATO MEMBERS, ISRAEL, JAPAN & SOUTH KOREA",
-    "Married couples who work for the same company can now each take up to 12 weeks of unpaid leave for a new baby. Employers used to be able to make them share those 12 weeks. Trump signed a law that ends that rule."
+    "Married couples who work for the same company can now each take up to 12 weeks of unpaid leave for a new baby. Employers used to be able to make them share those 12 weeks. Trump signed a law that ends that rule.",
+    "OpenAI has a chance to win over developers frustrated by Anthropic’s new restrictions on Claude’s ability to help with AI research.",
+    "Trump signed a law that clears the way for supersonic passenger jets in the United States. The FAA has 2 years to set the noise rules. United & American already have orders or pre-orders for Boom Supersonic's jet."
   ]
 }
