@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130641540749947300",
     "2130663845320446163",
     "2130665348483665927",
     "2130668383368818898",
@@ -2999,10 +2998,10 @@
     "2138005733710938573",
     "2138082222834151547",
     "2138089808870113462",
-    "2138105654510547385"
+    "2138105654510547385",
+    "2138120572714594785"
   ],
   "title_hashes": [
-    "597fe774759c074e",
     "d9035ffe00ff8bd0",
     "2f654899dd20f1af",
     "7cc0a080612f9fa0",
@@ -6001,10 +6000,10 @@
     "9ebdbdc4d50913a4",
     "7af015ce8f585975",
     "894b294d6bdfda82",
-    "62345d89455f7e12"
+    "62345d89455f7e12",
+    "f9d9709e4165ffaf"
   ],
   "recent_titles": [
-    "BREAKING: US workers under 25 now allocate a record 90% of their retirement portfolios to stocks, the highest proportion of any age group. This allocation has increased +33 percentage points since 2005.",
     "Ha, clever. If companies didn't get greedier, then they became more able to act on the same motive. Which is an expectations story.",
     "Yes, that's where I was headed as well. If firms only learned demand was less elastic than they thought, perhaps that's a one-time move in markups.",
     "Share what you are building below!",
@@ -6153,6 +6152,7 @@
     "NVIDIA $NVDA & MICRON $MU, ARE EXPECTED TO DELIVER ABOUT HALF OF THE S&P 500'S PROFIT GROWTH IN 2027",
     "According to Taiwanese analyst 陳子昂, data centers across Southeast Asia are being put up for sale in droves. He said a friend of his is looking to buy a data center in Thailand, and the asking price was just half of what it cost to build.",
     "Asset owners are the only winners: The top 1% of households now own $30.5 trillion in equities and mutual funds, accounting for 47% of total household holdings. Top 1% holdings have more than doubled since the 2020 pandemic low.",
-    "The information: Oracle to Borrow $16B From Broadcom to Buy OpenAI’s Jalapeño Chips Under the deal, Oracle could own the chips outright, with OpenAI leasing them from Oracle."
+    "The information: Oracle to Borrow $16B From Broadcom to Buy OpenAI’s Jalapeño Chips Under the deal, Oracle could own the chips outright, with OpenAI leasing them from Oracle.",
+    "📊 How close is #Google to catching #NVIDIA? Brokerage forecasts point to a rapidly narrowing gap between TPU and GPU volumes in 2027."
   ]
 }
