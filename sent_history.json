@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2130807669728686251",
-    "2130777626004615260",
     "2130815894372733230",
     "2130807279465177312",
     "2130814799915143207",
@@ -2999,11 +2997,11 @@
     "2138338241606565984",
     "2138339513793745224",
     "2138338069463912780",
-    "2138340511127908467"
+    "2138340511127908467",
+    "2138315347015151694",
+    "2138342720422944846"
   ],
   "title_hashes": [
-    "20c61939c645ecee",
-    "63ca69c0b8f63702",
     "2f4f3784b6bc2e86",
     "c5a20335a873775c",
     "d6528f680c09ab42",
@@ -6001,10 +5999,11 @@
     "8be655184a339774",
     "88a8f4de60283cd4",
     "22c58133cd40cc45",
-    "36bb878f45a70094"
+    "36bb878f45a70094",
+    "6adfaf5f341f62bc",
+    "a8318b63d796329d"
   ],
   "recent_titles": [
-    "Amazon is RAISING the price to rent $NVDA’s B200 AI chip for the fifth straight time, up 10% to $15.63 an hour starting Jan. 7, nearly double what AWS charged for the same Nvidia chip in May 2025.",
     "I hope it's not GQA + SWA. I want to see something more exotic Carbon can serve as a very effective teacher model, and u could do logit distillation as well with it (if the weights leaked)",
     "Books are usually less creative than reality, because they have to conform to the average distribution of plausible experiences of the reader. Some sci-fi/fantasy books go way past “normal”, so are far more interesting.",
     "Anthropic to $320 based on this is still cheap. No…",
@@ -6153,6 +6152,7 @@
     "SpaceX is trending to carry a majority of the Internet traffic long-term and that’s assuming everyone else continues to grow significantly. The demand for communication driven by super intelligence is enormous.",
     "Make sure to claim your child’s account!",
     "ELON MUSK SAYS TESLA $TSLA SIGNED A LONG-TERM AGREEMENT TO USE ANTHROPIC'S $ANT AI LAST WEEK & THE RELATIONSHIP IS \"VERY POSITIVE\"",
-    "ELON MUSK: DISPUTE WITH ANTHROPIC WAS RESOLVED RAPIDLY; THE RELATIONSHIP REMAINS \"VERY POSITIVE\""
+    "ELON MUSK: DISPUTE WITH ANTHROPIC WAS RESOLVED RAPIDLY; THE RELATIONSHIP REMAINS \"VERY POSITIVE\"",
+    "One of the biggest variables in token forecasts is two things. 1: When agent swarms spin up, and agents start becoming consumers of tokens, the magnitude that inflects usage upwards."
   ]
 }
