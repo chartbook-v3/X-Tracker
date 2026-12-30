@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130936776105828399",
     "2130840885923565868",
     "2130942529243926816",
     "2130956191945965614",
@@ -2999,10 +2998,10 @@
     "2138375183966847487",
     "2138374730969432177",
     "2138334336915055061",
-    "2138346031087841610"
+    "2138346031087841610",
+    "2138380891735081305"
   ],
   "title_hashes": [
-    "d211511faa5cab80",
     "9bcd45ab37681433",
     "e5100502c3ba29ca",
     "2c05cf0dcf4ed340",
@@ -6001,10 +6000,10 @@
     "d9179f201f0a0dce",
     "e5ddb99cc85883eb",
     "e00994842971dee6",
-    "5648381026d003fa"
+    "5648381026d003fa",
+    "ff83495a95d2d838"
   ],
   "recent_titles": [
-    "South Korea's chip inventories jumped 45.7% in November from a year ago. That's the fastest rise since September 2023. Chip output rose 21.5% and shipments rose 9.2%.",
     "The harnesses that do mathematical proofs use massive search through millions of generated token sequences to find ones that are correct or promising.",
     "Thoughts are patterns of neural activities, which are high dimensional and continuous. Your dog has thoughts but doesn't have language.",
     "WALL STREET BANKS MADE $3.7 BILLION IN FEES FROM US IPOs THIS YEAR; UP 55% Y/Y & THE MOST IN FIVE YEARS.",
@@ -6153,6 +6152,7 @@
     "Trump signed a law that clears the way for supersonic passenger jets in the United States. The FAA has 2 years to set the noise rules. United & American already have orders or pre-orders for Boom Supersonic's jet.",
     "You can hand off your Claude Code and Codex sessions now to Perplexity CLI with all history and context porting over.",
     "The Information | TITV | December 30, 2026",
-    "New report @DiligenceStack (no paywall :) on the Foundry setup for 2027 in a wafer constrained, yet pricing power maintained, era. Get a taste of the full quality of our research notes, with CS Atlas and the forecast stack in the background."
+    "New report @DiligenceStack (no paywall :) on the Foundry setup for 2027 in a wafer constrained, yet pricing power maintained, era. Get a taste of the full quality of our research notes, with CS Atlas and the forecast stack in the background.",
+    "BREAKING: The S&P 500 closes the day down -0.9%, erasing -$600 billion worth of market cap amid year-end profit-taking."
   ]
 }
