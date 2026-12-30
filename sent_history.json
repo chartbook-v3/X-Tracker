@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130668383368818898",
     "2130676355394322647",
     "2130678979661111324",
     "2130679005669933158",
@@ -2999,10 +2998,10 @@
     "2138105654510547385",
     "2138120572714594785",
     "2138135157353652375",
-    "2138156387507265751"
+    "2138156387507265751",
+    "2138115213119631655"
   ],
   "title_hashes": [
-    "d1fed435bd111baf",
     "23ef46ac2d9d3f16",
     "7e39b14e406d39e7",
     "75d26c1b59cd7c75",
@@ -6001,10 +6000,10 @@
     "f9d9709e4165ffaf",
     "fa6162ddff8b8af5",
     "788bccbaa1c73881",
-    "e91d2dc6b3a252bb"
+    "e91d2dc6b3a252bb",
+    "c7c43f80dd35832c"
   ],
   "recent_titles": [
-    "Share what you are building below!",
     "$NVDA CEO Jensen Huang gave away 933,000 Nvidia shares worth about $126 million on December 22, per a new SEC filing.",
     "Okay then, will you promise that, from now on, you and your staff will not look at candidates' publication lists before deciding whether to hire them for a research position.",
     "Bernstein has Google beating Amazon at Amazon's own game 🤯 More new cloud money last quarter than AWS AND Azure...from the company everybody said was dead $GOOGL $AMZN",
@@ -6153,6 +6152,7 @@
     "The information: Oracle to Borrow $16B From Broadcom to Buy OpenAI’s Jalapeño Chips Under the deal, Oracle could own the chips outright, with OpenAI leasing them from Oracle.",
     "📊 How close is #Google to catching #NVIDIA? Brokerage forecasts point to a rapidly narrowing gap between TPU and GPU volumes in 2027.",
     "*JAPAN'S LARGEST BANK MIZUHO SUSPENDS ITS ONLINE AND APP BANKING SERVICES AMID CYBERATTACK ATTACK Fuckkkk",
-    "According to Taiwanese media reports, Taiwan’s Unimicron could secure more orders as Japan’s Ibiden struggles with low yields on ABF substrates for NVIDIA’s Rubin GPUs."
+    "According to Taiwanese media reports, Taiwan’s Unimicron could secure more orders as Japan’s Ibiden struggles with low yields on ABF substrates for NVIDIA’s Rubin GPUs.",
+    "try skydive"
   ]
 }
