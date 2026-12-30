@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131012656551407722",
     "2130958789230694660",
     "2131012147777765619",
     "2131016503009194285",
@@ -2999,11 +2998,10 @@
     "2138405937627136495",
     "2138418069097906601",
     "2138418257686315491",
-    "2138419390139813914"
+    "2138419390139813914",
+    "2138415566465757495"
   ],
   "title_hashes": [
-    "779bd6914b777277",
-    "2d01f97fc947d1ca",
     "06299662ae413e57",
     "492c677efb0657ca",
     "23ec4059397bcee1",
@@ -6001,10 +5999,11 @@
     "6d34fa5352c33f0d",
     "95af4e6f9a393a5e",
     "e4407b0c242b00a4",
-    "3dc6d1a451de1a8d"
+    "3dc6d1a451de1a8d",
+    "45878cf571cdcccb",
+    "27a1e72a111af59f"
   ],
   "recent_titles": [
-    "NVIDIA $NVDA & MICRON $MU, ARE EXPECTED TO DELIVER ABOUT HALF OF THE S&P 500'S PROFIT GROWTH IN 2027",
     "According to Taiwanese analyst 陳子昂, data centers across Southeast Asia are being put up for sale in droves. He said a friend of his is looking to buy a data center in Thailand, and the asking price was just half of what it cost to build.",
     "Asset owners are the only winners: The top 1% of households now own $30.5 trillion in equities and mutual funds, accounting for 47% of total household holdings. Top 1% holdings have more than doubled since the 2020 pandemic low.",
     "The information: Oracle to Borrow $16B From Broadcom to Buy OpenAI’s Jalapeño Chips Under the deal, Oracle could own the chips outright, with OpenAI leasing them from Oracle.",
@@ -6153,6 +6152,7 @@
     "The US says frontier AI labs found ways to attack some encryption & told companies to quickly replace it. The attacks are \"fairly low resource,\" a senior official says, so they don't need huge computing power.",
     "Anthropic is making security its top priority in the new year—we’ve been reallocating some of our best capabilities staff to security over the last few months (as I wrote in We Must Pace the Frontier, Part 2) and have made a lot of progress already.",
     "Will OpenAI form a joint venture with Intel or TSMC?",
-    "BREAKING: The number of US ETFs surged by +900 in the first 10 months of the year, on track for the largest annual increase on record. This figure reflects new ETF launches, offset by fund closures."
+    "BREAKING: The number of US ETFs surged by +900 in the first 10 months of the year, on track for the largest annual increase on record. This figure reflects new ETF launches, offset by fund closures.",
+    "Top constraints to the AI buildout in order: Power HBM Skilled electrical and commissioning labor Accelerators and advanced packaging Interconnect Cooling"
   ]
 }
