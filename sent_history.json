@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131305987432943932",
     "2131309108649435420",
     "2131305123439862112",
     "2131255064560054549",
@@ -2999,11 +2998,10 @@
     "2138741044728733747",
     "2138741433305837682",
     "2138742071691506101",
-    "2138742119309423030"
+    "2138742119309423030",
+    "2138743087333888257"
   ],
   "title_hashes": [
-    "ac628841f557b00c",
-    "5bd15433d89cfd90",
     "5aa26988e0f8efd1",
     "70a07bb7df29a0e7",
     "42539cd5a30c3bae",
@@ -6001,10 +5999,11 @@
     "18d6b651af80e3de",
     "b0ccc7c55d44dccd",
     "b2340b30b629ca99",
-    "9013b09a774eea08"
+    "9013b09a774eea08",
+    "668f60bdf48f4954",
+    "3ed49a90168a7321"
   ],
   "recent_titles": [
-    "Trump signed a law that clears the way for supersonic passenger jets in the United States. The FAA has 2 years to set the noise rules. United & American already have orders or pre-orders for Boom Supersonic's jet.",
     "You can hand off your Claude Code and Codex sessions now to Perplexity CLI with all history and context porting over.",
     "The Information | TITV | December 30, 2026",
     "New report @DiligenceStack (no paywall :) on the Foundry setup for 2027 in a wafer constrained, yet pricing power maintained, era. Get a taste of the full quality of our research notes, with CS Atlas and the forecast stack in the background.",
@@ -6153,6 +6152,7 @@
     "SPACEX LAUNCHES GROK 5, ITS NEW AI MODEL TRAINED ON 220,000 NVIDIA CHIPS IN ONLY 11 DAYS SpaceX says Grok 5 beats every other public AI model at real SpaceX & Tesla engineering work.",
     "Grok 5 will continue to improve rapidly almost every day. There is now a clear path to #1.",
     "BREAKING: The S&P 500 officially closes its final trading day of 2026, ending the year up +6.1%. 2026 marks the S&P 500’s fourth-straight annual gain.",
-    "Looks pretty competitive and trained and served on $NVDA."
+    "Looks pretty competitive and trained and served on $NVDA.",
+    "The S&P 500 just finished 2026 up 6%. That's its 4th winning year in a row: 2023: +24% 2024: +23% 2025: +16% 2026: +6% It's the longest winning streak since 2003 to 2007."
   ]
 }
