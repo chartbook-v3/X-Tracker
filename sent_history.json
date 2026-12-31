@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131309108649435420",
     "2131305123439862112",
     "2131255064560054549",
     "2131331135053672891",
@@ -2999,11 +2998,10 @@
     "2138741433305837682",
     "2138742071691506101",
     "2138742119309423030",
-    "2138743087333888257"
+    "2138743087333888257",
+    "2138746519792800006"
   ],
   "title_hashes": [
-    "5aa26988e0f8efd1",
-    "70a07bb7df29a0e7",
     "42539cd5a30c3bae",
     "6280eece7fc3b043",
     "67d5ab9187953ebe",
@@ -6001,10 +5999,11 @@
     "b2340b30b629ca99",
     "9013b09a774eea08",
     "668f60bdf48f4954",
-    "3ed49a90168a7321"
+    "3ed49a90168a7321",
+    "9b55bcc51a25b42a",
+    "e54a1d5163eca82d"
   ],
   "recent_titles": [
-    "You can hand off your Claude Code and Codex sessions now to Perplexity CLI with all history and context porting over.",
     "The Information | TITV | December 30, 2026",
     "New report @DiligenceStack (no paywall :) on the Foundry setup for 2027 in a wafer constrained, yet pricing power maintained, era. Get a taste of the full quality of our research notes, with CS Atlas and the forecast stack in the background.",
     "BREAKING: The S&P 500 closes the day down -0.9%, erasing -$600 billion worth of market cap amid year-end profit-taking.",
@@ -6153,6 +6152,7 @@
     "Grok 5 will continue to improve rapidly almost every day. There is now a clear path to #1.",
     "BREAKING: The S&P 500 officially closes its final trading day of 2026, ending the year up +6.1%. 2026 marks the S&P 500’s fourth-straight annual gain.",
     "Looks pretty competitive and trained and served on $NVDA.",
-    "The S&P 500 just finished 2026 up 6%. That's its 4th winning year in a row: 2023: +24% 2024: +23% 2025: +16% 2026: +6% It's the longest winning streak since 2003 to 2007."
+    "The S&P 500 just finished 2026 up 6%. That's its 4th winning year in a row: 2023: +24% 2024: +23% 2025: +16% 2026: +6% It's the longest winning streak since 2003 to 2007.",
+    "SpaceX says Grok 5 matches or beats top rivals for far less money. Cost per task at the same 64% coding score: Grok 5: $2.29 GPT-6.3 Astra: $6.49 Gemini 4 Neon: $6.54 Claude Opus 5.6: $15.62 Tesla engineering: $6.72 vs."
   ]
 }
