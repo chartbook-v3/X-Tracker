@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2131119132095693298",
-    "2131128419987710446",
     "2131126322890236007",
     "2131131899011608665",
     "2131132708818710630",
@@ -2999,13 +2997,11 @@
     "2138654770244293113",
     "2138657598241132757",
     "2138658689372332475",
-    "2138659714150138090"
+    "2138659714150138090",
+    "2138660758540206135",
+    "2138661079320531083"
   ],
   "title_hashes": [
-    "d87c3228fe7d7fba",
-    "ae53a4bf2060dcb1",
-    "9626f4d25819bf3d",
-    "7d6faff8bf7ae199",
     "ae643bd100256cf7",
     "91846b254d401ade",
     "cc61474a02d94e7e",
@@ -6001,11 +5997,13 @@
     "947c99467154f80d",
     "96fcd460aa044d68",
     "b2acedfe5e066fa4",
-    "457c5eb6352d3b0b"
+    "457c5eb6352d3b0b",
+    "b7ed1ad5bc2ee353",
+    "4d7b17d53877c41d",
+    "5ddb0bd3b7399aa4",
+    "8eaeb55acff56667"
   ],
   "recent_titles": [
-    "US housing inventory is surging at an alarming pace: The monthly supply of new homes in the US increased +1.2 months, to 9.8 months in November, its 3rd-highest level since February 2009.",
-    "You mean, if we have cars we don't need airplanes, because people use cars?",
     "OpenAI is betting that custom chips can lower one of its biggest expenses as it prepares for a potential IPO. Its Jalapeño chips are designed to run AI models and reduce the company’s reliance on Nvidia GPUs.",
     "Xiaomi says two of its humanoid robots worked 20 hours straight at its car factory & folded 3,294 boxes with nobody controlling them. That's about one box every 44 seconds per robot.",
     "Hey, welcome to the highly selective club twitter troll easy targets 😂",
@@ -6153,6 +6151,8 @@
     "POV: Your AI agent’s home office. 💼🤖 Got a task you’d happily hand off? Build and run agents locally on AMD Ryzen AI Halo.",
     "2026 has been an incredible year. Got to connect with so many great people along the way. A big THANK YOU to everyone who’s supported my work here.",
     "Chinese 🇨🇳 President Xi Jinping in his New Year speech today: On AI: \"AI is now developing rapidly.",
-    "CHINA'S 🇨🇳 XI SOFTENS HIS TONE ON TAIWAN 🇹🇼 IN NEW YEAR SPEECH: DROPS LAST YEAR'S \"UNSTOPPABLE\" & CALLS FOR \"PEACEFUL DEVELOPMENT\" OF TIES & REUNIFICATION"
+    "CHINA'S 🇨🇳 XI SOFTENS HIS TONE ON TAIWAN 🇹🇼 IN NEW YEAR SPEECH: DROPS LAST YEAR'S \"UNSTOPPABLE\" & CALLS FOR \"PEACEFUL DEVELOPMENT\" OF TIES & REUNIFICATION",
+    "White House economic adviser Kevin Hassett told CNBC that CEOs are more concerned about cybersecurity costs than rising cyber risks.",
+    "$ANT -6% Following a report that Claude's desktop app was sending the titles of users' private chats to an outside fraud detection company. Note: Up to 303 million more Anthropic shares can also be sold starting Tuesday as another lockup ends."
   ]
 }
