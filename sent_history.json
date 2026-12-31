@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131060153994678631",
     "2131061050833309802",
     "2131062296722206797",
     "2131056240210125147",
@@ -2999,11 +2998,10 @@
     "2138440381725319215",
     "2138441789954814431",
     "2138443793947099294",
-    "2138447437840937161"
+    "2138447437840937161",
+    "2138451321892069550"
   ],
   "title_hashes": [
-    "7cf7b23ff2a8a03a",
-    "417e60ea2aca5012",
     "b4e1d13b9c34b8ed",
     "0935df4e51254a5b",
     "e656a122f079a58f",
@@ -6001,10 +5999,11 @@
     "b888400f0af3159a",
     "554ef1996af48890",
     "52cc17dd28006118",
-    "d89f449990e34bf1"
+    "d89f449990e34bf1",
+    "82897ca9730d3d66",
+    "0e796b3f446ed5e5"
   ],
   "recent_titles": [
-    "Cybersecurity stocks are trading higher again: $RBRK +5% $OKTA +5% $S +5% $FTNT +4% $PANW +4% $ZS +4% $CRWD +4% $NET +3% At least 71 banks & credit unions in 21 countries have shut or limited online banking this month over cyberattack fea",
     "Billionaire investor Bill Ackman says AI has given \"every bad actor in a bedroom nation-state-level cyber hacking capabilities times thousands of agents.\" \"This is not going to end well unless we go DEFCON 1 now.\" Wants every CISO to share defense tips on",
     "Broadcom $AVGO is lending Oracle $ORCL up to $15.7 billion to buy AI chips designed by OpenAI. Both disclosed the loan this month without naming each other but the amount & the dates match.",
     "Coinbase halted trading in the AI crypto token Bittensor after a suspected hack. Trackers say about $39 million left five accounts & $12 million was sold before the network froze at 1:22 AM ET.",
@@ -6153,6 +6152,7 @@
     "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. Makes sense to call it Grok 5.",
     "Anthropic CEO Dario Amodei now supports a law to limit AI labs' computing power until they prove they can keep hackers out. He says hackers didn't get into Anthropic this week but luck can play a big part.",
     "The US will arm the trucks that carry its nuclear material with anti-drone lasers for the first time, the WSJ reports. Kratos will supply them. They can cut a drone in half from miles away.",
-    "Elon Musk says SpaceX's new AI model will be called Grok 5. It was expected to be Grok 4.8. Musk says it beats every top AI model available to the public on some real engineering tests at Tesla & SpaceX."
+    "Elon Musk says SpaceX's new AI model will be called Grok 5. It was expected to be Grok 4.8. Musk says it beats every top AI model available to the public on some real engineering tests at Tesla & SpaceX.",
+    "Three new tech laws start in California on Friday: 1) Big companies have to let customers talk to a real person instead of a chatbot 2) Social media apps have to turn off endless scrolling & autoplay for kids under 16 3) Lawyers have to tell the court when they us"
   ]
 }
