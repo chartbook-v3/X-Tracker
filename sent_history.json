@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2131019519267123374",
-    "2131019907525410872",
     "2131021854706225183",
     "2131021888227098970",
     "2131033158527123812",
@@ -2999,13 +2997,11 @@
     "2138424994984071408",
     "2138296205369135322",
     "2138423359595598328",
-    "2138326868398919833"
+    "2138326868398919833",
+    "2138294584543244350",
+    "2138357681253663008"
   ],
   "title_hashes": [
-    "7fc6d9bcbec009e2",
-    "6d181ca1933bb7f1",
-    "9dac44564a236f9e",
-    "497e10d030b1b733",
     "0cc9be8ab421b8b4",
     "bed70718d83b6ead",
     "dd8b414863a7abfe",
@@ -6001,11 +5997,13 @@
     "249f4ad9f84fe829",
     "8169a25053926f15",
     "887049132556c99b",
-    "a5e36ba91c9b633b"
+    "a5e36ba91c9b633b",
+    "bb8d100f1c17d61b",
+    "58ae92fb039d9454",
+    "bf5132795ef8049e",
+    "d5f758c6e34c3835"
   ],
   "recent_titles": [
-    "*JAPAN'S LARGEST BANK MIZUHO SUSPENDS ITS ONLINE AND APP BANKING SERVICES AMID CYBERATTACK ATTACK Fuckkkk",
-    "According to Taiwanese media reports, Taiwan’s Unimicron could secure more orders as Japan’s Ibiden struggles with low yields on ABF substrates for NVIDIA’s Rubin GPUs.",
     "try skydive",
     "Today's Key Events (All EST) — 12/30/2026 07:00: US MBA Mortgage Applications 09:45: US Chicago PMI 13:00: US Baker Hughes Total Rig Count 14:00: FOMC Meeting Minutes Before Open 👇 08:15: Taylor Devices (TAYD)",
     "Teammates make Perplexity better every day. They can be assigned production metrics and be asked to take on low-hanging fruits.",
@@ -6153,6 +6151,8 @@
     "OpenAI’s deals to rent Nvidia compute usually have a 70%-plus gross margin baked in. Its own chip could cut out that middleman.",
     "Humans are humans. Again, propose a better system, or else STFU.",
     "Anybody in st barths?",
-    "The institutions that are the most conservative and only fund low-risk incrementalist work are companies by a.very, very long shot, not universities or research funding agencies."
+    "The institutions that are the most conservative and only fund low-risk incrementalist work are companies by a.very, very long shot, not universities or research funding agencies.",
+    "Patents are *not* peer reviewed. They are reviewed by patent examiners, only some of whom have a past as a researcher.",
+    "There is methodology in doing research that absolutely can be taught, and in fact *must* be taught. The main thing is to learn how not to fool yourself. It's the basis of the scientific method"
   ]
 }
