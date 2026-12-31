@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131154514652582068",
     "2131158322598273239",
     "2131164355777700156",
     "2131174045236306374",
@@ -2999,11 +2998,10 @@
     "2138666954164445650",
     "2138682976095392060",
     "2138684504399286409",
-    "2138685368434036912"
+    "2138685368434036912",
+    "2138674067129421996"
   ],
   "title_hashes": [
-    "d9674a59387d0fec",
-    "004c849454ce3bcd",
     "d6d14f680067efab",
     "b232dc55baf9d4f2",
     "adb922a477775e9e",
@@ -6001,10 +5999,11 @@
     "235a421ccb2a5871",
     "3ecc19c09f123b50",
     "8f66d2ef5f6b765d",
-    "f990f186b158aa12"
+    "f990f186b158aa12",
+    "27f74178c80cc2d0",
+    "5f8212b376a304ac"
   ],
   "recent_titles": [
-    "Tesla owners are the happiest ❤️",
     "OAI's biggest problem is a lack of focus",
     "I kinda miss the mad ramblings of Dan O’Dowd. Is he still alive?",
     "AT LEAST 790 US RESTAURANTS FILED FOR BANKRUPTCY IN 2026, A RECORD & UP 20% FROM LAST YEAR: CNBC",
@@ -6153,6 +6152,7 @@
     "Shortages are driving up 1.6T optical transceiver costs!",
     "Grok 5 feels underappreciated by the market. First time Elon has said that any version of Grok is “exceeding all publicly released frontier models” on their proprietary, internal engineering benchmarks and continuing to improve.",
     "Amazon will launch 24 more Amazon Leo internet satellites on a SpaceX Falcon 9 rocket on January 7. It's the 5th of 13 SpaceX launches Amazon has booked. $AMZN has over 450 satellites in orbit & needs 3,232 up by July 2029.",
-    "Your #CES2027 side quest starts on Wednesday. 🎮 Scan an Explore to Win sign, dive into the journey and earn points for a chance to win NVIDIA prizes! ➡️"
+    "Your #CES2027 side quest starts on Wednesday. 🎮 Scan an Explore to Win sign, dive into the journey and earn points for a chance to win NVIDIA prizes! ➡️",
+    "Broadcom is lending Oracle up to $15.7 billion to buy chips it designed with OpenAI, The Information has learned. The deal marks the first financing for OpenAI’s custom chips, which are intended to reduce its reliance on Nvidia."
   ]
 }
