@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2131095500732665969",
-    "2131097027958481193",
     "2131097905146593579",
     "2131099491831075063",
     "2131101139441778748",
@@ -2999,12 +2997,11 @@
     "2138572705955987787",
     "2138574503236239854",
     "2138577054346141958",
-    "2138578526458843603"
+    "2138578526458843603",
+    "2138580689373315173",
+    "2138582522204491799"
   ],
   "title_hashes": [
-    "6f05631e006ea549",
-    "9b01199c72d600e0",
-    "196a4f8d5de6bc1e",
     "a9eb7912aa706fb7",
     "7278358ae95da7d3",
     "cc96621f30ceac59",
@@ -6001,11 +5998,12 @@
     "44ebb09ae2979534",
     "9b18dfccd2a5da99",
     "521ec1e4aa0ddce3",
-    "dbcb9091b3e85d5d"
+    "dbcb9091b3e85d5d",
+    "28bfc4a9040e5b5c",
+    "717435126dc06569",
+    "e47a84805540de4c"
   ],
   "recent_titles": [
-    "$SNAP will pay up to $500 million to settle claims by 39 attorneys general over how kids & teens use Snapchat. About $350 million is due based on the states that have joined so far. That goes up if more join.",
-    "Intel $INTC could end up buying RosaicLabs, a 7-month-old startup building CPUs for AI data centers, The Information reports. The startup has told job candidates Intel could buy it. It recently raised about $150 million.",
     "Will adjust terms of service, so people can travel with their pets, whether or not they’re service animals. People still own the outcome of leaving the Cybercab clean, but it’s important to be able to travel with your pets.",
     "One of the most difficult problems is research is to identify talented researchers who can ask the right questions and come up with breakthroughs, not just solve problems. They have to have a good nose for what is promising to pursue.",
     "Physics is simply discovering the compression/decompression formulas for the Universe",
@@ -6153,6 +6151,8 @@
     "Copper stocks are jumping in premarket: $FCX +13% $HBM +1e% $ERO +9% $SCCO +8% $BHP +6% $TECK +6% Following Trump's order that puts a 15% tariff on refined copper imports starting Friday. US copper prices are up about 12%.",
     "US oil is up 5% to over $80 after Trump's top security aides met at Mar-a-Lago to discuss Iran 🇮🇷 & the NYT reported Trump is weighing major new strikes.",
     "$NVDA plans to invest $6.75 billion in Samsung Electro-Mechanics' South Korean plants, the KED reports. The plants make substrates, the boards AI chips sit on. They're in short supply & Nvidia wants to lock them in.",
-    "BREAKING: US oil prices surge +6%, rising above $80/barrel, amid concerns that President Trump is preparing to bomb Iran."
+    "BREAKING: US oil prices surge +6%, rising above $80/barrel, amid concerns that President Trump is preparing to bomb Iran.",
+    "YMTC’S IPO PUT ON HOLD",
+    "Samsung plans to test $ASML's High-NA EUV machines in 2027 & be the first to make DRAM with them in 2028. Each one costs about $400 million, twice the price of a regular EUV machine."
   ]
 }
