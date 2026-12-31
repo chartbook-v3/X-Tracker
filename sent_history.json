@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131047469517521056",
     "2131048825255039080",
     "2131050582475784193",
     "2131060088731304216",
@@ -2999,11 +2998,10 @@
     "2138183374841782690",
     "2138438125244555387",
     "2138246668705284292",
-    "2138439343266029959"
+    "2138439343266029959",
+    "2138440381725319215"
   ],
   "title_hashes": [
-    "e98eb07591be3a62",
-    "4f36fbe2c7004b50",
     "e12ccaa01179fe83",
     "6e355c601437a7b1",
     "14de966f19159236",
@@ -6001,10 +5999,11 @@
     "d6adde342374d1bb",
     "936b1f011b45115d",
     "e6353998e646303b",
-    "8bad2ad9e3f8c731"
+    "8bad2ad9e3f8c731",
+    "422f1c10627050f1",
+    "06ae8ea643f84f52"
   ],
   "recent_titles": [
-    "Yes. Nobody at Tesla AI/SI cares who is a “researcher” or an “engineer”. Do both!",
     "APPLE ACCEPTS 30% INCREASE IN MOBILE DRAM PRICES According to Chinese market research firm Sigmaintell, contract prices for 4GB LPDDR4X and 12GB LPDDR5X, both low-power DRAM products for mobile devices, are expected to rise 21% and",
     "But he seems to be particularly unhinged about it",
     "Yeah, I obviously work with hundreds of PhDs every week. And, if the Internet hadn’t come along when it did, I might have completed grad studies at Stanford.",
@@ -6153,6 +6152,7 @@
     "Weekly Average Spot Price of #NAND_Flash from #TrendForce. 📖 Related news: 🔗 📊 For more on NAND Price: 🔗",
     "Why did Google get hacked while Anthropic didn’t? Could it be because Anthropic’s models are better at cybersecurity? If so... could the theory that open-source models are good enough for most cybersecurity tasks be wrong?",
     "That was purely auto-regressive generation.",
-    "NYT is just a propaganda machine. Should be given zero credibility."
+    "NYT is just a propaganda machine. Should be given zero credibility.",
+    "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. Makes sense to call it Grok 5."
   ]
 }
