@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131102053875544569",
     "2131104738418553079",
     "2131108929140662321",
     "2131110500176113741",
@@ -2999,11 +2998,10 @@
     "2138580643252744533",
     "2138585489775190326",
     "2138586028374151668",
-    "2138589747362881562"
+    "2138589747362881562",
+    "2138591952811823290"
   ],
   "title_hashes": [
-    "259e1cbbce9b8821",
-    "3146f9006d285cbc",
     "c0972eb812d6ca9f",
     "ccc8aa6694cfa03b",
     "41581a5439c3ccf7",
@@ -6001,10 +5999,11 @@
     "e26e1b8c8aecb6e3",
     "e4b3134674206214",
     "7946cad9064b4c3a",
-    "dd65fd921f25e888"
+    "dd65fd921f25e888",
+    "96e618a21dff097d",
+    "2f6e3a8692beafa8"
   ],
   "recent_titles": [
-    "Elon Musk just said people will be able to bring their pets on $TSLA Cybercab rides. Right now only service animals are allowed. Tesla will change its terms so any pet can ride.",
     "Nuvacore is way too good to be sold to Intel. I get it.",
     "George Soros is putting his $28 billion family office under the direct control of his charity, the Open Society Foundations. His son Alex chairs that charity & will get direct oversight of the fund for the first time.",
     "We will probably move that up to ~300kW of solar per satellite, maybe 400kW, for reasons that will become obvious in a few weeks",
@@ -6153,6 +6152,7 @@
     "Astra for creating a new kind of game:",
     "Two researchers at China's Tsinghua University used AI to design a real working AI chip in 3 days The AI cost them about $50. They used GPT-5.5 & Claude Opus 4.7 The chip is small & handles one piece of an AI model but it passed every test.",
     "CHINA'S 🇨🇳 BIGGEST FLASH MEMORY MAKER YMTC HAS ITS $4.9 BILLION IPO REVIEW PAUSED BY THE SHANGHAI EXCHANGE OVER EXPIRED FINANCIALS",
-    "The US 30-year Treasury yield is on track to rise for a 12th straight day. That'd be its longest streak on record in data going back to 1977."
+    "The US 30-year Treasury yield is on track to rise for a 12th straight day. That'd be its longest streak on record in data going back to 1977.",
+    "Coherent $COHR signed a $601 million deal for a key AI material from China. It's paying $165 million in advance for 6-inch indium phosphide wafers for its plants in Europe. They go into the lasers that link AI servers."
   ]
 }
