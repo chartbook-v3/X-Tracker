@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2131382069544763416",
-    "2131382848913379555",
     "2131383814614057158",
     "2131383128342348081",
     "2131086992570011924",
@@ -2999,12 +2997,11 @@
     "2138741860680306908",
     "2138743852102287767",
     "2138742522876764192",
-    "2138747958564729315"
+    "2138747958564729315",
+    "2138744422670204935",
+    "2138748425529377086"
   ],
   "title_hashes": [
-    "896f360d74cc1554",
-    "c6c08032e11add32",
-    "8cb59fda2924aa40",
     "f3b55a2c0fc158bb",
     "3023fd27543737be",
     "aa10d36262e9f294",
@@ -6001,11 +5998,12 @@
     "f42d3cb270cd48a8",
     "b8fbc77390edc2ed",
     "800fd5ae7fc8a69b",
-    "6e7315e9b87cfb6a"
+    "6e7315e9b87cfb6a",
+    "ed2c5a225e37ce7f",
+    "7032a1ce0bcd6a9b",
+    "b5b1d499c5fb0ff8"
   ],
   "recent_titles": [
-    "\"I am still skeptical of this maximalist scenario, and assume the leak wasn't THAT extensive. But I may be too conservative.\" They wouldn't have dropped the 8-K if the leak was small or immaterial",
-    "Exclusive: Oracle is borrowing up to $16 billion from Broadcom to buy OpenAI’s Jalapeño chips. “This is the first deal where OpenAI has figured out kind of how to line up financing to pay for it.",
     "The backdrop looks increasingly favorable for a short squeeze in early-2027. Over the last few weeks, concerns around the Nvidia situation have eased, market breadth has improved, and sentiment has recovered.",
     "Could OpenAI’s Jalapeño chip become a business, the way Google’s TPUs have?",
     "The US says frontier AI labs found ways to attack some encryption & told companies to quickly replace it. The attacks are \"fairly low resource,\" a senior official says, so they don't need huge computing power.",
@@ -6153,6 +6151,8 @@
     "The 1M context Grok 5 is cooking and will be released in a few days",
     "We’re gonna need tougher evals!",
     "The 2-year Treasury yield rose 0.144 point to 4.983% on Thursday. It closed at a new 52-week high (highest yield since April 2024). The 2-year yield was up 1.516 point this year.",
-    "Tesla just recorded its 3rd down year since going public in 2010. $TSLA fell 13% in 2026."
+    "Tesla just recorded its 3rd down year since going public in 2010. $TSLA fell 13% in 2026.",
+    "The 10-year Treasury yield rose 0.141 point on Thursday to 5.197%. It rose 1.044 point on the year, the largest one-year increase since 2022. The yield is off 0.113 percentage point from its 52-week high of 5.31% on Oct.",
+    "WHITE HOUSE SETS THE TARIFF ON CANADIAN 🇨🇦 CARS & SOME KEY CAR PARTS AT 35%, UP FROM 25% BUT BELOW THE 50% TRUMP HAD THREATENED FOR MIDNIGHT"
   ]
 }
