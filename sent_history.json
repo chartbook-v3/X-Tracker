@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131077190565638610",
     "2131077777478815927",
     "2131077873205485797",
     "2131077945620086944",
@@ -2999,10 +2998,10 @@
     "2138402269133504938",
     "2138482169161121836",
     "2138488237668934141",
-    "2138349473340223955"
+    "2138349473340223955",
+    "2138485316973375496"
   ],
   "title_hashes": [
-    "d5e1af593bc17cf6",
     "ef6c6e0b57cf7c2c",
     "1816aed29a30eb40",
     "59cb7dcba2578f9a",
@@ -6001,10 +6000,10 @@
     "cebb330680bf3d06",
     "8ffb5ecdaeaf87cd",
     "6fd2494863fbbce9",
-    "7ace6a2523efc7fb"
+    "7ace6a2523efc7fb",
+    "c61d1851fa9dd371"
   ],
   "recent_titles": [
-    "$TSLA's SHANGHAI 🇨🇳 FACTORY BUILT 1 MILLION CARS IN A SINGLE YEAR FOR THE FIRST TIME. THAT'S A NEW TESLA EVERY 31 SECONDS",
     "Security firm Wakefield used AI agents to find a 26-year-old flaw in most versions of Linux that would let anyone with a basic login take full control of the computer without the admin password.",
     "SOUTH KOREA 🇰🇷 IS STARTING A $7 BILLION NATIONAL AI COMPANY The goal is to match the world's best open-source AI models next year & the best models overall after that, with defense, science & key industries getting them first.",
     "The US dollar is headed for its best year since 2015. It's up 8.8% against other major currencies this year.",
@@ -6153,6 +6152,7 @@
     "Boston startup Teradar has signed a $20 million Army contract to use its sensors to detect drone swarms, CEO Matthew Carey told The Information.",
     "#TrendForce believes that Samsung has the flexibility to allocate capacity between #DRAM and #NAND Flash, while #SKhynix has little room left to expand in South Korea.",
     "Computer created a two-minute sci-fi film in Unreal Engine 5.9 about an astronaut who lands on an alien planet and discovers that a mountain is actually a living giant.",
-    "Google’s disclosure that hackers obtained code from two Gemini models shows how valuable AI technology has become to attackers. Security experts say similar breaches are likely and may have already happened without public knowledge."
+    "Google’s disclosure that hackers obtained code from two Gemini models shows how valuable AI technology has become to attackers. Security experts say similar breaches are likely and may have already happened without public knowledge.",
+    "SpaceX will build a civilization on the Moon"
   ]
 }
