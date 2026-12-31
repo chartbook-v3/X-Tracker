@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131239442853892562",
     "2131243224220270887",
     "2131109551953064247",
     "2131248302809329811",
@@ -2999,11 +2998,10 @@
     "2138724894485450922",
     "2138722558996254860",
     "2138726495526977884",
-    "2138725056922714162"
+    "2138725056922714162",
+    "2138723230387257410"
   ],
   "title_hashes": [
-    "c9b37e6bc76f6f63",
-    "ce31df9d1d578084",
     "966c14320d8104a6",
     "35b4c013342310e5",
     "470c9e07294531ec",
@@ -6001,10 +5999,11 @@
     "81d976c567af91a6",
     "14c77dd5b76c8615",
     "47ac76fbabeb9a23",
-    "8711880d6aec4089"
+    "8711880d6aec4089",
+    "f343c1d2ad867b96",
+    "c0a7ee777be24850"
   ],
   "recent_titles": [
-    "Nomura: Amazon built a $25 billion chip business so it doesn't need Nvidia...and it's still getting 2 million more Nvidia GPUs because $NVDA’s chips are irreplaceable… $AMZN",
     "Important context for the Anthropic Times article about SpaceX and Claude: the Claude tokens constituted circa 0.0001% of Grok’s training data. Utterly immaterial. And quite far from actually having “copied” Anthropic.",
     "Anthropic’s IPO gave California an estimated $1 billion income-tax boost. OpenAI’s expected public debut could be a windfall too, but its unusual history means some employee taxes may come later. Read more:",
     "I'm really not attached to titles. There were quite a few people at FAIR, when I was running it, who didn't have a PhD, yet were doing research and publishing papers as first author, and/or had the Research Scientist title.",
@@ -6153,6 +6152,7 @@
     "Exciting vision of the future on NYE ‘27. Glad these are coming from a company I trust. No risk of WokeBots.",
     "Trump on Iran: 3/11: “We won ... in the first hour it was over” 3/24: “This war has been won.” 4/6: “We're the winner. we won.” 4/7: “Total and complete victory.",
     "More than 180 US startups became unicorns in 2026, meaning they reached a $1 billion valuation. That's 3 times as many as 2 years ago, per TechCrunch: 2025: More than 100 2024: 60",
-    "Exactly. This foundation model has a lot of headroom."
+    "Exactly. This foundation model has a lot of headroom.",
+    "Nomura went and visited 17 robot companies in China. You know what the problem is? The hands keep breaking 😭 They last less than 6 months...this echos what Elon has been saying for years."
   ]
 }
