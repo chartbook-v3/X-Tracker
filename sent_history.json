@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131200608795508976",
     "2131194480535417124",
     "2131207202199556535",
     "2131211131658318107",
@@ -2999,11 +2998,10 @@
     "2138706318408212568",
     "2138666648949211307",
     "2138710726433018269",
-    "2138715791591969078"
+    "2138715791591969078",
+    "2138711738635989161"
   ],
   "title_hashes": [
-    "3057d73d305456bd",
-    "30956fc842b08e4b",
     "9e8081f5c51f2fe1",
     "85d0ca8829c3eb93",
     "4fd8c5937366a025",
@@ -6001,10 +5999,11 @@
     "3ddb5b34388b30d0",
     "80f627e0b6213e96",
     "35e925a5abf5d610",
-    "62e9fb325e970467"
+    "62e9fb325e970467",
+    "d6b7bc1f2a8fff81",
+    "64d86cfb4b585acc"
   ],
   "recent_titles": [
-    "OAI and Anthropic are less leaky compared to Google",
     "LVMH SETTLES WITH AN HERMÈS HEIR WHO SUED FOR $14.9 BILLION, SAYING HE WAS CHEATED OUT OF HIS 6% HERMÈS STAKE - Reuters",
     "FED MINUTES: ALMOST ALL OFFICIALS SAY MORE RATE HIKES WILL LIKELY BE NEEDED & A COUPLE SAW MERIT IN A BIGGER 50 BPS HIKE THIS MONTH",
     "FED MINUTES: OFFICIALS WARN CYBER INCIDENTS COULD MAKE OTHER RISKS TO THE ECONOMY WORSE & SAY THE FED HAS TO BE \"INCREASINGLY VIGILANT\"",
@@ -6153,6 +6152,7 @@
     "S&P 500 targets for the end of 2027: 9,000: Deutsche Bank 8,900: UBS & Fundstrat 8,700: Goldman, Morgan Stanley & Barclays 8,550: Oppenheimer 8,500: HSBC & Société Générale 8,400: Seaport 8,325: Canaccord 8,300: Citi 8,200: Wells Fargo & Jefferies",
     "U.S. life insurers held about $85 billion in AI-related debt as of June 30, up 24% from the end of 2025, according to Moody's.",
     "xAI co-founder Igor Babuschkin's River AI just released a 2.66 trillion-parameter open AI model it says beats every open model it tested.",
-    "The FAA just finalized a deal that lets the US government buy up to 10% of Air Space Intelligence, worth about $300M. The Boston startup's AI helps air traffic controllers manage US skies & cut delays."
+    "The FAA just finalized a deal that lets the US government buy up to 10% of Air Space Intelligence, worth about $300M. The Boston startup's AI helps air traffic controllers manage US skies & cut delays.",
+    "Today’s surge in yields (Bloomberg data below) has pushed every benchmark maturity from the 3-year out above 5%."
   ]
 }
