@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131048825255039080",
     "2131050582475784193",
     "2131060088731304216",
     "2131060153994678631",
@@ -2999,11 +2998,10 @@
     "2138438125244555387",
     "2138246668705284292",
     "2138439343266029959",
-    "2138440381725319215"
+    "2138440381725319215",
+    "2138441789954814431"
   ],
   "title_hashes": [
-    "e12ccaa01179fe83",
-    "6e355c601437a7b1",
     "14de966f19159236",
     "9b17217625be0a4d",
     "293e9ede61055d83",
@@ -6001,10 +5999,11 @@
     "e6353998e646303b",
     "8bad2ad9e3f8c731",
     "422f1c10627050f1",
-    "06ae8ea643f84f52"
+    "06ae8ea643f84f52",
+    "741d968424ddb421",
+    "8bb56c97eb711945"
   ],
   "recent_titles": [
-    "APPLE ACCEPTS 30% INCREASE IN MOBILE DRAM PRICES According to Chinese market research firm Sigmaintell, contract prices for 4GB LPDDR4X and 12GB LPDDR5X, both low-power DRAM products for mobile devices, are expected to rise 21% and",
     "But he seems to be particularly unhinged about it",
     "Yeah, I obviously work with hundreds of PhDs every week. And, if the Internet hadn’t come along when it did, I might have completed grad studies at Stanford.",
     "Cybersecurity stocks are trading higher again: $RBRK +5% $OKTA +5% $S +5% $FTNT +4% $PANW +4% $ZS +4% $CRWD +4% $NET +3% At least 71 banks & credit unions in 21 countries have shut or limited online banking this month over cyberattack fea",
@@ -6153,6 +6152,7 @@
     "Why did Google get hacked while Anthropic didn’t? Could it be because Anthropic’s models are better at cybersecurity? If so... could the theory that open-source models are good enough for most cybersecurity tasks be wrong?",
     "That was purely auto-regressive generation.",
     "NYT is just a propaganda machine. Should be given zero credibility.",
-    "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. Makes sense to call it Grok 5."
+    "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. Makes sense to call it Grok 5.",
+    "Anthropic CEO Dario Amodei now supports a law to limit AI labs' computing power until they prove they can keep hackers out. He says hackers didn't get into Anthropic this week but luck can play a big part."
   ]
 }
