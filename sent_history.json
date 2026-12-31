@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2131134902900818332",
-    "2131109548694098001",
     "2131152356314116474",
     "2131150775308996761",
     "2131156536311366076",
@@ -2999,12 +2997,11 @@
     "2138676982305140780",
     "2138677189767795001",
     "2138656438599778676",
-    "2138648529249661101"
+    "2138648529249661101",
+    "2138677741939798250",
+    "2138678820970336490"
   ],
   "title_hashes": [
-    "3ed4a9d4e0ce2382",
-    "d214904564777ee4",
-    "ab6357d815d53b20",
     "0cf833c90986e448",
     "81437bad66015fba",
     "feb4ce9ae7a4355b",
@@ -6001,11 +5998,12 @@
     "9b68efa40af7063d",
     "0ed7691d1d5bb7fe",
     "162157f94be3ba35",
-    "c0611c5bf9ca3f04"
+    "c0611c5bf9ca3f04",
+    "7e06a75d0bd123d4",
+    "69a9fdd666f642b6",
+    "98455a5b786f6dde"
   ],
   "recent_titles": [
-    "No, we now have over 1.2M Blackwells, of which 1M are GB300s, operational",
-    "BREAKING: The 30Y Treasury yield has closed higher for 10 consecutive trading sessions, matching its longest streak since at least the 1970s.",
     "President Trump just signed a law BANNING prediction market bets on war, terrorism, assassinations, US military operations & people's deaths.",
     "Tesla vs other cars is like smartphone vs flip phone",
     "Smart ring maker Oura just filed an updated IPO prospectus with the SEC.",
@@ -6153,6 +6151,8 @@
     "Trump signed an air safety law that will require US passenger planes to carry tech showing pilots the aircraft around them by the end of 2031.",
     "Trump demanding partial government ownership of large companies is definitely 1970-style socialism. There are good sides to European-style social democracy, but the US always seems to implement the worst sides (which Europe abandon ed decades ago)",
     "I've known dozens of people with stories like yours.",
-    "Yes, the predictor forces the representation to only contain predictable information. Think of it as a regularizer. But the previous layers can actually represent more."
+    "Yes, the predictor forces the representation to only contain predictable information. Think of it as a regularizer. But the previous layers can actually represent more.",
+    "The significance of Umber Finch and Sift is that Anthropic has already built the machinery for the Orwellian state. Surveillance, censorship, rationing, deception, and sabotage are all part of the core “safety” design.",
+    "BREAKING: The Nasdaq 100 extends losses to over -1.6% on the day as oil prices and yields surge on headlines that President Trump is preparing to attack Iran."
   ]
 }
