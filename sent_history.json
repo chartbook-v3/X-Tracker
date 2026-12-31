@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131050582475784193",
     "2131060088731304216",
     "2131060153994678631",
     "2131061050833309802",
@@ -2999,11 +2998,10 @@
     "2138246668705284292",
     "2138439343266029959",
     "2138440381725319215",
-    "2138441789954814431"
+    "2138441789954814431",
+    "2138443793947099294"
   ],
   "title_hashes": [
-    "14de966f19159236",
-    "9b17217625be0a4d",
     "293e9ede61055d83",
     "f1ab906b126c263b",
     "7cf7b23ff2a8a03a",
@@ -6001,10 +5999,11 @@
     "422f1c10627050f1",
     "06ae8ea643f84f52",
     "741d968424ddb421",
-    "8bb56c97eb711945"
+    "8bb56c97eb711945",
+    "b888400f0af3159a",
+    "554ef1996af48890"
   ],
   "recent_titles": [
-    "But he seems to be particularly unhinged about it",
     "Yeah, I obviously work with hundreds of PhDs every week. And, if the Internet hadn’t come along when it did, I might have completed grad studies at Stanford.",
     "Cybersecurity stocks are trading higher again: $RBRK +5% $OKTA +5% $S +5% $FTNT +4% $PANW +4% $ZS +4% $CRWD +4% $NET +3% At least 71 banks & credit unions in 21 countries have shut or limited online banking this month over cyberattack fea",
     "Billionaire investor Bill Ackman says AI has given \"every bad actor in a bedroom nation-state-level cyber hacking capabilities times thousands of agents.\" \"This is not going to end well unless we go DEFCON 1 now.\" Wants every CISO to share defense tips on",
@@ -6153,6 +6152,7 @@
     "That was purely auto-regressive generation.",
     "NYT is just a propaganda machine. Should be given zero credibility.",
     "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. Makes sense to call it Grok 5.",
-    "Anthropic CEO Dario Amodei now supports a law to limit AI labs' computing power until they prove they can keep hackers out. He says hackers didn't get into Anthropic this week but luck can play a big part."
+    "Anthropic CEO Dario Amodei now supports a law to limit AI labs' computing power until they prove they can keep hackers out. He says hackers didn't get into Anthropic this week but luck can play a big part.",
+    "The US will arm the trucks that carry its nuclear material with anti-drone lasers for the first time, the WSJ reports. Kratos will supply them. They can cut a drone in half from miles away."
   ]
 }
