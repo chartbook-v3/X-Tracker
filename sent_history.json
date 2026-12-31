@@ -1,11 +1,5 @@
 {
   "status_ids": [
-    "2131248302809329811",
-    "2131209092479713292",
-    "2131276493699657847",
-    "2131275275619143991",
-    "2131275334591131697",
-    "2131275565588152509",
     "2131281499811119494",
     "2131292739568627783",
     "2131203226351595790",
@@ -2999,18 +2993,15 @@
     "2138725056922714162",
     "2138723230387257410",
     "2138731117976891701",
-    "2138733262386168261"
+    "2138733262386168261",
+    "2138715286555824323",
+    "2138691533121405046",
+    "2138714442900930821",
+    "2138719355760234629",
+    "2138720019790148090",
+    "2138733312361562421"
   ],
   "title_hashes": [
-    "b04a5f5120ce1a20",
-    "07d72e2baebf8946",
-    "c45dab2b9d7090b6",
-    "ad2a3447d0df635d",
-    "997f853f6a57f4c7",
-    "85bf1657f5ce106f",
-    "e0c2153d285a3fea",
-    "9e208a2e5a4ccbef",
-    "ba6da44ea74231d4",
     "f23ee37e3a1291c5",
     "b12818460c0d2aaf",
     "e0009f8da3d6d986",
@@ -6001,15 +5992,18 @@
     "5abdedb3d9b901fe",
     "6ea713de0fc23c2b",
     "b32d2a24ad6378f1",
-    "d16e4d6a38a983c1"
+    "d16e4d6a38a983c1",
+    "8c07005e5f11e024",
+    "ce4d5e45a05fb155",
+    "9431474e30281c04",
+    "9c53f9c85ea82e17",
+    "ceafc972e19c3d64",
+    "73c83dac40537d93",
+    "c30240d57a0ffbe2",
+    "c27d2740f7357f5d",
+    "1b5ddf48fa8fedc9"
   ],
   "recent_titles": [
-    "I'm really not attached to titles. There were quite a few people at FAIR, when I was running it, who didn't have a PhD, yet were doing research and publishing papers as first author, and/or had the Research Scientist title.",
-    "Our first 2027 prediction is in 🔮 Google needs to play catchup in the race to develop AI agents. It could solve its problem fast by acquiring Instinct.",
-    "This would not fit in my dorm room 😂 Closing out 2026 delivering more Dell PowerRack systems with @NVIDIA Vera Rubin NVL72. 100% liquid cooled. Built by our incredible @DellTech team.",
-    "As conversation rages about how established researchers and tech entrepreneurs can coexist, the resurrection of a treatment for a rare disease offers a potential roadmap. Full story:",
-    "Record-breaking IPOs, cyberthreats and data center bans: AI's rapid advance shaped tech in 2026, bringing uncertainty to Wall Street and Main Streets nationwide.",
-    "Hackers planted code on more than 2,000 websites to break into the iPhones of people who visit them, security firm ReconX found. The sites include banks, hospitals, schools & Roll Call, the news site that covers Congress.",
     "BREAKING: The US Economic Surprise Index is down to 21.6 points, its lowest since August 2026.",
     "TRUMP IS MEETING WITH HIS TOP NATIONAL SECURITY OFFICIALS ON IRAN 🇮🇷 THIS AFTERNOON: AXIOS",
     "Fujitsu plans to invest $1.85 billion to build Japan's 🇯🇵 own quantum computers, including one with more than 10,000 qubits by fiscal 2030. The goal is to make Japan self-reliant.",
@@ -6153,6 +6147,12 @@
     "Exactly. This foundation model has a lot of headroom.",
     "Nomura went and visited 17 robot companies in China. You know what the problem is? The hands keep breaking 😭 They last less than 6 months...this echos what Elon has been saying for years.",
     "If we ended the most unpopular war in US history that we've already \"won\" 100 times, crude oil/gas prices crash, inflation comes done, interest rates come down, the Fed doesn't have to be as aggressive in hiking rates, and the stock market probably hits new hi",
-    "You have to pick your advisor well. There are good ones and bad ones. Some of it depends on the type of funding they get."
+    "You have to pick your advisor well. There are good ones and bad ones. Some of it depends on the type of funding they get.",
+    "Will ask team to look into it. Cc @dnlkwk @jeffgrimes9",
+    "Also important to realize that this model has had minimal RL relative to competitors so checkpoints should continue improving at a fast pace for quite some time. Just seems like a really strong base pre-train.",
+    "Really impressive and so awesome for open-source to have multiple strong American models with River-1, Ergo, Inkling, Beam and super curious to see the new Nemotron when it drops.",
+    "A 2027 prediction 🔮 Google needs to play catchup in the race to develop AI agents. It could solve its problem fast by acquiring Instinct. Read more:",
+    "Not some empty bravado. The numbers from third party evals are there to support the claim",
+    "38 highlights from everything we shipped in 2026 what should we ship in 2027?"
   ]
 }
