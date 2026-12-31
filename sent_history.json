@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2130958789230694660",
-    "2131012147777765619",
-    "2131016503009194285",
     "2131017351818616961",
     "2131019519267123374",
     "2131019907525410872",
@@ -2999,14 +2996,12 @@
     "2138418069097906601",
     "2138418257686315491",
     "2138419390139813914",
-    "2138415566465757495"
+    "2138415566465757495",
+    "2138424994984071408",
+    "2138296205369135322",
+    "2138423359595598328"
   ],
   "title_hashes": [
-    "06299662ae413e57",
-    "492c677efb0657ca",
-    "23ec4059397bcee1",
-    "cb730280d5f42ef1",
-    "fb920edca31c5c6e",
     "6b7a66a0a14c2c29",
     "188c325b015d094b",
     "7fc6d9bcbec009e2",
@@ -6001,12 +5996,14 @@
     "e4407b0c242b00a4",
     "3dc6d1a451de1a8d",
     "45878cf571cdcccb",
-    "27a1e72a111af59f"
+    "27a1e72a111af59f",
+    "0d1d151334782d1b",
+    "34ba49b4f1a587dc",
+    "71ead1f9c3fac962",
+    "249f4ad9f84fe829",
+    "8169a25053926f15"
   ],
   "recent_titles": [
-    "According to Taiwanese analyst 陳子昂, data centers across Southeast Asia are being put up for sale in droves. He said a friend of his is looking to buy a data center in Thailand, and the asking price was just half of what it cost to build.",
-    "Asset owners are the only winners: The top 1% of households now own $30.5 trillion in equities and mutual funds, accounting for 47% of total household holdings. Top 1% holdings have more than doubled since the 2020 pandemic low.",
-    "The information: Oracle to Borrow $16B From Broadcom to Buy OpenAI’s Jalapeño Chips Under the deal, Oracle could own the chips outright, with OpenAI leasing them from Oracle.",
     "📊 How close is #Google to catching #NVIDIA? Brokerage forecasts point to a rapidly narrowing gap between TPU and GPU volumes in 2027.",
     "*JAPAN'S LARGEST BANK MIZUHO SUSPENDS ITS ONLINE AND APP BANKING SERVICES AMID CYBERATTACK ATTACK Fuckkkk",
     "According to Taiwanese media reports, Taiwan’s Unimicron could secure more orders as Japan’s Ibiden struggles with low yields on ABF substrates for NVIDIA’s Rubin GPUs.",
@@ -6153,6 +6150,9 @@
     "Anthropic is making security its top priority in the new year—we’ve been reallocating some of our best capabilities staff to security over the last few months (as I wrote in We Must Pace the Frontier, Part 2) and have made a lot of progress already.",
     "Will OpenAI form a joint venture with Intel or TSMC?",
     "BREAKING: The number of US ETFs surged by +900 in the first 10 months of the year, on track for the largest annual increase on record. This figure reflects new ETF launches, offset by fund closures.",
-    "Top constraints to the AI buildout in order: Power HBM Skilled electrical and commissioning labor Accelerators and advanced packaging Interconnect Cooling"
+    "Top constraints to the AI buildout in order: Power HBM Skilled electrical and commissioning labor Accelerators and advanced packaging Interconnect Cooling",
+    "OpenAI’s deals to rent Nvidia compute usually have a 70%-plus gross margin baked in. Its own chip could cut out that middleman.",
+    "Humans are humans. Again, propose a better system, or else STFU.",
+    "Anybody in st barths?"
   ]
 }
