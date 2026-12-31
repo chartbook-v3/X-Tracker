@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2131156732319563921",
-    "2131156569400451407",
     "2131056866541051926",
     "2131154514652582068",
     "2131158322598273239",
@@ -2999,13 +2997,11 @@
     "2138678820970336490",
     "2138679484706590840",
     "2138680039910826436",
-    "2138666954164445650"
+    "2138666954164445650",
+    "2138682976095392060",
+    "2138684504399286409"
   ],
   "title_hashes": [
-    "2b74096c013fd91a",
-    "f9e20c60ef56b530",
-    "dd1f25057fbbeeb1",
-    "a3a5ce0789dce0f7",
     "07f157c6eb209e30",
     "7b2d2cac276225dc",
     "d9674a59387d0fec",
@@ -6001,11 +5997,13 @@
     "d285ce27251d81f3",
     "c18b950e1dd619f2",
     "bb342f8ac581c251",
-    "1879cdaeea6e6b5c"
+    "1879cdaeea6e6b5c",
+    "a03eb9ae98bb2854",
+    "0e6897684de8c699",
+    "235a421ccb2a5871",
+    "3ecc19c09f123b50"
   ],
   "recent_titles": [
-    "Las Vegas, we’ll see you soon. 👀 Experience the future of AI, from work to play, with NVIDIA at #CES2027. January 5–9. See what’s ahead:",
-    "NY Times is truly the worst piece of shit rag that has ever blighted the face of this Earth. It deserves negative credibility.",
     "Perplexity Computer recreated Lewis Hamilton’s triple overtake at the 2018 Bahrain Grand Prix from scratch, building a custom renderer using CUDA and NVIDIA OptiX.",
     "Tesla owners are the happiest ❤️",
     "OAI's biggest problem is a lack of focus",
@@ -6153,6 +6151,8 @@
     "BREAKING: The Nasdaq 100 extends losses to over -1.6% on the day as oil prices and yields surge on headlines that President Trump is preparing to attack Iran.",
     "Tesla just unveiled Optimus Gen 3 and says everything the $TSLA humanoid robots do in the video is autonomous, with no human controlling them.",
     "The FCC just approved Nvidia-backed startup Starcloud to operate up to 88,000 data center satellites in space. Each one is planned to carry at least 72 $NVDA AI chips.",
-    "Shortages are driving up 1.6T optical transceiver costs!"
+    "Shortages are driving up 1.6T optical transceiver costs!",
+    "Grok 5 feels underappreciated by the market. First time Elon has said that any version of Grok is “exceeding all publicly released frontier models” on their proprietary, internal engineering benchmarks and continuing to improve.",
+    "Amazon will launch 24 more Amazon Leo internet satellites on a SpaceX Falcon 9 rocket on January 7. It's the 5th of 13 SpaceX launches Amazon has booked. $AMZN has over 450 satellites in orbit & needs 3,232 up by July 2029."
   ]
 }
