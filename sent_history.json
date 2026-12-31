@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131156536311366076",
     "2131156732319563921",
     "2131156569400451407",
     "2131056866541051926",
@@ -2999,11 +2998,10 @@
     "2138677741939798250",
     "2138678820970336490",
     "2138679484706590840",
-    "2138680039910826436"
+    "2138680039910826436",
+    "2138666954164445650"
   ],
   "title_hashes": [
-    "835511ad02ba5e68",
-    "59c721d860ed71aa",
     "2b74096c013fd91a",
     "f9e20c60ef56b530",
     "dd1f25057fbbeeb1",
@@ -6001,10 +5999,11 @@
     "98455a5b786f6dde",
     "411e467e0746134f",
     "d285ce27251d81f3",
-    "c18b950e1dd619f2"
+    "c18b950e1dd619f2",
+    "bb342f8ac581c251",
+    "1879cdaeea6e6b5c"
   ],
   "recent_titles": [
-    "Smart ring maker Oura just filed an updated IPO prospectus with the SEC.",
     "Las Vegas, we’ll see you soon. 👀 Experience the future of AI, from work to play, with NVIDIA at #CES2027. January 5–9. See what’s ahead:",
     "NY Times is truly the worst piece of shit rag that has ever blighted the face of this Earth. It deserves negative credibility.",
     "Perplexity Computer recreated Lewis Hamilton’s triple overtake at the 2018 Bahrain Grand Prix from scratch, building a custom renderer using CUDA and NVIDIA OptiX.",
@@ -6153,6 +6152,7 @@
     "The significance of Umber Finch and Sift is that Anthropic has already built the machinery for the Orwellian state. Surveillance, censorship, rationing, deception, and sabotage are all part of the core “safety” design.",
     "BREAKING: The Nasdaq 100 extends losses to over -1.6% on the day as oil prices and yields surge on headlines that President Trump is preparing to attack Iran.",
     "Tesla just unveiled Optimus Gen 3 and says everything the $TSLA humanoid robots do in the video is autonomous, with no human controlling them.",
-    "The FCC just approved Nvidia-backed startup Starcloud to operate up to 88,000 data center satellites in space. Each one is planned to carry at least 72 $NVDA AI chips."
+    "The FCC just approved Nvidia-backed startup Starcloud to operate up to 88,000 data center satellites in space. Each one is planned to carry at least 72 $NVDA AI chips.",
+    "Shortages are driving up 1.6T optical transceiver costs!"
   ]
 }
