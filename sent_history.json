@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131045138034024738",
     "2131131371724959961",
     "2131139418173968753",
     "2131128927016133094",
@@ -2999,11 +2998,10 @@
     "2138661079320531083",
     "2138662830421536815",
     "2138646947971916265",
-    "2138643274529132659"
+    "2138643274529132659",
+    "2138631977305538865"
   ],
   "title_hashes": [
-    "a4f55278d892d464",
-    "29d3077b9bb9c7ab",
     "d62b891c989c7598",
     "a0cb2415760aeb99",
     "14e4af0d43afb4a5",
@@ -6001,10 +5999,11 @@
     "d510b4f2a84188c4",
     "407f9942f2b9a5ad",
     "fec0a0069df97d0e",
-    "fe431e4ae6815589"
+    "fe431e4ae6815589",
+    "cc652212890ca87c",
+    "4d64b22ea9d0b670"
   ],
   "recent_titles": [
-    "I'm totally hinged 😎 I just feel that I need to explain where innovation comes from because I see people who are attempting to dismantle the innovation ecosystem for a lack of understanding of how it actually works.",
     "Elon Musk says SpaceX, which runs the Colossus AI data centers in Memphis, now has more than 1.2 million Nvidia Blackwell AI chips up & running. 1 million of them are GB300s, the strongest Blackwell.",
     "$FRMI -10% Fermi signed a big AI data center tenant this morning, but its filing says the tenant can still walk away if they don't agree on more terms by March 31. If that happens, Fermi could also lose the land lease for its whole Texas project.",
     "OPENAI'S HARDWARE CHIEF ON BUILDING ITS OWN CHIP FACTORY, PER SEMAFOR: \"DEFINITELY WOULDN'T PUT IT OUT OF THE QUESTION,\"",
@@ -6153,6 +6152,7 @@
     "$ANT -6% Following a report that Claude's desktop app was sending the titles of users' private chats to an outside fraud detection company. Note: Up to 303 million more Anthropic shares can also be sold starting Tuesday as another lockup ends.",
     "White House adviser Kevin Hassett told CNBC the U.S. is urging businesses to adopt quantum-resistant encryption.",
     "Although democracy in America has been under threat, what is not supposed to be under threat is its reliance on a market economy. Market economies are supposed to foster competition and free exchange of products, ideas, and people.",
-    "P(physicalAI), P(robots | ~llm), P(OpenFoundationModels), P(ProjectTapestry)"
+    "P(physicalAI), P(robots | ~llm), P(OpenFoundationModels), P(ProjectTapestry)",
+    "You nay not realize it, but most of what you do in the world, most of your muscle actions, except for your articulatory muscle, have nothing to do with language. They may result from very abstract thoughts, but not connected with language at all."
   ]
 }
