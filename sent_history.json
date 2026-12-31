@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131109544562680080",
     "2131115045010751578",
     "2131118916181340647",
     "2131086565573062671",
@@ -2999,11 +2998,10 @@
     "2138591747974517081",
     "2138596894393922020",
     "2138600320221802607",
-    "2138601070888964228"
+    "2138601070888964228",
+    "2138604653797687342"
   ],
   "title_hashes": [
-    "98b4453423153a83",
-    "debbc3c7d36faf93",
     "c438ad0a0cd386bb",
     "5c3ee2254567ea40",
     "509c624afc04ff2a",
@@ -6001,10 +5999,11 @@
     "8ec3b6d51d27c90f",
     "7b2376cc2256995b",
     "4e4cdaa9dac233bb",
-    "f6d95576247b9dde"
+    "f6d95576247b9dde",
+    "065a961778afee1d",
+    "d768f5cda3fa083c"
   ],
   "recent_titles": [
-    "BREAKING: US oil prices extend losses to drop below $77/barrel, now down -10% over the last 5 days. This puts US oil prices down -36% from their Iran War peak.",
     "People who are the real deal care only about advancing understanding in a field or developing technologies that make a difference in the world, not titles or pieces of paper",
     "Kering’s CEO apologized for his leaked “you milk them like cows” remark about Gucci’s top customers, saying it was meant as “criticism to ourselves.” “We have often taken our most loyal clients for granted and given too little back.",
     "BofA who makes the data center in 2027:",
@@ -6153,6 +6152,7 @@
     "BREAKING: Copper futures surge more than +15% after President Trump imposes a 15% tariff on imports of refined copper. The tariff on refined copper will rise to 30% in 2028.",
     "China's chip factories have bought about 343 $ASML immersion chip printing machines since 2012. China will likely build just 5 of its own this year. A US law due this week could stop foreign firms from fixing them.",
     "Alibaba $BABA released Qwen-Audio-4, a set of 3 voice AI models: 1) Live has real-time voice conversations. It can listen while it's speaking & work on a task at the same time. 2) ASR turns speech into text in 153 languages.",
-    "$XEL SIGNS A 20-YEAR DEAL TO POWER A BIG CLOUD COMPANY'S DATA CENTER WITH 4,400 MW OF NEW POWER & AN $8 BILLION INVESTMENT"
+    "$XEL SIGNS A 20-YEAR DEAL TO POWER A BIG CLOUD COMPANY'S DATA CENTER WITH 4,400 MW OF NEW POWER & AN $8 BILLION INVESTMENT",
+    "Eli Lilly $LLY is offering $100 off each of the first two monthly fills of Zepbound KwikPens or vials through Mar."
   ]
 }
