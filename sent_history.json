@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131077945620086944",
     "2131077948539281786",
     "2131079416210153944",
     "2131079585026715948",
@@ -2999,11 +2998,10 @@
     "2138349473340223955",
     "2138485316973375496",
     "2138470486598438914",
-    "2138498318942806206"
+    "2138498318942806206",
+    "2138518486670569832"
   ],
   "title_hashes": [
-    "59cb7dcba2578f9a",
-    "798197d7bd4f5139",
     "239a3a675063e72f",
     "2ba9a7cb959acbea",
     "d983dbad1c769bb6",
@@ -6001,10 +5999,11 @@
     "7ace6a2523efc7fb",
     "c61d1851fa9dd371",
     "5499fd519e4b3dc2",
-    "9bd99065531d9cb8"
+    "9bd99065531d9cb8",
+    "eb5963eb53ea7ab1",
+    "e0407861a502eaca"
   ],
   "recent_titles": [
-    "The US dollar is headed for its best year since 2015. It's up 8.8% against other major currencies this year.",
     "Bittensor's (TAO) co-founder says everyone hit by the hack will be PAID BACK in the coming weeks. About 230,000 TAO worth $36 million was stolen & 91,000 of it has been recovered. The network has been frozen since 1:22 AM ET.",
     "Good morning. Look today for the release of the Federal Reserve minutes from the December 8–9 policy meeting, where the FOMC unanimously raised rates by 25 bps to 4.00%–4.25%.",
     "It takes $16.3 million to be in the top 1% in America. Here's how much your household needs to be in the top 10% at your age: Under 35: $351K 35-44: $1.2M 45-54: $2.6M 55-64: $3.5M 65-74: $3.7M 75+: $4.2M",
@@ -6153,6 +6152,7 @@
     "Google’s disclosure that hackers obtained code from two Gemini models shows how valuable AI technology has become to attackers. Security experts say similar breaches are likely and may have already happened without public knowledge.",
     "SpaceX will build a civilization on the Moon",
     "Holiday break - I only take off like 2-3 a year.",
-    "Use Neon on Perplexity. It’s really good."
+    "Use Neon on Perplexity. It’s really good.",
+    "Samsung is reportedly looking to qualify High-NA EUV for DRAM in 2027 and start using it for DRAM mass production in 2028. With that timeline, Samsung is aiming to be the first of the Big Three memory makers to do so."
   ]
 }
