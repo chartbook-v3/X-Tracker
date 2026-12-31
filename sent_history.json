@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131411653769974205",
     "2131411242665288038",
     "2131401964571459654",
     "2131414085447172370",
@@ -2999,11 +2998,10 @@
     "2138754604875858369",
     "2138757593283883518",
     "2138759186758684739",
-    "2138761038682108289"
+    "2138761038682108289",
+    "2138761923340771831"
   ],
   "title_hashes": [
-    "d5e260707adcce59",
-    "578b15003037ccdc",
     "a5733115a5f524e3",
     "34b154768149cdb2",
     "afde69fbf98b526a",
@@ -6001,10 +5999,11 @@
     "46b555b4c50fc5fc",
     "8b259af524a586d1",
     "959fbda94ade4e0d",
-    "f551cdba97d788a1"
+    "f551cdba97d788a1",
+    "22682facfcd59a4e",
+    "5696faa8607f068e"
   ],
   "recent_titles": [
-    "The institutions that are the most conservative and only fund low-risk incrementalist work are companies by a.very, very long shot, not universities or research funding agencies.",
     "Patents are *not* peer reviewed. They are reviewed by patent examiners, only some of whom have a past as a researcher.",
     "There is methodology in doing research that absolutely can be taught, and in fact *must* be taught. The main thing is to learn how not to fool yourself. It's the basis of the scientific method",
     "All of this was actually long-term research. I started my career at Bell Labs. Arno Penzias (the co-discoverer of the cosmic background radiation with Bob Wilson) was the VP of the research division of Bell Labs, also known as Area 11.",
@@ -6153,6 +6152,7 @@
     "For the first time in 85 years, the S&P 500 fell every month from September through December.",
     "👀 So many cycles about to overlap at scale (while we remain capacity constrained in the semis supply chain). AI buildout + EVs + Physical AI (where content per robot will be more $$ than EVs). Why it's a buildout not a bubble.",
     "Check out the Grok Manhattan Project",
-    "The S&P 500 closed out the year with negative returns in September (-0.5%), October (-0.9%), November (-3.1%), and December (-1.1%). Going back to the inception of the index in 1957, we've never seen 4 straight down months to end a year."
+    "The S&P 500 closed out the year with negative returns in September (-0.5%), October (-0.9%), November (-3.1%), and December (-1.1%). Going back to the inception of the index in 1957, we've never seen 4 straight down months to end a year.",
+    "Tesla says its robotaxis have now driven 20 million miles with no human supervising them. In September it was almost 2 million. They now run in 8 cities & Austin alone has over 1,200 Cybercabs registered."
   ]
 }
