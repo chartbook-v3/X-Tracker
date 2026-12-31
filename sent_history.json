@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131038044878725370",
     "2131033738125398439",
     "2131024094980428135",
     "2131033941788524745",
@@ -2999,11 +2998,10 @@
     "2138432352967598203",
     "2138415050356400478",
     "2138418576012750968",
-    "2138416644859031730"
+    "2138416644859031730",
+    "2138393794886422560"
   ],
   "title_hashes": [
-    "3f38947c474ae8be",
-    "b2012f4fa185c532",
     "5ed9bcf3604825db",
     "879741e72c3b5921",
     "32697169b10a3b41",
@@ -6001,10 +5999,11 @@
     "55660905215fbc54",
     "d9c001086c5ed4e6",
     "ba4699fb3e1d392c",
-    "8efe5f224e4d431d"
+    "8efe5f224e4d431d",
+    "e919f025411b1329",
+    "5ccec4a196c075ab"
   ],
   "recent_titles": [
-    "The scientists they recruited at SpaceX, who designed all their hardware, did have a lot of expertise and published papers on rocket design.",
     "That's only true for people who are so short-sighted that everything beyond the tip of their nose is a big blur. Science and technology cannot progress without people with a long-term vision.",
     "Weekly Average Spot Price of #DRAM from #TrendForce. 📖 Related news: 🔗 📊 For more on DRAM Price: 🔗",
     "I only insult people who insult me. I'm attempting to RLHF them into making constructive comments without insults. This may be a pointless pursuit on X.",
@@ -6153,6 +6152,7 @@
     "BREAKING: Bitcoin surges above $50,000 as $230 million worth of levered positions are liquidated in 60 minutes.",
     "Current market conditions are just not what you see before a prolonged bear market. Current conditions are what you see near the bottom of a technical correction. Shorts are nervous.",
     "Didn’t you guys just steal everyone desktop data? I don’t know that’s security as a top priority…",
-    "I'm old enough to remember when it was only supposed to last 75,000 folds."
+    "I'm old enough to remember when it was only supposed to last 75,000 folds.",
+    "This was still one of my highlight moments of 2026 as I thought it was crazy the new CPU TAM we called out, before everyone else back in March, since the growth rate was so shocking I was convinced we have to defend it heavily."
   ]
 }
