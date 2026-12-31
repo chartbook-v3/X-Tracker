@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2131067142644568273",
-    "2131068791073476779",
     "2131071526934081847",
     "2131071531677622528",
     "2131074809622618221",
@@ -2999,12 +2997,11 @@
     "2138474834686324784",
     "2138475914967330927",
     "2138469453650366824",
-    "2138304663426371740"
+    "2138304663426371740",
+    "2138481029321310304",
+    "2138481445916291161"
   ],
   "title_hashes": [
-    "cc61c1f962ea6c2d",
-    "f2f4103bcb7dd123",
-    "66ad0afbe2666a82",
     "94179a6c285c951b",
     "8d91115cfc01cbef",
     "f6b7e265d67c8b02",
@@ -6001,11 +5998,12 @@
     "251735cd90804301",
     "fdf4c3c12e3882c6",
     "49c0fc612ad01fa0",
-    "a36d7b134660ac98"
+    "a36d7b134660ac98",
+    "dc0b79ab00f74978",
+    "da7ea17dc28019c3",
+    "db63be7f581dfc3c"
   ],
   "recent_titles": [
-    "Oil is down more than 4% after U.S. crude inventories unexpectedly rose by 8.5 million barrels last week.",
-    "France’s 🇫🇷 National Assembly website remains down after a hacker took it over overnight and left a signed message on its homepage. The prime minister warns AI is enabling cyberattacks on an unprecedented scale.",
     "#NVIDIA is expanding its AI model lineup to strengthen its software ecosystem and drive GPU demand. Its 2-trillion-parameter Nemotron 4 Ultra could arrive in 2027.",
     "Sharon AI $SHAZ signed a $920 million deal to rent 10.6 megawatts of AI chips to a US AI company for 4.75 years. That's close to 80% of its whole market value.",
     "$NRG is building a $3.2 billion gas plant in Texas to power AI data centers for a major cloud company under a 15-year deal. 1 GW goes to the data centers & 0.2 GW can go to the Texas grid, starting in late 2029.",
@@ -6153,6 +6151,8 @@
     "BREAKING: President Trump has signed legislation banning Chinese cars from the US through at least 2042, per Reuters.",
     "Most people still don’t realize that Grok @Bot can both save and earn you money. A friend of mine had Bot call him to cancel a gym membership to see what it was like and Bot was relentless 😂",
     "Special Power On Podcast filmed at CES next week, and the newsletter is back in action starting Sunday Jan. 10.",
-    "1Q27 #MLCC contract prices range from flat to up over 30% QoQ by supplier. Amid AI-grade shortages, how are the top two managing ODM allocations instead of raising prices? 💡More analysis from #TrendForce: 🔗"
+    "1Q27 #MLCC contract prices range from flat to up over 30% QoQ by supplier. Amid AI-grade shortages, how are the top two managing ODM allocations instead of raising prices? 💡More analysis from #TrendForce: 🔗",
+    "Cybercab is a gamechanger",
+    "I asked Google’s Gemini AI for some New Year’s resolutions. This one is a beauty: “Hedge the emotional tail risk of your sports portfolio. Supporting QPR, the Jets, and the Mets requires an industrial-grade tolerance for volatility and sudden stops."
   ]
 }
