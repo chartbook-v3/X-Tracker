@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131017351818616961",
     "2131019519267123374",
     "2131019907525410872",
     "2131021854706225183",
@@ -2999,11 +2998,10 @@
     "2138415566465757495",
     "2138424994984071408",
     "2138296205369135322",
-    "2138423359595598328"
+    "2138423359595598328",
+    "2138326868398919833"
   ],
   "title_hashes": [
-    "6b7a66a0a14c2c29",
-    "188c325b015d094b",
     "7fc6d9bcbec009e2",
     "6d181ca1933bb7f1",
     "9dac44564a236f9e",
@@ -6001,10 +5999,11 @@
     "34ba49b4f1a587dc",
     "71ead1f9c3fac962",
     "249f4ad9f84fe829",
-    "8169a25053926f15"
+    "8169a25053926f15",
+    "887049132556c99b",
+    "a5e36ba91c9b633b"
   ],
   "recent_titles": [
-    "📊 How close is #Google to catching #NVIDIA? Brokerage forecasts point to a rapidly narrowing gap between TPU and GPU volumes in 2027.",
     "*JAPAN'S LARGEST BANK MIZUHO SUSPENDS ITS ONLINE AND APP BANKING SERVICES AMID CYBERATTACK ATTACK Fuckkkk",
     "According to Taiwanese media reports, Taiwan’s Unimicron could secure more orders as Japan’s Ibiden struggles with low yields on ABF substrates for NVIDIA’s Rubin GPUs.",
     "try skydive",
@@ -6153,6 +6152,7 @@
     "Top constraints to the AI buildout in order: Power HBM Skilled electrical and commissioning labor Accelerators and advanced packaging Interconnect Cooling",
     "OpenAI’s deals to rent Nvidia compute usually have a 70%-plus gross margin baked in. Its own chip could cut out that middleman.",
     "Humans are humans. Again, propose a better system, or else STFU.",
-    "Anybody in st barths?"
+    "Anybody in st barths?",
+    "The institutions that are the most conservative and only fund low-risk incrementalist work are companies by a.very, very long shot, not universities or research funding agencies."
   ]
 }
