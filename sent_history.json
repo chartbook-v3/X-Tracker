@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131421054606213413",
     "2131434338780672115",
     "2131435632299778108",
     "2131437322080071765",
@@ -2999,11 +2998,10 @@
     "2138775979669467498",
     "2138766557795025396",
     "2138782786437665144",
-    "2138785323576611166"
+    "2138785323576611166",
+    "2138786369161793758"
   ],
   "title_hashes": [
-    "12e2ec15732c441a",
-    "cc8231e6b5934176",
     "ba75dbe6b4945a14",
     "d3329959b731a0b1",
     "6e0973de9b9671fe",
@@ -6001,10 +5999,11 @@
     "87c2ac2f886017d4",
     "dd73303525a57d08",
     "607318e0e49566d5",
-    "e1ed865ea1c45cac"
+    "e1ed865ea1c45cac",
+    "9e0082051fc0e4aa",
+    "5d0e48ed75c5abbd"
   ],
   "recent_titles": [
-    "That was purely auto-regressive generation.",
     "NYT is just a propaganda machine. Should be given zero credibility.",
     "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. Makes sense to call it Grok 5.",
     "Anthropic CEO Dario Amodei now supports a law to limit AI labs' computing power until they prove they can keep hackers out. He says hackers didn't get into Anthropic this week but luck can play a big part.",
@@ -6153,6 +6152,7 @@
     "BREAKING: President Trump is raising tariffs on Canadian vehicles and auto parts to 35%, effective January 4th. Trump and Canadian Prime Minister Mark Carney spoke this week, but negotiations on a broader trade truce remain \"stuck,\" per WSJ.",
     "These are some really strong numbers!",
     "The S&P 500's best & worst stocks of 2026 Best: Moderna $MRNA: +765% Okta: +188% Dell: +184% Sandisk: +182% Palo Alto: +179% Worst: FICO: -65% FIS: -64% Intuit: -58% Coinbase: -58% Reddit: -54%",
-    "BREAKING: President Trump announces he has signed an order implementing the Communist Control Act of 1954."
+    "BREAKING: President Trump announces he has signed an order implementing the Communist Control Act of 1954.",
+    "How every S&P 500 sector did in 2026: Energy: +40% Healthcare: +16% Tech: +13% Consumer staples: +13% Real estate: +8% Materials: +8% Industrials: +7% Financials: flat Utilities: flat Consumer discretionary: -2% Communication: -3%"
   ]
 }
