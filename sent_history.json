@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131131371724959961",
     "2131139418173968753",
     "2131128927016133094",
     "2131133349737680998",
@@ -2999,11 +2998,10 @@
     "2138662830421536815",
     "2138646947971916265",
     "2138643274529132659",
-    "2138631977305538865"
+    "2138631977305538865",
+    "2138673787688333543"
   ],
   "title_hashes": [
-    "d62b891c989c7598",
-    "a0cb2415760aeb99",
     "14e4af0d43afb4a5",
     "2db63a56ab193ef3",
     "5b92ed6fa7cc5e76",
@@ -6001,10 +5999,11 @@
     "fec0a0069df97d0e",
     "fe431e4ae6815589",
     "cc652212890ca87c",
-    "4d64b22ea9d0b670"
+    "4d64b22ea9d0b670",
+    "21ad6aae9f71c9ca",
+    "c234d817567d70c8"
   ],
   "recent_titles": [
-    "Elon Musk says SpaceX, which runs the Colossus AI data centers in Memphis, now has more than 1.2 million Nvidia Blackwell AI chips up & running. 1 million of them are GB300s, the strongest Blackwell.",
     "$FRMI -10% Fermi signed a big AI data center tenant this morning, but its filing says the tenant can still walk away if they don't agree on more terms by March 31. If that happens, Fermi could also lose the land lease for its whole Texas project.",
     "OPENAI'S HARDWARE CHIEF ON BUILDING ITS OWN CHIP FACTORY, PER SEMAFOR: \"DEFINITELY WOULDN'T PUT IT OUT OF THE QUESTION,\"",
     "BlackBerry $BB is up about 280% this year, hitting its highest level since the June 2021 meme stock craze as investors cheer its cybersecurity business and growth at QNX, its automotive software unit.",
@@ -6153,6 +6152,7 @@
     "White House adviser Kevin Hassett told CNBC the U.S. is urging businesses to adopt quantum-resistant encryption.",
     "Although democracy in America has been under threat, what is not supposed to be under threat is its reliance on a market economy. Market economies are supposed to foster competition and free exchange of products, ideas, and people.",
     "P(physicalAI), P(robots | ~llm), P(OpenFoundationModels), P(ProjectTapestry)",
-    "You nay not realize it, but most of what you do in the world, most of your muscle actions, except for your articulatory muscle, have nothing to do with language. They may result from very abstract thoughts, but not connected with language at all."
+    "You nay not realize it, but most of what you do in the world, most of your muscle actions, except for your articulatory muscle, have nothing to do with language. They may result from very abstract thoughts, but not connected with language at all.",
+    "Cybersecurity stocks are having a historic year: So far in 2026, the cybersecurity ETFs, $BUG, and $HACK are up +116.3%, and +101.6%, respectively, and are trading at their all-time highs."
   ]
 }
