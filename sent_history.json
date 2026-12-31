@@ -1,9 +1,5 @@
 {
   "status_ids": [
-    "2131033738125398439",
-    "2131024094980428135",
-    "2131033941788524745",
-    "2131028779636306111",
     "2131041409448730635",
     "2131050298311335989",
     "2131047469517521056",
@@ -2999,15 +2995,13 @@
     "2138415050356400478",
     "2138418576012750968",
     "2138416644859031730",
-    "2138393794886422560"
+    "2138393794886422560",
+    "2138435242230702352",
+    "2138438659833774124",
+    "2138183374841782690",
+    "2138438125244555387"
   ],
   "title_hashes": [
-    "5ed9bcf3604825db",
-    "879741e72c3b5921",
-    "32697169b10a3b41",
-    "e6216466942d1030",
-    "e691abf14fc6adaf",
-    "0448be94d108d8f4",
     "57968597b7ed2035",
     "e99588a5d8c98b9c",
     "e98eb07591be3a62",
@@ -6001,13 +5995,15 @@
     "ba4699fb3e1d392c",
     "8efe5f224e4d431d",
     "e919f025411b1329",
-    "5ccec4a196c075ab"
+    "5ccec4a196c075ab",
+    "a1af902944f356ef",
+    "caf25743e84290a9",
+    "c44b7fc2bd226033",
+    "463ed1e3d61c8039",
+    "d6adde342374d1bb",
+    "936b1f011b45115d"
   ],
   "recent_titles": [
-    "That's only true for people who are so short-sighted that everything beyond the tip of their nose is a big blur. Science and technology cannot progress without people with a long-term vision.",
-    "Weekly Average Spot Price of #DRAM from #TrendForce. 📖 Related news: 🔗 📊 For more on DRAM Price: 🔗",
-    "I only insult people who insult me. I'm attempting to RLHF them into making constructive comments without insults. This may be a pointless pursuit on X.",
-    "Learn to read: modern AI systems are no-longer auto-regressive LLMs. They use AR-LLMs inside harnesses that allow them to perform inference by search, which is one thing I was advocating for in this tweet.",
     "[SK HYNIX TO ACQUIRE $7 BILLION WORTH OF DUV SCANNERS FROM ASML] - Equipment: DUV (Deep Ultraviolet) Scanners - Counterparty: ASML Netherlands B.V. - Acquisition Amount: KRW 9.3135 trillion ($7 billion, €6.53 billion, equivalent to 5.3% of",
     "These are all gems, but this one really stood out to me. 4. There’s never been a better time to be a small company.",
     "Yes. Nobody at Tesla AI/SI cares who is a “researcher” or an “engineer”. Do both!",
@@ -6153,6 +6149,10 @@
     "Current market conditions are just not what you see before a prolonged bear market. Current conditions are what you see near the bottom of a technical correction. Shorts are nervous.",
     "Didn’t you guys just steal everyone desktop data? I don’t know that’s security as a top priority…",
     "I'm old enough to remember when it was only supposed to last 75,000 folds.",
-    "This was still one of my highlight moments of 2026 as I thought it was crazy the new CPU TAM we called out, before everyone else back in March, since the growth rate was so shocking I was convinced we have to defend it heavily."
+    "This was still one of my highlight moments of 2026 as I thought it was crazy the new CPU TAM we called out, before everyone else back in March, since the growth rate was so shocking I was convinced we have to defend it heavily.",
+    ">NYT goes after Jensen. He gets his job back. > NYT goes after Elon. He signs a new deal w Anthropic.",
+    "Bitcoin breaks back above $50,000 after reportedly developers moved closer to making BTC quantum-resistant without freezing coins.",
+    "Weekly Average Spot Price of #NAND_Flash from #TrendForce. 📖 Related news: 🔗 📊 For more on NAND Price: 🔗",
+    "Why did Google get hacked while Anthropic didn’t? Could it be because Anthropic’s models are better at cybersecurity? If so... could the theory that open-source models are good enough for most cybersecurity tasks be wrong?"
   ]
 }
