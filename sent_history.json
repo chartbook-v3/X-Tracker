@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131056866541051926",
     "2131154514652582068",
     "2131158322598273239",
     "2131164355777700156",
@@ -2999,11 +2998,10 @@
     "2138680039910826436",
     "2138666954164445650",
     "2138682976095392060",
-    "2138684504399286409"
+    "2138684504399286409",
+    "2138685368434036912"
   ],
   "title_hashes": [
-    "07f157c6eb209e30",
-    "7b2d2cac276225dc",
     "d9674a59387d0fec",
     "004c849454ce3bcd",
     "d6d14f680067efab",
@@ -6001,10 +5999,11 @@
     "a03eb9ae98bb2854",
     "0e6897684de8c699",
     "235a421ccb2a5871",
-    "3ecc19c09f123b50"
+    "3ecc19c09f123b50",
+    "8f66d2ef5f6b765d",
+    "f990f186b158aa12"
   ],
   "recent_titles": [
-    "Perplexity Computer recreated Lewis Hamilton’s triple overtake at the 2018 Bahrain Grand Prix from scratch, building a custom renderer using CUDA and NVIDIA OptiX.",
     "Tesla owners are the happiest ❤️",
     "OAI's biggest problem is a lack of focus",
     "I kinda miss the mad ramblings of Dan O’Dowd. Is he still alive?",
@@ -6153,6 +6152,7 @@
     "The FCC just approved Nvidia-backed startup Starcloud to operate up to 88,000 data center satellites in space. Each one is planned to carry at least 72 $NVDA AI chips.",
     "Shortages are driving up 1.6T optical transceiver costs!",
     "Grok 5 feels underappreciated by the market. First time Elon has said that any version of Grok is “exceeding all publicly released frontier models” on their proprietary, internal engineering benchmarks and continuing to improve.",
-    "Amazon will launch 24 more Amazon Leo internet satellites on a SpaceX Falcon 9 rocket on January 7. It's the 5th of 13 SpaceX launches Amazon has booked. $AMZN has over 450 satellites in orbit & needs 3,232 up by July 2029."
+    "Amazon will launch 24 more Amazon Leo internet satellites on a SpaceX Falcon 9 rocket on January 7. It's the 5th of 13 SpaceX launches Amazon has booked. $AMZN has over 450 satellites in orbit & needs 3,232 up by July 2029.",
+    "Your #CES2027 side quest starts on Wednesday. 🎮 Scan an Explore to Win sign, dive into the journey and earn points for a chance to win NVIDIA prizes! ➡️"
   ]
 }
