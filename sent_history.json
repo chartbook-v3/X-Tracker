@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131174526633599465",
     "2131197093096145396",
     "2131200608795508976",
     "2131194480535417124",
@@ -2999,11 +2998,10 @@
     "2138699587787587946",
     "2138703493225722043",
     "2138706318408212568",
-    "2138666648949211307"
+    "2138666648949211307",
+    "2138710726433018269"
   ],
   "title_hashes": [
-    "eafef215d7d8008b",
-    "729034c25e4ef3f1",
     "d3f775248c7d6738",
     "b7b19e8c578d5dce",
     "3057d73d305456bd",
@@ -6001,10 +5999,11 @@
     "1cf8bfcc4354c41a",
     "190b7fa8f9e4aef8",
     "61a3a51ba5151ece",
-    "d3fecdd9806c7a7f"
+    "d3fecdd9806c7a7f",
+    "3ddb5b34388b30d0",
+    "80f627e0b6213e96"
   ],
   "recent_titles": [
-    "HACKERS TRIED & FAILED TO BREAK INTO ANTHROPIC $ANT AROUND THE SAME TIME AS THE GOOGLE BREACH - Reuters",
     "Inside day today in the Bay Area as we have gotten just shy of 5 inches of rain since 8am yesterday. 😬",
     "OAI and Anthropic are less leaky compared to Google",
     "LVMH SETTLES WITH AN HERMÈS HEIR WHO SUED FOR $14.9 BILLION, SAYING HE WAS CHEATED OUT OF HIS 6% HERMÈS STAKE - Reuters",
@@ -6153,6 +6152,7 @@
     "TRUMP'S DEADLINE TO DOUBLE TARIFFS ON CANADIAN 🇨🇦 CARS TO 50% IS MIDNIGHT TONIGHT & THERE'S STILL NO DEAL, PER THE FT",
     "Incredible technical accomplishment by @ibab and River AI team. We’re going to start post training on this model shortly and roll it onto Perplexity Computer.",
     "S&P 500 targets for the end of 2027: 9,000: Deutsche Bank 8,900: UBS & Fundstrat 8,700: Goldman, Morgan Stanley & Barclays 8,550: Oppenheimer 8,500: HSBC & Société Générale 8,400: Seaport 8,325: Canaccord 8,300: Citi 8,200: Wells Fargo & Jefferies",
-    "U.S. life insurers held about $85 billion in AI-related debt as of June 30, up 24% from the end of 2025, according to Moody's."
+    "U.S. life insurers held about $85 billion in AI-related debt as of June 30, up 24% from the end of 2025, according to Moody's.",
+    "xAI co-founder Igor Babuschkin's River AI just released a 2.66 trillion-parameter open AI model it says beats every open model it tested."
   ]
 }
