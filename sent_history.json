@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131118916181340647",
     "2131086565573062671",
     "2131119894938923190",
     "2131116796245573991",
@@ -2999,11 +2998,10 @@
     "2138600320221802607",
     "2138601070888964228",
     "2138604653797687342",
-    "2138606118888947791"
+    "2138606118888947791",
+    "2138602737545683050"
   ],
   "title_hashes": [
-    "509c624afc04ff2a",
-    "4dc5357caa448334",
     "e4deec15e3d6900e",
     "478befd3c908d543",
     "0ba3d2e67cb86de7",
@@ -6001,10 +5999,11 @@
     "065a961778afee1d",
     "d768f5cda3fa083c",
     "e6c02846e85179bf",
-    "65cadc6aba73c936"
+    "65cadc6aba73c936",
+    "980425a57d8fda2d",
+    "ad7f163ea0eae616"
   ],
   "recent_titles": [
-    "Kering’s CEO apologized for his leaked “you milk them like cows” remark about Gucci’s top customers, saying it was meant as “criticism to ourselves.” “We have often taken our most loyal clients for granted and given too little back.",
     "BofA who makes the data center in 2027:",
     "CHINA 🇨🇳 PUBLISHES SWEEPING NEW ANTI-SPYING RULES COVERING AI, DRONES & FOREIGN VISITORS, STARTING FEBRUARY 1",
     "1. They are not labs, they are literally for-profit corporations. Where did this bullshit “lab” term come from?",
@@ -6153,6 +6152,7 @@
     "Alibaba $BABA released Qwen-Audio-4, a set of 3 voice AI models: 1) Live has real-time voice conversations. It can listen while it's speaking & work on a task at the same time. 2) ASR turns speech into text in 153 languages.",
     "$XEL SIGNS A 20-YEAR DEAL TO POWER A BIG CLOUD COMPANY'S DATA CENTER WITH 4,400 MW OF NEW POWER & AN $8 BILLION INVESTMENT",
     "Eli Lilly $LLY is offering $100 off each of the first two monthly fills of Zepbound KwikPens or vials through Mar.",
-    "NVIDIA's financing loop is being squeezed from two ends at once: the cost of capital and controls on compute. Which links break first, and can neoclouds keep expanding at this pace? TrendForce's view: funding is increasingly tied to execution."
+    "NVIDIA's financing loop is being squeezed from two ends at once: the cost of capital and controls on compute. Which links break first, and can neoclouds keep expanding at this pace? TrendForce's view: funding is increasingly tied to execution.",
+    "Interesting chart from KB Securities… When it comes to memory stocks, consensus earnings estimates have always lagged share prices."
   ]
 }
