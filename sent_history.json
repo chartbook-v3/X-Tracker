@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131021854706225183",
     "2131021888227098970",
     "2131033158527123812",
     "2131018654620041516",
@@ -2999,11 +2998,10 @@
     "2138423359595598328",
     "2138326868398919833",
     "2138294584543244350",
-    "2138357681253663008"
+    "2138357681253663008",
+    "2138295957833888250"
   ],
   "title_hashes": [
-    "0cc9be8ab421b8b4",
-    "bed70718d83b6ead",
     "dd8b414863a7abfe",
     "81827f5109dd11f6",
     "3ea7dae47ab2bd1d",
@@ -6001,10 +5999,11 @@
     "bb8d100f1c17d61b",
     "58ae92fb039d9454",
     "bf5132795ef8049e",
-    "d5f758c6e34c3835"
+    "d5f758c6e34c3835",
+    "8c69dfe4f9bcf91b",
+    "0f0f26ba8510171d"
   ],
   "recent_titles": [
-    "try skydive",
     "Today's Key Events (All EST) — 12/30/2026 07:00: US MBA Mortgage Applications 09:45: US Chicago PMI 13:00: US Baker Hughes Total Rig Count 14:00: FOMC Meeting Minutes Before Open 👇 08:15: Taylor Devices (TAYD)",
     "Teammates make Perplexity better every day. They can be assigned production metrics and be asked to take on low-hanging fruits.",
     "Google is now the SOTA lab in open-source AI.",
@@ -6153,6 +6152,7 @@
     "Anybody in st barths?",
     "The institutions that are the most conservative and only fund low-risk incrementalist work are companies by a.very, very long shot, not universities or research funding agencies.",
     "Patents are *not* peer reviewed. They are reviewed by patent examiners, only some of whom have a past as a researcher.",
-    "There is methodology in doing research that absolutely can be taught, and in fact *must* be taught. The main thing is to learn how not to fool yourself. It's the basis of the scientific method"
+    "There is methodology in doing research that absolutely can be taught, and in fact *must* be taught. The main thing is to learn how not to fool yourself. It's the basis of the scientific method",
+    "All of this was actually long-term research. I started my career at Bell Labs. Arno Penzias (the co-discoverer of the cosmic background radiation with Bob Wilson) was the VP of the research division of Bell Labs, also known as Area 11."
   ]
 }
