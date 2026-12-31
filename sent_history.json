@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131301200020848782",
     "2131305987432943932",
     "2131309108649435420",
     "2131305123439862112",
@@ -2999,10 +2998,10 @@
     "2138739926690848829",
     "2138741044728733747",
     "2138741433305837682",
-    "2138742071691506101"
+    "2138742071691506101",
+    "2138742119309423030"
   ],
   "title_hashes": [
-    "06f0bf77a45953be",
     "ac628841f557b00c",
     "5bd15433d89cfd90",
     "5aa26988e0f8efd1",
@@ -6001,10 +6000,10 @@
     "cb2e94d2c90a8659",
     "18d6b651af80e3de",
     "b0ccc7c55d44dccd",
-    "b2340b30b629ca99"
+    "b2340b30b629ca99",
+    "9013b09a774eea08"
   ],
   "recent_titles": [
-    "OpenAI has a chance to win over developers frustrated by Anthropic’s new restrictions on Claude’s ability to help with AI research.",
     "Trump signed a law that clears the way for supersonic passenger jets in the United States. The FAA has 2 years to set the noise rules. United & American already have orders or pre-orders for Boom Supersonic's jet.",
     "You can hand off your Claude Code and Codex sessions now to Perplexity CLI with all history and context porting over.",
     "The Information | TITV | December 30, 2026",
@@ -6153,6 +6152,7 @@
     "Perplexity Teammates can help save you AWS bills",
     "SPACEX LAUNCHES GROK 5, ITS NEW AI MODEL TRAINED ON 220,000 NVIDIA CHIPS IN ONLY 11 DAYS SpaceX says Grok 5 beats every other public AI model at real SpaceX & Tesla engineering work.",
     "Grok 5 will continue to improve rapidly almost every day. There is now a clear path to #1.",
-    "BREAKING: The S&P 500 officially closes its final trading day of 2026, ending the year up +6.1%. 2026 marks the S&P 500’s fourth-straight annual gain."
+    "BREAKING: The S&P 500 officially closes its final trading day of 2026, ending the year up +6.1%. 2026 marks the S&P 500’s fourth-straight annual gain.",
+    "Looks pretty competitive and trained and served on $NVDA."
   ]
 }
