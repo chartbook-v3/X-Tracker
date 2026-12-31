@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131430088314859959",
     "2131421054606213413",
     "2131434338780672115",
     "2131435632299778108",
@@ -2999,11 +2998,10 @@
     "2138774005779755413",
     "2138775979669467498",
     "2138766557795025396",
-    "2138782786437665144"
+    "2138782786437665144",
+    "2138785323576611166"
   ],
   "title_hashes": [
-    "1596c522ef61da75",
-    "1a0d9e0dcf0d7a24",
     "12e2ec15732c441a",
     "cc8231e6b5934176",
     "ba75dbe6b4945a14",
@@ -6001,10 +5999,11 @@
     "fb5fa1a78a3e1d99",
     "5515b75c178274bd",
     "87c2ac2f886017d4",
-    "dd73303525a57d08"
+    "dd73303525a57d08",
+    "607318e0e49566d5",
+    "e1ed865ea1c45cac"
   ],
   "recent_titles": [
-    "Why did Google get hacked while Anthropic didn’t? Could it be because Anthropic’s models are better at cybersecurity? If so... could the theory that open-source models are good enough for most cybersecurity tasks be wrong?",
     "That was purely auto-regressive generation.",
     "NYT is just a propaganda machine. Should be given zero credibility.",
     "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. Makes sense to call it Grok 5.",
@@ -6153,6 +6152,7 @@
     "Grok 5 only started training on Dec 12",
     "BREAKING: President Trump is raising tariffs on Canadian vehicles and auto parts to 35%, effective January 4th. Trump and Canadian Prime Minister Mark Carney spoke this week, but negotiations on a broader trade truce remain \"stuck,\" per WSJ.",
     "These are some really strong numbers!",
-    "The S&P 500's best & worst stocks of 2026 Best: Moderna $MRNA: +765% Okta: +188% Dell: +184% Sandisk: +182% Palo Alto: +179% Worst: FICO: -65% FIS: -64% Intuit: -58% Coinbase: -58% Reddit: -54%"
+    "The S&P 500's best & worst stocks of 2026 Best: Moderna $MRNA: +765% Okta: +188% Dell: +184% Sandisk: +182% Palo Alto: +179% Worst: FICO: -65% FIS: -64% Intuit: -58% Coinbase: -58% Reddit: -54%",
+    "BREAKING: President Trump announces he has signed an order implementing the Communist Control Act of 1954."
   ]
 }
