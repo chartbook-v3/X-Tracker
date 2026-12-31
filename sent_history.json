@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2131041409448730635",
-    "2131050298311335989",
     "2131047469517521056",
     "2131048825255039080",
     "2131050582475784193",
@@ -2999,11 +2997,11 @@
     "2138435242230702352",
     "2138438659833774124",
     "2138183374841782690",
-    "2138438125244555387"
+    "2138438125244555387",
+    "2138246668705284292",
+    "2138439343266029959"
   ],
   "title_hashes": [
-    "57968597b7ed2035",
-    "e99588a5d8c98b9c",
     "e98eb07591be3a62",
     "4f36fbe2c7004b50",
     "e12ccaa01179fe83",
@@ -6001,11 +5999,11 @@
     "c44b7fc2bd226033",
     "463ed1e3d61c8039",
     "d6adde342374d1bb",
-    "936b1f011b45115d"
+    "936b1f011b45115d",
+    "e6353998e646303b",
+    "8bad2ad9e3f8c731"
   ],
   "recent_titles": [
-    "[SK HYNIX TO ACQUIRE $7 BILLION WORTH OF DUV SCANNERS FROM ASML] - Equipment: DUV (Deep Ultraviolet) Scanners - Counterparty: ASML Netherlands B.V. - Acquisition Amount: KRW 9.3135 trillion ($7 billion, €6.53 billion, equivalent to 5.3% of",
-    "These are all gems, but this one really stood out to me. 4. There’s never been a better time to be a small company.",
     "Yes. Nobody at Tesla AI/SI cares who is a “researcher” or an “engineer”. Do both!",
     "APPLE ACCEPTS 30% INCREASE IN MOBILE DRAM PRICES According to Chinese market research firm Sigmaintell, contract prices for 4GB LPDDR4X and 12GB LPDDR5X, both low-power DRAM products for mobile devices, are expected to rise 21% and",
     "But he seems to be particularly unhinged about it",
@@ -6153,6 +6151,8 @@
     ">NYT goes after Jensen. He gets his job back. > NYT goes after Elon. He signs a new deal w Anthropic.",
     "Bitcoin breaks back above $50,000 after reportedly developers moved closer to making BTC quantum-resistant without freezing coins.",
     "Weekly Average Spot Price of #NAND_Flash from #TrendForce. 📖 Related news: 🔗 📊 For more on NAND Price: 🔗",
-    "Why did Google get hacked while Anthropic didn’t? Could it be because Anthropic’s models are better at cybersecurity? If so... could the theory that open-source models are good enough for most cybersecurity tasks be wrong?"
+    "Why did Google get hacked while Anthropic didn’t? Could it be because Anthropic’s models are better at cybersecurity? If so... could the theory that open-source models are good enough for most cybersecurity tasks be wrong?",
+    "That was purely auto-regressive generation.",
+    "NYT is just a propaganda machine. Should be given zero credibility."
   ]
 }
