@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131075842063425869",
     "2131077190565638610",
     "2131077777478815927",
     "2131077873205485797",
@@ -2999,11 +2998,10 @@
     "2138481445916291161",
     "2138402269133504938",
     "2138482169161121836",
-    "2138488237668934141"
+    "2138488237668934141",
+    "2138349473340223955"
   ],
   "title_hashes": [
-    "0e8caf46432556b4",
-    "ed2687fce6b2439f",
     "d5e1af593bc17cf6",
     "ef6c6e0b57cf7c2c",
     "1816aed29a30eb40",
@@ -6001,10 +5999,11 @@
     "153038b7ba4c6deb",
     "1c674facbb553ca4",
     "cebb330680bf3d06",
-    "8ffb5ecdaeaf87cd"
+    "8ffb5ecdaeaf87cd",
+    "6fd2494863fbbce9",
+    "7ace6a2523efc7fb"
   ],
   "recent_titles": [
-    "The site $NRG has set aside for data centers next to its new Texas gas plant covers 3,383 acres, state filings show. That's about 4 times the size of Central Park.",
     "$TSLA's SHANGHAI 🇨🇳 FACTORY BUILT 1 MILLION CARS IN A SINGLE YEAR FOR THE FIRST TIME. THAT'S A NEW TESLA EVERY 31 SECONDS",
     "Security firm Wakefield used AI agents to find a 26-year-old flaw in most versions of Linux that would let anyone with a basic login take full control of the computer without the admin password.",
     "SOUTH KOREA 🇰🇷 IS STARTING A $7 BILLION NATIONAL AI COMPANY The goal is to match the world's best open-source AI models next year & the best models overall after that, with defense, science & key industries getting them first.",
@@ -6153,6 +6152,7 @@
     "I asked Google’s Gemini AI for some New Year’s resolutions. This one is a beauty: “Hedge the emotional tail risk of your sports portfolio. Supporting QPR, the Jets, and the Mets requires an industrial-grade tolerance for volatility and sudden stops.",
     "Boston startup Teradar has signed a $20 million Army contract to use its sensors to detect drone swarms, CEO Matthew Carey told The Information.",
     "#TrendForce believes that Samsung has the flexibility to allocate capacity between #DRAM and #NAND Flash, while #SKhynix has little room left to expand in South Korea.",
-    "Computer created a two-minute sci-fi film in Unreal Engine 5.9 about an astronaut who lands on an alien planet and discovers that a mountain is actually a living giant."
+    "Computer created a two-minute sci-fi film in Unreal Engine 5.9 about an astronaut who lands on an alien planet and discovers that a mountain is actually a living giant.",
+    "Google’s disclosure that hackers obtained code from two Gemini models shows how valuable AI technology has become to attackers. Security experts say similar breaches are likely and may have already happened without public knowledge."
   ]
 }
