@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131203226351595790",
     "2131283334701719673",
     "2131296551805104353",
     "2131299666113528020",
@@ -2999,11 +2998,10 @@
     "2138720019790148090",
     "2138733312361562421",
     "2138738032736170419",
-    "2138730082147713469"
+    "2138730082147713469",
+    "2138739926690848829"
   ],
   "title_hashes": [
-    "2eedfd5b5fdda17e",
-    "14f2adcd1373b110",
     "0b24887f95024c4a",
     "e9fec5bffb169550",
     "07afd3792942b05b",
@@ -6001,10 +5999,11 @@
     "1b5ddf48fa8fedc9",
     "6ad5040966e58469",
     "98b9793537266a61",
-    "d9f4083358eb9287"
+    "d9f4083358eb9287",
+    "df7bf246b1ce907e",
+    "23be2b725333aabb"
   ],
   "recent_titles": [
-    "Fujitsu plans to invest $1.85 billion to build Japan's 🇯🇵 own quantum computers, including one with more than 10,000 qubits by fiscal 2030. The goal is to make Japan self-reliant.",
     "TRUMP SIGNS LAW TO SPEED UP US WEAPONS SALES TO TAIWAN 🇹🇼; IT NOW GETS THE SAME QUICKER APPROVAL AS NATO MEMBERS, ISRAEL, JAPAN & SOUTH KOREA",
     "Married couples who work for the same company can now each take up to 12 weeks of unpaid leave for a new baby. Employers used to be able to make them share those 12 weeks. Trump signed a law that ends that rule.",
     "OpenAI has a chance to win over developers frustrated by Anthropic’s new restrictions on Claude’s ability to help with AI research.",
@@ -6153,6 +6152,7 @@
     "Not some empty bravado. The numbers from third party evals are there to support the claim",
     "38 highlights from everything we shipped in 2026 what should we ship in 2027?",
     "To kick off 2027, we’re doing 50% off your first month in our Discord. We’ve got a great community of traders and investors, with our core members sharing their trade journals, research and market commentary.",
-    "Perplexity Teammates can help save you AWS bills"
+    "Perplexity Teammates can help save you AWS bills",
+    "SPACEX LAUNCHES GROK 5, ITS NEW AI MODEL TRAINED ON 220,000 NVIDIA CHIPS IN ONLY 11 DAYS SpaceX says Grok 5 beats every other public AI model at real SpaceX & Tesla engineering work."
   ]
 }
