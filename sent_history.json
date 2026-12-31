@@ -1,9 +1,5 @@
 {
   "status_ids": [
-    "2131331135053672891",
-    "2131344479818768767",
-    "2131353145125011530",
-    "2131365975714865369",
     "2131382069544763416",
     "2131382848913379555",
     "2131383814614057158",
@@ -2999,15 +2995,13 @@
     "2138743087333888257",
     "2138746519792800006",
     "2138738148670578843",
-    "2138746585962127413"
+    "2138746585962127413",
+    "2138741860680306908",
+    "2138743852102287767",
+    "2138742522876764192",
+    "2138747958564729315"
   ],
   "title_hashes": [
-    "5fb9e11b93b0466a",
-    "c6bfcb83be9c4c94",
-    "07e7af6994cc4787",
-    "8740031fe1b76d20",
-    "28c7e8655bc8c73a",
-    "9e0a399a8d19c7fd",
     "896f360d74cc1554",
     "c6c08032e11add32",
     "8cb59fda2924aa40",
@@ -6001,13 +5995,15 @@
     "d9f9d701604759ac",
     "4d2129e53f485806",
     "608677413c4b3b7e",
-    "47368d25bf75399a"
+    "47368d25bf75399a",
+    "d0e5c90955fb42c1",
+    "77aeb30febde705c",
+    "f42d3cb270cd48a8",
+    "b8fbc77390edc2ed",
+    "800fd5ae7fc8a69b",
+    "6e7315e9b87cfb6a"
   ],
   "recent_titles": [
-    "BREAKING: The S&P 500 closes the day down -0.9%, erasing -$600 billion worth of market cap amid year-end profit-taking.",
-    "You should certainly treat engineering problems as engineering problems.",
-    "David Sacks named Anthropic CEO Dario Amodei 2026’s biggest business winner. “God Emperor Dario.",
-    "Very impressive for a 335B model",
     "\"I am still skeptical of this maximalist scenario, and assume the leak wasn't THAT extensive. But I may be too conservative.\" They wouldn't have dropped the 8-K if the leak was small or immaterial",
     "Exclusive: Oracle is borrowing up to $16 billion from Broadcom to buy OpenAI’s Jalapeño chips. “This is the first deal where OpenAI has figured out kind of how to line up financing to pay for it.",
     "The backdrop looks increasingly favorable for a short squeeze in early-2027. Over the last few weeks, concerns around the Nvidia situation have eased, market breadth has improved, and sentiment has recovered.",
@@ -6153,6 +6149,10 @@
     "The S&P 500 just finished 2026 up 6%. That's its 4th winning year in a row: 2023: +24% 2024: +23% 2025: +16% 2026: +6% It's the longest winning streak since 2003 to 2007.",
     "SpaceX says Grok 5 matches or beats top rivals for far less money. Cost per task at the same 64% coding score: Grok 5: $2.29 GPT-6.3 Astra: $6.49 Gemini 4 Neon: $6.54 Claude Opus 5.6: $15.62 Tesla engineering: $6.72 vs.",
     "Happy New Year to everyone except Scott Bessent bro had ONE job...get yields down smh",
-    "The S&P 500 ends the year up 7.4% (total return). It has finished higher in 7 out of the last 8 years and 16 out of the last 18. Over the last 4 years, the S&P 500 has doubled (+100%), its biggest 4-year return since 1996-1999."
+    "The S&P 500 ends the year up 7.4% (total return). It has finished higher in 7 out of the last 8 years and 16 out of the last 18. Over the last 4 years, the S&P 500 has doubled (+100%), its biggest 4-year return since 1996-1999.",
+    "The 1M context Grok 5 is cooking and will be released in a few days",
+    "We’re gonna need tougher evals!",
+    "The 2-year Treasury yield rose 0.144 point to 4.983% on Thursday. It closed at a new 52-week high (highest yield since April 2024). The 2-year yield was up 1.516 point this year.",
+    "Tesla just recorded its 3rd down year since going public in 2010. $TSLA fell 13% in 2026."
   ]
 }
