@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131429049503187141",
     "2131430088314859959",
     "2131421054606213413",
     "2131434338780672115",
@@ -2999,11 +2998,10 @@
     "2138768515025010967",
     "2138774005779755413",
     "2138775979669467498",
-    "2138766557795025396"
+    "2138766557795025396",
+    "2138782786437665144"
   ],
   "title_hashes": [
-    "02b2a2706d59df9f",
-    "2470554cc98731ea",
     "1596c522ef61da75",
     "1a0d9e0dcf0d7a24",
     "12e2ec15732c441a",
@@ -6001,10 +5999,11 @@
     "157ce24e5e1cf36c",
     "e8fcecf8fdf99349",
     "fb5fa1a78a3e1d99",
-    "5515b75c178274bd"
+    "5515b75c178274bd",
+    "87c2ac2f886017d4",
+    "dd73303525a57d08"
   ],
   "recent_titles": [
-    "Weekly Average Spot Price of #NAND_Flash from #TrendForce. 📖 Related news: 🔗 📊 For more on NAND Price: 🔗",
     "Why did Google get hacked while Anthropic didn’t? Could it be because Anthropic’s models are better at cybersecurity? If so... could the theory that open-source models are good enough for most cybersecurity tasks be wrong?",
     "That was purely auto-regressive generation.",
     "NYT is just a propaganda machine. Should be given zero credibility.",
@@ -6153,6 +6152,7 @@
     "The US Bond Market has now been in a drawdown for 77 months, by far the longest in history.",
     "Grok 5 only started training on Dec 12",
     "BREAKING: President Trump is raising tariffs on Canadian vehicles and auto parts to 35%, effective January 4th. Trump and Canadian Prime Minister Mark Carney spoke this week, but negotiations on a broader trade truce remain \"stuck,\" per WSJ.",
-    "These are some really strong numbers!"
+    "These are some really strong numbers!",
+    "The S&P 500's best & worst stocks of 2026 Best: Moderna $MRNA: +765% Okta: +188% Dell: +184% Sandisk: +182% Palo Alto: +179% Worst: FICO: -65% FIS: -64% Intuit: -58% Coinbase: -58% Reddit: -54%"
   ]
 }
