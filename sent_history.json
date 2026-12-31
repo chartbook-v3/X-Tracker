@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2131033158527123812",
-    "2131018654620041516",
     "2131036907215990871",
     "2131038044878725370",
     "2131033738125398439",
@@ -2999,12 +2997,11 @@
     "2138294584543244350",
     "2138357681253663008",
     "2138295957833888250",
-    "2138432352967598203"
+    "2138432352967598203",
+    "2138415050356400478",
+    "2138418576012750968"
   ],
   "title_hashes": [
-    "81827f5109dd11f6",
-    "3ea7dae47ab2bd1d",
-    "6b32fab6433c6748",
     "0364a8e2b97f4a34",
     "3f38947c474ae8be",
     "b2012f4fa185c532",
@@ -6001,11 +5998,12 @@
     "d5f758c6e34c3835",
     "8c69dfe4f9bcf91b",
     "0f0f26ba8510171d",
-    "0f4ddd65c2989b5d"
+    "0f4ddd65c2989b5d",
+    "55660905215fbc54",
+    "d9c001086c5ed4e6",
+    "ba4699fb3e1d392c"
   ],
   "recent_titles": [
-    "Teammates make Perplexity better every day. They can be assigned production metrics and be asked to take on low-hanging fruits.",
-    "Google is now the SOTA lab in open-source AI.",
     "It's if you claimed that when we say \"an engine\" we really mean \"a car\" Sorry, but no.",
     "The scientists they recruited at SpaceX, who designed all their hardware, did have a lot of expertise and published papers on rocket design.",
     "That's only true for people who are so short-sighted that everything beyond the tip of their nose is a big blur. Science and technology cannot progress without people with a long-term vision.",
@@ -6153,6 +6151,8 @@
     "Patents are *not* peer reviewed. They are reviewed by patent examiners, only some of whom have a past as a researcher.",
     "There is methodology in doing research that absolutely can be taught, and in fact *must* be taught. The main thing is to learn how not to fool yourself. It's the basis of the scientific method",
     "All of this was actually long-term research. I started my career at Bell Labs. Arno Penzias (the co-discoverer of the cosmic background radiation with Bob Wilson) was the VP of the research division of Bell Labs, also known as Area 11.",
-    "BREAKING: Bitcoin surges above $50,000 as $230 million worth of levered positions are liquidated in 60 minutes."
+    "BREAKING: Bitcoin surges above $50,000 as $230 million worth of levered positions are liquidated in 60 minutes.",
+    "Current market conditions are just not what you see before a prolonged bear market. Current conditions are what you see near the bottom of a technical correction. Shorts are nervous.",
+    "Didn’t you guys just steal everyone desktop data? I don’t know that’s security as a top priority…"
   ]
 }
