@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131099491831075063",
     "2131101139441778748",
     "2131101732075655643",
     "2131102053875544569",
@@ -2999,11 +2998,10 @@
     "2138578526458843603",
     "2138580689373315173",
     "2138582522204491799",
-    "2138580643252744533"
+    "2138580643252744533",
+    "2138585489775190326"
   ],
   "title_hashes": [
-    "7278358ae95da7d3",
-    "cc96621f30ceac59",
     "29fe764a2e827a40",
     "61d93df51f696d27",
     "259e1cbbce9b8821",
@@ -6001,10 +5999,11 @@
     "28bfc4a9040e5b5c",
     "717435126dc06569",
     "e47a84805540de4c",
-    "dff5e63a91e6301b"
+    "dff5e63a91e6301b",
+    "e26e1b8c8aecb6e3",
+    "e4b3134674206214"
   ],
   "recent_titles": [
-    "One of the most difficult problems is research is to identify talented researchers who can ask the right questions and come up with breakthroughs, not just solve problems. They have to have a good nose for what is promising to pursue.",
     "Physics is simply discovering the compression/decompression formulas for the Universe",
     "Solid state transformers are the future",
     "Elon Musk just said people will be able to bring their pets on $TSLA Cybercab rides. Right now only service animals are allowed. Tesla will change its terms so any pet can ride.",
@@ -6153,6 +6152,7 @@
     "BREAKING: US oil prices surge +6%, rising above $80/barrel, amid concerns that President Trump is preparing to bomb Iran.",
     "YMTC’S IPO PUT ON HOLD",
     "Samsung plans to test $ASML's High-NA EUV machines in 2027 & be the first to make DRAM with them in 2028. Each one costs about $400 million, twice the price of a regular EUV machine.",
-    "Astra for creating a new kind of game:"
+    "Astra for creating a new kind of game:",
+    "Two researchers at China's Tsinghua University used AI to design a real working AI chip in 3 days The AI cost them about $50. They used GPT-5.5 & Claude Opus 4.7 The chip is small & handles one piece of an AI model but it passed every test."
   ]
 }
