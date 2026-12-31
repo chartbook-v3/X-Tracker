@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131184759741235417",
     "2131183438539743330",
     "2131174526633599465",
     "2131197093096145396",
@@ -2999,11 +2998,10 @@
     "2138697471513796999",
     "2138695488929145283",
     "2138699587787587946",
-    "2138703493225722043"
+    "2138703493225722043",
+    "2138706318408212568"
   ],
   "title_hashes": [
-    "776bc80614d467b3",
-    "dcabe1db075bd445",
     "fd1ea93f3c4cb768",
     "db221d776d387c5a",
     "eafef215d7d8008b",
@@ -6001,10 +5999,11 @@
     "481ee8bfd35127e9",
     "11d06ff128a29f61",
     "184f99b5aa0bf432",
-    "19c3e5ac47320dce"
+    "19c3e5ac47320dce",
+    "1cf8bfcc4354c41a",
+    "190b7fa8f9e4aef8"
   ],
   "recent_titles": [
-    "ELON MUSK: DISPUTE WITH ANTHROPIC WAS RESOLVED RAPIDLY; THE RELATIONSHIP REMAINS \"VERY POSITIVE\"",
     "One of the biggest variables in token forecasts is two things. 1: When agent swarms spin up, and agents start becoming consumers of tokens, the magnitude that inflects usage upwards.",
     "HACKERS TRIED & FAILED TO BREAK INTO ANTHROPIC $ANT AROUND THE SAME TIME AS THE GOOGLE BREACH - Reuters",
     "Inside day today in the Bay Area as we have gotten just shy of 5 inches of rain since 8am yesterday. 😬",
@@ -6153,6 +6152,7 @@
     "Virginia just declared a state of EMERGENCY over cyberattacks & is activating its National Guard.",
     "We’re expanding our holiday credits to code with Perplexity. You can connect your GitHub account (should be 90+ days active) and get up to 5000 credits to code with Perplexity Computer. Enjoy!",
     "TRUMP'S DEADLINE TO DOUBLE TARIFFS ON CANADIAN 🇨🇦 CARS TO 50% IS MIDNIGHT TONIGHT & THERE'S STILL NO DEAL, PER THE FT",
-    "Incredible technical accomplishment by @ibab and River AI team. We’re going to start post training on this model shortly and roll it onto Perplexity Computer."
+    "Incredible technical accomplishment by @ibab and River AI team. We’re going to start post training on this model shortly and roll it onto Perplexity Computer.",
+    "S&P 500 targets for the end of 2027: 9,000: Deutsche Bank 8,900: UBS & Fundstrat 8,700: Goldman, Morgan Stanley & Barclays 8,550: Oppenheimer 8,500: HSBC & Société Générale 8,400: Seaport 8,325: Canaccord 8,300: Citi 8,200: Wells Fargo & Jefferies"
   ]
 }
