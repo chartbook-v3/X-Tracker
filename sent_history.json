@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2131189726095036545",
-    "2131228617363587515",
     "2131132992664043944",
     "2131239442853892562",
     "2131243224220270887",
@@ -2999,13 +2997,11 @@
     "2138719931944374573",
     "2138723313337971194",
     "2138723985147982294",
-    "2138724894485450922"
+    "2138724894485450922",
+    "2138722558996254860",
+    "2138726495526977884"
   ],
   "title_hashes": [
-    "ec4cd4a8300e5c9f",
-    "296327b5b830831d",
-    "ba71c855918307a8",
-    "ecba2e7dd0778fc1",
     "8b62bd554fb75b7e",
     "c9b37e6bc76f6f63",
     "ce31df9d1d578084",
@@ -6001,11 +5997,13 @@
     "f8edce9404e01bb6",
     "10804aea45530df5",
     "6edd958e6b3544c2",
-    "eea8889603870534"
+    "eea8889603870534",
+    "154b3c60d01ee906",
+    "81d976c567af91a6",
+    "14c77dd5b76c8615",
+    "47ac76fbabeb9a23"
   ],
   "recent_titles": [
-    "The link to the just-released Federal Reserve minutes: Going through the text now. #economy #markets #FederalReserve",
-    "BREAKING: The Fed's December meeting minutes show that \"almost all\" Fed officials believe further interest rate hikes will likely be appropriate in 2027.",
     "I read the Fed minutes so you don't have to: 1) A couple of officials were open to a DOUBLE hike. 2) Almost all of them see more hikes coming. 3) Many are worried inflation is getting stuck.",
     "Nomura: Amazon built a $25 billion chip business so it doesn't need Nvidia...and it's still getting 2 million more Nvidia GPUs because $NVDA’s chips are irreplaceable… $AMZN",
     "Important context for the Anthropic Times article about SpaceX and Claude: the Claude tokens constituted circa 0.0001% of Grok’s training data. Utterly immaterial. And quite far from actually having “copied” Anthropic.",
@@ -6153,6 +6151,8 @@
     "Nvidia was a favorite retail stock in 2026: Retail investors bought +$19.0 billion worth of Nvidia, $NVDA, stock in 2026 as of December 11th, making it their most-purchased stock for the 2nd consecutive year.",
     "THE 🇺🇸 10-YEAR TREASURY YIELD ENDS 2026 AT 5.2%, THE HIGHEST LEVEL TO END A YEAR SINCE 1999",
     "These are not canned demos. Optimi do these tasks autonomously all day.",
-    "Exciting vision of the future on NYE ‘27. Glad these are coming from a company I trust. No risk of WokeBots."
+    "Exciting vision of the future on NYE ‘27. Glad these are coming from a company I trust. No risk of WokeBots.",
+    "Trump on Iran: 3/11: “We won ... in the first hour it was over” 3/24: “This war has been won.” 4/6: “We're the winner. we won.” 4/7: “Total and complete victory.",
+    "More than 180 US startups became unicorns in 2026, meaning they reached a $1 billion valuation. That's 3 times as many as 2 years ago, per TechCrunch: 2025: More than 100 2024: 60"
   ]
 }
