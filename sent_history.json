@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131121625382715497",
     "2131109546584330332",
     "2131116446688153966",
     "2131117039586562182",
@@ -2999,11 +2998,10 @@
     "2138602737545683050",
     "2138625012307575216",
     "2138622807986843738",
-    "2138626560559325544"
+    "2138626560559325544",
+    "2138628997642846571"
   ],
   "title_hashes": [
-    "1d1f418b873ad268",
-    "b36ddc5409e5bbc8",
     "ecef0bb9ef641bb4",
     "aedc796874b8b2b2",
     "ed6a570c347b1de9",
@@ -6001,10 +5999,11 @@
     "7342b2a0be03e685",
     "d60a943fce85a129",
     "0fdf0450624bf636",
-    "2e4b8645d006b5a4"
+    "2e4b8645d006b5a4",
+    "7013972be2fd45ff",
+    "a53e4a7e471e33bd"
   ],
   "recent_titles": [
-    "Two different ways to compute. One shared future. Together with @IBM and @ORNL, we’re bringing two fundamentally different ways of computing together to advance the future of supercomputing.",
     "David Sacks puts the odds of AI leading to an Orwellian surveillance state at about 90%.",
     "Goldman Sachs $GS worked on 36% of all M&A deals by value in 2026. That’s nearly $1.8 trillion in deals and its biggest share since at least 2010. It made $134 million on one deal alone, the sale of drugmaker Insmed to Sanofi.",
     "CHINA 🇨🇳 SPENDS AS MUCH AS $402 BILLION A YEAR ON ITS MILITARY, 63% MORE THAN IT SAYS, & HAS TRIPLED ITS NUCLEAR ARSENAL SINCE 2020, PENTAGON SAYS",
@@ -6153,6 +6152,7 @@
     "Interesting chart from KB Securities… When it comes to memory stocks, consensus earnings estimates have always lagged share prices.",
     "PC memory prices didn't rise in December for the first time in 9 months. TrendForce now sees PC memory prices up only 0% to 5% next quarter, not 3% to 8%.",
     "Morgan Stanley is now as bullish on stocks as it can possibly get telling their institution investors to “embrace risk”🤯 S&P to 8,700 by the end of 2027, 10,000 if everything goes right...",
-    "The S&P 500 has fallen on the last trading day of the year 5 years in a row. That's the longest streak on record going back to 1928."
+    "The S&P 500 has fallen on the last trading day of the year 5 years in a row. That's the longest streak on record going back to 1928.",
+    "US 🇺🇸 JOBLESS CLAIMS DATA: Initial Claims: 188K (Est. 190K, Prior 182K) Continuing Claims: 1.637M (Est. 1.679M, Prior 1.638M)"
   ]
 }
