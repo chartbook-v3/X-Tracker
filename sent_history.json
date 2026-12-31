@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2131383128342348081",
-    "2131086992570011924",
     "2131395782494282235",
     "2131394532449419758",
     "2131401652166910060",
@@ -2999,13 +2997,11 @@
     "2138747958564729315",
     "2138744422670204935",
     "2138748425529377086",
-    "2138749303447564717"
+    "2138749303447564717",
+    "2138747821062861268",
+    "2138751237957071061"
   ],
   "title_hashes": [
-    "3023fd27543737be",
-    "aa10d36262e9f294",
-    "35cbbe899939e255",
-    "9f84f91d5e815390",
     "5eea48c458dbd05e",
     "66ec5539aa33a290",
     "a50911b20fbb8b53",
@@ -6001,11 +5997,13 @@
     "ed2c5a225e37ce7f",
     "7032a1ce0bcd6a9b",
     "b5b1d499c5fb0ff8",
-    "cf61e17e8779a068"
+    "cf61e17e8779a068",
+    "e2f11986fb824b0c",
+    "8d5cb39c967a6ede",
+    "a986a1f28a5abae8",
+    "9d440ca1e49ef501"
   ],
   "recent_titles": [
-    "Could OpenAI’s Jalapeño chip become a business, the way Google’s TPUs have?",
-    "The US says frontier AI labs found ways to attack some encryption & told companies to quickly replace it. The attacks are \"fairly low resource,\" a senior official says, so they don't need huge computing power.",
     "Anthropic is making security its top priority in the new year—we’ve been reallocating some of our best capabilities staff to security over the last few months (as I wrote in We Must Pace the Frontier, Part 2) and have made a lot of progress already.",
     "Will OpenAI form a joint venture with Intel or TSMC?",
     "BREAKING: The number of US ETFs surged by +900 in the first 10 months of the year, on track for the largest annual increase on record. This figure reflects new ETF launches, offset by fund closures.",
@@ -6153,6 +6151,8 @@
     "Tesla just recorded its 3rd down year since going public in 2010. $TSLA fell 13% in 2026.",
     "The 10-year Treasury yield rose 0.141 point on Thursday to 5.197%. It rose 1.044 point on the year, the largest one-year increase since 2022. The yield is off 0.113 percentage point from its 52-week high of 5.31% on Oct.",
     "WHITE HOUSE SETS THE TARIFF ON CANADIAN 🇨🇦 CARS & SOME KEY CAR PARTS AT 35%, UP FROM 25% BUT BELOW THE 50% TRUMP HAD THREATENED FOR MIDNIGHT",
-    "UPDATE: THE WHITE HOUSE JUST REMOVED THE 35% TARIFF ON CANADIAN 🇨🇦 CARS FROM ITS ORDER MINUTES AFTER PUBLISHING IT."
+    "UPDATE: THE WHITE HOUSE JUST REMOVED THE 35% TARIFF ON CANADIAN 🇨🇦 CARS FROM ITS ORDER MINUTES AFTER PUBLISHING IT.",
+    "This is all based on the 1.8T looped foundation model, which will improve significantly with continued supplemental training and RL. Our 3.6T looped, which beats the 1.8T in every respect, is now 35% complete in training.",
+    "That’s a wrap on 2026 for U.S. markets."
   ]
 }
