@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131394532449419758",
     "2131401652166910060",
     "2131379346971435467",
     "2131403795410416025",
@@ -2999,10 +2998,10 @@
     "2138749303447564717",
     "2138747821062861268",
     "2138751237957071061",
-    "2138751939575746665"
+    "2138751939575746665",
+    "2138724387679502461"
   ],
   "title_hashes": [
-    "a50911b20fbb8b53",
     "380552e4f095455f",
     "b625734483a0e512",
     "2f81684c7a3d6770",
@@ -6001,10 +6000,10 @@
     "a986a1f28a5abae8",
     "9d440ca1e49ef501",
     "eb486e110e90a799",
-    "2f98cc8e0ab71f0f"
+    "2f98cc8e0ab71f0f",
+    "41fe21c33fdb7698"
   ],
   "recent_titles": [
-    "Will OpenAI form a joint venture with Intel or TSMC?",
     "BREAKING: The number of US ETFs surged by +900 in the first 10 months of the year, on track for the largest annual increase on record. This figure reflects new ETF launches, offset by fund closures.",
     "Top constraints to the AI buildout in order: Power HBM Skilled electrical and commissioning labor Accelerators and advanced packaging Interconnect Cooling",
     "OpenAI’s deals to rent Nvidia compute usually have a 70%-plus gross margin baked in. Its own chip could cut out that middleman.",
@@ -6153,6 +6152,7 @@
     "UPDATE: THE WHITE HOUSE JUST REMOVED THE 35% TARIFF ON CANADIAN 🇨🇦 CARS FROM ITS ORDER MINUTES AFTER PUBLISHING IT.",
     "This is all based on the 1.8T looped foundation model, which will improve significantly with continued supplemental training and RL. Our 3.6T looped, which beats the 1.8T in every respect, is now 35% complete in training.",
     "That’s a wrap on 2026 for U.S. markets.",
-    "Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so."
+    "Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so.",
+    "The 30-Year Mortgage Rate in the US ends the year at 7.3%, its highest year-end level since 1999."
   ]
 }
