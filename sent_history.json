@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2130855293320090008",
     "2131184759741235417",
     "2131183438539743330",
     "2131174526633599465",
@@ -2999,10 +2998,10 @@
     "2138696712378298706",
     "2138697471513796999",
     "2138695488929145283",
-    "2138699587787587946"
+    "2138699587787587946",
+    "2138703493225722043"
   ],
   "title_hashes": [
-    "ab56c833798de656",
     "776bc80614d467b3",
     "dcabe1db075bd445",
     "fd1ea93f3c4cb768",
@@ -6001,10 +6000,10 @@
     "3f358176ef0addd7",
     "481ee8bfd35127e9",
     "11d06ff128a29f61",
-    "184f99b5aa0bf432"
+    "184f99b5aa0bf432",
+    "19c3e5ac47320dce"
   ],
   "recent_titles": [
-    "ELON MUSK SAYS TESLA $TSLA SIGNED A LONG-TERM AGREEMENT TO USE ANTHROPIC'S $ANT AI LAST WEEK & THE RELATIONSHIP IS \"VERY POSITIVE\"",
     "ELON MUSK: DISPUTE WITH ANTHROPIC WAS RESOLVED RAPIDLY; THE RELATIONSHIP REMAINS \"VERY POSITIVE\"",
     "One of the biggest variables in token forecasts is two things. 1: When agent swarms spin up, and agents start becoming consumers of tokens, the magnitude that inflects usage upwards.",
     "HACKERS TRIED & FAILED TO BREAK INTO ANTHROPIC $ANT AROUND THE SAME TIME AS THE GOOGLE BREACH - Reuters",
@@ -6153,6 +6152,7 @@
     "TRUMP SAYS HE HASN'T DECIDED ON NEW IRAN 🇮🇷 STRIKES: \"WE HAVEN'T MADE A DECISION. NO DECISIONS YET,\" HE TELLS AXIOS",
     "Virginia just declared a state of EMERGENCY over cyberattacks & is activating its National Guard.",
     "We’re expanding our holiday credits to code with Perplexity. You can connect your GitHub account (should be 90+ days active) and get up to 5000 credits to code with Perplexity Computer. Enjoy!",
-    "TRUMP'S DEADLINE TO DOUBLE TARIFFS ON CANADIAN 🇨🇦 CARS TO 50% IS MIDNIGHT TONIGHT & THERE'S STILL NO DEAL, PER THE FT"
+    "TRUMP'S DEADLINE TO DOUBLE TARIFFS ON CANADIAN 🇨🇦 CARS TO 50% IS MIDNIGHT TONIGHT & THERE'S STILL NO DEAL, PER THE FT",
+    "Incredible technical accomplishment by @ibab and River AI team. We’re going to start post training on this model shortly and roll it onto Perplexity Computer."
   ]
 }
