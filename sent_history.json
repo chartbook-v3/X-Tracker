@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131419229203181736",
     "2131422565897797821",
     "2131426324954620384",
     "2131429049503187141",
@@ -2999,10 +2998,10 @@
     "2138763675439968460",
     "2138747156001661068",
     "2138764682374562172",
-    "2138768515025010967"
+    "2138768515025010967",
+    "2138774005779755413"
   ],
   "title_hashes": [
-    "b6e67bbfb3504ad4",
     "4d6a28808166ed24",
     "4d7acfd354c82138",
     "de89cb0e91e1b93a",
@@ -6001,10 +6000,10 @@
     "ff2059b7226f61dd",
     "34e3dd3505afc99c",
     "1e9baf3f29bce5aa",
-    "ed91195fd9746a9a"
+    "ed91195fd9746a9a",
+    "157ce24e5e1cf36c"
   ],
   "recent_titles": [
-    "This was still one of my highlight moments of 2026 as I thought it was crazy the new CPU TAM we called out, before everyone else back in March, since the growth rate was so shocking I was convinced we have to defend it heavily.",
     ">NYT goes after Jensen. He gets his job back. > NYT goes after Elon. He signs a new deal w Anthropic.",
     "Bitcoin breaks back above $50,000 after reportedly developers moved closer to making BTC quantum-resistant without freezing coins.",
     "Weekly Average Spot Price of #NAND_Flash from #TrendForce. 📖 Related news: 🔗 📊 For more on NAND Price: 🔗",
@@ -6153,6 +6152,7 @@
     "Optimus will probably be able to play at FIFA elite level within a year or so",
     "Good analysis from @StephenNellis in CS Atlas for clients and subs. Our expanded coverage, research, and analysis in Atlas is going to be rich in 2027 :)",
     ".@reidhoffman on the startup he hopes gets founded in 2027: \"It may very well be that the thing that needs to be is no longer being locked in one kind of encryption framework and algorithm, upgrading them dynamically over time.\"",
-    "The US Bond Market has now been in a drawdown for 77 months, by far the longest in history."
+    "The US Bond Market has now been in a drawdown for 77 months, by far the longest in history.",
+    "Grok 5 only started training on Dec 12"
   ]
 }
