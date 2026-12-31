@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131062296722206797",
     "2131056240210125147",
     "2131064360965660865",
     "2131064380884226543",
@@ -2999,11 +2998,10 @@
     "2138443793947099294",
     "2138447437840937161",
     "2138451321892069550",
-    "2138446350090223958"
+    "2138446350090223958",
+    "2138452343993627050"
   ],
   "title_hashes": [
-    "0935df4e51254a5b",
-    "e656a122f079a58f",
     "1fa2ea8dd5f80f26",
     "fcb749bd520e7dc6",
     "26bfa03777395a5e",
@@ -6001,10 +5999,11 @@
     "d89f449990e34bf1",
     "82897ca9730d3d66",
     "0e796b3f446ed5e5",
-    "4e077f432e601558"
+    "4e077f432e601558",
+    "34c0ee8a143f79cb",
+    "4bebef5c9d512e80"
   ],
   "recent_titles": [
-    "Broadcom $AVGO is lending Oracle $ORCL up to $15.7 billion to buy AI chips designed by OpenAI. Both disclosed the loan this month without naming each other but the amount & the dates match.",
     "Coinbase halted trading in the AI crypto token Bittensor after a suspected hack. Trackers say about $39 million left five accounts & $12 million was sold before the network froze at 1:22 AM ET.",
     "Another 4 million American kids with Trump Accounts are getting 2 free SpaceX $SPCX shares each today, per Treasury Secretary Scott Bessent.",
     "SK Hynix $SKHY is buying another $7 billion of DUV chipmaking machines from $ASML to make more memory for AI data centers. That's on top of its $8B order in March & brings its 2026 orders to $15B.",
@@ -6153,6 +6152,7 @@
     "The US will arm the trucks that carry its nuclear material with anti-drone lasers for the first time, the WSJ reports. Kratos will supply them. They can cut a drone in half from miles away.",
     "Elon Musk says SpaceX's new AI model will be called Grok 5. It was expected to be Grok 4.8. Musk says it beats every top AI model available to the public on some real engineering tests at Tesla & SpaceX.",
     "Three new tech laws start in California on Friday: 1) Big companies have to let customers talk to a real person instead of a chatbot 2) Social media apps have to turn off endless scrolling & autoplay for kids under 16 3) Lawyers have to tell the court when they us",
-    "5T. Code with Astra 6.3, Opus 5.6, Neon, DeepSeek on Perplexity."
+    "5T. Code with Astra 6.3, Opus 5.6, Neon, DeepSeek on Perplexity.",
+    "US consumer spending is being materially inflated by rising prices: US Personal Consumption Expenditures (PCE) increased +53.2% since December 2019, to a record $22.6 trillion in November."
   ]
 }
