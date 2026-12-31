@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131379346971435467",
     "2131403795410416025",
     "2131404155193295007",
     "2131405118146822410",
@@ -2999,11 +2998,10 @@
     "2138751237957071061",
     "2138751939575746665",
     "2138724387679502461",
-    "2138734377790308841"
+    "2138734377790308841",
+    "2138755073068900761"
   ],
   "title_hashes": [
-    "b625734483a0e512",
-    "2f81684c7a3d6770",
     "1a063495960a5910",
     "6da15e3fa1d275e7",
     "737b91564c5f0236",
@@ -6001,10 +5999,11 @@
     "eb486e110e90a799",
     "2f98cc8e0ab71f0f",
     "41fe21c33fdb7698",
-    "62e1eeb2fe317ab3"
+    "62e1eeb2fe317ab3",
+    "b533ba802465bd3f",
+    "eb613888ac49d229"
   ],
   "recent_titles": [
-    "Top constraints to the AI buildout in order: Power HBM Skilled electrical and commissioning labor Accelerators and advanced packaging Interconnect Cooling",
     "OpenAI’s deals to rent Nvidia compute usually have a 70%-plus gross margin baked in. Its own chip could cut out that middleman.",
     "Humans are humans. Again, propose a better system, or else STFU.",
     "Anybody in st barths?",
@@ -6153,6 +6152,7 @@
     "That’s a wrap on 2026 for U.S. markets.",
     "Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so.",
     "The 30-Year Mortgage Rate in the US ends the year at 7.3%, its highest year-end level since 1999.",
-    "Really well done archive. Shane is super talented."
+    "Really well done archive. Shane is super talented.",
+    "For the first time in 85 years, the S&P 500 fell every month from September through December."
   ]
 }
