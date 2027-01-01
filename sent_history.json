@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131480477508977085",
     "2131479048404742555",
     "2131479151567843480",
     "2131479599213351401",
@@ -2999,11 +2998,10 @@
     "2138883083348983897",
     "2138887834035757364",
     "2138886923020054718",
-    "2138893070368436303"
+    "2138893070368436303",
+    "2138891172365865168"
   ],
   "title_hashes": [
-    "7264c0f21a45d6cc",
-    "57d0599670a901cf",
     "df5a37464d96ac85",
     "090ef9d43a0c144a",
     "1819969cccc11387",
@@ -6001,10 +5999,11 @@
     "bd607fea97331e09",
     "b22c49f5dd58a7a6",
     "3c4e4ab72273d63d",
-    "7a81dda03ebd9d8c"
+    "7a81dda03ebd9d8c",
+    "4af289b9fc63aff8",
+    "e8d87b18b16db5ff"
   ],
   "recent_titles": [
-    "Samsung plans to test $ASML's High-NA EUV machines in 2027 & be the first to make DRAM with them in 2028. Each one costs about $400 million, twice the price of a regular EUV machine.",
     "Astra for creating a new kind of game:",
     "Two researchers at China's Tsinghua University used AI to design a real working AI chip in 3 days The AI cost them about $50. They used GPT-5.5 & Claude Opus 4.7 The chip is small & handles one piece of an AI model but it passed every test.",
     "CHINA'S 🇨🇳 BIGGEST FLASH MEMORY MAKER YMTC HAS ITS $4.9 BILLION IPO REVIEW PAUSED BY THE SHANGHAI EXCHANGE OVER EXPIRED FINANCIALS",
@@ -6153,6 +6152,7 @@
     "Trump’s New Year’s message: “We’re going to make 2027 the greatest year in the history of our country.” He wants the US to be the world’s “unrivaled superpower in energy, technology, manufacturing and much more.” “Our momentum is unstoppable, and we",
     "According to Taiwanese media reports, there’s talk that shipments of NVIDIA’s Vera Rubin platform could be delayed again. This has raised concerns that Delta Electronics may have to take another inventory write-down in Q1 2027.",
     "The NLL is not yet better than the 1.8T, but it’s absolutely trending there and will end up significantly better",
-    "happy new year! our mission of ensuring that AGI benefits all of humanity feels more important than ever. i believe together we can create a much brighter future, and look forward to continue working towards this in 2027."
+    "happy new year! our mission of ensuring that AGI benefits all of humanity feels more important than ever. i believe together we can create a much brighter future, and look forward to continue working towards this in 2027.",
+    "Trained in BF16, running inference in MXFP8. Next big training run will be mostly in MXFP8 and hopefully inferring mostly in NVFP4."
   ]
 }
