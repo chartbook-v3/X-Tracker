@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131458015413023098",
     "2131466959531442389",
     "2131468209140162784",
     "2131468234570531090",
@@ -2999,10 +2998,10 @@
     "2138493341797142686",
     "2138785653777408434",
     "2138813093316841650",
-    "2138831901335183645"
+    "2138831901335183645",
+    "2138839639616291045"
   ],
   "title_hashes": [
-    "9ce1b0a3ca3ff3c7",
     "b0fa7694b01701d8",
     "37b619bd1b617dae",
     "f123193273ab261d",
@@ -6001,10 +6000,10 @@
     "47640b4974b31f75",
     "cfa9950b7eba6460",
     "a562ec320346aa48",
-    "cd216a3d6c30896b"
+    "cd216a3d6c30896b",
+    "cd875939f22f6705"
   ],
   "recent_titles": [
-    "SpaceX will build a civilization on the Moon",
     "Holiday break - I only take off like 2-3 a year.",
     "Use Neon on Perplexity. It’s really good.",
     "Samsung is reportedly looking to qualify High-NA EUV for DRAM in 2027 and start using it for DRAM mass production in 2028. With that timeline, Samsung is aiming to be the first of the Big Three memory makers to do so.",
@@ -6153,6 +6152,7 @@
     ". @Mets @nyjets @QPR @Google",
     "Oof...",
     "\"Shifting the center of gravity of AI competition toward inference, deployment, and applications.\" \"Leveraging China’s industrial breadth/depth and open-weight ecosystem to generate feedback from real world into model development to accelerate the latter.\" Th",
-    "\"China would never agree to a pause\" They won't unless their AI capabilities are better or at least on par with the US"
+    "\"China would never agree to a pause\" They won't unless their AI capabilities are better or at least on par with the US",
+    "skydive frees you from the UI"
   ]
 }
