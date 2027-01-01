@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131483851398828504",
     "2131486852402036839",
     "2131486890784162210",
     "2131488405003358672",
@@ -2999,11 +2998,10 @@
     "2138918273253249165",
     "2138923765304356890",
     "2138921060561309877",
-    "2138926653577539679"
+    "2138926653577539679",
+    "2138932410574344508"
   ],
   "title_hashes": [
-    "d81028b70667572c",
-    "7f12fba9861042e9",
     "0176c8d71a7e304d",
     "f45fa569894b0b10",
     "0fd9c4378db7aee9",
@@ -6001,10 +5999,11 @@
     "4321f175459fa72b",
     "a4203720b485587c",
     "b535eb729fd9c0f7",
-    "f2c6d0469fb14fe4"
+    "f2c6d0469fb14fe4",
+    "1334d591a73cf6cf",
+    "32642058a3027d6a"
   ],
   "recent_titles": [
-    "Alibaba $BABA released Qwen-Audio-4, a set of 3 voice AI models: 1) Live has real-time voice conversations. It can listen while it's speaking & work on a task at the same time. 2) ASR turns speech into text in 153 languages.",
     "$XEL SIGNS A 20-YEAR DEAL TO POWER A BIG CLOUD COMPANY'S DATA CENTER WITH 4,400 MW OF NEW POWER & AN $8 BILLION INVESTMENT",
     "Eli Lilly $LLY is offering $100 off each of the first two monthly fills of Zepbound KwikPens or vials through Mar.",
     "NVIDIA's financing loop is being squeezed from two ends at once: the cost of capital and controls on compute. Which links break first, and can neoclouds keep expanding at this pace? TrendForce's view: funding is increasingly tied to execution.",
@@ -6153,6 +6152,7 @@
     "Happy New Year! It’s the best time ever to be curious and ambitious! Together, we shall build a future where AI empowers and brings the best in humanity.",
     "XPeng delivered a record 60,252 vehicles in December, up 61% from a year ago. It's the third record month in a row. $XPEV finished 2026 with a record 454,897 deliveries, up 6% YoY.",
     "According to Taiwanese media reports citing TrendForce’s December 31 report, PC makers’ DRAM inventories rose from 7–10 weeks of supply at the start of 4Q26 to 12–15 weeks in December as sales of notebooks and other consumer electronics slowed.",
-    "AI startup Plaud says a hacker got to some customers' recordings, transcripts & AI summaries. Plaud makes small AI recorders that take notes on your meetings & calls. It says over 3 million professionals use it."
+    "AI startup Plaud says a hacker got to some customers' recordings, transcripts & AI summaries. Plaud makes small AI recorders that take notes on your meetings & calls. It says over 3 million professionals use it.",
+    "South Korea 🇰🇷 became the 4th country to top $1 trillion in annual exports, joining China, the U.S. and Germany. Exports rose 68% to $1.19T in 2026. Chip exports more than tripled to a record $534B on AI demand."
   ]
 }
