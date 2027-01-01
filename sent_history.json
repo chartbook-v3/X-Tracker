@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2131616103574966279",
-    "2131633808369967309",
     "2131644752919675278",
     "2131656444990640444",
     "2131659239881850988",
@@ -2999,10 +2997,11 @@
     "2139128308436791695",
     "2139129937688748416",
     "2139130809181254001",
-    "2139130911723765907"
+    "2139130911723765907",
+    "2139131781957730318",
+    "2139135009378230724"
   ],
   "title_hashes": [
-    "56ea080c27864864",
     "2bc28df49a927130",
     "cfa49b571dfc21d8",
     "9ecd15f6647342c1",
@@ -6001,10 +6000,10 @@
     "a0f382b8edad2042",
     "f7104d24297c20bc",
     "b8f04f99ebe56488",
-    "0ca70e38d3558752"
+    "0ca70e38d3558752",
+    "e72ed9a098551b34"
   ],
   "recent_titles": [
-    "Really impressive and so awesome for open-source to have multiple strong American models with River-1, Ergo, Inkling, Beam and super curious to see the new Nemotron when it drops.",
     "A 2027 prediction 🔮 Google needs to play catchup in the race to develop AI agents. It could solve its problem fast by acquiring Instinct. Read more:",
     "Not some empty bravado. The numbers from third party evals are there to support the claim",
     "38 highlights from everything we shipped in 2026 what should we ship in 2027?",
@@ -6153,6 +6152,7 @@
     "Bitcoin's 4-year cycle lives on, with another big down year in 2026 (-44%). The returns in the year following the prior three major declines: +35% (2015), +95% (2019), and +156% (2023). Will history rhyme again in 2027?",
     "BREAKING: Iranian state media reports multiple explosions in Iran’s capital, Tehran. The explosions come just minutes after reports emerged that President Trump was considering authorizing renewed military strikes against Iran.",
     "Great work by the Tesla Supercharger team!",
-    "BREAKING: Bitcoin falls toward $47,000 and Ethereum drops below $1,550 amid reports of major airstrikes on Iran’s capital, Tehran."
+    "BREAKING: Bitcoin falls toward $47,000 and Ethereum drops below $1,550 amid reports of major airstrikes on Iran’s capital, Tehran.",
+    "Good advice re Grok 5"
   ]
 }
