@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131521980180668596",
     "2131528254863327588",
     "2131517125642879060",
     "2131531447639195691",
@@ -2999,11 +2998,10 @@
     "2139019691402428676",
     "2139019930238668952",
     "2139008186221052258",
-    "2139031142598889711"
+    "2139031142598889711",
+    "2139029896345100671"
   ],
   "title_hashes": [
-    "022df5463cc26811",
-    "3772e24222a88dc1",
     "d2728514d4f0cbb1",
     "d22c9743e605f23f",
     "fde5b981db37da7c",
@@ -6001,10 +5999,11 @@
     "389f06c4bffa5680",
     "7f3ad02748340721",
     "bd993db4dae786ea",
-    "38c64454fd48da60"
+    "38c64454fd48da60",
+    "1f4eebc748e162d5",
+    "7dc829e27bdf22c9"
   ],
   "recent_titles": [
-    "White House adviser Kevin Hassett told CNBC the U.S. is urging businesses to adopt quantum-resistant encryption.",
     "Although democracy in America has been under threat, what is not supposed to be under threat is its reliance on a market economy. Market economies are supposed to foster competition and free exchange of products, ideas, and people.",
     "P(physicalAI), P(robots | ~llm), P(OpenFoundationModels), P(ProjectTapestry)",
     "You nay not realize it, but most of what you do in the world, most of your muscle actions, except for your articulatory muscle, have nothing to do with language. They may result from very abstract thoughts, but not connected with language at all.",
@@ -6153,6 +6152,7 @@
     "Odd amount of people saying these are humans in tight suits. Not sure why folks willing to publicly discredit themselves with such obvious observational nonsense. Humans do not move like this no matter how uncoordinated one may be.",
     "From the Bloomberg article, “US Treasury Benchmark Ends the Year at Highest Level Since 1999.” #economy #markets",
     "Propellant needs to be pumped from the donor to receiver ship",
-    "Bankruptcies among US restaurant franchisees are surging at an alarming pace: At least 60 US restaurant franchisees have filed for Chapter 11 or Chapter 7 bankruptcy so far in 2026, the most since at least 2019."
+    "Bankruptcies among US restaurant franchisees are surging at an alarming pace: At least 60 US restaurant franchisees have filed for Chapter 11 or Chapter 7 bankruptcy so far in 2026, the most since at least 2019.",
+    "Samsung, SK Hynix to Skip NAND Capacity Expansion Next Year, Focus on Conversion Investment in AI High-Value Products. 📰 News Source:"
   ]
 }
