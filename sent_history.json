@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131478217202823298",
     "2131482624455745896",
     "2131483196550181097",
     "2131483851398828504",
@@ -2999,11 +2998,10 @@
     "2138890744123277469",
     "2138899035448611061",
     "2138861799428518382",
-    "2138918273253249165"
+    "2138918273253249165",
+    "2138923765304356890"
   ],
   "title_hashes": [
-    "c1a30e57509f4ce8",
-    "e8646891add55fbe",
     "9d15d6f973dc1f78",
     "b5aad99a863f61be",
     "f9956c63738b3463",
@@ -6001,10 +5999,11 @@
     "29aae50eb555b619",
     "7693b7df28c736ce",
     "9960c5d9984f1f4b",
-    "37c27f4a32140e50"
+    "37c27f4a32140e50",
+    "3fa57707bd03273d",
+    "b5d69cdcbbd59354"
   ],
   "recent_titles": [
-    "Coherent $COHR signed a $601 million deal for a key AI material from China. It's paying $165 million in advance for 6-inch indium phosphide wafers for its plants in Europe. They go into the lasers that link AI servers.",
     "BREAKING: Copper futures surge more than +15% after President Trump imposes a 15% tariff on imports of refined copper. The tariff on refined copper will rise to 30% in 2028.",
     "China's chip factories have bought about 343 $ASML immersion chip printing machines since 2012. China will likely build just 5 of its own this year. A US law due this week could stop foreign firms from fixing them.",
     "Alibaba $BABA released Qwen-Audio-4, a set of 3 voice AI models: 1) Live has real-time voice conversations. It can listen while it's speaking & work on a task at the same time. 2) ASR turns speech into text in 153 languages.",
@@ -6153,6 +6152,7 @@
     "According to Chinese semiconductor news outlet 集微网, Loongson is working with CXMT on HBM3E development.",
     "Happy 2027. This year will be a banger!",
     "MAI Cyber 2. One of the strongest and most affordable Cyber defense models in the world.",
-    "Happy New Year! It’s the best time ever to be curious and ambitious! Together, we shall build a future where AI empowers and brings the best in humanity."
+    "Happy New Year! It’s the best time ever to be curious and ambitious! Together, we shall build a future where AI empowers and brings the best in humanity.",
+    "XPeng delivered a record 60,252 vehicles in December, up 61% from a year ago. It's the third record month in a row. $XPEV finished 2026 with a record 454,897 deliveries, up 6% YoY."
   ]
 }
