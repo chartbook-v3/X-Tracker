@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131547253709873288",
     "2131565293550092600",
     "2131564920412266606",
     "2131569901655429287",
@@ -2999,10 +2998,10 @@
     "2139038853964898350",
     "2139054172116840614",
     "2139033899191734312",
-    "2139059473717096913"
+    "2139059473717096913",
+    "2139058246241669218"
   ],
   "title_hashes": [
-    "721fa4e544bf84bd",
     "d2cffec63e3a3c72",
     "dac282c6b61e4426",
     "f52a2adc2a4b050f",
@@ -6001,10 +6000,10 @@
     "6a43b19ed68d88fb",
     "f8920cbc0076a3ad",
     "60019e50d3f840c2",
-    "db7a0a266ea426ce"
+    "db7a0a266ea426ce",
+    "487a86452404ddbd"
   ],
   "recent_titles": [
-    "Amazon will launch 24 more Amazon Leo internet satellites on a SpaceX Falcon 9 rocket on January 7. It's the 5th of 13 SpaceX launches Amazon has booked. $AMZN has over 450 satellites in orbit & needs 3,232 up by July 2029.",
     "Your #CES2027 side quest starts on Wednesday. 🎮 Scan an Explore to Win sign, dive into the journey and earn points for a chance to win NVIDIA prizes! ➡️",
     "Broadcom is lending Oracle up to $15.7 billion to buy chips it designed with OpenAI, The Information has learned. The deal marks the first financing for OpenAI’s custom chips, which are intended to reduce its reliance on Nvidia.",
     "BREAKING: The Strategic Petroleum Reserve (SPR) fell -3.7 million barrels last week, to 255.7 million barrels, the lowest level on record. This marks the 5th consecutive weekly decline of at least -3.0 million barrels, totaling -17.7 million barrels.",
@@ -6153,6 +6152,7 @@
     "- No LLM was used in the making of this video. - YATYNS: yet another thing Yann never said.",
     "Indeed, credit where it’s due. Convolutional blocks are extremely efficient for the initial semantic video compression steps. Thereafter, a series of small transformers with extremely high intelligence density are needed.",
     "Precisely. I suspect you might be using a combination of convolutional blocks for the low levels (or at least conv-like spatio-temporally local attention) and transformer blocks for the higher levels to maximize efficiency.",
-    "BREAKING: President Trump is weighing the resumption of “major combat operations” against Iran, per Axios."
+    "BREAKING: President Trump is weighing the resumption of “major combat operations” against Iran, per Axios.",
+    "The sound produced by Grok will soon be excellent"
   ]
 }
