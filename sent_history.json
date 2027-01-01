@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131564147037114842",
     "2131547253709873288",
     "2131565293550092600",
     "2131564920412266606",
@@ -2999,11 +2998,10 @@
     "2139045829520642474",
     "2139038853964898350",
     "2139054172116840614",
-    "2139033899191734312"
+    "2139033899191734312",
+    "2139059473717096913"
   ],
   "title_hashes": [
-    "6704f5840012e84f",
-    "940050b6bbb1848d",
     "721fa4e544bf84bd",
     "d2cffec63e3a3c72",
     "dac282c6b61e4426",
@@ -6001,10 +5999,11 @@
     "a3b3eaca2a448228",
     "8eb1fcc0479f3892",
     "6a43b19ed68d88fb",
-    "f8920cbc0076a3ad"
+    "f8920cbc0076a3ad",
+    "60019e50d3f840c2",
+    "db7a0a266ea426ce"
   ],
   "recent_titles": [
-    "Grok 5 feels underappreciated by the market. First time Elon has said that any version of Grok is “exceeding all publicly released frontier models” on their proprietary, internal engineering benchmarks and continuing to improve.",
     "Amazon will launch 24 more Amazon Leo internet satellites on a SpaceX Falcon 9 rocket on January 7. It's the 5th of 13 SpaceX launches Amazon has booked. $AMZN has over 450 satellites in orbit & needs 3,232 up by July 2029.",
     "Your #CES2027 side quest starts on Wednesday. 🎮 Scan an Explore to Win sign, dive into the journey and earn points for a chance to win NVIDIA prizes! ➡️",
     "Broadcom is lending Oracle up to $15.7 billion to buy chips it designed with OpenAI, The Information has learned. The deal marks the first financing for OpenAI’s custom chips, which are intended to reduce its reliance on Nvidia.",
@@ -6153,6 +6152,7 @@
     "Everything is Code. Every single frame here is rendered by Perplexity Computer, using Vulkan path tracer, NVIDIA Warp and MuJoCo. Music in Python.",
     "- No LLM was used in the making of this video. - YATYNS: yet another thing Yann never said.",
     "Indeed, credit where it’s due. Convolutional blocks are extremely efficient for the initial semantic video compression steps. Thereafter, a series of small transformers with extremely high intelligence density are needed.",
-    "Precisely. I suspect you might be using a combination of convolutional blocks for the low levels (or at least conv-like spatio-temporally local attention) and transformer blocks for the higher levels to maximize efficiency."
+    "Precisely. I suspect you might be using a combination of convolutional blocks for the low levels (or at least conv-like spatio-temporally local attention) and transformer blocks for the higher levels to maximize efficiency.",
+    "BREAKING: President Trump is weighing the resumption of “major combat operations” against Iran, per Axios."
   ]
 }
