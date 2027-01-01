@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131479048404742555",
     "2131479151567843480",
     "2131479599213351401",
     "2131471744556802165",
@@ -2999,11 +2998,10 @@
     "2138887834035757364",
     "2138886923020054718",
     "2138893070368436303",
-    "2138891172365865168"
+    "2138891172365865168",
+    "2138890744123277469"
   ],
   "title_hashes": [
-    "df5a37464d96ac85",
-    "090ef9d43a0c144a",
     "1819969cccc11387",
     "b5ff4bb2045030e4",
     "18cd70e176fd7b65",
@@ -6001,10 +5999,11 @@
     "3c4e4ab72273d63d",
     "7a81dda03ebd9d8c",
     "4af289b9fc63aff8",
-    "e8d87b18b16db5ff"
+    "e8d87b18b16db5ff",
+    "578c15470a5b5e95",
+    "29aae50eb555b619"
   ],
   "recent_titles": [
-    "Astra for creating a new kind of game:",
     "Two researchers at China's Tsinghua University used AI to design a real working AI chip in 3 days The AI cost them about $50. They used GPT-5.5 & Claude Opus 4.7 The chip is small & handles one piece of an AI model but it passed every test.",
     "CHINA'S 🇨🇳 BIGGEST FLASH MEMORY MAKER YMTC HAS ITS $4.9 BILLION IPO REVIEW PAUSED BY THE SHANGHAI EXCHANGE OVER EXPIRED FINANCIALS",
     "The US 30-year Treasury yield is on track to rise for a 12th straight day. That'd be its longest streak on record in data going back to 1977.",
@@ -6153,6 +6152,7 @@
     "According to Taiwanese media reports, there’s talk that shipments of NVIDIA’s Vera Rubin platform could be delayed again. This has raised concerns that Delta Electronics may have to take another inventory write-down in Q1 2027.",
     "The NLL is not yet better than the 1.8T, but it’s absolutely trending there and will end up significantly better",
     "happy new year! our mission of ensuring that AGI benefits all of humanity feels more important than ever. i believe together we can create a much brighter future, and look forward to continue working towards this in 2027.",
-    "Trained in BF16, running inference in MXFP8. Next big training run will be mostly in MXFP8 and hopefully inferring mostly in NVFP4."
+    "Trained in BF16, running inference in MXFP8. Next big training run will be mostly in MXFP8 and hopefully inferring mostly in NVFP4.",
+    "According to Chinese semiconductor news outlet 集微网, Loongson is working with CXMT on HBM3E development."
   ]
 }
