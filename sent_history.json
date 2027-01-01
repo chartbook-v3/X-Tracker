@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131472661062496624",
     "2131476130180010003",
     "2131476060667801840",
     "2131480477508977085",
@@ -2999,11 +2998,10 @@
     "2138805134838882567",
     "2138875109079408848",
     "2138876513638613427",
-    "2138883083348983897"
+    "2138883083348983897",
+    "2138887834035757364"
   ],
   "title_hashes": [
-    "1faf9ec1866ec121",
-    "b0cc74b2b1c7f627",
     "0f7e7d6fd93097dc",
     "3831f1502e4f9f98",
     "7264c0f21a45d6cc",
@@ -6001,10 +5999,11 @@
     "dd72503b32897978",
     "739da5e9adad8c89",
     "d69f0ce8180a015d",
-    "5ddb9bcf25aca78a"
+    "5ddb9bcf25aca78a",
+    "bd607fea97331e09",
+    "b22c49f5dd58a7a6"
   ],
   "recent_titles": [
-    "$NVDA plans to invest $6.75 billion in Samsung Electro-Mechanics' South Korean plants, the KED reports. The plants make substrates, the boards AI chips sit on. They're in short supply & Nvidia wants to lock them in.",
     "BREAKING: US oil prices surge +6%, rising above $80/barrel, amid concerns that President Trump is preparing to bomb Iran.",
     "YMTC’S IPO PUT ON HOLD",
     "Samsung plans to test $ASML's High-NA EUV machines in 2027 & be the first to make DRAM with them in 2028. Each one costs about $400 million, twice the price of a regular EUV machine.",
@@ -6153,6 +6152,7 @@
     "Amazing no-brainer trade and a huge fleece in favor of GSW but some of these highlights are from Trump’s first term",
     "ANTHROPIC APOLOGIZES & ADMITS IT SENT CLAUDE USERS' CHAT TITLES TO A FRAUD DETECTION COMPANY FOR 2.5 YEARS It happened on every plan for people who used Claude on the web or in the desktop app from June 2024 to December 20",
     "CHINA 🇨🇳 SAYS IT WILL ANNOUNCE COUNTERMEASURES TO THE NEW US LAW BANNING CHINESE CARS",
-    "Trump’s New Year’s message: “We’re going to make 2027 the greatest year in the history of our country.” He wants the US to be the world’s “unrivaled superpower in energy, technology, manufacturing and much more.” “Our momentum is unstoppable, and we"
+    "Trump’s New Year’s message: “We’re going to make 2027 the greatest year in the history of our country.” He wants the US to be the world’s “unrivaled superpower in energy, technology, manufacturing and much more.” “Our momentum is unstoppable, and we",
+    "According to Taiwanese media reports, there’s talk that shipments of NVIDIA’s Vera Rubin platform could be delayed again. This has raised concerns that Delta Electronics may have to take another inventory write-down in Q1 2027."
   ]
 }
