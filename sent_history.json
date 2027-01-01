@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131448636068557121",
     "2131452179294593181",
     "2131451835529752822",
     "2131438777344163925",
@@ -2999,11 +2998,10 @@
     "2138745940798251317",
     "2138749075474284926",
     "2138764834250375257",
-    "2138742876133568988"
+    "2138742876133568988",
+    "2138749815135645864"
   ],
   "title_hashes": [
-    "3344364b00361cf4",
-    "3d6718e75963e8da",
     "06f188e98362f695",
     "9371d8a80b527938",
     "3234bf4664d5b8f1",
@@ -6001,10 +5999,11 @@
     "e5b4c463a77235eb",
     "0016a4884bf74c31",
     "79babedce24a7453",
-    "83f2233d4b7f7315"
+    "83f2233d4b7f7315",
+    "0f4b9a1449dcefed",
+    "dcd74920e96d2e4f"
   ],
   "recent_titles": [
-    "Special Power On Podcast filmed at CES next week, and the newsletter is back in action starting Sunday Jan. 10.",
     "1Q27 #MLCC contract prices range from flat to up over 30% QoQ by supplier. Amid AI-grade shortages, how are the top two managing ODM allocations instead of raising prices? 💡More analysis from #TrendForce: 🔗",
     "Cybercab is a gamechanger",
     "I asked Google’s Gemini AI for some New Year’s resolutions. This one is a beauty: “Hedge the emotional tail risk of your sports portfolio. Supporting QPR, the Jets, and the Mets requires an industrial-grade tolerance for volatility and sudden stops.",
@@ -6153,6 +6152,7 @@
     "Lessons: - understanding and manipulating the world of symbols is easier than you think. - understanding and manipulating the real world is harder than you think.",
     "Dude, we're talking 1988 to 1995. Bell Labs still exists but is a very different place nowadays. It was moved from AT&T to Lucent, to Alcatel, and now Nokia.",
     "You're an idiot. Even for a stochastic parrot.",
-    "Actually, research and engineering/development were completely separate organizations at Bell Labs. In the late 1980s, all of Bell Labs had about 20,000 employees, while research, known as Area 11, had about 1200."
+    "Actually, research and engineering/development were completely separate organizations at Bell Labs. In the late 1980s, all of Bell Labs had about 20,000 employees, while research, known as Area 11, had about 1200.",
+    "Nope. I was in Holmdel, in the Electronics division (BL113). No Turing laureates there, only Nobel laureates: Arno Penzias, Bob Wilson, Steve Chu, Arthur Ashkin."
   ]
 }
