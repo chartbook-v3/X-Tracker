@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131572499267850508",
     "2131577438459383833",
     "2131583150673322473",
     "2131570395572842785",
@@ -2999,11 +2998,10 @@
     "2139066448525865413",
     "2139067487882977765",
     "2139065083338609039",
-    "2138999991318311102"
+    "2138999991318311102",
+    "2139069662910439508"
   ],
   "title_hashes": [
-    "62eee4f459f133bd",
-    "5ad0ba4a329049de",
     "5c7c1d5b627f6bc5",
     "ad4694474ffeeb62",
     "09f30ff13524ed5f",
@@ -6001,10 +5999,11 @@
     "ce4a96c5f5b90ca6",
     "f4cacb97bd4ae887",
     "f57c44dfe6fc63d9",
-    "b962de1197caf988"
+    "b962de1197caf988",
+    "44d9116c9ba62eba",
+    "5ca6562ca751e06c"
   ],
   "recent_titles": [
-    "🔮 2027 Predictions: A “cyber apocalypse,” more CEOs in front of Congress and a lot of AI legislation. What are your predictions?",
     "TRUMP SAYS HE HASN'T DECIDED ON NEW IRAN 🇮🇷 STRIKES: \"WE HAVEN'T MADE A DECISION. NO DECISIONS YET,\" HE TELLS AXIOS",
     "Virginia just declared a state of EMERGENCY over cyberattacks & is activating its National Guard.",
     "We’re expanding our holiday credits to code with Perplexity. You can connect your GitHub account (should be 90+ days active) and get up to 5000 credits to code with Perplexity Computer. Enjoy!",
@@ -6153,6 +6152,7 @@
     "All super intelligence companies are experiencing the same curve",
     "Graphics from first principles",
     "Critical feedback is much appreciated",
-    "Databricks eval:"
+    "Databricks eval:",
+    "The legacy media always writes stories when I’m late, but almost never when I am early."
   ]
 }
