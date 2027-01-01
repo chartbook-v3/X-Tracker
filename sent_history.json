@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131479599213351401",
     "2131471744556802165",
     "2131478217202823298",
     "2131482624455745896",
@@ -2999,10 +2998,10 @@
     "2138893070368436303",
     "2138891172365865168",
     "2138890744123277469",
-    "2138899035448611061"
+    "2138899035448611061",
+    "2138861799428518382"
   ],
   "title_hashes": [
-    "b5ff4bb2045030e4",
     "18cd70e176fd7b65",
     "c1a30e57509f4ce8",
     "e8646891add55fbe",
@@ -6001,10 +6000,10 @@
     "e8d87b18b16db5ff",
     "578c15470a5b5e95",
     "29aae50eb555b619",
-    "7693b7df28c736ce"
+    "7693b7df28c736ce",
+    "9960c5d9984f1f4b"
   ],
   "recent_titles": [
-    "CHINA'S 🇨🇳 BIGGEST FLASH MEMORY MAKER YMTC HAS ITS $4.9 BILLION IPO REVIEW PAUSED BY THE SHANGHAI EXCHANGE OVER EXPIRED FINANCIALS",
     "The US 30-year Treasury yield is on track to rise for a 12th straight day. That'd be its longest streak on record in data going back to 1977.",
     "Coherent $COHR signed a $601 million deal for a key AI material from China. It's paying $165 million in advance for 6-inch indium phosphide wafers for its plants in Europe. They go into the lasers that link AI servers.",
     "BREAKING: Copper futures surge more than +15% after President Trump imposes a 15% tariff on imports of refined copper. The tariff on refined copper will rise to 30% in 2028.",
@@ -6153,6 +6152,7 @@
     "happy new year! our mission of ensuring that AGI benefits all of humanity feels more important than ever. i believe together we can create a much brighter future, and look forward to continue working towards this in 2027.",
     "Trained in BF16, running inference in MXFP8. Next big training run will be mostly in MXFP8 and hopefully inferring mostly in NVFP4.",
     "According to Chinese semiconductor news outlet 集微网, Loongson is working with CXMT on HBM3E development.",
-    "Happy 2027. This year will be a banger!"
+    "Happy 2027. This year will be a banger!",
+    "MAI Cyber 2. One of the strongest and most affordable Cyber defense models in the world."
   ]
 }
