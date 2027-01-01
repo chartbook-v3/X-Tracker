@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131545961357005059",
     "2131546209353634026",
     "2131547103805469059",
     "2131552947448274952",
@@ -2999,10 +2998,10 @@
     "2139032942047318245",
     "2139008066280399215",
     "2139026456386707932",
-    "2139040412115648589"
+    "2139040412115648589",
+    "2139027499535237328"
   ],
   "title_hashes": [
-    "f93d4823969a15d7",
     "98d4f7f31306752e",
     "3ded3f9d32318b71",
     "0e96a3bbfe6fd4cf",
@@ -6001,10 +6000,10 @@
     "203e360374358aba",
     "28f60b3e53378478",
     "8fa87c7752e9ce65",
-    "7b1af17dbd645d6c"
+    "7b1af17dbd645d6c",
+    "b27181ed233dc5e1"
   ],
   "recent_titles": [
-    "I've known dozens of people with stories like yours.",
     "Yes, the predictor forces the representation to only contain predictable information. Think of it as a regularizer. But the previous layers can actually represent more.",
     "The significance of Umber Finch and Sift is that Anthropic has already built the machinery for the Orwellian state. Surveillance, censorship, rationing, deception, and sabotage are all part of the core “safety” design.",
     "BREAKING: The Nasdaq 100 extends losses to over -1.6% on the day as oil prices and yields surge on headlines that President Trump is preparing to attack Iran.",
@@ -6153,6 +6152,7 @@
     "Yes. @GuillaumeLample was leading a group working on AI for mathematics. They developed pretty cool tree search methods for proofs which, I suspect, inspired Anthropic and OpenAI.",
     "What you’re saying is partly correct, in that no large model could run with low enough power and latency to control a robot in real-time.",
     "Meta is back into robotics now, with the recent acquisition of the startup of my NYU colleague @LerrelPinto .",
-    "Demand destruction in the consumer space has been insane The chances of server DRAM contract prices falling hard in 2027 are very low But I personally believe that we will see a large pullback in consumer DRAM contract prices"
+    "Demand destruction in the consumer space has been insane The chances of server DRAM contract prices falling hard in 2027 are very low But I personally believe that we will see a large pullback in consumer DRAM contract prices",
+    "Because all my posts are actually retweeted replies targeted at my followers and haters."
   ]
 }
