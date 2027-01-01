@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131571798068371678",
     "2131587244045877295",
     "2131587883739861226",
     "2131578937717539270",
@@ -2999,11 +2998,10 @@
     "2139080970523562344",
     "2139075108400726159",
     "2139085798461042874",
-    "2139087627894603983"
+    "2139087627894603983",
+    "2139089324658311645"
   ],
   "title_hashes": [
-    "c949d6d11eaea662",
-    "149b7d4e6f66eee9",
     "b775f10e19c9af80",
     "11afec8b6a49014d",
     "2fbe2d5066caaee8",
@@ -6001,10 +5999,11 @@
     "e981a96ee1ee0bdd",
     "e4a144fd377e54f9",
     "a8834cd0dd1c9383",
-    "1599bb595fd12460"
+    "1599bb595fd12460",
+    "27164e6277d7debe",
+    "aade7d2c82911def"
   ],
   "recent_titles": [
-    "Incredible technical accomplishment by @ibab and River AI team. We’re going to start post training on this model shortly and roll it onto Perplexity Computer.",
     "S&P 500 targets for the end of 2027: 9,000: Deutsche Bank 8,900: UBS & Fundstrat 8,700: Goldman, Morgan Stanley & Barclays 8,550: Oppenheimer 8,500: HSBC & Société Générale 8,400: Seaport 8,325: Canaccord 8,300: Citi 8,200: Wells Fargo & Jefferies",
     "U.S. life insurers held about $85 billion in AI-related debt as of June 30, up 24% from the end of 2025, according to Moody's.",
     "xAI co-founder Igor Babuschkin's River AI just released a 2.66 trillion-parameter open AI model it says beats every open model it tested.",
@@ -6153,6 +6152,7 @@
     "Japan's IPO market activity is materially slowing: The number of IPOs in Japan fell -10 YoY in 2026, to 56, its lowest annual reading since 2013. Since 2021, the number of IPOs in Japan has more than halved.",
     "True, amazing intelligence improvement from the SFT team",
     "Although action is taken every ~55ms, Optimus latency for vision processing is ~110ms, as the neural net processing is pipelined from AI4 SoCA to SoCB",
-    "𝕏 finished 2026 with a record 563B daily user active seconds, up 55% from 2025!"
+    "𝕏 finished 2026 with a record 563B daily user active seconds, up 55% from 2025!",
+    "A 2027 prediction 🔮 Trump tied himself to Jensen Huang. Democrats in Congress may make him pay."
   ]
 }
