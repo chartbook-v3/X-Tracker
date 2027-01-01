@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131487070468349973",
     "2131598592653807633",
     "2131490327328411827",
     "2131600455297892381",
@@ -2999,10 +2998,10 @@
     "2139074996580524083",
     "2139086330735055239",
     "2139110753760370779",
-    "2139092077388685779"
+    "2139092077388685779",
+    "2139092963028582806"
   ],
   "title_hashes": [
-    "04467ea9dc2b3b22",
     "f45b861f3bf8574e",
     "a1f1719a2e249c44",
     "835ef259c9d4baa3",
@@ -6001,10 +6000,10 @@
     "bef157bf7521603b",
     "b4a82776112a5b94",
     "b0ce6332bdfcb2c1",
-    "ddbdb3cd87826701"
+    "ddbdb3cd87826701",
+    "a9af8dd39ee4a1e9"
   ],
   "recent_titles": [
-    "Nvidia was a favorite retail stock in 2026: Retail investors bought +$19.0 billion worth of Nvidia, $NVDA, stock in 2026 as of December 11th, making it their most-purchased stock for the 2nd consecutive year.",
     "THE 🇺🇸 10-YEAR TREASURY YIELD ENDS 2026 AT 5.2%, THE HIGHEST LEVEL TO END A YEAR SINCE 1999",
     "These are not canned demos. Optimi do these tasks autonomously all day.",
     "Exciting vision of the future on NYE ‘27. Glad these are coming from a company I trust. No risk of WokeBots.",
@@ -6153,6 +6152,7 @@
     "WTF!!! The RL training curves in Minimax's M4 training report are fake They took 5-6 milestone values, generated a fake curve using them, and added artificial noise to make the curve look natural",
     "Given we need AI to diffuse in the enterprise, this is not helpful from the viewpoint of company trust, privacy, or security.",
     "BREAKING: Bitcoin extends losses to drop below $48,000 amid reports that President Trump is weighing bombing Iran.",
-    "Really good use of agents for real life"
+    "Really good use of agents for real life",
+    "Calypso is whispering Compute Multipliers in Dario's ears"
   ]
 }
