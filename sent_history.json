@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2131453506611785922",
-    "2131456947669069896",
     "2131455197612265654",
     "2131458015413023098",
     "2131466959531442389",
@@ -2999,12 +2997,11 @@
     "2138764347618865431",
     "2138675350464811275",
     "2138809191699460410",
-    "2138493341797142686"
+    "2138493341797142686",
+    "2138785653777408434",
+    "2138813093316841650"
   ],
   "title_hashes": [
-    "839d254e39bfc1e5",
-    "194b00ff003ad47e",
-    "6d43a5f7ffd5bace",
     "ca42bf3cef45bdc8",
     "c7bf09315e5bab5a",
     "9ce1b0a3ca3ff3c7",
@@ -6001,11 +5998,12 @@
     "bac2319fa0456750",
     "77bb3d222faf6a0d",
     "744dd4e7adb6093a",
-    "47c0579d3e02d23e"
+    "47c0579d3e02d23e",
+    "dbf72a9f9c7a06e6",
+    "47640b4974b31f75",
+    "cfa9950b7eba6460"
   ],
   "recent_titles": [
-    "#TrendForce believes that Samsung has the flexibility to allocate capacity between #DRAM and #NAND Flash, while #SKhynix has little room left to expand in South Korea.",
-    "Computer created a two-minute sci-fi film in Unreal Engine 5.9 about an astronaut who lands on an alien planet and discovers that a mountain is actually a living giant.",
     "Google’s disclosure that hackers obtained code from two Gemini models shows how valuable AI technology has become to attackers. Security experts say similar breaches are likely and may have already happened without public knowledge.",
     "SpaceX will build a civilization on the Moon",
     "Holiday break - I only take off like 2-3 a year.",
@@ -6153,6 +6151,8 @@
     "Actually, I think there will be more scientists than ever.",
     "But throwing away unpredictable information is actually a Good Thing. Unpredictable information is useless noise.",
     "Every child a shareholder 🇺🇸 We’re ending 2026 with 70 million 530A Trump Accounts automatically opened and 15 million+ already claimed.",
-    ". @Mets @nyjets @QPR @Google"
+    ". @Mets @nyjets @QPR @Google",
+    "Oof...",
+    "\"Shifting the center of gravity of AI competition toward inference, deployment, and applications.\" \"Leveraging China’s industrial breadth/depth and open-weight ecosystem to generate feedback from real world into model development to accelerate the latter.\" Th"
   ]
 }
