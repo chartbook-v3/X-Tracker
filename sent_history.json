@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131372102913540349",
     "2131470192236515461",
     "2131468787677598086",
     "2131470545187221862",
@@ -2999,11 +2998,10 @@
     "2138839639616291045",
     "2138843527018602572",
     "2138842852214100053",
-    "2138715635714601426"
+    "2138715635714601426",
+    "2138845434949054597"
   ],
   "title_hashes": [
-    "bdcf66a928e7c95e",
-    "3d39b3ccaf1c2749",
     "a8857c9c3d08658c",
     "a1f8a40f7954cd04",
     "57e434fa7e3a3faf",
@@ -6001,10 +5999,11 @@
     "de9ea182e974fcb7",
     "8b3e938eede82183",
     "568aeac554f257f0",
-    "3094f39a8189eb33"
+    "3094f39a8189eb33",
+    "ffa437bc38e1475f",
+    "343c1f9c4463d487"
   ],
   "recent_titles": [
-    "Nvidia to Invest $6.745B in Samsung Electro-Mechanics’ Substrate Production Capacity According to Korean media reports, Nvidia plans to invest in expanding substrate production capacity at Samsung Electro-Mechanics’ Sejong and Busan sites next year.",
     "Today's Key Events (All EST) — 12/31/2026 08:30: US Initial Jobless Claims",
     "#TrendForce believes that #Samsung and #SKhynix, with capabilities in both #DRAM and #NAND Flash, can choose whether new capacity goes to DRAM or NAND.",
     "InP substrate supply is expanding… - Guangzhi Technology’s (光智科技) Hong Kong subsidiary will supply $601 million worth of 6-inch InP substrates to Coherent’s European facility from 2027 to 2029.",
@@ -6153,6 +6152,7 @@
     "skydive frees you from the UI",
     "I can't predict where the market goes next year. But I know we're going to kill it. 301 MILLION views this year.",
     "Anthropic installs 2 different types of spyware on its users' devices Anthropic employee: \"Don’t believe the haters.\"",
-    "2026 in tech, explained in three charts. See all 12 charts from Shane Burke and The Information staff:"
+    "2026 in tech, explained in three charts. See all 12 charts from Shane Burke and The Information staff:",
+    "Computer built a first-person downhill cycling game set in Valparaíso, Chile, orchestrating a swarm of Astra 6.3 agents."
   ]
 }
