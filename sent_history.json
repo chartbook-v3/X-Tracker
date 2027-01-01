@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2131530575043493916",
-    "2131533716837249419",
     "2131509347549426058",
     "2131538005672481191",
     "2131468800231088159",
@@ -2999,13 +2997,11 @@
     "2139029896345100671",
     "2139020542518735317",
     "2139036354637955386",
-    "2139037345634472127"
+    "2139037345634472127",
+    "2139025859918877077",
+    "2139032942047318245"
   ],
   "title_hashes": [
-    "3edf32213b13a63d",
-    "2c3000694ac52d67",
-    "2cb8852e7db82a56",
-    "d3092370be66262a",
     "e80c68c46ffcfe88",
     "cf5a324b3b4355af",
     "a13512b5d5f73b54",
@@ -6001,11 +5997,13 @@
     "038929b6754ffdb7",
     "0830485ab893df18",
     "40f7825ec763f3d4",
-    "6133d34ef9458cdb"
+    "6133d34ef9458cdb",
+    "bea400b08d3705a2",
+    "395c57f61325cdc8",
+    "59ad99af17a8aa08",
+    "203e360374358aba"
   ],
   "recent_titles": [
-    "Cybersecurity stocks are having a historic year: So far in 2026, the cybersecurity ETFs, $BUG, and $HACK are up +116.3%, and +101.6%, respectively, and are trading at their all-time highs.",
-    "The S&P 500 is down 1.2% on the last trading day of 2026, on track for its second-worst final trading day of any year since 1928. The worst final days: 1996: -1.74% 2026: -1.2% so far 2001: -1.11% 2000: -1.04% 2014: -1.03%",
     "Trump signed an air safety law that will require US passenger planes to carry tech showing pilots the aircraft around them by the end of 2031.",
     "Trump demanding partial government ownership of large companies is definitely 1970-style socialism. There are good sides to European-style social democracy, but the US always seems to implement the worst sides (which Europe abandon ed decades ago)",
     "I've known dozens of people with stories like yours.",
@@ -6153,6 +6151,8 @@
     "Samsung, SK Hynix to Skip NAND Capacity Expansion Next Year, Focus on Conversion Investment in AI High-Value Products. 📰 News Source:",
     "Nice. - If the brains of those 2030 robots are built around a discrete-token LLMs, I'll say \"I was wrong\" - If they're based on world models, I'll say \"I was right\" - If they're based on JEPA and planning, I'll say \"I was so right 🤣 \" - if they're based on AMI Labs technolo",
     "Only by rigorously pursuing the truth can you understand the Universe",
-    "Far more beautiful and complex audio coming soon"
+    "Far more beautiful and complex audio coming soon",
+    "Yes. @GuillaumeLample was leading a group working on AI for mathematics. They developed pretty cool tree search methods for proofs which, I suspect, inspired Anthropic and OpenAI.",
+    "What you’re saying is partly correct, in that no large model could run with low enough power and latency to control a robot in real-time."
   ]
 }
