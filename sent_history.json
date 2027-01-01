@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131471744556802165",
     "2131478217202823298",
     "2131482624455745896",
     "2131483196550181097",
@@ -2999,10 +2998,10 @@
     "2138891172365865168",
     "2138890744123277469",
     "2138899035448611061",
-    "2138861799428518382"
+    "2138861799428518382",
+    "2138918273253249165"
   ],
   "title_hashes": [
-    "18cd70e176fd7b65",
     "c1a30e57509f4ce8",
     "e8646891add55fbe",
     "9d15d6f973dc1f78",
@@ -6001,10 +6000,10 @@
     "578c15470a5b5e95",
     "29aae50eb555b619",
     "7693b7df28c736ce",
-    "9960c5d9984f1f4b"
+    "9960c5d9984f1f4b",
+    "37c27f4a32140e50"
   ],
   "recent_titles": [
-    "The US 30-year Treasury yield is on track to rise for a 12th straight day. That'd be its longest streak on record in data going back to 1977.",
     "Coherent $COHR signed a $601 million deal for a key AI material from China. It's paying $165 million in advance for 6-inch indium phosphide wafers for its plants in Europe. They go into the lasers that link AI servers.",
     "BREAKING: Copper futures surge more than +15% after President Trump imposes a 15% tariff on imports of refined copper. The tariff on refined copper will rise to 30% in 2028.",
     "China's chip factories have bought about 343 $ASML immersion chip printing machines since 2012. China will likely build just 5 of its own this year. A US law due this week could stop foreign firms from fixing them.",
@@ -6153,6 +6152,7 @@
     "Trained in BF16, running inference in MXFP8. Next big training run will be mostly in MXFP8 and hopefully inferring mostly in NVFP4.",
     "According to Chinese semiconductor news outlet 集微网, Loongson is working with CXMT on HBM3E development.",
     "Happy 2027. This year will be a banger!",
-    "MAI Cyber 2. One of the strongest and most affordable Cyber defense models in the world."
+    "MAI Cyber 2. One of the strongest and most affordable Cyber defense models in the world.",
+    "Happy New Year! It’s the best time ever to be curious and ambitious! Together, we shall build a future where AI empowers and brings the best in humanity."
   ]
 }
