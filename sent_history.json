@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131587883739861226",
     "2131578937717539270",
     "2131589726218162522",
     "2131593387497111793",
@@ -2999,11 +2998,10 @@
     "2139085798461042874",
     "2139087627894603983",
     "2139089324658311645",
-    "2139051545861709999"
+    "2139051545861709999",
+    "2139102466377670667"
   ],
   "title_hashes": [
-    "2fbe2d5066caaee8",
-    "567b1352a66fb922",
     "72bf071f24a91ef1",
     "3fa0657f635972af",
     "78bbd28e362eb8dd",
@@ -6001,10 +5999,11 @@
     "27164e6277d7debe",
     "aade7d2c82911def",
     "5933b7a958d70ea9",
-    "c14d5044c08c4669"
+    "c14d5044c08c4669",
+    "c6fd51179bb2ad99",
+    "52ae6857a650325a"
   ],
   "recent_titles": [
-    "U.S. life insurers held about $85 billion in AI-related debt as of June 30, up 24% from the end of 2025, according to Moody's.",
     "xAI co-founder Igor Babuschkin's River AI just released a 2.66 trillion-parameter open AI model it says beats every open model it tested.",
     "The FAA just finalized a deal that lets the US government buy up to 10% of Air Space Intelligence, worth about $300M. The Boston startup's AI helps air traffic controllers manage US skies & cut delays.",
     "Today’s surge in yields (Bloomberg data below) has pushed every benchmark maturity from the 3-year out above 5%.",
@@ -6153,6 +6152,7 @@
     "Although action is taken every ~55ms, Optimus latency for vision processing is ~110ms, as the neural net processing is pipelined from AI4 SoCA to SoCB",
     "𝕏 finished 2026 with a record 563B daily user active seconds, up 55% from 2025!",
     "A 2027 prediction 🔮 Trump tied himself to Jensen Huang. Democrats in Congress may make him pay.",
-    "Our suggestions include a tale of a megabillionaire and his wonder drug, a definitive history of the Yakuza and—oh, hello!—an account of the device that has shaped centuries. See our full list:"
+    "Our suggestions include a tale of a megabillionaire and his wonder drug, a definitive history of the Yakuza and—oh, hello!—an account of the device that has shaped centuries. See our full list:",
+    "How wonderful are these College Football Playoff games!?!?Congratulations to both Notre Dame and Iowa on an exciting matchup today. Big congrats to the Fighting Irish on the win."
   ]
 }
