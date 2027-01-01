@@ -1,9 +1,5 @@
 {
   "status_ids": [
-    "2131448634575376877",
-    "2131449589182140924",
-    "2131430073182134451",
-    "2131385105595720013",
     "2131443933590823187",
     "2131448636068557121",
     "2131452179294593181",
@@ -2999,17 +2995,13 @@
     "2138791701322080523",
     "2138765100483829883",
     "2138791554437292162",
-    "2138676169654309212"
+    "2138676169654309212",
+    "2138733951380246949",
+    "2138745940798251317",
+    "2138749075474284926",
+    "2138764834250375257"
   ],
   "title_hashes": [
-    "cc27c16eb510059d",
-    "3984fef03cbd3c7a",
-    "af71e1559f2aad29",
-    "8d35e3887062c3d4",
-    "730431ae147a296d",
-    "14360d374c52a6da",
-    "318f8b5381a06774",
-    "964b43f21d84b090",
     "fa63058a365a2bb0",
     "def20171f9f39612",
     "3344364b00361cf4",
@@ -6001,13 +5993,17 @@
     "00e84539a5b8df5e",
     "18499e162717fb6c",
     "96ae1ee3e71d8d40",
-    "6cedf56c45fa0f68"
+    "6cedf56c45fa0f68",
+    "43c4033f26dcb5d1",
+    "d38cc6082b8ff701",
+    "dd6234b320ee4168",
+    "33b2cd3791710738",
+    "e5d3644537f81607",
+    "0b0c2bcc24612f2b",
+    "e5b4c463a77235eb",
+    "0016a4884bf74c31"
   ],
   "recent_titles": [
-    "US consumer spending is being materially inflated by rising prices: US Personal Consumption Expenditures (PCE) increased +53.2% since December 2019, to a record $22.6 trillion in November.",
-    "Will be at CES next week. Stay tuned for end-to-end coverage! And do ping if we should meet.",
-    "These takes are all absolutely spot on. Spot on.",
-    "BREAKING: President Trump has signed legislation banning Chinese cars from the US through at least 2042, per Reuters.",
     "Most people still don’t realize that Grok @Bot can both save and earn you money. A friend of mine had Bot call him to cancel a gym membership to see what it was like and Bot was relentless 😂",
     "Special Power On Podcast filmed at CES next week, and the newsletter is back in action starting Sunday Jan. 10.",
     "1Q27 #MLCC contract prices range from flat to up over 30% QoQ by supplier. Amid AI-grade shortages, how are the top two managing ODM allocations instead of raising prices? 💡More analysis from #TrendForce: 🔗",
@@ -6153,6 +6149,10 @@
     "We’ve passed 7.5T tokens consumed on Perplexity Mac / Windows / CLI since the launch of Perplexity for Engineering in 14 days.",
     "They're not talking. For all I know, they're using world models 😅",
     "I mean Jensen Huang of $NVDA said \"we've achieved AGI.\" Maybe 27 is just a whole different level of AGI acceleration?",
-    "The US was hugely protectionist and anti-immigration in the years preceding the Great Depression."
+    "The US was hugely protectionist and anti-immigration in the years preceding the Great Depression.",
+    "What? You get *paid* a stipend (at least in PhD programs that are worth doing) during the 9 months of the academic year. In the remaining 3 months, you can do internships and get paid more.",
+    "Lessons: - understanding and manipulating the world of symbols is easier than you think. - understanding and manipulating the real world is harder than you think.",
+    "Dude, we're talking 1988 to 1995. Bell Labs still exists but is a very different place nowadays. It was moved from AT&T to Lucent, to Alcatel, and now Nokia.",
+    "You're an idiot. Even for a stochastic parrot."
   ]
 }
