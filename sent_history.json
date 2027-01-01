@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131562604263014586",
     "2131563586795483634",
     "2131564147037114842",
     "2131547253709873288",
@@ -2999,11 +2998,10 @@
     "2139046241916920189",
     "2139044098577224070",
     "2139045829520642474",
-    "2139038853964898350"
+    "2139038853964898350",
+    "2139054172116840614"
   ],
   "title_hashes": [
-    "5f808b0e48c66c2c",
-    "6d6d8d85bfec087d",
     "0c1572f483c5c2af",
     "240e7043eff7f08a",
     "6704f5840012e84f",
@@ -6001,10 +5999,11 @@
     "450a1464a5dd2a5d",
     "dfb6b5b827ed03ae",
     "c82d8147e445620e",
-    "18cc928ea0d8daa6"
+    "18cc928ea0d8daa6",
+    "a3b3eaca2a448228",
+    "8eb1fcc0479f3892"
   ],
   "recent_titles": [
-    "The FCC just approved Nvidia-backed startup Starcloud to operate up to 88,000 data center satellites in space. Each one is planned to carry at least 72 $NVDA AI chips.",
     "Shortages are driving up 1.6T optical transceiver costs!",
     "Grok 5 feels underappreciated by the market. First time Elon has said that any version of Grok is “exceeding all publicly released frontier models” on their proprietary, internal engineering benchmarks and continuing to improve.",
     "Amazon will launch 24 more Amazon Leo internet satellites on a SpaceX Falcon 9 rocket on January 7. It's the 5th of 13 SpaceX launches Amazon has booked. $AMZN has over 450 satellites in orbit & needs 3,232 up by July 2029.",
@@ -6153,6 +6152,7 @@
     "This is the first decline in DRAM contract prices since January 2025 (24 months) \"The average fixed contract price for DDR5 16Gb (2Gx8) chips, which DRAM makers supply to memory module companies, was $46, down 9.8% from $51 the previous month.\"",
     "One New Year’s resolution we can get behind: build yourself some help with those big 2027 plans. 💪 AMD Ryzen AI Halo packs big local AI into a compact, full x86 PC. Power-on to tokens in minutes, then create your own AI agents to lend a hand.",
     "Everything is Code. Every single frame here is rendered by Perplexity Computer, using Vulkan path tracer, NVIDIA Warp and MuJoCo. Music in Python.",
-    "- No LLM was used in the making of this video. - YATYNS: yet another thing Yann never said."
+    "- No LLM was used in the making of this video. - YATYNS: yet another thing Yann never said.",
+    "Indeed, credit where it’s due. Convolutional blocks are extremely efficient for the initial semantic video compression steps. Thereafter, a series of small transformers with extremely high intelligence density are needed."
   ]
 }
