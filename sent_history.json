@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2131435632299778108",
-    "2131437322080071765",
     "2131419293325865078",
     "2131140028567015922",
     "2131447309376589941",
@@ -2999,12 +2997,11 @@
     "2138782786437665144",
     "2138785323576611166",
     "2138786369161793758",
-    "2138779418080534792"
+    "2138779418080534792",
+    "2138790650787061889",
+    "2138791546082505005"
   ],
   "title_hashes": [
-    "d3329959b731a0b1",
-    "6e0973de9b9671fe",
-    "e01cc589887b72a2",
     "b2a724b7fb8dc411",
     "d165724de900d33b",
     "a06b976e8275215d",
@@ -6001,11 +5998,12 @@
     "e1ed865ea1c45cac",
     "9e0082051fc0e4aa",
     "5d0e48ed75c5abbd",
-    "71d69bfd9d023773"
+    "71d69bfd9d023773",
+    "431878927ab07ed7",
+    "d5c4a9f356f2b3a5",
+    "e15d798655fd231e"
   ],
   "recent_titles": [
-    "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. Makes sense to call it Grok 5.",
-    "Anthropic CEO Dario Amodei now supports a law to limit AI labs' computing power until they prove they can keep hackers out. He says hackers didn't get into Anthropic this week but luck can play a big part.",
     "The US will arm the trucks that carry its nuclear material with anti-drone lasers for the first time, the WSJ reports. Kratos will supply them. They can cut a drone in half from miles away.",
     "Elon Musk says SpaceX's new AI model will be called Grok 5. It was expected to be Grok 4.8. Musk says it beats every top AI model available to the public on some real engineering tests at Tesla & SpaceX.",
     "Three new tech laws start in California on Friday: 1) Big companies have to let customers talk to a real person instead of a chatbot 2) Social media apps have to turn off endless scrolling & autoplay for kids under 16 3) Lawyers have to tell the court when they us",
@@ -6153,6 +6151,8 @@
     "The S&P 500's best & worst stocks of 2026 Best: Moderna $MRNA: +765% Okta: +188% Dell: +184% Sandisk: +182% Palo Alto: +179% Worst: FICO: -65% FIS: -64% Intuit: -58% Coinbase: -58% Reddit: -54%",
     "BREAKING: President Trump announces he has signed an order implementing the Communist Control Act of 1954.",
     "How every S&P 500 sector did in 2026: Energy: +40% Healthcare: +16% Tech: +13% Consumer staples: +13% Real estate: +8% Materials: +8% Industrials: +7% Financials: flat Utilities: flat Consumer discretionary: -2% Communication: -3%",
-    "Watch this! CHRONOVISOR — go in cold, turn out the lights, press play, read about it after. 10/10, I highly recommend."
+    "Watch this! CHRONOVISOR — go in cold, turn out the lights, press play, read about it after. 10/10, I highly recommend.",
+    "An important benchmark",
+    "This has banger game potential. We will keep working on it, make it multiplayer and all the NPCs will be like talking to real people! There will also be a lot of humor in the style of Mike Judge’s Silicon Valley."
   ]
 }
