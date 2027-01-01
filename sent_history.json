@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2131451835529752822",
-    "2131438777344163925",
     "2131455876569420038",
     "2131453506611785922",
     "2131456947669069896",
@@ -2999,13 +2997,11 @@
     "2138764834250375257",
     "2138742876133568988",
     "2138749815135645864",
-    "2138764347618865431"
+    "2138764347618865431",
+    "2138675350464811275",
+    "2138809191699460410"
   ],
   "title_hashes": [
-    "9371d8a80b527938",
-    "3234bf4664d5b8f1",
-    "6a8b55d1b4ed4f07",
-    "e1fd991a339cd3e6",
     "f3a425943c190922",
     "839d254e39bfc1e5",
     "194b00ff003ad47e",
@@ -6001,11 +5997,13 @@
     "83f2233d4b7f7315",
     "0f4b9a1449dcefed",
     "dcd74920e96d2e4f",
-    "ecbdbd069069e9ca"
+    "ecbdbd069069e9ca",
+    "96938b144bcfff54",
+    "bac2319fa0456750",
+    "77bb3d222faf6a0d",
+    "744dd4e7adb6093a"
   ],
   "recent_titles": [
-    "Cybercab is a gamechanger",
-    "I asked Google’s Gemini AI for some New Year’s resolutions. This one is a beauty: “Hedge the emotional tail risk of your sports portfolio. Supporting QPR, the Jets, and the Mets requires an industrial-grade tolerance for volatility and sudden stops.",
     "Boston startup Teradar has signed a $20 million Army contract to use its sensors to detect drone swarms, CEO Matthew Carey told The Information.",
     "#TrendForce believes that Samsung has the flexibility to allocate capacity between #DRAM and #NAND Flash, while #SKhynix has little room left to expand in South Korea.",
     "Computer created a two-minute sci-fi film in Unreal Engine 5.9 about an astronaut who lands on an alien planet and discovers that a mountain is actually a living giant.",
@@ -6153,6 +6151,8 @@
     "You're an idiot. Even for a stochastic parrot.",
     "Actually, research and engineering/development were completely separate organizations at Bell Labs. In the late 1980s, all of Bell Labs had about 20,000 employees, while research, known as Area 11, had about 1200.",
     "Nope. I was in Holmdel, in the Electronics division (BL113). No Turing laureates there, only Nobel laureates: Arno Penzias, Bob Wilson, Steve Chu, Arthur Ashkin.",
-    "Actually, I think there will be more scientists than ever."
+    "Actually, I think there will be more scientists than ever.",
+    "But throwing away unpredictable information is actually a Good Thing. Unpredictable information is useless noise.",
+    "Every child a shareholder 🇺🇸 We’re ending 2026 with 70 million 530A Trump Accounts automatically opened and 15 million+ already claimed."
   ]
 }
