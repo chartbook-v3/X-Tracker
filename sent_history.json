@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131606595498893821",
     "2131610620483228027",
     "2131609238266958286",
     "2131616103574966279",
@@ -2999,11 +2998,10 @@
     "2139122020264849835",
     "2139127028351709409",
     "2139127433043341772",
-    "2139128308436791695"
+    "2139128308436791695",
+    "2139129937688748416"
   ],
   "title_hashes": [
-    "fd081bf58f41576f",
-    "37972bc0b74a6623",
     "43bd02717e90c081",
     "46755dfb8731a99f",
     "56ea080c27864864",
@@ -6001,10 +5999,11 @@
     "1a686099b2809e8a",
     "fc35b14c3efcad23",
     "eeca594cbf06e3b7",
-    "27b02695fe2eb0fc"
+    "27b02695fe2eb0fc",
+    "a0f382b8edad2042",
+    "f7104d24297c20bc"
   ],
   "recent_titles": [
-    "You have to pick your advisor well. There are good ones and bad ones. Some of it depends on the type of funding they get.",
     "Will ask team to look into it. Cc @dnlkwk @jeffgrimes9",
     "Also important to realize that this model has had minimal RL relative to competitors so checkpoints should continue improving at a fast pace for quite some time. Just seems like a really strong base pre-train.",
     "Really impressive and so awesome for open-source to have multiple strong American models with River-1, Ergo, Inkling, Beam and super curious to see the new Nemotron when it drops.",
@@ -6153,6 +6152,7 @@
     "Some themes from @TheCircuitOG from 2026. Some highlight takes as well where we were early, right, wrong ish.. Etc.",
     "BREAKING: The US Military is moving offensive military equipment into place for a potential second round of strikes in Cuba, pending President Trump’s approval, per WSJ.",
     "Grok 5 Beta now expanding from 1k to 10k users. We appreciate all the critical feedback! Bug fixes are landing many times per day.",
-    "Bitcoin's 4-year cycle lives on, with another big down year in 2026 (-44%). The returns in the year following the prior three major declines: +35% (2015), +95% (2019), and +156% (2023). Will history rhyme again in 2027?"
+    "Bitcoin's 4-year cycle lives on, with another big down year in 2026 (-44%). The returns in the year following the prior three major declines: +35% (2015), +95% (2019), and +156% (2023). Will history rhyme again in 2027?",
+    "BREAKING: Iranian state media reports multiple explosions in Iran’s capital, Tehran. The explosions come just minutes after reports emerged that President Trump was considering authorizing renewed military strikes against Iran."
   ]
 }
