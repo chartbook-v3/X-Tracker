@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131554401815089555",
     "2131562604263014586",
     "2131563586795483634",
     "2131564147037114842",
@@ -2999,11 +2998,10 @@
     "2139035348256842113",
     "2139046241916920189",
     "2139044098577224070",
-    "2139045829520642474"
+    "2139045829520642474",
+    "2139038853964898350"
   ],
   "title_hashes": [
-    "657ed4ed970080bd",
-    "3d8f4343248998e2",
     "5f808b0e48c66c2c",
     "6d6d8d85bfec087d",
     "0c1572f483c5c2af",
@@ -6001,10 +5999,11 @@
     "8f256af2b0bba81b",
     "124e3529daa205a7",
     "450a1464a5dd2a5d",
-    "dfb6b5b827ed03ae"
+    "dfb6b5b827ed03ae",
+    "c82d8147e445620e",
+    "18cc928ea0d8daa6"
   ],
   "recent_titles": [
-    "Tesla just unveiled Optimus Gen 3 and says everything the $TSLA humanoid robots do in the video is autonomous, with no human controlling them.",
     "The FCC just approved Nvidia-backed startup Starcloud to operate up to 88,000 data center satellites in space. Each one is planned to carry at least 72 $NVDA AI chips.",
     "Shortages are driving up 1.6T optical transceiver costs!",
     "Grok 5 feels underappreciated by the market. First time Elon has said that any version of Grok is “exceeding all publicly released frontier models” on their proprietary, internal engineering benchmarks and continuing to improve.",
@@ -6153,6 +6152,7 @@
     "Because all my posts are actually retweeted replies targeted at my followers and haters.",
     "This is the first decline in DRAM contract prices since January 2025 (24 months) \"The average fixed contract price for DDR5 16Gb (2Gx8) chips, which DRAM makers supply to memory module companies, was $46, down 9.8% from $51 the previous month.\"",
     "One New Year’s resolution we can get behind: build yourself some help with those big 2027 plans. 💪 AMD Ryzen AI Halo packs big local AI into a compact, full x86 PC. Power-on to tokens in minutes, then create your own AI agents to lend a hand.",
-    "Everything is Code. Every single frame here is rendered by Perplexity Computer, using Vulkan path tracer, NVIDIA Warp and MuJoCo. Music in Python."
+    "Everything is Code. Every single frame here is rendered by Perplexity Computer, using Vulkan path tracer, NVIDIA Warp and MuJoCo. Music in Python.",
+    "- No LLM was used in the making of this video. - YATYNS: yet another thing Yann never said."
   ]
 }
