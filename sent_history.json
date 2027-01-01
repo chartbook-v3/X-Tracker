@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2131583150673322473",
-    "2131570395572842785",
     "2131571309171892593",
     "2131571798068371678",
     "2131587244045877295",
@@ -2999,11 +2997,11 @@
     "2139065083338609039",
     "2138999991318311102",
     "2139069662910439508",
-    "2139080970523562344"
+    "2139080970523562344",
+    "2139075108400726159",
+    "2139085798461042874"
   ],
   "title_hashes": [
-    "09f30ff13524ed5f",
-    "8dca64dc08037f56",
     "886fb9143789dd3d",
     "c949d6d11eaea662",
     "149b7d4e6f66eee9",
@@ -6001,11 +5999,11 @@
     "44d9116c9ba62eba",
     "5ca6562ca751e06c",
     "ebb87fdbdb229304",
-    "e981a96ee1ee0bdd"
+    "e981a96ee1ee0bdd",
+    "e4a144fd377e54f9",
+    "a8834cd0dd1c9383"
   ],
   "recent_titles": [
-    "Virginia just declared a state of EMERGENCY over cyberattacks & is activating its National Guard.",
-    "We’re expanding our holiday credits to code with Perplexity. You can connect your GitHub account (should be 90+ days active) and get up to 5000 credits to code with Perplexity Computer. Enjoy!",
     "TRUMP'S DEADLINE TO DOUBLE TARIFFS ON CANADIAN 🇨🇦 CARS TO 50% IS MIDNIGHT TONIGHT & THERE'S STILL NO DEAL, PER THE FT",
     "Incredible technical accomplishment by @ibab and River AI team. We’re going to start post training on this model shortly and roll it onto Perplexity Computer.",
     "S&P 500 targets for the end of 2027: 9,000: Deutsche Bank 8,900: UBS & Fundstrat 8,700: Goldman, Morgan Stanley & Barclays 8,550: Oppenheimer 8,500: HSBC & Société Générale 8,400: Seaport 8,325: Canaccord 8,300: Citi 8,200: Wells Fargo & Jefferies",
@@ -6153,6 +6151,8 @@
     "Critical feedback is much appreciated",
     "Databricks eval:",
     "The legacy media always writes stories when I’m late, but almost never when I am early.",
-    "Japan's IPO market activity is materially slowing: The number of IPOs in Japan fell -10 YoY in 2026, to 56, its lowest annual reading since 2013. Since 2021, the number of IPOs in Japan has more than halved."
+    "Japan's IPO market activity is materially slowing: The number of IPOs in Japan fell -10 YoY in 2026, to 56, its lowest annual reading since 2013. Since 2021, the number of IPOs in Japan has more than halved.",
+    "True, amazing intelligence improvement from the SFT team",
+    "Although action is taken every ~55ms, Optimus latency for vision processing is ~110ms, as the neural net processing is pipelined from AI4 SoCA to SoCB"
   ]
 }
