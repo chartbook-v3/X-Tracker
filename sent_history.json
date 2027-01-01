@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2131509347549426058",
-    "2131538005672481191",
     "2131468800231088159",
     "2131545961357005059",
     "2131546209353634026",
@@ -2999,10 +2997,11 @@
     "2139036354637955386",
     "2139037345634472127",
     "2139025859918877077",
-    "2139032942047318245"
+    "2139032942047318245",
+    "2139008066280399215",
+    "2139026456386707932"
   ],
   "title_hashes": [
-    "e80c68c46ffcfe88",
     "cf5a324b3b4355af",
     "a13512b5d5f73b54",
     "f93d4823969a15d7",
@@ -6001,10 +6000,10 @@
     "bea400b08d3705a2",
     "395c57f61325cdc8",
     "59ad99af17a8aa08",
-    "203e360374358aba"
+    "203e360374358aba",
+    "28f60b3e53378478"
   ],
   "recent_titles": [
-    "Trump signed an air safety law that will require US passenger planes to carry tech showing pilots the aircraft around them by the end of 2031.",
     "Trump demanding partial government ownership of large companies is definitely 1970-style socialism. There are good sides to European-style social democracy, but the US always seems to implement the worst sides (which Europe abandon ed decades ago)",
     "I've known dozens of people with stories like yours.",
     "Yes, the predictor forces the representation to only contain predictable information. Think of it as a regularizer. But the previous layers can actually represent more.",
@@ -6153,6 +6152,7 @@
     "Only by rigorously pursuing the truth can you understand the Universe",
     "Far more beautiful and complex audio coming soon",
     "Yes. @GuillaumeLample was leading a group working on AI for mathematics. They developed pretty cool tree search methods for proofs which, I suspect, inspired Anthropic and OpenAI.",
-    "What you’re saying is partly correct, in that no large model could run with low enough power and latency to control a robot in real-time."
+    "What you’re saying is partly correct, in that no large model could run with low enough power and latency to control a robot in real-time.",
+    "Meta is back into robotics now, with the recent acquisition of the startup of my NYU colleague @LerrelPinto ."
   ]
 }
