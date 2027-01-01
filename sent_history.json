@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131644752919675278",
     "2131656444990640444",
     "2131659239881850988",
     "2131652297524658570",
@@ -2999,11 +2998,10 @@
     "2139130809181254001",
     "2139130911723765907",
     "2139131781957730318",
-    "2139135009378230724"
+    "2139135009378230724",
+    "2139136610398568715"
   ],
   "title_hashes": [
-    "2bc28df49a927130",
-    "cfa49b571dfc21d8",
     "9ecd15f6647342c1",
     "6844a5f59b736b49",
     "040981ab72ae28e8",
@@ -6001,10 +5999,11 @@
     "f7104d24297c20bc",
     "b8f04f99ebe56488",
     "0ca70e38d3558752",
-    "e72ed9a098551b34"
+    "e72ed9a098551b34",
+    "cad7d9177cccef8f",
+    "24e442d7e673ea78"
   ],
   "recent_titles": [
-    "A 2027 prediction 🔮 Google needs to play catchup in the race to develop AI agents. It could solve its problem fast by acquiring Instinct. Read more:",
     "Not some empty bravado. The numbers from third party evals are there to support the claim",
     "38 highlights from everything we shipped in 2026 what should we ship in 2027?",
     "To kick off 2027, we’re doing 50% off your first month in our Discord. We’ve got a great community of traders and investors, with our core members sharing their trade journals, research and market commentary.",
@@ -6153,6 +6152,7 @@
     "BREAKING: Iranian state media reports multiple explosions in Iran’s capital, Tehran. The explosions come just minutes after reports emerged that President Trump was considering authorizing renewed military strikes against Iran.",
     "Great work by the Tesla Supercharger team!",
     "BREAKING: Bitcoin falls toward $47,000 and Ethereum drops below $1,550 amid reports of major airstrikes on Iran’s capital, Tehran.",
-    "Good advice re Grok 5"
+    "Good advice re Grok 5",
+    "BREAKING: The US and Israel attempted to assassinate Iran's Supreme Leader Mojtaba Khamenei in airstrikes conducted minutes ago, per Axios. Israeli reports say Mojtaba Khamenei was in a building that was bombed in Mashhad, Iran."
   ]
 }
