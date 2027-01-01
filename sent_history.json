@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131419293325865078",
     "2131140028567015922",
     "2131447309376589941",
     "2131446747503477029",
@@ -2999,11 +2998,10 @@
     "2138786369161793758",
     "2138779418080534792",
     "2138790650787061889",
-    "2138791546082505005"
+    "2138791546082505005",
+    "2138791701322080523"
   ],
   "title_hashes": [
-    "b2a724b7fb8dc411",
-    "d165724de900d33b",
     "a06b976e8275215d",
     "df692f7d0e9d16e6",
     "7e40fbe8ecf2e382",
@@ -6001,10 +5999,11 @@
     "71d69bfd9d023773",
     "431878927ab07ed7",
     "d5c4a9f356f2b3a5",
-    "e15d798655fd231e"
+    "e15d798655fd231e",
+    "75108afcdeef84b4",
+    "cf0184cc92ef546c"
   ],
   "recent_titles": [
-    "The US will arm the trucks that carry its nuclear material with anti-drone lasers for the first time, the WSJ reports. Kratos will supply them. They can cut a drone in half from miles away.",
     "Elon Musk says SpaceX's new AI model will be called Grok 5. It was expected to be Grok 4.8. Musk says it beats every top AI model available to the public on some real engineering tests at Tesla & SpaceX.",
     "Three new tech laws start in California on Friday: 1) Big companies have to let customers talk to a real person instead of a chatbot 2) Social media apps have to turn off endless scrolling & autoplay for kids under 16 3) Lawyers have to tell the court when they us",
     "5T. Code with Astra 6.3, Opus 5.6, Neon, DeepSeek on Perplexity.",
@@ -6153,6 +6152,7 @@
     "How every S&P 500 sector did in 2026: Energy: +40% Healthcare: +16% Tech: +13% Consumer staples: +13% Real estate: +8% Materials: +8% Industrials: +7% Financials: flat Utilities: flat Consumer discretionary: -2% Communication: -3%",
     "Watch this! CHRONOVISOR — go in cold, turn out the lights, press play, read about it after. 10/10, I highly recommend.",
     "An important benchmark",
-    "This has banger game potential. We will keep working on it, make it multiplayer and all the NPCs will be like talking to real people! There will also be a lot of humor in the style of Mike Judge’s Silicon Valley."
+    "This has banger game potential. We will keep working on it, make it multiplayer and all the NPCs will be like talking to real people! There will also be a lot of humor in the style of Mike Judge’s Silicon Valley.",
+    "We’ve passed 7.5T tokens consumed on Perplexity Mac / Windows / CLI since the launch of Perplexity for Engineering in 14 days."
   ]
 }
