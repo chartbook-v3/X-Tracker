@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131479151567843480",
     "2131479599213351401",
     "2131471744556802165",
     "2131478217202823298",
@@ -2999,10 +2998,10 @@
     "2138886923020054718",
     "2138893070368436303",
     "2138891172365865168",
-    "2138890744123277469"
+    "2138890744123277469",
+    "2138899035448611061"
   ],
   "title_hashes": [
-    "1819969cccc11387",
     "b5ff4bb2045030e4",
     "18cd70e176fd7b65",
     "c1a30e57509f4ce8",
@@ -6001,10 +6000,10 @@
     "4af289b9fc63aff8",
     "e8d87b18b16db5ff",
     "578c15470a5b5e95",
-    "29aae50eb555b619"
+    "29aae50eb555b619",
+    "7693b7df28c736ce"
   ],
   "recent_titles": [
-    "Two researchers at China's Tsinghua University used AI to design a real working AI chip in 3 days The AI cost them about $50. They used GPT-5.5 & Claude Opus 4.7 The chip is small & handles one piece of an AI model but it passed every test.",
     "CHINA'S 🇨🇳 BIGGEST FLASH MEMORY MAKER YMTC HAS ITS $4.9 BILLION IPO REVIEW PAUSED BY THE SHANGHAI EXCHANGE OVER EXPIRED FINANCIALS",
     "The US 30-year Treasury yield is on track to rise for a 12th straight day. That'd be its longest streak on record in data going back to 1977.",
     "Coherent $COHR signed a $601 million deal for a key AI material from China. It's paying $165 million in advance for 6-inch indium phosphide wafers for its plants in Europe. They go into the lasers that link AI servers.",
@@ -6153,6 +6152,7 @@
     "The NLL is not yet better than the 1.8T, but it’s absolutely trending there and will end up significantly better",
     "happy new year! our mission of ensuring that AGI benefits all of humanity feels more important than ever. i believe together we can create a much brighter future, and look forward to continue working towards this in 2027.",
     "Trained in BF16, running inference in MXFP8. Next big training run will be mostly in MXFP8 and hopefully inferring mostly in NVFP4.",
-    "According to Chinese semiconductor news outlet 集微网, Loongson is working with CXMT on HBM3E development."
+    "According to Chinese semiconductor news outlet 集微网, Loongson is working with CXMT on HBM3E development.",
+    "Happy 2027. This year will be a banger!"
   ]
 }
