@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131895221856202795",
     "2131848284692267205",
     "2131847936976031874",
     "2131906994483466744",
@@ -2999,11 +2998,10 @@
     "2139270478800011671",
     "2139275328711471614",
     "2139282290551476485",
-    "2139279052708200793"
+    "2139279052708200793",
+    "2139292168963670286"
   ],
   "title_hashes": [
-    "7dec633bdebcb891",
-    "f791df69d78964bb",
     "1199c72e693d48a9",
     "8f9401ab55fdcf74",
     "6771e074b7cbb94a",
@@ -6001,10 +5999,11 @@
     "3ef13a8febd5ff6a",
     "6d6222c9b2eedc5a",
     "752d2d7772534b9c",
-    "843224faa4357001"
+    "843224faa4357001",
+    "e71ae4862a1933f7",
+    "e725f8c996ff50c3"
   ],
   "recent_titles": [
-    "skydive frees you from the UI",
     "I can't predict where the market goes next year. But I know we're going to kill it. 301 MILLION views this year.",
     "Anthropic installs 2 different types of spyware on its users' devices Anthropic employee: \"Don’t believe the haters.\"",
     "2026 in tech, explained in three charts. See all 12 charts from Shane Burke and The Information staff:",
@@ -6153,6 +6152,7 @@
     "China's 🇨🇳 Intel rival Loongson just showed its new homegrown PC chip, the 3B6600, for the first time, made mostly with Chinese machines. Its chairman says it's at least as fast as Intel's 15th-gen chips & matches 7nm to 3nm chips despite older tech.",
     "US 🇺🇸 MILITARY SUSPENDS SECURITY SUPPORT FOR SHIPS CROSSING THE STRAIT OF HORMUZ & SAYS IT CAN'T GUARANTEE THEIR SAFETY: BLOOMBERG",
     "NOPE Nvidia will drop Super soon It will be a top-tier Flash model",
-    "HappyWan has been good for Alibaba's cloud revenue growth in December"
+    "HappyWan has been good for Alibaba's cloud revenue growth in December",
+    "Why Grok 5 Matters Even if Grok 5 fails commercially, SpaceX has already proven something pretty remarkable. More compute, especially at massive scale, buys you time."
   ]
 }
