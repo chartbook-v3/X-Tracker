@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131849062911705168",
     "2131920785006903591",
     "2131895221856202795",
     "2131848284692267205",
@@ -2999,11 +2998,10 @@
     "2139253750531228108",
     "2139265773290058021",
     "2139270478800011671",
-    "2139275328711471614"
+    "2139275328711471614",
+    "2139282290551476485"
   ],
   "title_hashes": [
-    "200e34eee557f5ce",
-    "ab875b55707140dd",
     "8a2d4d410d22f07f",
     "7dec633bdebcb891",
     "f791df69d78964bb",
@@ -6001,10 +5999,11 @@
     "195d931b1458ff49",
     "6b38f2f75b2141d2",
     "c041661401dfa752",
-    "3ef13a8febd5ff6a"
+    "3ef13a8febd5ff6a",
+    "6d6222c9b2eedc5a",
+    "752d2d7772534b9c"
   ],
   "recent_titles": [
-    "\"Shifting the center of gravity of AI competition toward inference, deployment, and applications.\" \"Leveraging China’s industrial breadth/depth and open-weight ecosystem to generate feedback from real world into model development to accelerate the latter.\" Th",
     "\"China would never agree to a pause\" They won't unless their AI capabilities are better or at least on par with the US",
     "skydive frees you from the UI",
     "I can't predict where the market goes next year. But I know we're going to kill it. 301 MILLION views this year.",
@@ -6153,6 +6152,7 @@
     "*SIRENS AT UK'S AKROTIRI BASE IN CYPRUS AS IRAN APPEARS TO WIDEN WAR BEYOND THE MIDDLE EAST 🇮🇷🇬🇧🇨🇾🇹🇷",
     "skydive as your chief of staff:",
     "China's 🇨🇳 Intel rival Loongson just showed its new homegrown PC chip, the 3B6600, for the first time, made mostly with Chinese machines. Its chairman says it's at least as fast as Intel's 15th-gen chips & matches 7nm to 3nm chips despite older tech.",
-    "US 🇺🇸 MILITARY SUSPENDS SECURITY SUPPORT FOR SHIPS CROSSING THE STRAIT OF HORMUZ & SAYS IT CAN'T GUARANTEE THEIR SAFETY: BLOOMBERG"
+    "US 🇺🇸 MILITARY SUSPENDS SECURITY SUPPORT FOR SHIPS CROSSING THE STRAIT OF HORMUZ & SAYS IT CAN'T GUARANTEE THEIR SAFETY: BLOOMBERG",
+    "NOPE Nvidia will drop Super soon It will be a top-tier Flash model"
   ]
 }
