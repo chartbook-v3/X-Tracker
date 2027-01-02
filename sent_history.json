@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2132196356337070190",
-    "2132194415288660478",
-    "2132199771121332442",
     "2132196662814892131",
     "2132195092957909002",
     "2132207177377210395",
@@ -2999,13 +2996,12 @@
     "2139274058898502069",
     "2139374322338914653",
     "2139375023001600049",
-    "2139375516922806696"
+    "2139375516922806696",
+    "2139285861225406764",
+    "2139310043946512518",
+    "2139376976049959118"
   ],
   "title_hashes": [
-    "dc37f474ad5bbc86",
-    "23a5e012ffa97492",
-    "0f1f87f0650a3ce2",
-    "b12500275c19cf2e",
     "04e54c65b0fafb7c",
     "58102e00bd6642b5",
     "d6131689733d0f8a",
@@ -6001,12 +5997,13 @@
     "6dcb5e6e92f0833c",
     "2cba4425800776cb",
     "f738653595ad00c8",
-    "6186675157535ab1"
+    "6186675157535ab1",
+    "1766df3a0df16d7c",
+    "976d38f2079d0159",
+    "54636a7ed6e84049",
+    "1c7794651eb25995"
   ],
   "recent_titles": [
-    "Samsung, SK Hynix to Skip NAND Capacity Expansion Next Year, Focus on Conversion Investment in AI High-Value Products. 📰 News Source:",
-    "Nice. - If the brains of those 2030 robots are built around a discrete-token LLMs, I'll say \"I was wrong\" - If they're based on world models, I'll say \"I was right\" - If they're based on JEPA and planning, I'll say \"I was so right 🤣 \" - if they're based on AMI Labs technolo",
-    "Only by rigorously pursuing the truth can you understand the Universe",
     "Far more beautiful and complex audio coming soon",
     "Yes. @GuillaumeLample was leading a group working on AI for mathematics. They developed pretty cool tree search methods for proofs which, I suspect, inspired Anthropic and OpenAI.",
     "What you’re saying is partly correct, in that no large model could run with low enough power and latency to control a robot in real-time.",
@@ -6153,6 +6150,9 @@
     "Well, the whole company was shady from the start",
     "SAUDI ARABIA 🇸🇦 CONFIRMS ITS RAS TANURA OIL REFINERY WAS JUST ATTACKED BY IRAN",
     "RUBIO: \"TRUMP GAVE IRAN EVERY CHANCE AT DIPLOMACY.\"",
-    "RUBIO: \"THE OBJECTIVE IS VICTORY. WIN, AND THEN BRING OUR PEOPLE BACK WHERE THEY BELONG.\""
+    "RUBIO: \"THE OBJECTIVE IS VICTORY. WIN, AND THEN BRING OUR PEOPLE BACK WHERE THEY BELONG.\"",
+    "Probably around DeepSeek v4.1F 1214/Kimi 3.2 Flash level",
+    "I'm aware of that. But it's very retarded. They need to be told when to stop rather than continue piling money",
+    "Hegseth says last night's attack on Iran 🇮🇷 has \"no modern comparison.\" Compared with the start of the war in February, the US 🇺🇸 used: • 2x the air power • 2x the sea power • 2x the surveillance & reconnaissance • 2.5x the aerial refueling • 70% more air def"
   ]
 }
