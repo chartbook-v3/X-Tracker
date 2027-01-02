@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2132037814913257755",
     "2132045073579643187",
     "2132046597387178193",
     "2132108971825664109",
@@ -2999,10 +2998,10 @@
     "2139319724102353375",
     "2139319734734917769",
     "2139324088682418496",
-    "2139000179277881752"
+    "2139000179277881752",
+    "2139330748486177215"
   ],
   "title_hashes": [
-    "353fae26348bbe64",
     "3c1a8bee2bdf07a4",
     "dfd1ae258c9aff2f",
     "58d65b55568a7d6d",
@@ -6001,10 +6000,10 @@
     "51e662eed72f50aa",
     "7b59537d9ade6f2f",
     "57e992dd991b5b4f",
-    "b3ec77c12099edcf"
+    "b3ec77c12099edcf",
+    "a277753725038b3f"
   ],
   "recent_titles": [
-    "According to Taiwanese media reports, there’s talk that shipments of NVIDIA’s Vera Rubin platform could be delayed again. This has raised concerns that Delta Electronics may have to take another inventory write-down in Q1 2027.",
     "The NLL is not yet better than the 1.8T, but it’s absolutely trending there and will end up significantly better",
     "happy new year! our mission of ensuring that AGI benefits all of humanity feels more important than ever. i believe together we can create a much brighter future, and look forward to continue working towards this in 2027.",
     "Trained in BF16, running inference in MXFP8. Next big training run will be mostly in MXFP8 and hopefully inferring mostly in NVFP4.",
@@ -6153,6 +6152,7 @@
     "The end/slowing down of Moore's Law was the best thing that happened to the semiconductor industry lol",
     "ISRAEL 🇮🇱 SAYS IT'S CARRYING OUT AN \"EXTENSIVE STRIKE\" ON NATANZ, IRAN'S 🇮🇷 LARGEST URANIUM ENRICHMENT SITE",
     "IRAN 🇮🇷 SAYS ITS NUCLEAR SITES AT NATANZ, FORDOW & ISFAHAN HAVE ALL BEEN ATTACKED SINCE LAST NIGHT, ALONG WITH 4 ENERGY PLANTS",
-    "Mercor eval:"
+    "Mercor eval:",
+    "Grok 5 takes things to a new level"
   ]
 }
