@@ -1,8 +1,5 @@
 {
   "status_ids": [
-    "2131869628229988478",
-    "2131877805571092747",
-    "2131886021113713028",
     "2131894639019925828",
     "2131808350023147666",
     "2131887857388433575",
@@ -2999,13 +2996,12 @@
     "2139205325861634074",
     "2139234109914546496",
     "2139235194909638946",
-    "2139233177432392147"
+    "2139233177432392147",
+    "2139236963710591482",
+    "2139238624369451462",
+    "2139244319139586285"
   ],
   "title_hashes": [
-    "f8a59c1907250f37",
-    "954f293056c0b48b",
-    "e8b3769839467163",
-    "a2857bf4990f4e27",
     "7a5a70eba42a75f3",
     "53b62a7029b60cdd",
     "c9fca3505229dae6",
@@ -6001,12 +5997,13 @@
     "bd30bcbba91385eb",
     "40d363c38e7ff43b",
     "92ae4c654917ebcd",
-    "cfa816bd20eeb289"
+    "cfa816bd20eeb289",
+    "92df922f7b4c4ad9",
+    "7f4e114f29350a50",
+    "ec053c3858d8faac",
+    "b9ac0ee26fa21968"
   ],
   "recent_titles": [
-    "Lessons: - understanding and manipulating the world of symbols is easier than you think. - understanding and manipulating the real world is harder than you think.",
-    "Dude, we're talking 1988 to 1995. Bell Labs still exists but is a very different place nowadays. It was moved from AT&T to Lucent, to Alcatel, and now Nokia.",
-    "You're an idiot. Even for a stochastic parrot.",
     "Actually, research and engineering/development were completely separate organizations at Bell Labs. In the late 1980s, all of Bell Labs had about 20,000 employees, while research, known as Area 11, had about 1200.",
     "Nope. I was in Holmdel, in the Electronics division (BL113). No Turing laureates there, only Nobel laureates: Arno Penzias, Bob Wilson, Steve Chu, Arthur Ashkin.",
     "Actually, I think there will be more scientists than ever.",
@@ -6153,6 +6150,9 @@
     "I like a good contrarian take.",
     "Iran 🇮🇷 is banning oil tankers from Gulf oil terminals starting at 8:30 AM ET today & says any terminal that ignores it \"will be a legitimate target.\" \"We will strike the loading points of the offending vessels,\" its Revolutionary Guards said.",
     "THE US 🇺🇸 AI CHIP BILL JUST BECAME LAW WITHOUT TRUMP'S SIGNATURE; CHINA 🇨🇳 HAS VOWED TO RETALIATE & IS CONSIDERING NEW LIMITS ON RARE EARTH EXPORTS - REUTERS",
-    "It’s a chunky boy. Not for everyday use."
+    "It’s a chunky boy. Not for everyday use.",
+    "Thanks for the feedback. Improvements are landing this week.",
+    "Grok Max now offers major intelligence gains, but they only show up in very complex tasks, like big games and simulations",
+    "*IRAN'S SECURITY CHIEF MOHSEN REZAEI SURVIVES US-ISRAELI ASSASSINATION ATTEMPT—WE WILL STRIKE ENEMY HARDER THAN HISTORY HAS SEEN🤯 Here’s his full speech in English in response to US-Israeli attack \"In the name of God, the"
   ]
 }
