@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131847936976031874",
     "2131906994483466744",
     "2131806588713496869",
     "2131881304958660754",
@@ -2999,11 +2998,10 @@
     "2139282290551476485",
     "2139279052708200793",
     "2139292168963670286",
-    "2139295158298653123"
+    "2139295158298653123",
+    "2139293969611948344"
   ],
   "title_hashes": [
-    "6771e074b7cbb94a",
-    "4bd574c130e445d3",
     "5a0b9223e3232529",
     "ac357251cb4d6bea",
     "5b92e2b0f01c9f4d",
@@ -6001,10 +5999,11 @@
     "e71ae4862a1933f7",
     "e725f8c996ff50c3",
     "701f96bb2de14501",
-    "2d1116017c18b803"
+    "2d1116017c18b803",
+    "01236381b70618a8",
+    "938956c6c3f2b0f6"
   ],
   "recent_titles": [
-    "Anthropic installs 2 different types of spyware on its users' devices Anthropic employee: \"Don’t believe the haters.\"",
     "2026 in tech, explained in three charts. See all 12 charts from Shane Burke and The Information staff:",
     "Computer built a first-person downhill cycling game set in Valparaíso, Chile, orchestrating a swarm of Astra 6.3 agents.",
     "More spyware",
@@ -6153,6 +6152,7 @@
     "NOPE Nvidia will drop Super soon It will be a top-tier Flash model",
     "HappyWan has been good for Alibaba's cloud revenue growth in December",
     "Why Grok 5 Matters Even if Grok 5 fails commercially, SpaceX has already proven something pretty remarkable. More compute, especially at massive scale, buys you time.",
-    "Given the initial remarks from US and Israeli officials and as we await President Trump’s press conference later today, yesterday’s attack on Iran appears unlikely to be a “one-and-done.” If this proves to be the case, it would translate into another round of multi-"
+    "Given the initial remarks from US and Israeli officials and as we await President Trump’s press conference later today, yesterday’s attack on Iran appears unlikely to be a “one-and-done.” If this proves to be the case, it would translate into another round of multi-",
+    "It's built on SMIC's 12nm node They have localized a lot of WFE on that node"
   ]
 }
