@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131804590106431526",
     "2131799584922103902",
     "2131810313263882598",
     "2131697432878837958",
@@ -2999,11 +2998,10 @@
     "2139053195477328141",
     "2139028816055971895",
     "2139159324597629390",
-    "2139138606086361128"
+    "2139138606086361128",
+    "2139030945529246183"
   ],
   "title_hashes": [
-    "0e254e08a654a8c1",
-    "d26857351d6289e6",
     "a028a06df34b574e",
     "1a16b0880391529b",
     "f68c441d1475a967",
@@ -6001,10 +5999,11 @@
     "e85475b39cdf908b",
     "e93addf3945e1285",
     "13d69673915dd6b7",
-    "a43980e54bbb973e"
+    "a43980e54bbb973e",
+    "27d409acd37b795f",
+    "cbd87d55f101cd4e"
   ],
   "recent_titles": [
-    "For the first time in 85 years, the S&P 500 fell every month from September through December.",
     "👀 So many cycles about to overlap at scale (while we remain capacity constrained in the semis supply chain). AI buildout + EVs + Physical AI (where content per robot will be more $$ than EVs). Why it's a buildout not a bubble.",
     "Check out the Grok Manhattan Project",
     "The S&P 500 closed out the year with negative returns in September (-0.5%), October (-0.9%), November (-3.1%), and December (-1.1%). Going back to the inception of the index in 1957, we've never seen 4 straight down months to end a year.",
@@ -6153,6 +6152,7 @@
     "The human brain's language interface consist of two small area in the left hemisphere: the Wernicke area (mostly understanding) and the Broca area (mostly production).",
     "VLA have pretty much been a failure.",
     "*IRAN SUPREME LEADER MOJTABA KHAMENEI AND PARLIAMENT SPEAKER GHALIBAF DEAD",
-    "Interesting IMO, disclosure deadline should be 1 week rather than 3 days As models become more sophisticated, identifying the root cause will require extensive forensic analysis. A 72-hour deadline puts too much pressure."
+    "Interesting IMO, disclosure deadline should be 1 week rather than 3 days As models become more sophisticated, identifying the root cause will require extensive forensic analysis. A 72-hour deadline puts too much pressure.",
+    "Any AI assistant can do that for you. But you should learn to read, instead of publicly exposing the fact that you can't while hiding behind an Anonymous Cowards handle."
   ]
 }
