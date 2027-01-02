@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131799742766035282",
     "2131804590106431526",
     "2131799584922103902",
     "2131810313263882598",
@@ -2999,11 +2998,10 @@
     "2139029345414869448",
     "2139053195477328141",
     "2139028816055971895",
-    "2139159324597629390"
+    "2139159324597629390",
+    "2139138606086361128"
   ],
   "title_hashes": [
-    "b7d77cdbe9fb9e2c",
-    "7020fef65bb34593",
     "0e254e08a654a8c1",
     "d26857351d6289e6",
     "a028a06df34b574e",
@@ -6001,10 +5999,11 @@
     "ede00e2c214bc5d9",
     "36eee0b646a4bb57",
     "e85475b39cdf908b",
-    "e93addf3945e1285"
+    "e93addf3945e1285",
+    "13d69673915dd6b7",
+    "a43980e54bbb973e"
   ],
   "recent_titles": [
-    "Really well done archive. Shane is super talented.",
     "For the first time in 85 years, the S&P 500 fell every month from September through December.",
     "👀 So many cycles about to overlap at scale (while we remain capacity constrained in the semis supply chain). AI buildout + EVs + Physical AI (where content per robot will be more $$ than EVs). Why it's a buildout not a bubble.",
     "Check out the Grok Manhattan Project",
@@ -6153,6 +6152,7 @@
     "Indeed. Particularly a robotics demo with zero technical details.",
     "The human brain's language interface consist of two small area in the left hemisphere: the Wernicke area (mostly understanding) and the Broca area (mostly production).",
     "VLA have pretty much been a failure.",
-    "*IRAN SUPREME LEADER MOJTABA KHAMENEI AND PARLIAMENT SPEAKER GHALIBAF DEAD"
+    "*IRAN SUPREME LEADER MOJTABA KHAMENEI AND PARLIAMENT SPEAKER GHALIBAF DEAD",
+    "Interesting IMO, disclosure deadline should be 1 week rather than 3 days As models become more sophisticated, identifying the root cause will require extensive forensic analysis. A 72-hour deadline puts too much pressure."
   ]
 }
