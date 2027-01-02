@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2131779058560106932",
-    "2131784643301249390",
     "2131787148231667930",
     "2131794295946686700",
     "2131796049769513259",
@@ -2999,13 +2997,11 @@
     "2139158134480412795",
     "2139030546042826837",
     "2139052539358171307",
-    "2139159153448824999"
+    "2139159153448824999",
+    "2139028365826793958",
+    "2139107508924895586"
   ],
   "title_hashes": [
-    "9b042868ab0105ee",
-    "0fd5e76685869dc0",
-    "2dae084efd03a46e",
-    "eb8c135aeb7e326a",
     "41043ff502fbff73",
     "396d93f71cbdd74b",
     "879f0f9188a6830b",
@@ -6001,11 +5997,13 @@
     "2399df999d80b2c2",
     "40ed3c742ea48957",
     "88b0024382c57fc4",
-    "ec6b799df6ba142b"
+    "ec6b799df6ba142b",
+    "fd107bf8f41bbf41",
+    "9b5b424d55293abb",
+    "0771b745cadc6a9c",
+    "0f4efe0ebce0b3f8"
   ],
   "recent_titles": [
-    "WHITE HOUSE SETS THE TARIFF ON CANADIAN 🇨🇦 CARS & SOME KEY CAR PARTS AT 35%, UP FROM 25% BUT BELOW THE 50% TRUMP HAD THREATENED FOR MIDNIGHT",
-    "UPDATE: THE WHITE HOUSE JUST REMOVED THE 35% TARIFF ON CANADIAN 🇨🇦 CARS FROM ITS ORDER MINUTES AFTER PUBLISHING IT.",
     "This is all based on the 1.8T looped foundation model, which will improve significantly with continued supplemental training and RL. Our 3.6T looped, which beats the 1.8T in every respect, is now 35% complete in training.",
     "That’s a wrap on 2026 for U.S. markets.",
     "Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so.",
@@ -6153,6 +6151,8 @@
     "BREAKING: The Israeli military says Israel is prepared for a \"prolonged, multi-front operation\" against Iran. Israeli Prime Minister Eisenkot says the coming days will be \"challenging.\"",
     "You're wrong. Mark is a very decent and reasonable guy.",
     "No. But the other way around, possibly.",
-    "BREAKING: US and Israeli strikes tonight targeted four top Iranian officials, including Parliament Speaker Mohammad Ghalibaf, per NYT. Ghalibaf has been a key figure in representing Iran in negotiations with the US."
+    "BREAKING: US and Israeli strikes tonight targeted four top Iranian officials, including Parliament Speaker Mohammad Ghalibaf, per NYT. Ghalibaf has been a key figure in representing Iran in negotiations with the US.",
+    "There is no question that LLM-like things would be a component, at least asa language interface. The central perception-planning-control architecture, not so much IMHO .",
+    "You win today's \"stupid shit people say about Yann\" award. Congratulations 👏"
   ]
 }
