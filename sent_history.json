@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2132102195025695041",
     "2132121602389094668",
     "2132124919362379890",
     "2132120214120907234",
@@ -2999,10 +2998,10 @@
     "2139330748486177215",
     "2139333550386315588",
     "2139335166283944207",
-    "2139333995527860708"
+    "2139333995527860708",
+    "2139338304206352697"
   ],
   "title_hashes": [
-    "58d65b55568a7d6d",
     "9ee14227b015c73d",
     "2abb40f4e6fb3157",
     "dbe09c8c857fb543",
@@ -6001,10 +6000,10 @@
     "b3ec77c12099edcf",
     "a277753725038b3f",
     "e315a0c8fb8c50c0",
-    "e483ed2ffa6775de"
+    "e483ed2ffa6775de",
+    "2f8a034458a3b3c6"
   ],
   "recent_titles": [
-    "Trained in BF16, running inference in MXFP8. Next big training run will be mostly in MXFP8 and hopefully inferring mostly in NVFP4.",
     "According to Chinese semiconductor news outlet 集微网, Loongson is working with CXMT on HBM3E development.",
     "Happy 2027. This year will be a banger!",
     "MAI Cyber 2. One of the strongest and most affordable Cyber defense models in the world.",
@@ -6153,6 +6152,7 @@
     "Mercor eval:",
     "Grok 5 takes things to a new level",
     "Grok 5 achieves #1 position on long, complex coding tasks",
-    "Grok 5 will improve if you push it further"
+    "Grok 5 will improve if you push it further",
+    "SAUDI ARABIA 🇸🇦 JUST ISSUED A DANGER ALERT FOR ITS OIL-RICH EASTERN REGION"
   ]
 }
