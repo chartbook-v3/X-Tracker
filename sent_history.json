@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2131849074995274125",
-    "2131841011785810172",
     "2131837838727467199",
     "2131850007171244512",
     "2131841253012570436",
@@ -2999,12 +2997,11 @@
     "2139193053357445463",
     "2139170912968823140",
     "2139206498161168474",
-    "2139206690901733789"
+    "2139206690901733789",
+    "2139167609203675504",
+    "2139206232913121784"
   ],
   "title_hashes": [
-    "bd7547692424e146",
-    "4958d5759165f0ff",
-    "06c38c9d27ef4666",
     "23c76ea0a321bce0",
     "92894141cc0e483a",
     "67343bcdadcade1b",
@@ -6001,11 +5998,12 @@
     "397e03fd6300433c",
     "4994eb2203f3178b",
     "c4497ac90a42c80a",
-    "d1bcf8bdf369e90b"
+    "d1bcf8bdf369e90b",
+    "2b985ba3774d33a5",
+    "71c65c440510d831",
+    "f653cabef541dab6"
   ],
   "recent_titles": [
-    "An important benchmark",
-    "This has banger game potential. We will keep working on it, make it multiplayer and all the NPCs will be like talking to real people! There will also be a lot of humor in the style of Mike Judge’s Silicon Valley.",
     "We’ve passed 7.5T tokens consumed on Perplexity Mac / Windows / CLI since the launch of Perplexity for Engineering in 14 days.",
     "They're not talking. For all I know, they're using world models 😅",
     "I mean Jensen Huang of $NVDA said \"we've achieved AGI.\" Maybe 27 is just a whole different level of AGI acceleration?",
@@ -6153,6 +6151,8 @@
     "*IRAN'S MILITARY WARNS US, ISRAEL: 'DEVASTATING BLOWS' COMING IN THE REGION AND BEYOND IN THE COMING WEEKS🇺🇸🇮🇷🇮🇱 *IRAN'S ARMED FORCES VOW 'HISTORIC AND UNFORGETTABLE LESSON' AGAINST US, ISRAEL, 'EVEN BE",
     "Our full report detailing the efficiency thesis to compliment this point here.",
     "5 Gulf countries with US 🇺🇸 bases faced attacks or missile threats tonight: 🇸🇦 Saudi Arabia: shot down 5 Iranian missiles 🇧🇭 Bahrain: intercepted Iranian air attacks 🇶🇦 Qatar: intercepted attacks, no damage 🇰🇼 Kuwait: defended against missiles 🇦🇪 UAE: det",
-    "BREAKING: Iran's Speaker of the Parliament Ghalibaf posts on X hours after reports stated that the US and Israel targeted him in tonight's airstrikes."
+    "BREAKING: Iran's Speaker of the Parliament Ghalibaf posts on X hours after reports stated that the US and Israel targeted him in tonight's airstrikes.",
+    "Our model similarly had estimated FCF to be positive in 2028/29. Good note from Cembelest.",
+    "Wow the White House releases declassified documents on why it attacked Iran tonight:"
   ]
 }
