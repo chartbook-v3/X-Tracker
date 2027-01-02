@@ -1,7 +1,5 @@
 {
   "status_ids": [
-    "2132045073579643187",
-    "2132046597387178193",
     "2132108971825664109",
     "2132102195025695041",
     "2132121602389094668",
@@ -2999,10 +2997,11 @@
     "2139319734734917769",
     "2139324088682418496",
     "2139000179277881752",
-    "2139330748486177215"
+    "2139330748486177215",
+    "2139333550386315588",
+    "2139335166283944207"
   ],
   "title_hashes": [
-    "3c1a8bee2bdf07a4",
     "dfd1ae258c9aff2f",
     "58d65b55568a7d6d",
     "9ee14227b015c73d",
@@ -6001,10 +6000,10 @@
     "7b59537d9ade6f2f",
     "57e992dd991b5b4f",
     "b3ec77c12099edcf",
-    "a277753725038b3f"
+    "a277753725038b3f",
+    "e315a0c8fb8c50c0"
   ],
   "recent_titles": [
-    "The NLL is not yet better than the 1.8T, but it’s absolutely trending there and will end up significantly better",
     "happy new year! our mission of ensuring that AGI benefits all of humanity feels more important than ever. i believe together we can create a much brighter future, and look forward to continue working towards this in 2027.",
     "Trained in BF16, running inference in MXFP8. Next big training run will be mostly in MXFP8 and hopefully inferring mostly in NVFP4.",
     "According to Chinese semiconductor news outlet 集微网, Loongson is working with CXMT on HBM3E development.",
@@ -6153,6 +6152,7 @@
     "ISRAEL 🇮🇱 SAYS IT'S CARRYING OUT AN \"EXTENSIVE STRIKE\" ON NATANZ, IRAN'S 🇮🇷 LARGEST URANIUM ENRICHMENT SITE",
     "IRAN 🇮🇷 SAYS ITS NUCLEAR SITES AT NATANZ, FORDOW & ISFAHAN HAVE ALL BEEN ATTACKED SINCE LAST NIGHT, ALONG WITH 4 ENERGY PLANTS",
     "Mercor eval:",
-    "Grok 5 takes things to a new level"
+    "Grok 5 takes things to a new level",
+    "Grok 5 achieves #1 position on long, complex coding tasks"
   ]
 }
