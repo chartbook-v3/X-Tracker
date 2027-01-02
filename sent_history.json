@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131796049769513259",
     "2131796001908465930",
     "2131799742766035282",
     "2131804590106431526",
@@ -2999,10 +2998,10 @@
     "2139028365826793958",
     "2139107508924895586",
     "2139029345414869448",
-    "2139053195477328141"
+    "2139053195477328141",
+    "2139028816055971895"
   ],
   "title_hashes": [
-    "879f0f9188a6830b",
     "15afb20200bf681c",
     "b7d77cdbe9fb9e2c",
     "7020fef65bb34593",
@@ -6001,10 +6000,10 @@
     "0771b745cadc6a9c",
     "0f4efe0ebce0b3f8",
     "ede00e2c214bc5d9",
-    "36eee0b646a4bb57"
+    "36eee0b646a4bb57",
+    "e85475b39cdf908b"
   ],
   "recent_titles": [
-    "Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so.",
     "The 30-Year Mortgage Rate in the US ends the year at 7.3%, its highest year-end level since 1999.",
     "Really well done archive. Shane is super talented.",
     "For the first time in 85 years, the S&P 500 fell every month from September through December.",
@@ -6153,6 +6152,7 @@
     "There is no question that LLM-like things would be a component, at least asa language interface. The central perception-planning-control architecture, not so much IMHO .",
     "You win today's \"stupid shit people say about Yann\" award. Congratulations 👏",
     "Indeed. Particularly a robotics demo with zero technical details.",
-    "The human brain's language interface consist of two small area in the left hemisphere: the Wernicke area (mostly understanding) and the Broca area (mostly production)."
+    "The human brain's language interface consist of two small area in the left hemisphere: the Wernicke area (mostly understanding) and the Broca area (mostly production).",
+    "VLA have pretty much been a failure."
   ]
 }
