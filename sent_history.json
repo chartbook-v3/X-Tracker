@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2131806588713496869",
     "2131881304958660754",
     "2131948237284311168",
     "2131984536808649158",
@@ -2999,11 +2998,10 @@
     "2139292168963670286",
     "2139295158298653123",
     "2139293969611948344",
-    "2139270432587129086"
+    "2139270432587129086",
+    "2139306503232442424"
   ],
   "title_hashes": [
-    "ac357251cb4d6bea",
-    "5b92e2b0f01c9f4d",
     "8421d25c93917f0c",
     "7127a229af285055",
     "29f1f88917d659f0",
@@ -6001,10 +5999,11 @@
     "2d1116017c18b803",
     "01236381b70618a8",
     "938956c6c3f2b0f6",
-    "176c840f23690f64"
+    "176c840f23690f64",
+    "d9682764517800e2",
+    "f331fb3c98357f1b"
   ],
   "recent_titles": [
-    "Computer built a first-person downhill cycling game set in Valparaíso, Chile, orchestrating a swarm of Astra 6.3 agents.",
     "More spyware",
     "Amazing no-brainer trade and a huge fleece in favor of GSW but some of these highlights are from Trump’s first term",
     "ANTHROPIC APOLOGIZES & ADMITS IT SENT CLAUDE USERS' CHAT TITLES TO A FRAUD DETECTION COMPANY FOR 2.5 YEARS It happened on every plan for people who used Claude on the web or in the desktop app from June 2024 to December 20",
@@ -6153,6 +6152,7 @@
     "Why Grok 5 Matters Even if Grok 5 fails commercially, SpaceX has already proven something pretty remarkable. More compute, especially at massive scale, buys you time.",
     "Given the initial remarks from US and Israeli officials and as we await President Trump’s press conference later today, yesterday’s attack on Iran appears unlikely to be a “one-and-done.” If this proves to be the case, it would translate into another round of multi-",
     "It's built on SMIC's 12nm node They have localized a lot of WFE on that node",
-    "Dreame scammers finally took the L"
+    "Dreame scammers finally took the L",
+    "Iran 🇮🇷 has decided to target oil terminals, ports & undersea internet infrastructure if the strikes on it continue, a senior Iranian official told Reuters. It would also step up attacks on ships & has warned some of its neighbors."
   ]
 }
