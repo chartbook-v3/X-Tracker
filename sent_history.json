@@ -1,9 +1,5 @@
 {
   "status_ids": [
-    "2132122228494147864",
-    "2132133039560110417",
-    "2132138463969280485",
-    "2132142721993204221",
     "2132148426779271315",
     "2132139231363666010",
     "2132138805264339393",
@@ -2999,16 +2995,13 @@
     "2139338304206352697",
     "2139338342093205698",
     "2139341009758683626",
-    "2139341806425047405"
+    "2139341806425047405",
+    "2139339287909085693",
+    "2139337138868990454",
+    "2139342966917578993",
+    "2139343113391055225"
   ],
   "title_hashes": [
-    "4d0891b661c8c559",
-    "3e4db7b520723d5e",
-    "9d4aec4297067332",
-    "15b66f3c072fb153",
-    "37914c2d29d3145b",
-    "c1c74446a46c23d3",
-    "44e14577e9786b82",
     "90c51bb855b15872",
     "5cb87e6d4b863dda",
     "48cc38ce25ac48d0",
@@ -6001,13 +5994,16 @@
     "2f8a034458a3b3c6",
     "65d8f07e395daa85",
     "87c45c83e97446bb",
-    "f59e73537963c689"
+    "f59e73537963c689",
+    "86ab5419f57666cb",
+    "6c3ef0cfcf111693",
+    "8e66c52efeddc08a",
+    "d6f02517aa4c1149",
+    "5b85ac526731c583",
+    "ab443a7f1c66ef19",
+    "678d4b9ec63f5e79"
   ],
   "recent_titles": [
-    "Happy New Year! It’s the best time ever to be curious and ambitious! Together, we shall build a future where AI empowers and brings the best in humanity.",
-    "XPeng delivered a record 60,252 vehicles in December, up 61% from a year ago. It's the third record month in a row. $XPEV finished 2026 with a record 454,897 deliveries, up 6% YoY.",
-    "According to Taiwanese media reports citing TrendForce’s December 31 report, PC makers’ DRAM inventories rose from 7–10 weeks of supply at the start of 4Q26 to 12–15 weeks in December as sales of notebooks and other consumer electronics slowed.",
-    "AI startup Plaud says a hacker got to some customers' recordings, transcripts & AI summaries. Plaud makes small AI recorders that take notes on your meetings & calls. It says over 3 million professionals use it.",
     "South Korea 🇰🇷 became the 4th country to top $1 trillion in annual exports, joining China, the U.S. and Germany. Exports rose 68% to $1.19T in 2026. Chip exports more than tripled to a record $534B on AI demand.",
     "A Chinese 🇨🇳 court just declared Evergrande's main property company BANKRUPT. Creditors say it owes them about $180 billion. It had $57 million in cash.",
     "Taiwan's 🇹🇼 president says Trump's descriptions of Taiwan aren't true & that TSMC's investment in the US 🇺🇸 is enough to prove that Taiwan is Taiwan & China is China.",
@@ -6153,6 +6149,10 @@
     "SAUDI ARABIA 🇸🇦 JUST ISSUED A DANGER ALERT FOR ITS OIL-RICH EASTERN REGION",
     "This Grok-made game works even in the browser of your phone!",
     "Grok 5 is the least benchmaxxed model",
-    "As I was saying"
+    "As I was saying",
+    "A tanker was hit by 2 unknown projectiles off Oman 🇴🇲 at 5 AM ET today, the UK's maritime agency says. All crew are safe. It was about 50 miles from Oman's Mina Al Fahal oil terminal.",
+    "Wall Street thinks Anthropic will do about $1 trillion in revenue by 2031. The stock is priced like they're lying and they’re lying. We just initiated on $ANT at Overweight with a $320 target.",
+    "IRAN 🇮🇷 WOULD BE RUN BY A SMALL GROUP OF SECURITY CHIEFS IF SUPREME LEADER MOJTABA KHAMENEI IS CONFIRMED DEAD, 3 SENIOR IRANIAN SOURCES TELL REUTERS",
+    "The privacy stuff is bad and I'm not defending it but very highly unlikely for big customers to leave because of that because they’re no replacement mainly. If big customers start leaving over it, we’re wrong on the stock."
   ]
 }
