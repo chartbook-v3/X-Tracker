@@ -1,6 +1,5 @@
 {
   "status_ids": [
-    "2132108971825664109",
     "2132102195025695041",
     "2132121602389094668",
     "2132124919362379890",
@@ -2999,10 +2998,10 @@
     "2139000179277881752",
     "2139330748486177215",
     "2139333550386315588",
-    "2139335166283944207"
+    "2139335166283944207",
+    "2139333995527860708"
   ],
   "title_hashes": [
-    "dfd1ae258c9aff2f",
     "58d65b55568a7d6d",
     "9ee14227b015c73d",
     "2abb40f4e6fb3157",
@@ -6001,10 +6000,10 @@
     "57e992dd991b5b4f",
     "b3ec77c12099edcf",
     "a277753725038b3f",
-    "e315a0c8fb8c50c0"
+    "e315a0c8fb8c50c0",
+    "e483ed2ffa6775de"
   ],
   "recent_titles": [
-    "happy new year! our mission of ensuring that AGI benefits all of humanity feels more important than ever. i believe together we can create a much brighter future, and look forward to continue working towards this in 2027.",
     "Trained in BF16, running inference in MXFP8. Next big training run will be mostly in MXFP8 and hopefully inferring mostly in NVFP4.",
     "According to Chinese semiconductor news outlet 集微网, Loongson is working with CXMT on HBM3E development.",
     "Happy 2027. This year will be a banger!",
@@ -6153,6 +6152,7 @@
     "IRAN 🇮🇷 SAYS ITS NUCLEAR SITES AT NATANZ, FORDOW & ISFAHAN HAVE ALL BEEN ATTACKED SINCE LAST NIGHT, ALONG WITH 4 ENERGY PLANTS",
     "Mercor eval:",
     "Grok 5 takes things to a new level",
-    "Grok 5 achieves #1 position on long, complex coding tasks"
+    "Grok 5 achieves #1 position on long, complex coding tasks",
+    "Grok 5 will improve if you push it further"
   ]
 }
