@@ -660,8 +660,8 @@ def _translate_with_gemini(text: str) -> str | None:
         return None
 
     models = [
-        "gemini-flash-lite-latest",
         "gemini-3.1-flash-lite",
+        "gemini-3.5-flash-lite",
         "gemini-3-flash-preview",
     ]
     prompt = (
@@ -680,7 +680,7 @@ def _translate_with_gemini(text: str) -> str | None:
         "generationConfig": {
             "temperature": 0.1,
             "maxOutputTokens": 4096,
-            "thinkingConfig": {"thinkingBudget": 0},
+            "thinkingConfig": {"thinkingLevel": "minimal"},
         },
     }
     payload_fb = {
@@ -699,7 +699,7 @@ def _translate_with_gemini(text: str) -> str | None:
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
             gem_headers = {"x-goog-api-key": api_key}
             resp = requests.post(url, headers=gem_headers, json=payload_fast, verify=False, timeout=(4, 10))
-            if resp.status_code == 400 and "thinking" in resp.text.lower():
+            if resp.status_code == 400:
                 resp = requests.post(url, headers=gem_headers, json=payload_fb, verify=False, timeout=(4, 10))
             if resp.status_code == 200:
                 cands = resp.json().get("candidates", [])
